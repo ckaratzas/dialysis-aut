@@ -1,0 +1,2 @@
+08:18:53 vc-S3-m13-sts13 rc=0 12s     BITS n=468 deadMax=1 deadNodes=4 groupWorkK=194968146 maxQueryWork=197000794 b2Abandons=0 glue=0/0/0/0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 L=8.870 k=2 class=17.16 series=6.29 series
+08:53:16 vc-S3-m19-stsrand-1 rc=0 2063s     BITS n=1026 deadMax=1 deadNodes=1530 groupWorkK=2544032436 maxQueryWork=2560219756 b2Abandons=0 glue=0/0/0/0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 L=10.003 k=2 class=19.42 series=1.00

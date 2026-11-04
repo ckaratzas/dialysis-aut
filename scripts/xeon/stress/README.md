@@ -5,7 +5,7 @@
 (few automorphisms). `ctl:p,d,e,0` gives a symmetric control. The paper uses 2,4,3,s (order 128, seeds 1 to 3),
 3,3,2,1 (order 243) and 2,5,3,1 (order 256).
 
-`run_stress.sh` generates the instances and runs the stabiliser chain (`PieceProfileTest`) in the modes of `MODES` and
+`run_stress.sh` generates the instances and runs the stabiliser chain (`ChainCampaign`, formerly `PieceProfileTest`) in the modes of `MODES` and
 the Traces oracle:
 
     INST=./stress_instances OUT=./stress_results JAR=build/libs/dialysis-paper3.jar MODES=look JOBS=1 HEAP=5g \

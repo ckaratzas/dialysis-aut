@@ -1,0 +1,62 @@
+TRACE     0.0s heap=9M rss=61M load /home/linux/v2/g2plus-xeon/stress_instances/c2stress-rnd-p2-d3-e2-s3
+TRACE     0.2s heap=27M rss=124M loaded n=1024 m=47616; 1-WL
+TRACE     0.2s heap=30M rss=125M colouring done: 1 classes
+TRACE     0.3s heap=31M rss=126M depth 0: refine, roots=[]
+TRACE     0.3s heap=32M rss=126M depth 0: OrbitPhase
+TRACE     0.3s heap=32M rss=126M depth 0: solve (1 refined classes)
+TRACE     4.3s heap=237M rss=740M depth 0: STOP_TIME |Aut(H)|=null maxT=0
+TRACE     4.3s heap=237M rss=740M depth 0: next root
+TRACE     4.3s heap=237M rss=740M depth 0: root 0, decompose part of 1024
+TRACE     4.3s heap=243M rss=741M depth 1: refine, roots=[0]
+TRACE     4.3s heap=247M rss=741M depth 1: OrbitPhase
+TRACE     4.3s heap=247M rss=741M depth 1: solve (3 refined classes)
+TRACE     6.5s heap=373M rss=747M depth 1: STOP_TIME |Aut(H)|=null maxT=1152
+TRACE     6.5s heap=373M rss=747M depth 1: next root
+TRACE     6.5s heap=373M rss=747M depth 1: root 33, decompose part of 930
+TRACE     6.5s heap=375M rss=747M depth 2: refine, roots=[0, 33]
+TRACE     6.5s heap=379M rss=747M depth 2: OrbitPhase
+TRACE     6.5s heap=379M rss=747M depth 2: solve (19 refined classes)
+PROGRESS      0.7s level=1 start cand=34 (#2 of 930, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS      0.7s level=1 start cand=35 (#3 of 930, inOrb=1, excluded=8, tests=0) recNodes=0
+PROGRESS      0.7s level=1 start cand=36 (#4 of 930, inOrb=1, excluded=16, tests=0) recNodes=0
+PROGRESS      0.7s level=1 start cand=37 (#5 of 930, inOrb=1, excluded=24, tests=0) recNodes=0
+PROGRESS      0.7s level=1 start cand=38 (#6 of 930, inOrb=1, excluded=32, tests=0) recNodes=0
+PROGRESS      0.7s level=1 start cand=39 (#7 of 930, inOrb=1, excluded=40, tests=0) recNodes=0
+PROGRESS      0.8s level=1 start cand=40 (#8 of 930, inOrb=1, excluded=48, tests=0) recNodes=0
+PROGRESS      0.8s level=1 start cand=41 (#9 of 930, inOrb=1, excluded=50, tests=0) recNodes=0
+PROGRESS      0.8s level=1 start cand=48 (#16 of 930, inOrb=1, excluded=52, tests=0) recNodes=0
+PROGRESS      1.4s level=1 answer=true cand=48 tests=1 recNodes=0
+PROGRESS      1.4s level=1 start cand=56 (#23 of 930, inOrb=3, excluded=52, tests=1) recNodes=0
+PROGRESS      1.4s level=1 start cand=57 (#24 of 930, inOrb=3, excluded=56, tests=1) recNodes=0
+PROGRESS      1.4s level=1 start cand=66 (#32 of 930, inOrb=3, excluded=60, tests=1) recNodes=0
+PROGRESS      2.0s level=1 answer=true cand=66 tests=2 recNodes=0
+PROGRESS      2.0s level=1 start cand=67 (#33 of 930, inOrb=36, excluded=60, tests=2) recNodes=0
+PROGRESS      2.0s level=1 start cand=69 (#35 of 930, inOrb=36, excluded=316, tests=2) recNodes=0
+PROGRESS      2.0s level=1 start cand=72 (#38 of 930, inOrb=36, excluded=588, tests=2) recNodes=0
+PROGRESS      2.0s level=1 start cand=74 (#40 of 930, inOrb=36, excluded=618, tests=2) recNodes=0
+PROGRESS      2.0s level=1 start cand=99 (#63 of 930, inOrb=36, excluded=648, tests=2) recNodes=0
+PROGRESS      2.0s level=1 answer=false cand=99 tests=3 recNodes=0
+PROGRESS      2.0s level=1 start cand=101 (#65 of 930, inOrb=36, excluded=684, tests=3) recNodes=0
+PROGRESS      2.0s level=1 start cand=104 (#68 of 930, inOrb=36, excluded=780, tests=3) recNodes=0
+PROGRESS      2.0s level=1 start cand=107 (#71 of 930, inOrb=36, excluded=816, tests=3) recNodes=0
+PROGRESS      2.0s level=1 start cand=232 (#187 of 930, inOrb=36, excluded=852, tests=3) recNodes=0
+PROGRESS      2.0s level=1 start cand=272 (#225 of 930, inOrb=36, excluded=888, tests=3) recNodes=0
+PROGRESS      2.0s level=0 start cand=1 (#2 of 1024, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS      2.7s level=0 answer=true cand=1 tests=1 recNodes=1
+TRACE     9.2s heap=362M rss=778M depth 2: EXACT |Aut(H)|=32.0 maxT=32
+== c2stress-rnd-p2-d3-e2-s3 n=1024 colour=1-WL
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=1024 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500064256 (4.0s)
+   depth 1: roots=[0] refinedClasses=3 mu=930 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=1152 maxBase=4 groupWork=4500256768 (2.2s)
+   depth 2: roots=[0, 33] refinedClasses=19 mu=672 singletons=4 ours=EXACT |Aut(H)|=32.0 maxT=32 maxBase=3 groupWork=948381148 (2.7s)
+   orbit of r1=33: 36 of 930 candidates, 3 two-sided queries, 0 ruled out by fingerprint, 19 nodes pruned by invariant; refuted candidates by cut depth {1=20}, 1 needed a leaf query
+   orbit of r0=0: 1024 of 1024 candidates, 1 two-sided queries, 0 ruled out by fingerprint, 8 nodes pruned by invariant
+   search r1: refutations n=20 nodes sum=20 max=1 beta_max=0.00 perDepth=[20]; witnesses n=2 nodes sum=2 max=1 beta_max=0.00 perDepth=[2]
+   search r0: refutations -; witnesses n=1 nodes sum=10 max=10 beta_max=9.00 perDepth=[1, 9]
+   stabiliser-orbit pruning (SC_STABPRUNE): 6 image nodes skipped
+   lookahead (SC_LOOKAHEAD): 0 candidates refuted at the candidate node, 0 lookahead refinements
+   generators known at the end: 8; two-sided queries in total: 4
+   DEAD heights {0=28} per level [r1={0=20}, r0={0=8}]
+   BITS n=1024 deadMax=0 deadNodes=28 groupWorkK=948381148 maxQueryWork=929196383 L=10.000 k=2 class=19.86 series=5.00 seriesAll=10.17 invocations=1 unresolved=0 chiFail=0 refLevels=[1] refClassBits=9.86 tuple=3.32 total=28.18 perL=2.818 perL2=0.282 nonOrbit=9.81 decided=4.39 orbits=[1024, 36] decidedNeg=[0, 20] maxCandNodes=[10, 1] classes=[1024, 930]
+   INVOCATIONS 1
+   |Aut| = 1.17965e+06  ours 9.203s

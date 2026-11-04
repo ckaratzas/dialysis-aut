@@ -1,0 +1,9 @@
+== S2-5-41-000002 n=123
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=82 singletons=0 ours=EXACT |Aut(H)|=120.0 maxT=120 maxBase=3 groupWork=483153228 (0.9s)
+   generators known at the end: 4; two-sided queries in total: 0
+   DEAD heights {} per level []
+   REL calls=0 cpuSec=0.0
+   BITS n=123 deadMax=0 deadNodes=0 groupWorkK=483153228 maxQueryWork=0 b2Abandons=0 glue=0/0/0/0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 L=6.943 k=0 class=0.00 series=6.91 seriesAll=6.91 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=6.91 perL=0.995 perL2=0.143 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 120.000  ours 1.091s  Traces 120.000  agree=true  traces 0.001s

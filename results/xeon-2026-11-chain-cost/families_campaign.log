@@ -1,0 +1,3147 @@
+12:58:12 pp-2-1 rc=0 1s agree=true    BITS n=14 deadMax=0 deadNodes=0 groupWorkK=323274 maxQueryWork=0 L=3.807 k=0 class=0.00 series=8.39 seriesAll=8.39 invocations=1 unresolved=0 chiFail=0 refLe
+12:58:12 pg2-2 rc=0 1s agree=true    BITS n=14 deadMax=0 deadNodes=0 groupWorkK=289668 maxQueryWork=0 L=3.807 k=0 class=0.00 series=8.39 seriesAll=8.39 invocations=1 unresolved=0 chiFail=0 refLe
+12:58:12 sts-9 rc=0 1s agree=true    BITS n=12 deadMax=0 deadNodes=0 groupWorkK=18626118 maxQueryWork=3357640 L=3.585 k=1 class=3.58 series=10.34 seriesAll=10.34 invocations=1 unresolved=0 chiFa
+12:58:12 sts-7 rc=0 1s agree=true    BITS n=7 deadMax=0 deadNodes=0 groupWorkK=4164601 maxQueryWork=0 L=2.807 k=0 class=0.00 series=12.30 seriesAll=12.30 invocations=1 unresolved=0 chiFail=0 ref
+12:58:12 CHH_cc(1-1)_22-2 rc=0 0s agree=true    BITS n=22 deadMax=0 deadNodes=0 groupWorkK=50192 maxQueryWork=0 L=4.459 k=0 class=0.00 series=3.58 seriesAll=3.58 invocations=1 unresolved=0 chiFail=0 refLev
+12:58:12 CHH_cc(1-1)_22-1 rc=0 0s agree=true    BITS n=22 deadMax=0 deadNodes=0 groupWorkK=50192 maxQueryWork=0 L=4.459 k=0 class=0.00 series=3.58 seriesAll=3.58 invocations=1 unresolved=0 chiFail=0 refLev
+12:58:13 sts-13 rc=0 1s agree=true    BITS n=26 deadMax=0 deadNodes=0 groupWorkK=393938 maxQueryWork=0 L=4.700 k=0 class=0.00 series=5.29 seriesAll=5.29 invocations=1 unresolved=0 chiFail=0 refLe
+12:58:13 sts-15 rc=0 1s agree=true    BITS n=35 deadMax=0 deadNodes=0 groupWorkK=2426483 maxQueryWork=0 L=5.129 k=0 class=0.00 series=6.91 seriesAll=6.91 invocations=1 unresolved=0 chiFail=0 refL
+12:58:14 pg2-3 rc=0 2s agree=true    BITS n=26 deadMax=0 deadNodes=0 groupWorkK=15969392 maxQueryWork=0 L=4.700 k=0 class=0.00 series=13.46 seriesAll=13.46 invocations=1 unresolved=0 chiFail=0 r
+12:58:14 pp-3-1 rc=0 2s agree=true    BITS n=26 deadMax=0 deadNodes=0 groupWorkK=18215804 maxQueryWork=0 L=4.700 k=0 class=0.00 series=13.46 seriesAll=13.46 invocations=1 unresolved=0 chiFail=0 r
+12:58:14 CHH_cc(2-1)_44-1 rc=0 0s agree=true    BITS n=44 deadMax=0 deadNodes=0 groupWorkK=222488 maxQueryWork=0 L=5.459 k=0 class=0.00 series=3.58 seriesAll=3.58 invocations=1 unresolved=0 chiFail=0 refLe
+12:58:15 CHH_cc(2-1)_44-2 rc=0 1s agree=true    BITS n=44 deadMax=0 deadNodes=0 groupWorkK=6550334 maxQueryWork=0 L=5.459 k=0 class=0.00 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFail=0 refL
+12:58:16 sts-19 rc=0 2s agree=true    BITS n=57 deadMax=0 deadNodes=0 groupWorkK=557208 maxQueryWork=0 L=5.833 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 refLe
+12:58:18 pg2-4 rc=0 5s agree=true    BITS n=42 deadMax=0 deadNodes=0 groupWorkK=1511825056 maxQueryWork=22504973 L=5.392 k=1 class=5.39 series=12.49 seriesAll=12.49 invocations=1 unresolved=0 ch
+12:58:18 pp-4-1 rc=0 5s agree=true    BITS n=42 deadMax=0 deadNodes=0 groupWorkK=1511843056 maxQueryWork=22504973 L=5.392 k=1 class=5.39 series=12.49 seriesAll=12.49 invocations=1 unresolved=0 ch
+12:58:19 CHH_cc(2-2)_88-1 rc=0 1s agree=true    BITS n=88 deadMax=0 deadNodes=0 groupWorkK=31236956 maxQueryWork=0 L=6.459 k=0 class=0.00 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFail=0 ref
+12:58:20 sts-21 rc=0 2s agree=true    BITS n=70 deadMax=0 deadNodes=0 groupWorkK=3491540 maxQueryWork=0 L=6.129 k=0 class=0.00 series=6.98 seriesAll=6.98 invocations=1 unresolved=0 chiFail=0 refL
+12:58:20 CHH_cc(2-2)_88-2 rc=0 1s agree=true    BITS n=88 deadMax=0 deadNodes=0 groupWorkK=14421632 maxQueryWork=0 L=6.459 k=0 class=0.00 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFail=0 ref
+12:58:23 latin-sw-10-10 rc=0 3s agree=true    BITS n=100 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:23 latin-sw-10-1 rc=0 3s agree=true    BITS n=100 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:26 latin-sw-10-11 rc=0 3s agree=true    BITS n=100 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:26 pg2-5 rc=0 11s agree=true    BITS n=62 deadMax=0 deadNodes=0 groupWorkK=81498178 maxQueryWork=10217673 L=5.954 k=2 class=10.86 series=8.64 seriesAll=13.55 invocations=1 unresolved=0 chiF
+12:58:27 latin-sw-10-2 rc=0 3s agree=true    BITS n=100 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:27 pp-5-1 rc=0 11s agree=true    BITS n=62 deadMax=0 deadNodes=0 groupWorkK=99646322 maxQueryWork=28365817 L=5.954 k=2 class=10.86 series=8.64 seriesAll=13.55 invocations=1 unresolved=0 chiF
+12:58:29 latin-sw-10-4 rc=0 3s agree=true    BITS n=100 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:29 latin-sw-10-3 rc=0 3s agree=true    BITS n=100 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:30 latin-sw-10-6 rc=0 3s agree=true    BITS n=100 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:30 latin-sw-10-5 rc=0 3s agree=true    BITS n=100 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:31 latin-sw-10-8 rc=0 2s agree=true    BITS n=100 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:32 latin-sw-10-7 rc=0 3s agree=true    BITS n=100 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:33 latin-sw-10-9 rc=0 3s agree=true    BITS n=100 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:35 sts-25 rc=0 5s agree=true    BITS n=100 deadMax=0 deadNodes=0 groupWorkK=2291299 maxQueryWork=0 L=6.644 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 ref
+12:58:38 latin-sw-11-1 rc=0 3s agree=true    BITS n=121 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:39 sts-27 rc=0 6s agree=true    BITS n=117 deadMax=0 deadNodes=0 groupWorkK=940257939 maxQueryWork=0 L=6.870 k=0 class=0.00 series=10.34 seriesAll=10.34 invocations=1 unresolved=0 chiFail=0
+12:58:41 latin-sw-11-10 rc=0 3s agree=true    BITS n=121 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:42 latin-sw-11-11 rc=0 3s agree=true    BITS n=121 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:45 latin-sw-11-2 rc=0 4s agree=true    BITS n=121 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:46 latin-sw-11-3 rc=0 4s agree=true    BITS n=121 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:47 latin-sw-11-4 rc=0 2s agree=true    BITS n=121 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:50 latin-sw-11-6 rc=0 3s agree=true    BITS n=121 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:50 latin-sw-11-5 rc=0 4s agree=true    BITS n=121 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:53 latin-sw-11-8 rc=0 3s agree=true    BITS n=121 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:54 latin-sw-11-7 rc=0 4s agree=true    BITS n=121 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:55 CHH_cc(3-2)_132-1 rc=0 1s agree=true    BITS n=132 deadMax=0 deadNodes=0 groupWorkK=46133144 maxQueryWork=9250892 L=7.044 k=1 class=1.00 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFai
+12:58:55 latin-sw-11-9 rc=0 2s agree=true    BITS n=121 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:58:56 pg2-7 rc=0 25s agree=true    BITS n=114 deadMax=0 deadNodes=0 groupWorkK=1619113846 maxQueryWork=25411086 L=6.833 k=3 class=18.25 series=9.49 seriesAll=12.30 invocations=1 unresolved=0 c
+12:58:56 CHH_cc(3-2)_132-2 rc=0 1s agree=true    BITS n=132 deadMax=0 deadNodes=0 groupWorkK=46133144 maxQueryWork=0 L=7.044 k=0 class=0.00 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFail=0 re
+12:58:59 latin-sw-12-1 rc=0 4s agree=true    BITS n=144 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:00 pp-7-1 rc=0 28s agree=true    BITS n=114 deadMax=0 deadNodes=0 groupWorkK=1619113846 maxQueryWork=25411086 L=6.833 k=3 class=18.25 series=9.49 seriesAll=12.30 invocations=1 unresolved=0 c
+12:59:00 latin-sw-12-10 rc=0 4s agree=true    BITS n=144 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:00 latin-sw-12-11 rc=0 4s agree=true    BITS n=144 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:03 latin-sw-12-2 rc=0 4s agree=true    BITS n=144 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:04 latin-sw-12-4 rc=0 4s agree=true    BITS n=144 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:04 latin-sw-12-3 rc=0 4s agree=true    BITS n=144 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:06 latin-sw-12-5 rc=0 6s agree=true    BITS n=144 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:07 latin-sw-12-6 rc=0 4s agree=true    BITS n=144 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:08 latin-sw-12-7 rc=0 4s agree=true    BITS n=144 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:09 latin-sw-12-8 rc=0 5s agree=true    BITS n=144 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:10 latin-sw-12-9 rc=0 4s agree=true    BITS n=144 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:13 latin-sw-13-1 rc=0 3s agree=true    BITS n=169 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:14 sts-31 rc=0 5s agree=true    BITS n=155 deadMax=0 deadNodes=0 groupWorkK=6903599 maxQueryWork=0 L=7.276 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 ref
+12:59:18 latin-sw-13-11 rc=0 4s agree=true    BITS n=169 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:19 latin-sw-13-10 rc=0 6s agree=true    BITS n=169 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:22 latin-sw-13-2 rc=0 4s agree=true    BITS n=169 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:23 latin-sw-13-3 rc=0 4s agree=true    BITS n=169 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:26 latin-sw-13-4 rc=0 4s agree=true    BITS n=169 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:27 latin-sw-13-5 rc=0 4s agree=true    BITS n=169 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:29 latin-sw-13-6 rc=0 3s agree=true    BITS n=169 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:31 latin-sw-13-7 rc=0 4s agree=true    BITS n=169 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:33 pg2-8 rc=0 26s agree=true    BITS n=146 deadMax=0 deadNodes=0 groupWorkK=1453449 maxQueryWork=1465706 L=7.190 k=4 class=24.97 series=1.58 seriesAll=13.20 invocations=1 unresolved=0 chiFa
+12:59:34 latin-sw-13-8 rc=0 5s agree=true    BITS n=169 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:36 latin-sw-13-9 rc=0 5s agree=true    BITS n=169 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+12:59:36 pp-8-1 rc=0 28s agree=true    BITS n=146 deadMax=0 deadNodes=0 groupWorkK=1453449 maxQueryWork=1465706 L=7.190 k=4 class=24.97 series=1.58 seriesAll=12.30 invocations=1 unresolved=0 chiFa
+12:59:42 sts-33 rc=0 9s agree=true    BITS n=176 deadMax=0 deadNodes=0 groupWorkK=42297858 maxQueryWork=0 L=7.459 k=0 class=0.00 series=8.37 seriesAll=8.37 invocations=1 unresolved=0 chiFail=0 re
+12:59:48 pg2-9 rc=0 14s agree=true    BITS n=182 deadMax=0 deadNodes=0 groupWorkK=2105480 maxQueryWork=2192516 L=7.508 k=4 class=26.34 series=1.00 seriesAll=1.00 invocations=1 unresolved=0 chiFai
+12:59:55 pp-9-1 rc=0 19s agree=true    BITS n=182 deadMax=0 deadNodes=0 groupWorkK=2105480 maxQueryWork=2192516 L=7.508 k=4 class=26.34 series=1.00 seriesAll=1.00 invocations=1 unresolved=0 chiFai
+12:59:57 pp-9-2 rc=0 21s agree=true    BITS n=182 deadMax=0 deadNodes=77 groupWorkK=2403346 maxQueryWork=2402400 L=7.508 k=4 class=26.34 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFa
+13:00:01 latin-sw-14-1 rc=0 6s agree=true    BITS n=196 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:02 latin-sw-14-10 rc=0 5s agree=true    BITS n=196 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:02 pp-9-3 rc=0 20s agree=true    BITS n=182 deadMax=0 deadNodes=30 groupWorkK=2083081 maxQueryWork=2082080 L=7.508 k=4 class=26.34 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFa
+13:00:06 latin-sw-14-11 rc=0 5s agree=true    BITS n=196 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:06 latin-sw-14-2 rc=0 4s agree=true    BITS n=196 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:06 latin-sw-14-3 rc=0 4s agree=true    BITS n=196 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:10 pp-9-4 rc=0 22s agree=true    BITS n=182 deadMax=0 deadNodes=46 groupWorkK=2083081 maxQueryWork=2082080 L=7.508 k=4 class=26.34 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFa
+13:00:10 latin-sw-14-5 rc=0 4s agree=true    BITS n=196 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:12 latin-sw-14-6 rc=0 6s agree=true    BITS n=196 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:12 latin-sw-14-4 rc=0 6s agree=true    BITS n=196 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:15 CHH_cc(3-3)_198-1 rc=0 3s agree=true    BITS n=198 deadMax=0 deadNodes=0 groupWorkK=34794480 maxQueryWork=7912146 L=7.629 k=5 class=11.75 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFa
+13:00:16 latin-sw-14-7 rc=0 6s agree=true    BITS n=196 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:16 latin-sw-14-8 rc=0 6s agree=true    BITS n=196 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:17 latin-sw-14-9 rc=0 5s agree=true    BITS n=196 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:17 CHH_cc(3-3)_198-2 rc=0 2s agree=true    BITS n=198 deadMax=0 deadNodes=0 groupWorkK=100549410 maxQueryWork=19904866 L=7.629 k=1 class=1.00 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiF
+13:00:23 latin-sw-15-1 rc=0 7s agree=true    BITS n=225 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:23 latin-sw-15-10 rc=0 6s agree=true    BITS n=225 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:24 sts-37 rc=0 8s agree=true    BITS n=222 deadMax=0 deadNodes=0 groupWorkK=17053767 maxQueryWork=0 L=7.794 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 re
+13:00:24 latin-sw-15-11 rc=0 7s agree=true    BITS n=225 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:29 latin-sw-15-3 rc=0 6s agree=true    BITS n=225 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:29 latin-sw-15-2 rc=0 6s agree=true    BITS n=225 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:29 latin-sw-15-5 rc=0 5s agree=true    BITS n=225 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:30 latin-sw-15-4 rc=0 6s agree=true    BITS n=225 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:34 latin-sw-15-7 rc=0 5s agree=true    BITS n=225 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:34 latin-sw-15-8 rc=0 5s agree=true    BITS n=225 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:34 latin-sw-15-6 rc=0 5s agree=true    BITS n=225 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:37 latin-sw-15-9 rc=0 7s agree=true    BITS n=225 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:41 latin-sw-16-10 rc=0 7s agree=true    BITS n=256 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.000 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:41 latin-sw-16-1 rc=0 7s agree=true    BITS n=256 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.000 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:45 latin-sw-16-11 rc=0 8s agree=true    BITS n=256 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.000 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:48 latin-sw-16-2 rc=0 7s agree=true    BITS n=256 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.000 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:48 latin-sw-16-3 rc=0 7s agree=true    BITS n=256 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.000 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:51 latin-sw-16-4 rc=0 6s agree=true    BITS n=256 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.000 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:54 sts-39 rc=0 20s agree=true    BITS n=247 deadMax=0 deadNodes=0 groupWorkK=109015342 maxQueryWork=0 L=7.948 k=0 class=0.00 series=8.87 seriesAll=8.87 invocations=1 unresolved=0 chiFail=0 r
+13:00:55 latin-sw-16-6 rc=0 7s agree=true    BITS n=256 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.000 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:56 latin-sw-16-5 rc=0 8s agree=true    BITS n=256 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.000 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:00:59 latin-sw-16-7 rc=0 8s agree=true    BITS n=256 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.000 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:00 latin-sw-16-8 rc=0 6s agree=true    BITS n=256 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.000 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:01 CHH_cc(4-3)_264-1 rc=0 5s agree=true    BITS n=264 deadMax=0 deadNodes=0 groupWorkK=204278318 maxQueryWork=31511754 L=8.044 k=5 class=12.75 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chi
+13:01:02 latin-sw-16-9 rc=0 7s agree=true    BITS n=256 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.000 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:04 CHH_cc(4-3)_264-2 rc=0 5s agree=true    BITS n=264 deadMax=0 deadNodes=0 groupWorkK=204278318 maxQueryWork=31511754 L=8.044 k=5 class=11.75 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chi
+13:01:08 pg2-11 rc=0 8s agree=true    BITS n=266 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.055 k=4 class=28.66 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevel
+13:01:10 pp-11-1 rc=0 9s agree=true    BITS n=266 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.055 k=4 class=28.66 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevel
+13:01:10 latin-sw-17-1 rc=0 8s agree=true    BITS n=289 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.175 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:13 latin-sw-17-10 rc=0 9s agree=true    BITS n=289 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.175 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:17 latin-sw-17-11 rc=0 9s agree=true    BITS n=289 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.175 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:18 latin-sw-17-3 rc=0 8s agree=true    BITS n=289 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.175 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:18 latin-sw-17-2 rc=0 8s agree=true    BITS n=289 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.175 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:22 latin-sw-17-4 rc=0 9s agree=true    BITS n=289 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.175 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:26 latin-sw-17-5 rc=0 9s agree=true    BITS n=289 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.175 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:27 latin-sw-17-6 rc=0 9s agree=true    BITS n=289 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.175 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:28 latin-sw-17-7 rc=0 10s agree=true    BITS n=289 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.175 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:31 latin-sw-17-8 rc=0 9s agree=true    BITS n=289 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.175 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:35 latin-sw-17-9 rc=0 9s agree=true    BITS n=289 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.175 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:41 latin-sw-18-1 rc=0 13s agree=true    BITS n=324 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.340 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:43 latin-sw-18-10 rc=0 12s agree=true    BITS n=324 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.340 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:45 sts-43 rc=0 18s agree=true    BITS n=301 deadMax=0 deadNodes=0 groupWorkK=36692521 maxQueryWork=0 L=8.234 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 re
+13:01:48 latin-sw-18-11 rc=0 13s agree=true    BITS n=324 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.340 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:56 latin-sw-18-2 rc=0 15s agree=true    BITS n=324 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.340 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:59 latin-sw-18-3 rc=0 16s agree=true    BITS n=324 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.340 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:01:59 latin-sw-18-4 rc=0 14s agree=true    BITS n=324 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.340 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:02:03 latin-sw-18-5 rc=0 15s agree=true    BITS n=324 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.340 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:02:10 latin-sw-18-6 rc=0 14s agree=true    BITS n=324 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.340 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:02:12 latin-sw-18-8 rc=0 13s agree=true    BITS n=324 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.340 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:02:13 latin-sw-18-7 rc=0 14s agree=true    BITS n=324 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.340 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:02:16 latin-sw-18-9 rc=0 13s agree=true    BITS n=324 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.340 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:02:20 CHH_cc(4-4)_352-1 rc=0 8s agree=true    BITS n=352 deadMax=0 deadNodes=0 groupWorkK=317391682 maxQueryWork=54228302 L=8.459 k=6 class=19.34 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chi
+13:02:20 CHH_cc(4-4)_352-2 rc=0 7s agree=true    BITS n=352 deadMax=0 deadNodes=0 groupWorkK=317391682 maxQueryWork=54228302 L=8.459 k=6 class=17.92 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chi
+13:02:39 latin-sw-19-1 rc=0 23s agree=true    BITS n=361 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.496 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:02:40 latin-sw-19-11 rc=0 20s agree=true    BITS n=361 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.496 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:02:41 latin-sw-19-10 rc=0 21s agree=true    BITS n=361 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.496 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:02:55 sts-45 rc=0 45s agree=true    BITS n=330 deadMax=0 deadNodes=0 groupWorkK=2972624106 maxQueryWork=0 L=8.366 k=0 class=0.00 series=9.49 seriesAll=9.49 invocations=1 unresolved=0 chiFail=0 
+13:02:59 latin-sw-19-3 rc=0 19s agree=true    BITS n=361 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.496 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:03:00 latin-sw-19-2 rc=0 21s agree=true    BITS n=361 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.496 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:03:02 latin-sw-19-4 rc=0 21s agree=true    BITS n=361 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.496 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:03:17 latin-sw-19-5 rc=0 22s agree=true    BITS n=361 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.496 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:03:20 latin-sw-19-7 rc=0 20s agree=true    BITS n=361 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.496 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:03:20 latin-sw-19-6 rc=0 21s agree=true    BITS n=361 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.496 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:03:21 latin-sw-19-8 rc=0 19s agree=true    BITS n=361 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.496 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:03:26 pg2-13 rc=0 6s agree=true    BITS n=366 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.516 k=4 class=30.59 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevel
+13:03:26 pp-13-1 rc=0 6s agree=true    BITS n=366 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.516 k=4 class=30.59 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevel
+13:03:32 latin-sw-19-9 rc=0 15s agree=true    BITS n=361 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.496 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:03:56 latin-sw-20-1 rc=0 30s agree=true    BITS n=400 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:03:57 latin-sw-20-10 rc=0 31s agree=true    BITS n=400 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:04:02 latin-sw-20-11 rc=0 30s agree=true    BITS n=400 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:04:08 sts-49 rc=0 47s agree=true    BITS n=392 deadMax=0 deadNodes=0 groupWorkK=71322773 maxQueryWork=0 L=8.615 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 re
+13:04:23 latin-sw-20-2 rc=0 27s agree=true    BITS n=400 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:04:26 latin-sw-20-3 rc=0 29s agree=true    BITS n=400 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:04:31 latin-sw-20-4 rc=0 29s agree=true    BITS n=400 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:04:38 latin-sw-20-5 rc=0 29s agree=true    BITS n=400 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:04:55 latin-sw-20-6 rc=0 32s agree=true    BITS n=400 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:04:56 latin-sw-20-7 rc=0 30s agree=true    BITS n=400 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:05:03 latin-sw-20-8 rc=0 32s agree=true    BITS n=400 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:05:09 latin-sw-20-9 rc=0 30s agree=true    BITS n=400 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:05:42 CHH_cc(5-4)_440-1 rc=0 46s agree=true    BITS n=440 deadMax=0 deadNodes=0 groupWorkK=763213172 maxQueryWork=109550332 L=8.781 k=8 class=27.26 series=8.17 seriesAll=13.34 invocations=1 unresolved=0 c
+13:05:42 latin-sw-21-1 rc=0 33s agree=true    BITS n=441 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.785 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:05:47 CHH_cc(5-4)_440-2 rc=0 44s agree=true    BITS n=440 deadMax=0 deadNodes=0 groupWorkK=763213172 maxQueryWork=109550332 L=8.781 k=8 class=25.26 series=8.17 seriesAll=13.34 invocations=1 unresolved=0 c
+13:06:19 latin-sw-21-10 rc=0 37s agree=true    BITS n=441 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.785 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:06:19 latin-sw-21-11 rc=0 36s agree=true    BITS n=441 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.785 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:06:23 latin-sw-21-2 rc=0 36s agree=true    BITS n=441 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.785 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:06:55 sts-51 rc=1 120s  
+13:06:57 latin-sw-21-3 rc=0 38s agree=true    BITS n=441 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.785 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:06:57 latin-sw-21-4 rc=0 38s agree=true    BITS n=441 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.785 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:07:01 latin-sw-21-5 rc=0 38s agree=true    BITS n=441 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.785 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:07:34 latin-sw-21-6 rc=0 39s agree=true    BITS n=441 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.785 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:07:36 latin-sw-21-7 rc=0 39s agree=true    BITS n=441 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.785 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:07:36 latin-sw-21-8 rc=0 39s agree=true    BITS n=441 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.785 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:07:41 latin-sw-21-9 rc=0 40s agree=true    BITS n=441 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.785 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:08:31 latin-sw-22-1 rc=0 57s agree=true    BITS n=484 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:08:31 latin-sw-22-11 rc=0 55s agree=true    BITS n=484 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:08:31 latin-sw-22-10 rc=0 55s agree=true    BITS n=484 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:08:39 latin-sw-22-2 rc=0 58s agree=true    BITS n=484 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:09:28 latin-sw-22-3 rc=0 57s agree=true    BITS n=484 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:09:30 latin-sw-22-5 rc=0 59s agree=true    BITS n=484 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:09:32 latin-sw-22-4 rc=0 61s agree=true    BITS n=484 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:09:36 latin-sw-22-6 rc=0 57s agree=true    BITS n=484 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:10:23 latin-sw-22-7 rc=0 55s agree=true    BITS n=484 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:10:25 latin-sw-22-8 rc=0 55s agree=true    BITS n=484 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:10:28 latin-sw-22-9 rc=0 56s agree=true    BITS n=484 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:11:12 sts-55 rc=0 96s agree=true    BITS n=495 deadMax=0 deadNodes=0 groupWorkK=128261268 maxQueryWork=0 L=8.951 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 r
+13:11:32 latin-sw-23-1 rc=0 69s agree=true    BITS n=529 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.047 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:11:32 latin-sw-23-10 rc=0 67s agree=true    BITS n=529 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.047 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:11:34 latin-sw-23-11 rc=0 66s agree=true    BITS n=529 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.047 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:12:25 latin-sw-23-2 rc=0 73s agree=true    BITS n=529 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.047 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:12:39 latin-sw-23-3 rc=0 67s agree=true    BITS n=529 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.047 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:12:40 latin-sw-23-4 rc=0 68s agree=true    BITS n=529 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.047 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:12:42 latin-sw-23-5 rc=0 68s agree=true    BITS n=529 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.047 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:13:59 latin-sw-23-6 rc=0 94s agree=true    BITS n=529 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.047 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:14:17 latin-sw-23-7 rc=0 98s agree=true    BITS n=529 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.047 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:14:17 latin-sw-23-9 rc=0 95s agree=true    BITS n=529 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.047 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:14:17 latin-sw-23-8 rc=0 97s agree=true    BITS n=529 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.047 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:14:35 pp-16-1 rc=0 18s agree=true    BITS n=546 deadMax=0 deadNodes=0 groupWorkK=35625308 maxQueryWork=35531668 L=9.093 k=4 class=32.99 series=2.00 seriesAll=2.00 invocations=1 unresolved=0 chiF
+13:14:36 pg2-16 rc=0 19s agree=true    BITS n=546 deadMax=0 deadNodes=0 groupWorkK=42937340 maxQueryWork=42843700 L=9.093 k=4 class=32.99 series=2.00 seriesAll=2.00 invocations=1 unresolved=0 chiF
+13:14:49 pp-16-10 rc=0 31s agree=true    BITS n=546 deadMax=0 deadNodes=53 groupWorkK=175685196 maxQueryWork=172015278 L=9.093 k=4 class=32.99 series=4.58 seriesAll=4.58 invocations=1 unresolved=0 c
+13:15:08 pp-16-11 rc=0 33s agree=true    BITS n=546 deadMax=0 deadNodes=31 groupWorkK=175685196 maxQueryWork=172015278 L=9.093 k=4 class=32.99 series=4.58 seriesAll=4.58 invocations=1 unresolved=0 c
+13:15:23 pp-16-12 rc=0 47s agree=true    BITS n=546 deadMax=0 deadNodes=83 groupWorkK=34261480 maxQueryWork=33881988 L=9.093 k=4 class=32.99 series=3.00 seriesAll=3.00 invocations=1 unresolved=0 chi
+13:15:30 pp-16-13 rc=0 41s agree=true    BITS n=546 deadMax=0 deadNodes=46 groupWorkK=34261480 maxQueryWork=33881988 L=9.093 k=4 class=32.99 series=3.00 seriesAll=3.00 invocations=1 unresolved=0 chi
+13:15:54 pp-16-14 rc=0 46s agree=true    BITS n=546 deadMax=0 deadNodes=387 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLev
+13:16:36 pp-16-15 rc=0 73s agree=true    BITS n=546 deadMax=0 deadNodes=462 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLev
+13:16:43 pp-16-16 rc=0 73s agree=true    BITS n=546 deadMax=0 deadNodes=403 groupWorkK=33262629 maxQueryWork=33257952 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 ch
+13:17:09 sts-57 rc=1 190s  
+13:17:13 pp-16-19 rc=0 30s agree=true    BITS n=546 deadMax=0 deadNodes=128 groupWorkK=34048869 maxQueryWork=34044192 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 ch
+13:17:22 pp-16-17 rc=0 88s agree=true    BITS n=546 deadMax=0 deadNodes=474 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLev
+13:17:30 pp-16-18 rc=0 54s agree=true    BITS n=546 deadMax=0 deadNodes=358 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLev
+13:18:45 pp-16-22 rc=0 75s agree=true    BITS n=546 deadMax=0 deadNodes=256 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLev
+13:18:45 pp-16-2 rc=0 96s agree=true    BITS n=546 deadMax=0 deadNodes=136 groupWorkK=72359808 maxQueryWork=72357146 L=9.093 k=4 class=32.99 series=1.00 seriesAll=1.00 invocations=1 unresolved=0 ch
+13:19:00 pp-16-21 rc=0 98s agree=true    BITS n=546 deadMax=0 deadNodes=335 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLev
+13:19:13 pp-16-4 rc=0 28s agree=true    BITS n=546 deadMax=0 deadNodes=51 groupWorkK=35349372 maxQueryWork=34485060 L=9.093 k=4 class=32.99 series=3.58 seriesAll=3.58 invocations=1 unresolved=0 chi
+13:19:21 pp-16-3 rc=0 36s agree=true    BITS n=546 deadMax=0 deadNodes=127 groupWorkK=33598176 maxQueryWork=33595514 L=9.093 k=4 class=32.99 series=1.00 seriesAll=1.00 invocations=1 unresolved=0 ch
+13:19:30 pp-16-5 rc=0 30s agree=true    BITS n=546 deadMax=0 deadNodes=35 groupWorkK=35349372 maxQueryWork=34485060 L=9.093 k=4 class=32.99 series=3.58 seriesAll=3.58 invocations=1 unresolved=0 chi
+13:19:37 pp-16-6 rc=0 24s agree=true    BITS n=546 deadMax=0 deadNodes=22 groupWorkK=3212957052 maxQueryWork=172600747 L=9.093 k=4 class=32.99 series=7.39 seriesAll=7.39 invocations=1 unresolved=0 
+13:19:53 pp-16-7 rc=0 32s agree=true    BITS n=546 deadMax=0 deadNodes=15 groupWorkK=3212957052 maxQueryWork=172600747 L=9.093 k=4 class=32.99 series=7.39 seriesAll=7.39 invocations=1 unresolved=0 
+13:20:07 pp-16-20 rc=0 174s agree=true    BITS n=546 deadMax=0 deadNodes=514 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLev
+13:20:09 pp-16-9 rc=0 32s agree=true    BITS n=546 deadMax=0 deadNodes=26 groupWorkK=175685196 maxQueryWork=172015278 L=9.093 k=4 class=32.99 series=4.58 seriesAll=4.58 invocations=1 unresolved=0 c
+13:20:28 pp-16-8 rc=0 58s agree=true    BITS n=546 deadMax=0 deadNodes=40 groupWorkK=175685196 maxQueryWork=172015278 L=9.093 k=4 class=32.99 series=4.58 seriesAll=4.58 invocations=1 unresolved=0 c
+13:20:39 CHH_cc(5-5)_550-1 rc=0 46s agree=true    BITS n=550 deadMax=0 deadNodes=0 groupWorkK=1282955224 maxQueryWork=185928092 L=9.103 k=9 class=34.76 series=8.17 seriesAll=13.34 invocations=1 unresolved=0 
+13:20:56 CHH_cc(5-5)_550-2 rc=0 49s agree=true    BITS n=550 deadMax=0 deadNodes=0 groupWorkK=1282955224 maxQueryWork=185928092 L=9.103 k=9 class=32.43 series=8.17 seriesAll=13.34 invocations=1 unresolved=0 
+13:21:12 latin-sw-24-1 rc=0 63s agree=true    BITS n=576 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:21:39 latin-sw-24-10 rc=0 71s agree=true    BITS n=576 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:21:56 latin-sw-24-11 rc=0 77s agree=true    BITS n=576 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:22:21 latin-sw-24-2 rc=0 85s agree=true    BITS n=576 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:22:41 latin-sw-24-3 rc=0 89s agree=true    BITS n=576 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:23:07 latin-sw-24-4 rc=0 88s agree=true    BITS n=576 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:23:22 latin-sw-24-5 rc=0 86s agree=true    BITS n=576 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:23:52 latin-sw-24-6 rc=0 91s agree=true    BITS n=576 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:24:09 latin-sw-24-7 rc=0 88s agree=true    BITS n=576 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:24:23 pg2-17 rc=0 15s agree=true    BITS n=614 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.262 k=4 class=33.69 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevel
+13:24:38 pp-17-1 rc=0 14s agree=true    BITS n=614 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.262 k=4 class=33.69 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevel
+13:24:40 latin-sw-24-8 rc=0 93s agree=true    BITS n=576 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:24:54 latin-sw-24-9 rc=0 92s agree=true    BITS n=576 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:26:30 latin-sw-25-1 rc=0 112s agree=true    BITS n=625 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.288 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:26:31 latin-sw-25-10 rc=0 111s agree=true    BITS n=625 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.288 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:26:45 latin-sw-25-11 rc=0 111s agree=true    BITS n=625 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.288 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:27:06 sts-61 rc=0 194s agree=true    BITS n=610 deadMax=0 deadNodes=0 groupWorkK=216893158 maxQueryWork=0 L=9.253 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 r
+13:28:14 latin-sw-25-2 rc=0 104s agree=true    BITS n=625 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.288 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:28:15 latin-sw-25-3 rc=0 104s agree=true    BITS n=625 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.288 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:28:29 latin-sw-25-4 rc=0 104s agree=true    BITS n=625 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.288 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:28:53 latin-sw-25-5 rc=0 107s agree=true    BITS n=625 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.288 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:30:01 latin-sw-25-6 rc=0 107s agree=true    BITS n=625 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.288 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:30:02 latin-sw-25-7 rc=0 107s agree=true    BITS n=625 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.288 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:30:16 latin-sw-25-8 rc=0 107s agree=true    BITS n=625 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.288 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:30:37 latin-sw-25-9 rc=0 104s agree=true    BITS n=625 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.288 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:32:26 latin-sw-26-1 rc=0 109s agree=true    BITS n=676 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:34:11 latin-sw-26-10 rc=0 105s agree=true    BITS n=676 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:34:30 sts-63 rc=1 269s  
+13:35:58 latin-sw-26-11 rc=0 107s agree=true    BITS n=676 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:36:18 latin-sw-26-2 rc=0 108s agree=true    BITS n=676 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:37:50 latin-sw-26-3 rc=0 112s agree=true    BITS n=676 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:38:09 latin-sw-26-4 rc=0 111s agree=true    BITS n=676 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:38:56 CHH_cc(6-5)_660-1 rc=0 534s agree=true    BITS n=660 deadMax=0 deadNodes=0 groupWorkK=1408319122 maxQueryWork=235772142 L=9.366 k=14 class=57.02 series=8.17 seriesAll=13.34 invocations=1 unresolved=0
+13:39:45 latin-sw-26-5 rc=0 115s agree=true    BITS n=676 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:40:06 latin-sw-26-6 rc=0 117s agree=true    BITS n=676 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:40:59 latin-sw-26-7 rc=0 123s agree=true    BITS n=676 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:41:44 latin-sw-26-8 rc=0 119s agree=true    BITS n=676 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:42:02 latin-sw-26-9 rc=0 116s agree=true    BITS n=676 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:43:26 latin-sw-27-1 rc=0 147s agree=true    BITS n=729 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.510 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:44:16 latin-sw-27-10 rc=0 152s agree=true    BITS n=729 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.510 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:44:34 latin-sw-27-11 rc=0 152s agree=true    BITS n=729 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.510 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:45:53 latin-sw-27-2 rc=0 147s agree=true    BITS n=729 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.510 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:46:45 latin-sw-27-3 rc=0 149s agree=true    BITS n=729 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.510 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:46:59 latin-sw-27-4 rc=0 145s agree=true    BITS n=729 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.510 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:48:16 latin-sw-27-5 rc=0 143s agree=true    BITS n=729 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.510 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:48:40 CHH_cc(6-5)_660-2 rc=0 1104s agree=true    BITS n=660 deadMax=0 deadNodes=0 groupWorkK=4024523394 maxQueryWork=1025514375 L=9.366 k=12 class=56.11 series=13.34 seriesAll=13.34 invocations=1 unresolved
+13:49:06 latin-sw-27-9 rc=1 26s  
+13:49:07 latin-sw-27-8 rc=1 51s  
+13:49:21 latin-sw-27-6 rc=0 156s agree=true    BITS n=729 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.510 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:49:25 pg2-19 rc=0 18s agree=true    BITS n=762 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.574 k=4 class=34.98 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevel
+13:49:39 latin-sw-27-7 rc=0 160s agree=true    BITS n=729 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.510 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:49:40 pp-19-1 rc=0 19s agree=true    BITS n=762 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.574 k=4 class=34.98 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevel
+13:50:50 latin-sw-28-10 rc=1 70s  
+13:50:50 latin-sw-28-1 rc=1 71s  
+13:50:50 sts-67 rc=1 103s  
+13:50:50 sts-69 rc=1 85s  
+13:52:50 latin-sw-28-4 rc=1 120s  
+13:52:50 latin-sw-28-3 rc=1 120s  
+13:52:50 latin-sw-28-2 rc=1 120s  
+13:52:50 latin-sw-28-11 rc=1 120s  
+13:54:53 latin-sw-28-7 rc=1 123s  
+13:54:53 latin-sw-28-6 rc=1 123s  
+13:54:53 latin-sw-28-8 rc=1 123s  
+13:54:53 latin-sw-28-5 rc=1 123s  
+13:58:09 latin-sw-28-9 rc=0 196s agree=true    BITS n=784 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+13:58:45 latin-sw-29-1 rc=0 232s agree=true    BITS n=841 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.716 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+14:01:16 latin-sw-29-10 rc=0 187s agree=true    BITS n=841 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.716 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+14:01:48 CHH_cc(6-6)_792-1 rc=0 415s agree=true    BITS n=792 deadMax=0 deadNodes=0 groupWorkK=2166281850 maxQueryWork=367302194 L=9.629 k=16 class=69.95 series=8.17 seriesAll=13.34 invocations=1 unresolved=0
+14:02:09 latin-sw-29-11 rc=0 204s agree=true    BITS n=841 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.716 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+14:02:27 CHH_cc(6-6)_792-2 rc=0 454s agree=true    BITS n=792 deadMax=0 deadNodes=0 groupWorkK=2045253486 maxQueryWork=375407118 L=9.629 k=15 class=73.95 series=8.17 seriesAll=13.34 invocations=1 unresolved=0
+14:02:50 latin-sw-29-5 rc=1 23s  
+14:02:50 latin-sw-29-4 rc=1 41s  
+14:02:50 latin-sw-29-3 rc=1 62s  
+14:03:30 latin-sw-29-8 rc=1 40s  
+14:03:30 latin-sw-29-6 rc=1 40s  
+14:03:30 latin-sw-29-7 rc=1 40s  
+14:04:20 latin-sw-29-9 rc=1 50s  
+14:04:20 latin-sw-30-1 rc=1 50s  
+14:04:20 sts-73 rc=1 50s  
+14:05:20 latin-sw-30-11 rc=1 60s  
+14:05:20 latin-sw-30-10 rc=1 60s  
+14:05:20 latin-sw-30-2 rc=1 60s  
+14:06:17 latin-sw-30-3 rc=1 57s  
+14:06:17 latin-sw-30-4 rc=1 57s  
+14:06:17 latin-sw-30-5 rc=1 57s  
+14:07:11 latin-sw-30-6 rc=1 54s  
+14:07:11 latin-sw-30-7 rc=1 54s  
+14:07:11 latin-sw-30-8 rc=1 54s  
+14:07:54 latin-sw-29-2 rc=0 398s agree=true    BITS n=841 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.716 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+14:09:39 sts-75 rc=1 105s  
+14:10:42 sts-79 rc=1 63s  
+14:12:09 latin-sw-30-9 rc=0 298s agree=true    BITS n=900 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+14:15:26 CHH_cc(7-6)_924-1 rc=0 495s agree=true    BITS n=924 deadMax=0 deadNodes=0 groupWorkK=2256101696 maxQueryWork=467367074 L=9.852 k=21 class=106.04 series=8.17 seriesAll=13.34 invocations=1 unresolved=
+14:15:43 pg2-23 rc=0 17s agree=true    BITS n=1106 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=10.111 k=4 class=37.19 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLev
+14:16:01 pp-23-1 rc=0 18s agree=true    BITS n=1106 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=10.111 k=4 class=37.19 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLev
+14:16:28 pg2-25 rc=0 27s agree=true    BITS n=1302 deadMax=0 deadNodes=0 groupWorkK=239944464 maxQueryWork=242923658 L=10.347 k=4 class=38.15 series=1.00 seriesAll=1.00 invocations=1 unresolved=0 
+14:17:00 pp-25-1 rc=0 32s agree=true    BITS n=1302 deadMax=0 deadNodes=0 groupWorkK=239944464 maxQueryWork=242923658 L=10.347 k=4 class=38.15 series=1.00 seriesAll=1.00 invocations=1 unresolved=0 
+14:18:48 pp-25-10 rc=0 108s agree=true    BITS n=1302 deadMax=0 deadNodes=119 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+14:34:27 CHH_cc(7-6)_924-2 rc=0 1636s agree=true    BITS n=924 deadMax=0 deadNodes=0 groupWorkK=2256101696 maxQueryWork=467367074 L=9.852 k=21 class=103.46 series=8.17 seriesAll=13.34 invocations=1 unresolved=
+14:42:16 pp-25-101 rc=0 469s agree=true    BITS n=1302 deadMax=0 deadNodes=261 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+14:43:15 pp-25-102 rc=0 59s agree=true    BITS n=1302 deadMax=0 deadNodes=77 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=0
+14:45:40 pp-25-103 rc=0 145s agree=true    BITS n=1302 deadMax=0 deadNodes=314 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+14:56:27 pp-25-100 rc=0 2259s agree=true    BITS n=1302 deadMax=0 deadNodes=1260 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+15:03:45 pp-25-105 rc=0 438s agree=true    BITS n=1302 deadMax=0 deadNodes=282 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+16:05:46 CHH_cc(7-7)_1078-1 rc=0 6904s agree=true    BITS n=1078 deadMax=0 deadNodes=0 groupWorkK=3347029546 maxQueryWork=676413290 L=10.074 k=24 class=124.77 series=8.17 seriesAll=13.34 invocations=1 unresolve
+16:12:33 pp-25-107 rc=0 407s agree=true    BITS n=1302 deadMax=0 deadNodes=365 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+17:14:30 pp-25-104 rc=0 8930s  
+17:22:33 pp-25-109 rc=0 483s agree=true    BITS n=1302 deadMax=0 deadNodes=371 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+17:34:30 pp-25-106 rc=0 9045s  
+17:54:33 pp-25-11 rc=0 1920s agree=true    BITS n=1302 deadMax=0 deadNodes=157 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+18:01:05 pp-25-111 rc=0 392s agree=true    BITS n=1302 deadMax=0 deadNodes=1299 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+18:09:33 pp-25-108 rc=0 7020s agree=true    BITS n=1302 deadMax=0 deadNodes=1583 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+18:12:09 CHH_cc(7-7)_1078-2 rc=124 14400s  
+18:19:08 pp-25-113 rc=0 575s agree=true    BITS n=1302 deadMax=0 deadNodes=719 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+18:28:15 pp-25-115 rc=0 547s agree=true    BITS n=1302 deadMax=0 deadNodes=734 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+18:49:42 pp-25-112 rc=0 2917s agree=true    BITS n=1302 deadMax=0 deadNodes=1915 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+18:51:42 pp-25-117 rc=0 120s agree=true    BITS n=1302 deadMax=0 deadNodes=166 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+19:05:22 pp-25-114 rc=0 3193s agree=true    BITS n=1302 deadMax=0 deadNodes=1922 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+19:12:25 pp-25-116 rc=0 2650s agree=true    BITS n=1302 deadMax=0 deadNodes=1915 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+19:14:33 pp-25-119 rc=0 551s agree=true    BITS n=1302 deadMax=0 deadNodes=730 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+19:30:50 pp-25-12 rc=0 1105s agree=true    BITS n=1302 deadMax=0 deadNodes=588 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+19:34:07 pp-25-121 rc=0 197s agree=true    BITS n=1302 deadMax=0 deadNodes=282 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+19:37:38 pp-25-122 rc=0 211s agree=true    BITS n=1302 deadMax=0 deadNodes=269 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+19:40:23 pp-25-123 rc=0 165s agree=true    BITS n=1302 deadMax=0 deadNodes=284 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+19:52:14 pp-25-110 rc=0 8264s  
+20:01:15 pp-25-125 rc=0 541s agree=true    BITS n=1302 deadMax=0 deadNodes=137 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+20:01:56 pp-25-126 rc=0 41s agree=true    BITS n=1302 deadMax=0 deadNodes=38 groupWorkK=239944464 maxQueryWork=242923658 L=10.347 k=4 class=38.15 series=1.00 seriesAll=1.00 invocations=1 unresolved=0
+20:06:46 pp-25-120 rc=0 3133s agree=true    BITS n=1302 deadMax=0 deadNodes=1920 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+20:12:05 pp-25-128 rc=0 319s agree=true    BITS n=1302 deadMax=0 deadNodes=202 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+20:21:47 pp-25-127 rc=0 1191s agree=true    BITS n=1302 deadMax=0 deadNodes=614 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+20:25:15 pp-25-129 rc=0 790s agree=true    BITS n=1302 deadMax=0 deadNodes=646 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+20:58:02 pp-25-13 rc=0 2175s agree=true    BITS n=1302 deadMax=0 deadNodes=208 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+21:03:15 pp-25-131 rc=0 313s agree=true    BITS n=1302 deadMax=0 deadNodes=362 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+21:03:39 pp-25-130 rc=0 2304s agree=true    BITS n=1302 deadMax=0 deadNodes=1446 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+21:10:59 skip sts-9
+21:10:59 skip sts-7
+21:10:59 skip pg2-2
+21:10:59 skip pp-2-1
+21:10:59 skip CHH_cc(1-1)_22-1
+21:10:59 skip CHH_cc(1-1)_22-2
+21:10:59 skip pg2-3
+21:10:59 skip pp-3-1
+21:10:59 skip sts-13
+21:10:59 skip pg2-4
+21:10:59 skip pp-4-1
+21:10:59 skip sts-15
+21:10:59 skip CHH_cc(2-1)_44-2
+21:10:59 skip CHH_cc(2-1)_44-1
+21:10:59 skip sts-19
+21:10:59 skip pg2-5
+21:10:59 skip sts-21
+21:10:59 skip CHH_cc(2-2)_88-1
+21:10:59 skip pp-5-1
+21:10:59 skip CHH_cc(2-2)_88-2
+21:10:59 skip latin-sw-10-1
+21:10:59 skip latin-sw-10-10
+21:10:59 skip latin-sw-10-11
+21:10:59 skip latin-sw-10-2
+21:10:59 skip latin-sw-10-3
+21:10:59 skip latin-sw-10-4
+21:10:59 skip latin-sw-10-6
+21:10:59 skip latin-sw-10-5
+21:10:59 skip latin-sw-10-7
+21:10:59 skip latin-sw-10-9
+21:10:59 skip latin-sw-10-8
+21:10:59 skip sts-25
+21:10:59 skip pg2-7
+21:10:59 skip pp-7-1
+21:10:59 skip sts-27
+21:10:59 skip latin-sw-11-1
+21:10:59 skip latin-sw-11-10
+21:10:59 skip latin-sw-11-11
+21:10:59 skip latin-sw-11-2
+21:10:59 skip latin-sw-11-3
+21:10:59 skip latin-sw-11-4
+21:10:59 skip latin-sw-11-5
+21:10:59 skip latin-sw-11-6
+21:10:59 skip latin-sw-11-7
+21:10:59 skip latin-sw-11-8
+21:10:59 skip latin-sw-11-9
+21:10:59 skip CHH_cc(3-2)_132-1
+21:10:59 skip CHH_cc(3-2)_132-2
+21:10:59 skip latin-sw-12-1
+21:10:59 skip latin-sw-12-10
+21:10:59 skip latin-sw-12-11
+21:10:59 skip latin-sw-12-2
+21:10:59 skip latin-sw-12-3
+21:10:59 skip latin-sw-12-4
+21:10:59 skip latin-sw-12-5
+21:10:59 skip latin-sw-12-6
+21:10:59 skip latin-sw-12-7
+21:10:59 skip latin-sw-12-8
+21:10:59 skip latin-sw-12-9
+21:10:59 skip pg2-8
+21:10:59 skip pp-8-1
+21:10:59 skip sts-31
+21:10:59 skip latin-sw-13-1
+21:10:59 skip latin-sw-13-10
+21:10:59 skip latin-sw-13-11
+21:10:59 skip latin-sw-13-2
+21:10:59 skip latin-sw-13-3
+21:10:59 skip latin-sw-13-4
+21:10:59 skip latin-sw-13-5
+21:10:59 skip latin-sw-13-6
+21:10:59 skip latin-sw-13-7
+21:10:59 skip latin-sw-13-8
+21:10:59 skip latin-sw-13-9
+21:10:59 skip sts-33
+21:10:59 skip pg2-9
+21:10:59 skip pp-9-1
+21:10:59 skip pp-9-2
+21:10:59 skip pp-9-3
+21:10:59 skip pp-9-4
+21:10:59 skip latin-sw-14-1
+21:10:59 skip latin-sw-14-10
+21:10:59 skip latin-sw-14-11
+21:10:59 skip latin-sw-14-2
+21:10:59 skip latin-sw-14-3
+21:10:59 skip latin-sw-14-4
+21:10:59 skip latin-sw-14-5
+21:10:59 skip latin-sw-14-6
+21:10:59 skip latin-sw-14-8
+21:10:59 skip latin-sw-14-7
+21:10:59 skip latin-sw-14-9
+21:10:59 skip CHH_cc(3-3)_198-1
+21:10:59 skip CHH_cc(3-3)_198-2
+21:10:59 skip sts-37
+21:10:59 skip latin-sw-15-1
+21:10:59 skip latin-sw-15-10
+21:10:59 skip latin-sw-15-11
+21:10:59 skip latin-sw-15-2
+21:10:59 skip latin-sw-15-3
+21:10:59 skip latin-sw-15-4
+21:10:59 skip latin-sw-15-5
+21:10:59 skip latin-sw-15-6
+21:10:59 skip latin-sw-15-7
+21:10:59 skip latin-sw-15-8
+21:10:59 skip latin-sw-15-9
+21:10:59 skip sts-39
+21:10:59 skip latin-sw-16-1
+21:10:59 skip latin-sw-16-10
+21:10:59 skip latin-sw-16-2
+21:10:59 skip latin-sw-16-11
+21:10:59 skip latin-sw-16-3
+21:10:59 skip latin-sw-16-4
+21:10:59 skip latin-sw-16-5
+21:10:59 skip latin-sw-16-6
+21:10:59 skip latin-sw-16-7
+21:10:59 skip CHH_cc(4-3)_264-1
+21:10:59 skip latin-sw-16-9
+21:10:59 skip latin-sw-16-8
+21:10:59 skip CHH_cc(4-3)_264-2
+21:10:59 skip pg2-11
+21:10:59 skip pp-11-1
+21:10:59 skip latin-sw-17-1
+21:10:59 skip latin-sw-17-10
+21:10:59 skip latin-sw-17-11
+21:10:59 skip latin-sw-17-3
+21:10:59 skip latin-sw-17-2
+21:10:59 skip latin-sw-17-4
+21:10:59 skip latin-sw-17-6
+21:10:59 skip latin-sw-17-5
+21:10:59 skip latin-sw-17-7
+21:10:59 skip latin-sw-17-8
+21:10:59 skip latin-sw-17-9
+21:10:59 skip latin-sw-18-1
+21:10:59 skip sts-43
+21:10:59 skip latin-sw-18-10
+21:10:59 skip latin-sw-18-2
+21:10:59 skip latin-sw-18-11
+21:10:59 skip latin-sw-18-3
+21:10:59 skip latin-sw-18-4
+21:10:59 skip latin-sw-18-7
+21:10:59 skip latin-sw-18-5
+21:10:59 skip latin-sw-18-6
+21:10:59 skip latin-sw-18-8
+21:10:59 skip latin-sw-18-9
+21:10:59 skip sts-45
+21:10:59 skip CHH_cc(4-4)_352-1
+21:10:59 skip CHH_cc(4-4)_352-2
+21:10:59 skip latin-sw-19-1
+21:10:59 skip latin-sw-19-11
+21:10:59 skip latin-sw-19-10
+21:10:59 skip latin-sw-19-2
+21:10:59 skip latin-sw-19-4
+21:10:59 skip latin-sw-19-3
+21:10:59 skip latin-sw-19-6
+21:10:59 skip latin-sw-19-5
+21:10:59 skip latin-sw-19-8
+21:10:59 skip latin-sw-19-7
+21:10:59 skip latin-sw-19-9
+21:10:59 skip pg2-13
+21:10:59 skip pp-13-1
+21:10:59 skip sts-49
+21:10:59 skip latin-sw-20-1
+21:10:59 skip latin-sw-20-10
+21:10:59 skip latin-sw-20-11
+21:10:59 skip latin-sw-20-2
+21:10:59 skip latin-sw-20-3
+21:10:59 skip latin-sw-20-4
+21:10:59 skip latin-sw-20-5
+21:10:59 skip latin-sw-20-6
+21:10:59 skip latin-sw-20-8
+21:10:59 skip latin-sw-20-7
+21:10:59 skip latin-sw-20-9
+21:10:59 skip CHH_cc(5-4)_440-1
+21:10:59 skip CHH_cc(5-4)_440-2
+21:10:59 skip latin-sw-21-1
+21:10:59 skip latin-sw-21-10
+21:10:59 skip latin-sw-21-11
+21:10:59 skip latin-sw-21-2
+21:10:59 skip latin-sw-21-3
+21:10:59 skip latin-sw-21-4
+21:10:59 skip latin-sw-21-5
+21:10:59 skip latin-sw-21-6
+21:10:59 skip latin-sw-21-7
+21:10:59 skip latin-sw-21-8
+21:10:59 skip latin-sw-21-9
+21:10:59 skip latin-sw-22-1
+21:10:59 skip latin-sw-22-10
+21:10:59 skip latin-sw-22-11
+21:10:59 skip latin-sw-22-2
+21:10:59 skip latin-sw-22-3
+21:10:59 skip latin-sw-22-4
+21:10:59 skip latin-sw-22-5
+21:10:59 skip latin-sw-22-6
+21:10:59 skip latin-sw-22-7
+21:10:59 skip latin-sw-22-8
+21:10:59 skip latin-sw-22-9
+21:10:59 skip sts-55
+21:10:59 skip latin-sw-23-1
+21:10:59 skip latin-sw-23-11
+21:10:59 skip latin-sw-23-10
+21:10:59 skip latin-sw-23-2
+21:10:59 skip latin-sw-23-3
+21:10:59 skip latin-sw-23-4
+21:10:59 skip latin-sw-23-5
+21:10:59 skip latin-sw-23-6
+21:10:59 skip latin-sw-23-7
+21:10:59 skip latin-sw-23-8
+21:10:59 skip latin-sw-23-9
+21:10:59 skip pg2-16
+21:10:59 skip pp-16-1
+21:10:59 skip pp-16-10
+21:10:59 skip pp-16-11
+21:10:59 skip pp-16-12
+21:10:59 skip pp-16-13
+21:10:59 skip pp-16-14
+21:10:59 skip pp-16-15
+21:10:59 skip pp-16-16
+21:10:59 skip pp-16-17
+21:10:59 skip pp-16-18
+21:10:59 skip pp-16-19
+21:10:59 skip pp-16-2
+21:10:59 skip pp-16-20
+21:10:59 skip pp-16-21
+21:10:59 skip pp-16-22
+21:10:59 skip pp-16-3
+21:10:59 skip pp-16-4
+21:10:59 skip pp-16-5
+21:10:59 skip pp-16-6
+21:10:59 skip pp-16-7
+21:10:59 skip pp-16-8
+21:10:59 skip pp-16-9
+21:10:59 skip CHH_cc(5-5)_550-1
+21:10:59 skip CHH_cc(5-5)_550-2
+21:10:59 skip latin-sw-24-1
+21:10:59 skip latin-sw-24-10
+21:10:59 skip latin-sw-24-11
+21:10:59 skip latin-sw-24-2
+21:10:59 skip latin-sw-24-3
+21:10:59 skip latin-sw-24-4
+21:10:59 skip latin-sw-24-5
+21:10:59 skip latin-sw-24-6
+21:10:59 skip latin-sw-24-7
+21:10:59 skip latin-sw-24-8
+21:10:59 skip latin-sw-24-9
+21:10:59 skip sts-61
+21:10:59 skip pg2-17
+21:10:59 skip pp-17-1
+21:10:59 skip latin-sw-25-1
+21:10:59 skip latin-sw-25-10
+21:10:59 skip latin-sw-25-11
+21:10:59 skip latin-sw-25-2
+21:10:59 skip latin-sw-25-3
+21:10:59 skip latin-sw-25-4
+21:10:59 skip latin-sw-25-5
+21:10:59 skip latin-sw-25-6
+21:10:59 skip latin-sw-25-7
+21:10:59 skip latin-sw-25-8
+21:10:59 skip latin-sw-25-9
+21:10:59 skip CHH_cc(6-5)_660-1
+21:10:59 skip CHH_cc(6-5)_660-2
+21:10:59 skip latin-sw-26-1
+21:10:59 skip latin-sw-26-10
+21:10:59 skip latin-sw-26-11
+21:10:59 skip latin-sw-26-2
+21:10:59 skip latin-sw-26-3
+21:10:59 skip latin-sw-26-4
+21:10:59 skip latin-sw-26-5
+21:10:59 skip latin-sw-26-6
+21:10:59 skip latin-sw-26-7
+21:11:00 skip latin-sw-26-8
+21:11:00 skip latin-sw-26-9
+21:11:00 skip latin-sw-27-1
+21:11:00 skip latin-sw-27-10
+21:11:00 skip latin-sw-27-11
+21:11:00 skip latin-sw-27-2
+21:11:00 skip latin-sw-27-3
+21:11:00 skip latin-sw-27-4
+21:11:00 skip latin-sw-27-5
+21:11:00 skip latin-sw-27-6
+21:11:00 skip latin-sw-27-7
+21:13:27 sts-51 rc=1 148s  
+21:14:01 latin-sw-27-9 rc=1 34s  
+21:14:01 latin-sw-27-8 rc=1 181s  
+21:14:01 skip pg2-19
+21:14:01 skip pp-19-1
+21:14:42 sts-67 rc=1 41s  
+21:14:42 sts-69 rc=1 41s  
+21:14:55 sts-57 rc=1 236s  
+21:15:43 latin-sw-28-11 rc=1 48s  
+21:15:43 latin-sw-28-10 rc=1 61s  
+21:15:43 latin-sw-28-1 rc=1 61s  
+21:16:54 latin-sw-28-4 rc=1 71s  
+21:16:54 latin-sw-28-2 rc=1 71s  
+21:16:54 latin-sw-28-3 rc=1 71s  
+21:18:20 latin-sw-28-6 rc=1 86s  
+21:18:21 latin-sw-28-7 rc=1 87s  
+21:18:21 skip latin-sw-28-9
+21:18:21 latin-sw-28-5 rc=1 87s  
+21:18:21 skip CHH_cc(6-6)_792-1
+21:18:21 skip CHH_cc(6-6)_792-2
+21:18:21 skip latin-sw-29-1
+21:18:21 skip latin-sw-29-10
+21:18:21 skip latin-sw-29-11
+21:18:21 skip latin-sw-29-2
+21:18:33 sts-63 rc=1 454s  
+21:20:08 latin-sw-29-3 rc=1 107s  
+21:20:08 latin-sw-29-4 rc=1 107s  
+21:20:08 latin-sw-28-8 rc=1 108s  
+21:20:08 latin-sw-29-5 rc=1 95s  
+21:22:19 latin-sw-29-9 rc=1 131s  
+21:22:19 latin-sw-29-6 rc=1 131s  
+21:22:19 latin-sw-29-7 rc=1 131s  
+21:22:19 latin-sw-29-8 rc=1 131s  
+21:24:14 sts-73 rc=1 115s  
+21:24:14 latin-sw-30-10 rc=1 115s  
+21:24:14 latin-sw-30-11 rc=1 115s  
+21:24:14 latin-sw-30-1 rc=1 115s  
+21:26:44 latin-sw-30-4 rc=1 150s  
+21:26:44 latin-sw-30-5 rc=1 150s  
+21:26:44 latin-sw-30-3 rc=1 150s  
+21:26:44 latin-sw-30-2 rc=1 150s  
+21:26:44 skip latin-sw-30-9
+21:26:44 skip CHH_cc(7-6)_924-1
+21:26:44 skip CHH_cc(7-6)_924-2
+21:28:46 latin-sw-30-8 rc=1 122s  
+21:28:46 latin-sw-30-7 rc=1 122s  
+21:28:46 latin-sw-30-6 rc=1 122s  
+21:28:46 skip CHH_cc(7-7)_1078-1
+21:28:46 sts-75 rc=1 122s  
+21:28:46 skip CHH_cc(7-7)_1078-2
+21:28:46 skip pg2-23
+21:28:46 skip pp-23-1
+21:28:46 skip pg2-25
+21:28:46 skip pp-25-1
+21:28:46 skip pp-25-10
+21:28:46 skip pp-25-100
+21:28:46 skip pp-25-101
+21:28:46 skip pp-25-102
+21:28:46 skip pp-25-103
+21:28:46 skip pp-25-104
+21:28:46 skip pp-25-105
+21:28:46 skip pp-25-106
+21:28:46 skip pp-25-107
+21:28:46 skip pp-25-108
+21:28:46 skip pp-25-109
+21:28:46 skip pp-25-11
+21:28:47 skip pp-25-110
+21:28:47 skip pp-25-111
+21:28:47 skip pp-25-112
+21:28:47 skip pp-25-113
+21:28:47 skip pp-25-114
+21:28:47 skip pp-25-115
+21:28:47 skip pp-25-116
+21:28:47 skip pp-25-117
+21:28:47 skip pp-25-119
+21:28:47 skip pp-25-12
+21:28:47 skip pp-25-120
+21:28:47 skip pp-25-121
+21:28:47 skip pp-25-122
+21:28:47 skip pp-25-123
+21:28:47 skip pp-25-125
+21:28:47 skip pp-25-126
+21:28:47 skip pp-25-127
+21:28:47 skip pp-25-128
+21:28:47 skip pp-25-129
+21:28:47 skip pp-25-13
+21:28:47 skip pp-25-130
+21:28:47 skip pp-25-131
+21:31:04 sts-79 rc=1 138s  
+21:38:25 pp-25-133 rc=0 441s agree=true    BITS n=1302 deadMax=0 deadNodes=1361 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved
+21:43:22 pp-25-134 rc=0 297s agree=true    BITS n=1302 deadMax=0 deadNodes=229 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+21:49:47 pp-25-135 rc=0 385s agree=true    BITS n=1302 deadMax=0 deadNodes=366 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+22:00:57 pp-25-118 rc=0 1930s agree=true    BITS n=1302 deadMax=0 deadNodes=1938 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+22:02:53 pp-25-132 rc=0 2046s agree=true    BITS n=1302 deadMax=0 deadNodes=1711 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+22:07:39 pp-25-137 rc=0 402s agree=true    BITS n=1302 deadMax=0 deadNodes=368 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+22:09:51 pp-25-138 rc=0 418s agree=true    BITS n=1302 deadMax=0 deadNodes=256 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+22:13:55 pp-25-139 rc=0 376s agree=true    BITS n=1302 deadMax=0 deadNodes=386 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+22:17:03 pp-25-136 rc=0 1636s agree=true    BITS n=1302 deadMax=0 deadNodes=1743 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+22:20:59 pp-25-14 rc=0 668s agree=true    BITS n=1302 deadMax=0 deadNodes=598 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+22:22:31 pp-25-141 rc=0 328s agree=true    BITS n=1302 deadMax=0 deadNodes=140 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=4.32 invocations=1 unresolved=
+22:24:47 pp-25-143 rc=0 136s agree=true    BITS n=1302 deadMax=0 deadNodes=286 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+22:25:24 pp-25-124 rc=0 3397s agree=true    BITS n=1302 deadMax=0 deadNodes=1376 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+22:27:55 pp-25-145 rc=0 151s agree=true    BITS n=1302 deadMax=0 deadNodes=355 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+22:30:39 pp-25-140 rc=0 1004s agree=true    BITS n=1302 deadMax=0 deadNodes=1580 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+22:30:46 pp-25-144 rc=0 359s agree=true    BITS n=1302 deadMax=0 deadNodes=257 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+22:36:57 pp-25-147 rc=0 378s agree=true    BITS n=1302 deadMax=0 deadNodes=401 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+22:37:19 pp-25-142 rc=0 980s agree=true    BITS n=1302 deadMax=0 deadNodes=1578 groupWorkK=290740542 maxQueryWork=290723580 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved
+22:40:07 pp-25-149 rc=0 190s agree=true    BITS n=1302 deadMax=0 deadNodes=400 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+06:19:55 skip sts-9
+06:19:55 skip sts-7
+06:19:55 skip pg2-2
+06:19:55 skip pp-2-1
+06:19:55 skip CHH_cc(1-1)_22-2
+06:19:55 skip CHH_cc(1-1)_22-1
+06:19:55 skip pp-3-1
+06:19:55 skip pg2-3
+06:19:55 skip sts-13
+06:19:55 skip sts-15
+06:19:55 skip pg2-4
+06:19:55 skip pp-4-1
+06:19:55 skip CHH_cc(2-1)_44-1
+06:19:55 skip CHH_cc(2-1)_44-2
+06:19:55 skip sts-19
+06:19:55 skip pg2-5
+06:19:55 skip pp-5-1
+06:19:55 skip sts-21
+06:19:55 skip CHH_cc(2-2)_88-1
+06:19:55 skip CHH_cc(2-2)_88-2
+06:19:55 skip latin-sw-10-1
+06:19:55 skip latin-sw-10-10
+06:19:55 skip latin-sw-10-11
+06:19:55 skip latin-sw-10-2
+06:19:55 skip latin-sw-10-3
+06:19:55 skip latin-sw-10-4
+06:19:55 skip latin-sw-10-5
+06:19:55 skip latin-sw-10-6
+06:19:55 skip latin-sw-10-7
+06:19:55 skip latin-sw-10-8
+06:19:55 skip latin-sw-10-9
+06:19:55 skip sts-25
+06:19:55 skip pg2-7
+06:19:55 skip pp-7-1
+06:19:55 skip sts-27
+06:19:55 skip latin-sw-11-1
+06:19:55 skip latin-sw-11-10
+06:19:55 skip latin-sw-11-11
+06:19:55 skip latin-sw-11-2
+06:19:55 skip latin-sw-11-3
+06:19:55 skip latin-sw-11-4
+06:19:55 skip latin-sw-11-5
+06:19:55 skip latin-sw-11-6
+06:19:55 skip latin-sw-11-7
+06:19:55 skip latin-sw-11-8
+06:19:55 skip latin-sw-11-9
+06:19:55 skip CHH_cc(3-2)_132-1
+06:19:55 skip CHH_cc(3-2)_132-2
+06:19:55 skip latin-sw-12-1
+06:19:55 skip latin-sw-12-10
+06:19:55 skip latin-sw-12-11
+06:19:55 skip latin-sw-12-2
+06:19:55 skip latin-sw-12-3
+06:19:55 skip latin-sw-12-4
+06:19:55 skip latin-sw-12-5
+06:19:55 skip latin-sw-12-6
+06:19:55 skip latin-sw-12-7
+06:19:55 skip latin-sw-12-8
+06:19:55 skip latin-sw-12-9
+06:19:55 skip pg2-8
+06:19:55 skip pp-8-1
+06:19:55 skip sts-31
+06:19:55 skip latin-sw-13-1
+06:19:55 skip latin-sw-13-10
+06:19:55 skip latin-sw-13-11
+06:19:55 skip latin-sw-13-2
+06:19:55 skip latin-sw-13-4
+06:19:55 skip latin-sw-13-3
+06:19:55 skip latin-sw-13-5
+06:19:55 skip latin-sw-13-6
+06:19:55 skip latin-sw-13-7
+06:19:55 skip latin-sw-13-8
+06:19:55 skip latin-sw-13-9
+06:19:55 skip sts-33
+06:19:55 skip pg2-9
+06:19:55 skip pp-9-1
+06:19:55 skip pp-9-2
+06:19:55 skip pp-9-3
+06:19:55 skip pp-9-4
+06:19:55 skip latin-sw-14-1
+06:19:55 skip latin-sw-14-10
+06:19:55 skip latin-sw-14-11
+06:19:55 skip latin-sw-14-2
+06:19:55 skip latin-sw-14-3
+06:19:55 skip latin-sw-14-4
+06:19:55 skip latin-sw-14-5
+06:19:55 skip latin-sw-14-6
+06:19:55 skip latin-sw-14-7
+06:19:55 skip latin-sw-14-8
+06:19:55 skip latin-sw-14-9
+06:19:55 skip CHH_cc(3-3)_198-2
+06:19:55 skip CHH_cc(3-3)_198-1
+06:19:55 skip sts-37
+06:19:55 skip latin-sw-15-1
+06:19:55 skip latin-sw-15-10
+06:19:55 skip latin-sw-15-11
+06:19:55 skip latin-sw-15-2
+06:19:55 skip latin-sw-15-3
+06:19:55 skip latin-sw-15-5
+06:19:55 skip latin-sw-15-4
+06:19:55 skip latin-sw-15-6
+06:19:55 skip latin-sw-15-7
+06:19:55 skip latin-sw-15-8
+06:19:55 skip latin-sw-15-9
+06:19:55 skip sts-39
+06:19:55 skip latin-sw-16-1
+06:19:55 skip latin-sw-16-10
+06:19:55 skip latin-sw-16-2
+06:19:55 skip latin-sw-16-11
+06:19:55 skip latin-sw-16-3
+06:19:55 skip latin-sw-16-4
+06:19:55 skip latin-sw-16-5
+06:19:55 skip latin-sw-16-6
+06:19:55 skip latin-sw-16-7
+06:19:55 skip latin-sw-16-8
+06:19:55 skip latin-sw-16-9
+06:19:55 skip CHH_cc(4-3)_264-2
+06:19:55 skip CHH_cc(4-3)_264-1
+06:19:55 skip pg2-11
+06:19:55 skip pp-11-1
+06:19:55 skip latin-sw-17-1
+06:19:55 skip latin-sw-17-10
+06:19:55 skip latin-sw-17-11
+06:19:55 skip latin-sw-17-2
+06:19:55 skip latin-sw-17-3
+06:19:55 skip latin-sw-17-4
+06:19:55 skip latin-sw-17-5
+06:19:55 skip latin-sw-17-6
+06:19:55 skip latin-sw-17-7
+06:19:55 skip latin-sw-17-8
+06:19:55 skip latin-sw-17-9
+06:19:55 skip sts-43
+06:19:55 skip latin-sw-18-1
+06:19:55 skip latin-sw-18-10
+06:19:55 skip latin-sw-18-11
+06:19:55 skip latin-sw-18-2
+06:19:55 skip latin-sw-18-3
+06:19:55 skip latin-sw-18-4
+06:19:55 skip latin-sw-18-5
+06:19:55 skip latin-sw-18-6
+06:19:55 skip latin-sw-18-7
+06:19:55 skip latin-sw-18-8
+06:19:55 skip latin-sw-18-9
+06:19:55 skip CHH_cc(4-4)_352-1
+06:19:55 skip sts-45
+06:19:55 skip CHH_cc(4-4)_352-2
+06:19:55 skip latin-sw-19-1
+06:19:55 skip latin-sw-19-10
+06:19:55 skip latin-sw-19-11
+06:19:55 skip latin-sw-19-2
+06:19:55 skip latin-sw-19-3
+06:19:55 skip latin-sw-19-4
+06:19:55 skip latin-sw-19-5
+06:19:55 skip latin-sw-19-7
+06:19:55 skip latin-sw-19-6
+06:19:55 skip latin-sw-19-8
+06:19:55 skip latin-sw-19-9
+06:19:55 skip pg2-13
+06:19:55 skip pp-13-1
+06:19:55 skip sts-49
+06:19:55 skip latin-sw-20-1
+06:19:55 skip latin-sw-20-10
+06:19:55 skip latin-sw-20-11
+06:19:55 skip latin-sw-20-2
+06:19:55 skip latin-sw-20-3
+06:19:55 skip latin-sw-20-4
+06:19:55 skip latin-sw-20-5
+06:19:55 skip latin-sw-20-7
+06:19:55 skip latin-sw-20-6
+06:19:55 skip latin-sw-20-8
+06:19:55 skip latin-sw-20-9
+06:19:55 skip CHH_cc(5-4)_440-1
+06:19:55 skip CHH_cc(5-4)_440-2
+06:19:55 skip latin-sw-21-1
+06:19:55 skip latin-sw-21-10
+06:19:55 skip latin-sw-21-11
+06:19:55 skip latin-sw-21-2
+06:19:55 skip latin-sw-21-3
+06:19:55 skip latin-sw-21-4
+06:19:55 skip latin-sw-21-5
+06:19:55 skip latin-sw-21-6
+06:19:55 skip latin-sw-21-7
+06:19:55 skip latin-sw-21-8
+06:19:55 skip latin-sw-21-9
+06:19:55 skip latin-sw-22-1
+06:19:55 skip latin-sw-22-10
+06:19:55 skip latin-sw-22-11
+06:19:55 skip latin-sw-22-2
+06:19:55 skip latin-sw-22-3
+06:19:55 skip latin-sw-22-4
+06:19:55 skip latin-sw-22-5
+06:19:55 skip latin-sw-22-6
+06:19:55 skip latin-sw-22-7
+06:19:55 skip latin-sw-22-8
+06:19:55 skip latin-sw-22-9
+06:19:55 skip sts-55
+06:19:55 skip latin-sw-23-1
+06:19:55 skip latin-sw-23-10
+06:19:55 skip latin-sw-23-11
+06:19:55 skip latin-sw-23-2
+06:19:55 skip latin-sw-23-3
+06:19:55 skip latin-sw-23-4
+06:19:55 skip latin-sw-23-5
+06:19:55 skip latin-sw-23-6
+06:19:55 skip latin-sw-23-7
+06:19:55 skip latin-sw-23-8
+06:19:55 skip latin-sw-23-9
+06:19:55 skip pg2-16
+06:19:55 skip pp-16-1
+06:19:55 skip pp-16-10
+06:19:55 skip pp-16-11
+06:19:55 skip pp-16-12
+06:19:55 skip pp-16-13
+06:19:55 skip pp-16-14
+06:19:55 skip pp-16-15
+06:19:55 skip pp-16-17
+06:19:55 skip pp-16-16
+06:19:55 skip pp-16-18
+06:19:55 skip pp-16-19
+06:19:55 skip pp-16-2
+06:19:55 skip pp-16-20
+06:19:55 skip pp-16-21
+06:19:55 skip pp-16-22
+06:19:55 skip pp-16-3
+06:19:55 skip pp-16-4
+06:19:55 skip pp-16-5
+06:19:55 skip pp-16-6
+06:19:55 skip pp-16-7
+06:19:55 skip pp-16-8
+06:19:55 skip pp-16-9
+06:19:55 skip CHH_cc(5-5)_550-1
+06:19:55 skip CHH_cc(5-5)_550-2
+06:19:55 skip latin-sw-24-1
+06:19:55 skip latin-sw-24-10
+06:19:55 skip latin-sw-24-11
+06:19:55 skip latin-sw-24-2
+06:19:55 skip latin-sw-24-3
+06:19:55 skip latin-sw-24-4
+06:19:55 skip latin-sw-24-5
+06:19:55 skip latin-sw-24-6
+06:19:55 skip latin-sw-24-7
+06:19:55 skip latin-sw-24-8
+06:19:55 skip latin-sw-24-9
+06:19:56 skip sts-61
+06:19:56 skip pg2-17
+06:19:56 skip pp-17-1
+06:19:56 skip latin-sw-25-1
+06:19:56 skip latin-sw-25-10
+06:19:56 skip latin-sw-25-11
+06:19:56 skip latin-sw-25-2
+06:19:56 skip latin-sw-25-3
+06:19:56 skip latin-sw-25-4
+06:19:56 skip latin-sw-25-5
+06:19:56 skip latin-sw-25-6
+06:19:56 skip latin-sw-25-7
+06:19:56 skip latin-sw-25-8
+06:19:56 skip latin-sw-25-9
+06:19:56 skip CHH_cc(6-5)_660-1
+06:19:56 skip CHH_cc(6-5)_660-2
+06:19:56 skip latin-sw-26-1
+06:19:56 skip latin-sw-26-10
+06:19:56 skip latin-sw-26-11
+06:19:56 skip latin-sw-26-2
+06:19:56 skip latin-sw-26-3
+06:19:56 skip latin-sw-26-4
+06:19:56 skip latin-sw-26-5
+06:19:56 skip latin-sw-26-6
+06:19:56 skip latin-sw-26-7
+06:19:56 skip latin-sw-26-8
+06:19:56 skip latin-sw-26-9
+06:19:56 skip latin-sw-27-1
+06:19:56 skip latin-sw-27-10
+06:19:56 skip latin-sw-27-11
+06:19:56 skip latin-sw-27-2
+06:19:56 skip latin-sw-27-3
+06:19:56 skip latin-sw-27-4
+06:19:56 skip latin-sw-27-5
+06:19:56 skip latin-sw-27-6
+06:19:56 skip latin-sw-27-7
+06:22:32 sts-51 rc=1 157s  
+06:22:52 latin-sw-27-8 rc=0 176s agree=true    BITS n=729 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.510 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+06:23:28 sts-67 rc=1 36s  
+06:23:28 skip pg2-19
+06:23:28 skip pp-19-1
+06:23:41 sts-57 rc=1 226s  
+06:24:06 latin-sw-28-1 rc=1 25s  
+06:24:06 sts-69 rc=1 38s  
+06:24:38 latin-sw-28-11 rc=1 32s  
+06:24:38 latin-sw-28-10 rc=1 32s  
+06:30:38 skip sts-7
+06:30:38 skip sts-9
+06:30:38 skip pg2-2
+06:30:38 skip pp-2-1
+06:30:38 skip CHH_cc(1-1)_22-1
+06:30:38 skip CHH_cc(1-1)_22-2
+06:30:38 skip pg2-3
+06:30:39 skip pp-3-1
+06:30:39 skip sts-13
+06:30:39 skip sts-15
+06:30:39 skip pg2-4
+06:30:39 skip pp-4-1
+06:30:39 skip CHH_cc(2-1)_44-1
+06:30:39 skip CHH_cc(2-1)_44-2
+06:30:39 skip sts-19
+06:30:39 skip pg2-5
+06:30:39 skip pp-5-1
+06:30:39 skip sts-21
+06:30:39 skip CHH_cc(2-2)_88-1
+06:30:39 skip CHH_cc(2-2)_88-2
+06:30:39 skip latin-sw-10-1
+06:30:39 skip latin-sw-10-10
+06:30:39 skip latin-sw-10-11
+06:30:39 skip latin-sw-10-2
+06:30:39 skip latin-sw-10-3
+06:30:39 skip latin-sw-10-4
+06:30:39 skip latin-sw-10-5
+06:30:39 skip latin-sw-10-6
+06:30:39 skip latin-sw-10-7
+06:30:39 skip latin-sw-10-8
+06:30:39 skip latin-sw-10-9
+06:30:39 skip sts-25
+06:30:39 skip pg2-7
+06:30:39 skip pp-7-1
+06:30:39 skip sts-27
+06:30:39 skip latin-sw-11-1
+06:30:39 skip latin-sw-11-10
+06:30:39 skip latin-sw-11-11
+06:30:39 skip latin-sw-11-2
+06:30:39 skip latin-sw-11-3
+06:30:39 skip latin-sw-11-4
+06:30:39 skip latin-sw-11-5
+06:30:39 skip latin-sw-11-6
+06:30:39 skip latin-sw-11-7
+06:30:39 skip latin-sw-11-8
+06:30:39 skip latin-sw-11-9
+06:30:39 skip CHH_cc(3-2)_132-1
+06:30:39 skip CHH_cc(3-2)_132-2
+06:30:39 skip latin-sw-12-1
+06:30:39 skip latin-sw-12-10
+06:30:39 skip latin-sw-12-11
+06:30:39 skip latin-sw-12-2
+06:30:39 skip latin-sw-12-3
+06:30:39 skip latin-sw-12-4
+06:30:39 skip latin-sw-12-5
+06:30:39 skip latin-sw-12-6
+06:30:39 skip latin-sw-12-7
+06:30:39 skip latin-sw-12-8
+06:30:39 skip latin-sw-12-9
+06:30:39 skip pg2-8
+06:30:39 skip pp-8-1
+06:30:39 skip sts-31
+06:30:39 skip latin-sw-13-1
+06:30:39 skip latin-sw-13-10
+06:30:39 skip latin-sw-13-11
+06:30:39 skip latin-sw-13-2
+06:30:39 skip latin-sw-13-3
+06:30:39 skip latin-sw-13-4
+06:30:39 skip latin-sw-13-5
+06:30:39 skip latin-sw-13-6
+06:30:40 skip latin-sw-13-7
+06:30:40 skip latin-sw-13-8
+06:30:40 skip latin-sw-13-9
+06:30:40 skip sts-33
+06:30:40 skip pg2-9
+06:30:40 skip pp-9-1
+06:30:40 skip pp-9-2
+06:30:40 skip pp-9-3
+06:30:40 skip pp-9-4
+06:30:40 skip latin-sw-14-1
+06:30:40 skip latin-sw-14-10
+06:30:40 skip latin-sw-14-11
+06:30:40 skip latin-sw-14-2
+06:30:40 skip latin-sw-14-3
+06:30:40 skip latin-sw-14-4
+06:30:40 skip latin-sw-14-5
+06:30:40 skip latin-sw-14-6
+06:30:40 skip latin-sw-14-7
+06:30:40 skip latin-sw-14-8
+06:30:40 skip latin-sw-14-9
+06:30:40 skip CHH_cc(3-3)_198-1
+06:30:40 skip CHH_cc(3-3)_198-2
+06:30:40 skip sts-37
+06:30:40 skip latin-sw-15-1
+06:30:40 skip latin-sw-15-10
+06:30:40 skip latin-sw-15-11
+06:30:40 skip latin-sw-15-2
+06:30:40 skip latin-sw-15-3
+06:30:40 skip latin-sw-15-4
+06:30:40 skip latin-sw-15-5
+06:30:40 skip latin-sw-15-6
+06:30:40 skip latin-sw-15-7
+06:30:40 skip latin-sw-15-8
+06:30:40 skip latin-sw-15-9
+06:30:40 skip sts-39
+06:30:40 skip latin-sw-16-1
+06:30:40 skip latin-sw-16-10
+06:30:40 skip latin-sw-16-11
+06:30:40 skip latin-sw-16-2
+06:30:40 skip latin-sw-16-3
+06:30:40 skip latin-sw-16-4
+06:30:40 skip latin-sw-16-5
+06:30:40 skip latin-sw-16-6
+06:30:40 skip latin-sw-16-7
+06:30:40 skip latin-sw-16-8
+06:30:40 skip latin-sw-16-9
+06:30:40 skip CHH_cc(4-3)_264-1
+06:30:40 skip CHH_cc(4-3)_264-2
+06:30:40 skip pg2-11
+06:30:40 skip pp-11-1
+06:30:40 skip latin-sw-17-1
+06:30:40 skip latin-sw-17-10
+06:30:40 skip latin-sw-17-11
+06:30:40 skip latin-sw-17-2
+06:30:40 skip latin-sw-17-3
+06:30:40 skip latin-sw-17-4
+06:30:40 skip latin-sw-17-5
+06:30:40 skip latin-sw-17-6
+06:30:40 skip latin-sw-17-7
+06:30:40 skip latin-sw-17-8
+06:30:40 skip latin-sw-17-9
+06:30:40 skip sts-43
+06:30:40 skip latin-sw-18-1
+06:30:40 skip latin-sw-18-10
+06:30:40 skip latin-sw-18-11
+06:30:40 skip latin-sw-18-2
+06:30:40 skip latin-sw-18-3
+06:30:41 skip latin-sw-18-4
+06:30:41 skip latin-sw-18-5
+06:30:41 skip latin-sw-18-6
+06:30:41 skip latin-sw-18-7
+06:30:41 skip latin-sw-18-8
+06:30:41 skip latin-sw-18-9
+06:30:41 skip sts-45
+06:30:41 skip CHH_cc(4-4)_352-1
+06:30:41 skip CHH_cc(4-4)_352-2
+06:30:41 skip latin-sw-19-1
+06:30:41 skip latin-sw-19-10
+06:30:41 skip latin-sw-19-11
+06:30:41 skip latin-sw-19-2
+06:30:41 skip latin-sw-19-3
+06:30:41 skip latin-sw-19-4
+06:30:41 skip latin-sw-19-5
+06:30:41 skip latin-sw-19-6
+06:30:41 skip latin-sw-19-7
+06:30:41 skip latin-sw-19-8
+06:30:41 skip latin-sw-19-9
+06:30:41 skip pg2-13
+06:30:41 skip pp-13-1
+06:30:41 skip sts-49
+06:30:41 skip latin-sw-20-1
+06:30:41 skip latin-sw-20-10
+06:30:41 skip latin-sw-20-11
+06:30:41 skip latin-sw-20-2
+06:30:41 skip latin-sw-20-3
+06:30:41 skip latin-sw-20-4
+06:30:41 skip latin-sw-20-5
+06:30:41 skip latin-sw-20-6
+06:30:41 skip latin-sw-20-7
+06:30:41 skip latin-sw-20-8
+06:30:41 skip latin-sw-20-9
+06:32:12 sts-51 rc=1 91s  
+06:32:12 skip CHH_cc(5-4)_440-1
+06:32:12 skip CHH_cc(5-4)_440-2
+06:32:12 skip latin-sw-21-1
+06:32:12 skip latin-sw-21-10
+06:32:12 skip latin-sw-21-11
+06:32:12 skip latin-sw-21-2
+06:32:12 skip latin-sw-21-3
+06:32:12 skip latin-sw-21-4
+06:32:12 skip latin-sw-21-5
+06:32:12 skip latin-sw-21-6
+06:32:12 skip latin-sw-21-7
+06:32:12 skip latin-sw-21-8
+06:32:12 skip latin-sw-21-9
+06:32:12 skip latin-sw-22-1
+06:32:12 skip latin-sw-22-10
+06:32:13 skip latin-sw-22-11
+06:32:13 skip latin-sw-22-2
+06:32:13 skip latin-sw-22-3
+06:32:13 skip latin-sw-22-4
+06:32:13 skip latin-sw-22-5
+06:32:13 skip latin-sw-22-6
+06:32:13 skip latin-sw-22-7
+06:32:13 skip latin-sw-22-8
+06:32:13 skip latin-sw-22-9
+06:32:13 skip sts-55
+06:32:13 skip latin-sw-23-1
+06:32:13 skip latin-sw-23-10
+06:32:13 skip latin-sw-23-11
+06:32:13 skip latin-sw-23-2
+06:32:13 skip latin-sw-23-3
+06:32:13 skip latin-sw-23-4
+06:32:13 skip latin-sw-23-5
+06:32:13 skip latin-sw-23-6
+06:32:13 skip latin-sw-23-7
+06:32:13 skip latin-sw-23-8
+06:32:13 skip latin-sw-23-9
+06:34:55 sts-57 rc=1 162s  
+06:34:55 skip pg2-16
+06:34:55 skip pp-16-1
+06:34:55 skip pp-16-10
+06:34:55 skip pp-16-11
+06:34:55 skip pp-16-12
+06:34:55 skip pp-16-13
+06:34:55 skip pp-16-14
+06:34:55 skip pp-16-15
+06:34:55 skip pp-16-16
+06:34:55 skip pp-16-17
+06:34:55 skip pp-16-18
+06:34:55 skip pp-16-19
+06:34:55 skip pp-16-2
+06:34:55 skip pp-16-20
+06:34:55 skip pp-16-21
+06:34:55 skip pp-16-22
+06:34:55 skip pp-16-3
+06:34:55 skip pp-16-4
+06:34:55 skip pp-16-5
+06:34:55 skip pp-16-6
+06:34:55 skip pp-16-7
+06:34:55 skip pp-16-8
+06:34:55 skip pp-16-9
+06:34:55 skip CHH_cc(5-5)_550-1
+06:34:55 skip CHH_cc(5-5)_550-2
+06:34:55 skip latin-sw-24-1
+06:34:55 skip latin-sw-24-10
+06:34:55 skip latin-sw-24-11
+06:34:55 skip latin-sw-24-2
+06:34:55 skip latin-sw-24-3
+06:34:55 skip latin-sw-24-4
+06:34:55 skip latin-sw-24-5
+06:34:55 skip latin-sw-24-6
+06:34:55 skip latin-sw-24-7
+06:34:55 skip latin-sw-24-8
+06:34:55 skip latin-sw-24-9
+06:34:55 skip sts-61
+06:34:55 skip pg2-17
+06:34:55 skip pp-17-1
+06:34:55 skip latin-sw-25-1
+06:34:55 skip latin-sw-25-10
+06:34:55 skip latin-sw-25-11
+06:34:55 skip latin-sw-25-2
+06:34:55 skip latin-sw-25-3
+06:34:55 skip latin-sw-25-4
+06:34:55 skip latin-sw-25-5
+06:34:55 skip latin-sw-25-6
+06:34:55 skip latin-sw-25-7
+06:34:56 skip latin-sw-25-8
+06:34:56 skip latin-sw-25-9
+06:39:56 sts-63 rc=1 300s  
+06:39:56 skip CHH_cc(6-5)_660-1
+06:39:56 skip CHH_cc(6-5)_660-2
+06:39:56 skip latin-sw-26-1
+06:39:56 skip latin-sw-26-10
+06:39:56 skip latin-sw-26-11
+06:39:56 skip latin-sw-26-2
+06:39:56 skip latin-sw-26-3
+06:39:56 skip latin-sw-26-4
+06:39:56 skip latin-sw-26-5
+06:39:56 skip latin-sw-26-6
+06:39:56 skip latin-sw-26-7
+06:39:56 skip latin-sw-26-8
+06:39:56 skip latin-sw-26-9
+06:39:56 skip latin-sw-27-1
+06:39:56 skip latin-sw-27-10
+06:39:56 skip latin-sw-27-11
+06:39:56 skip latin-sw-27-2
+06:39:56 skip latin-sw-27-3
+06:39:56 skip latin-sw-27-4
+06:39:56 skip latin-sw-27-5
+06:39:56 skip latin-sw-27-6
+06:39:56 skip latin-sw-27-7
+06:39:56 skip latin-sw-27-8
+06:42:14 latin-sw-27-9 rc=0 138s agree=true    BITS n=729 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.510 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+06:46:40 sts-67 rc=0 266s agree=true    BITS n=737 deadMax=0 deadNodes=0 groupWorkK=348933641 maxQueryWork=0 L=9.526 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 r
+06:46:40 skip pg2-19
+06:46:40 skip pp-19-1
+06:53:13 sts-69 rc=0 393s agree=true    BITS n=782 deadMax=0 deadNodes=0 groupWorkK=2903553892 maxQueryWork=0 L=9.611 k=0 class=0.00 series=10.57 seriesAll=10.57 invocations=1 unresolved=0 chiFail=
+06:55:59 latin-sw-28-1 rc=0 166s agree=true    BITS n=784 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+06:59:04 latin-sw-28-10 rc=0 185s agree=true    BITS n=784 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:02:26 latin-sw-28-11 rc=0 202s agree=true    BITS n=784 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:05:39 latin-sw-28-2 rc=0 193s agree=true    BITS n=784 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:08:51 latin-sw-28-3 rc=0 192s agree=true    BITS n=784 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:12:16 latin-sw-28-4 rc=0 205s agree=true    BITS n=784 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:15:21 latin-sw-28-5 rc=0 185s agree=true    BITS n=784 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:18:46 latin-sw-28-6 rc=0 205s agree=true    BITS n=784 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:21:49 latin-sw-28-7 rc=0 183s agree=true    BITS n=784 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:24:44 latin-sw-28-8 rc=0 175s agree=true    BITS n=784 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:24:44 skip latin-sw-28-9
+07:24:44 skip CHH_cc(6-6)_792-1
+07:24:44 skip CHH_cc(6-6)_792-2
+07:24:44 skip latin-sw-29-1
+07:24:44 skip latin-sw-29-10
+07:24:44 skip latin-sw-29-11
+07:24:44 skip latin-sw-29-2
+07:28:32 latin-sw-29-3 rc=0 227s agree=true    BITS n=841 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.716 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:32:12 latin-sw-29-4 rc=0 220s agree=true    BITS n=841 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.716 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:36:17 latin-sw-29-5 rc=0 245s agree=true    BITS n=841 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.716 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:40:08 latin-sw-29-6 rc=0 231s agree=true    BITS n=841 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.716 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:43:58 latin-sw-29-7 rc=0 230s agree=true    BITS n=841 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.716 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:47:58 latin-sw-29-8 rc=0 240s agree=true    BITS n=841 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.716 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:51:30 latin-sw-29-9 rc=0 211s agree=true    BITS n=841 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.716 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+07:58:55 sts-73 rc=0 445s agree=true    BITS n=876 deadMax=0 deadNodes=0 groupWorkK=538689096 maxQueryWork=0 L=9.775 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 r
+08:02:54 latin-sw-30-1 rc=0 239s agree=true    BITS n=900 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+08:07:14 latin-sw-30-10 rc=0 260s agree=true    BITS n=900 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+08:11:39 latin-sw-30-11 rc=0 265s agree=true    BITS n=900 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+08:16:02 latin-sw-30-2 rc=0 263s agree=true    BITS n=900 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+08:20:23 latin-sw-30-3 rc=0 261s agree=true    BITS n=900 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+08:24:35 latin-sw-30-4 rc=0 252s agree=true    BITS n=900 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+08:28:25 latin-sw-30-5 rc=0 230s agree=true    BITS n=900 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+08:33:00 latin-sw-30-6 rc=0 275s agree=true    BITS n=900 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+08:37:30 latin-sw-30-7 rc=0 270s agree=true    BITS n=900 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+08:42:20 latin-sw-30-8 rc=0 290s agree=true    BITS n=900 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels
+08:42:20 skip latin-sw-30-9
+08:42:20 skip CHH_cc(7-6)_924-1
+08:42:20 skip CHH_cc(7-6)_924-2
+08:52:47 sts-75 rc=1 627s  
+08:54:55 sts-79 rc=1 127s  
+08:54:55 skip CHH_cc(7-7)_1078-1
+08:54:55 skip CHH_cc(7-7)_1078-2
+08:54:55 skip pg2-23
+08:54:55 skip pp-23-1
+08:54:55 skip pg2-25
+08:54:55 skip pp-25-1
+08:54:55 skip pp-25-10
+08:54:55 skip pp-25-100
+08:54:55 skip pp-25-101
+08:54:55 skip pp-25-102
+08:54:55 skip pp-25-103
+08:54:55 skip pp-25-104
+08:54:55 skip pp-25-105
+08:54:55 skip pp-25-106
+08:54:55 skip pp-25-107
+08:54:55 skip pp-25-108
+08:54:55 skip pp-25-109
+08:54:55 skip pp-25-11
+08:54:55 skip pp-25-110
+08:54:55 skip pp-25-111
+08:54:55 skip pp-25-112
+08:54:56 skip pp-25-113
+08:54:56 skip pp-25-114
+08:54:56 skip pp-25-115
+08:54:56 skip pp-25-116
+08:54:56 skip pp-25-117
+08:54:56 skip pp-25-118
+08:54:56 skip pp-25-119
+08:54:56 skip pp-25-12
+08:54:56 skip pp-25-120
+08:54:56 skip pp-25-121
+08:54:56 skip pp-25-122
+08:54:56 skip pp-25-123
+08:54:56 skip pp-25-124
+08:54:56 skip pp-25-125
+08:54:56 skip pp-25-126
+08:54:56 skip pp-25-127
+08:54:56 skip pp-25-128
+08:54:56 skip pp-25-129
+08:54:56 skip pp-25-13
+08:54:56 skip pp-25-130
+08:54:56 skip pp-25-131
+08:54:56 skip pp-25-132
+08:54:56 skip pp-25-133
+08:54:56 skip pp-25-134
+08:54:56 skip pp-25-135
+08:54:56 skip pp-25-136
+08:54:56 skip pp-25-137
+08:54:56 skip pp-25-138
+08:54:56 skip pp-25-139
+08:54:56 skip pp-25-14
+08:54:56 skip pp-25-140
+08:54:56 skip pp-25-141
+08:54:56 skip pp-25-142
+08:54:56 skip pp-25-143
+08:54:56 skip pp-25-144
+08:54:56 skip pp-25-145
+08:54:56 skip pp-25-146
+08:54:56 skip pp-25-147
+08:54:56 skip pp-25-148
+08:54:56 skip pp-25-149
+08:54:56 skip pp-25-15
+08:54:56 skip pp-25-150
+08:56:46 pp-25-151 rc=0 110s agree=true    BITS n=1302 deadMax=0 deadNodes=162 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+09:24:15 pp-25-152 rc=0 1649s agree=true    BITS n=1302 deadMax=0 deadNodes=1930 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+09:31:27 pp-25-153 rc=0 432s agree=true    BITS n=1302 deadMax=0 deadNodes=399 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+09:55:09 pp-25-154 rc=0 1422s agree=true    BITS n=1302 deadMax=0 deadNodes=1921 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+09:58:15 pp-25-155 rc=0 186s agree=true    BITS n=1302 deadMax=0 deadNodes=397 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+10:20:42 pp-25-156 rc=0 1347s agree=true    BITS n=1302 deadMax=0 deadNodes=1920 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+10:29:06 pp-25-157 rc=0 504s agree=true    BITS n=1302 deadMax=0 deadNodes=403 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+10:35:56 pp-25-158 rc=0 410s agree=true    BITS n=1302 deadMax=0 deadNodes=269 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+10:43:10 pp-25-159 rc=0 434s agree=true    BITS n=1302 deadMax=0 deadNodes=408 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+10:57:57 pp-25-16 rc=0 887s agree=true    BITS n=1302 deadMax=0 deadNodes=623 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+11:19:46 pp-25-160 rc=0 1309s agree=true    BITS n=1302 deadMax=0 deadNodes=1918 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+11:26:50 pp-25-161 rc=0 424s agree=true    BITS n=1302 deadMax=0 deadNodes=281 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+11:32:54 pp-25-162 rc=0 364s agree=true    BITS n=1302 deadMax=0 deadNodes=269 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+11:37:09 pp-25-163 rc=0 255s agree=true    BITS n=1302 deadMax=0 deadNodes=160 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=4.32 invocations=1 unresolved=
+11:43:11 pp-25-164 rc=0 362s agree=true    BITS n=1302 deadMax=0 deadNodes=269 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+11:49:51 pp-25-165 rc=0 400s agree=true    BITS n=1302 deadMax=0 deadNodes=404 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+12:13:46 pp-25-166 rc=0 1435s agree=true    BITS n=1302 deadMax=0 deadNodes=1926 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+12:21:04 pp-25-167 rc=0 438s agree=true    BITS n=1302 deadMax=0 deadNodes=404 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+12:50:20 pp-25-168 rc=0 1756s agree=true    BITS n=1302 deadMax=0 deadNodes=1938 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+12:57:28 pp-25-169 rc=0 428s agree=true    BITS n=1302 deadMax=0 deadNodes=283 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+13:15:35 pp-25-17 rc=0 1086s agree=true    BITS n=1302 deadMax=0 deadNodes=1209 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved
+13:38:22 pp-25-170 rc=0 1367s agree=true    BITS n=1302 deadMax=0 deadNodes=1924 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+13:41:52 pp-25-171 rc=0 210s agree=true    BITS n=1302 deadMax=0 deadNodes=405 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+13:48:22 pp-25-172 rc=0 390s agree=true    BITS n=1302 deadMax=0 deadNodes=269 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+13:52:04 pp-25-173 rc=0 222s agree=true    BITS n=1302 deadMax=0 deadNodes=405 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+14:19:44 pp-25-174 rc=0 1660s agree=true    BITS n=1302 deadMax=0 deadNodes=1929 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+14:25:38 pp-25-175 rc=0 354s agree=true    BITS n=1302 deadMax=0 deadNodes=394 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+14:46:51 pp-25-176 rc=0 1273s agree=true    BITS n=1302 deadMax=0 deadNodes=1916 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+14:50:22 pp-25-177 rc=0 211s agree=true    BITS n=1302 deadMax=0 deadNodes=281 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+14:52:09 pp-25-178 rc=0 107s agree=true    BITS n=1302 deadMax=0 deadNodes=189 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+14:57:32 pp-25-179 rc=0 323s agree=true    BITS n=1302 deadMax=0 deadNodes=653 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=2.32 invocations=1 unresolved=0 chiFail=0 refL
+15:06:28 pp-25-18 rc=0 536s agree=true    BITS n=1302 deadMax=0 deadNodes=333 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=1.00 invocations=1 unresolved=
+15:26:48 pp-25-180 rc=0 1220s agree=true    BITS n=1302 deadMax=0 deadNodes=1475 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+15:32:48 pp-25-181 rc=0 360s agree=true    BITS n=1302 deadMax=0 deadNodes=374 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+15:52:59 pp-25-182 rc=0 1211s agree=true    BITS n=1302 deadMax=0 deadNodes=1917 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+15:59:29 pp-25-183 rc=0 390s agree=true    BITS n=1302 deadMax=0 deadNodes=407 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+16:22:38 pp-25-184 rc=0 1389s agree=true    BITS n=1302 deadMax=0 deadNodes=1920 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+16:26:02 pp-25-185 rc=0 204s agree=true    BITS n=1302 deadMax=0 deadNodes=276 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+16:32:26 pp-25-186 rc=0 384s agree=true    BITS n=1302 deadMax=0 deadNodes=269 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+16:35:34 pp-25-187 rc=0 188s agree=true    BITS n=1302 deadMax=0 deadNodes=401 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+17:01:07 pp-25-188 rc=0 1533s agree=true    BITS n=1302 deadMax=0 deadNodes=1926 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+17:03:58 pp-25-189 rc=0 171s agree=true    BITS n=1302 deadMax=0 deadNodes=403 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+17:13:43 pp-25-19 rc=0 585s agree=true    BITS n=1302 deadMax=0 deadNodes=116 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+17:18:42 pp-25-190 rc=0 299s agree=true    BITS n=1302 deadMax=0 deadNodes=78 groupWorkK=247133924 maxQueryWork=246509522 L=10.347 k=4 class=38.15 series=2.00 seriesAll=2.00 invocations=1 unresolved=0
+17:53:56 pp-25-191 rc=0 2114s agree=true    BITS n=1302 deadMax=0 deadNodes=1614 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+17:59:22 pp-25-192 rc=0 326s agree=true    BITS n=1302 deadMax=0 deadNodes=232 groupWorkK=247133924 maxQueryWork=246509522 L=10.347 k=4 class=38.15 series=2.00 seriesAll=2.00 invocations=1 unresolved=
+18:09:57 pp-25-193 rc=0 635s agree=true    BITS n=1302 deadMax=0 deadNodes=875 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+18:21:40 pp-25-2 rc=0 703s agree=true    BITS n=1302 deadMax=0 deadNodes=595 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+18:23:42 pp-25-20 rc=0 122s agree=true    BITS n=1302 deadMax=0 deadNodes=85 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=3.00 invocations=1 unresolved=0
+18:34:09 pp-25-21 rc=0 626s agree=true    BITS n=1302 deadMax=0 deadNodes=764 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+18:40:52 pp-25-22 rc=0 403s agree=true    BITS n=1302 deadMax=0 deadNodes=331 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+18:48:51 pp-25-23 rc=0 479s agree=true    BITS n=1302 deadMax=0 deadNodes=35 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0
+18:55:47 pp-25-24 rc=0 416s agree=true    BITS n=1302 deadMax=0 deadNodes=621 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+19:02:49 pp-25-25 rc=0 422s agree=true    BITS n=1302 deadMax=0 deadNodes=77 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0
+19:17:59 pp-25-26 rc=0 910s agree=true    BITS n=1302 deadMax=0 deadNodes=605 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+19:36:29 pp-25-27 rc=0 1110s agree=true    BITS n=1302 deadMax=0 deadNodes=58 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0
+19:42:53 pp-25-28 rc=0 384s agree=true    BITS n=1302 deadMax=0 deadNodes=144 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+19:55:50 pp-25-29 rc=0 777s agree=true    BITS n=1302 deadMax=0 deadNodes=159 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+20:01:11 pp-25-3 rc=0 321s agree=true    BITS n=1302 deadMax=0 deadNodes=14 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0
+20:05:57 pp-25-30 rc=0 286s agree=true    BITS n=1302 deadMax=0 deadNodes=310 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+20:18:18 pp-25-31 rc=0 741s agree=true    BITS n=1302 deadMax=0 deadNodes=719 groupWorkK=290740542 maxQueryWork=290723580 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+20:25:14 pp-25-32 rc=0 416s agree=true    BITS n=1302 deadMax=0 deadNodes=618 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+20:33:37 pp-25-33 rc=0 503s agree=true    BITS n=1302 deadMax=0 deadNodes=91 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0
+20:41:54 pp-25-34 rc=0 497s agree=true    BITS n=1302 deadMax=0 deadNodes=597 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+20:50:06 pp-25-35 rc=0 492s agree=true    BITS n=1302 deadMax=0 deadNodes=23 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0
+21:05:08 pp-25-36 rc=0 902s agree=true    BITS n=1302 deadMax=0 deadNodes=620 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+21:21:45 pp-25-37 rc=0 997s agree=true    BITS n=1302 deadMax=0 deadNodes=1209 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+21:36:12 pp-25-38 rc=0 867s agree=true    BITS n=1302 deadMax=0 deadNodes=654 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+21:49:46 pp-25-39 rc=0 813s agree=true    BITS n=1302 deadMax=0 deadNodes=171 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+21:54:57 pp-25-4 rc=0 311s agree=true    BITS n=1302 deadMax=0 deadNodes=319 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+22:09:42 pp-25-40 rc=0 885s agree=true    BITS n=1302 deadMax=0 deadNodes=612 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+22:19:04 pp-25-41 rc=0 562s agree=true    BITS n=1302 deadMax=0 deadNodes=198 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+22:33:16 pp-25-42 rc=0 852s agree=true    BITS n=1302 deadMax=0 deadNodes=658 groupWorkK=290740542 maxQueryWork=290723580 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+22:39:38 pp-25-43 rc=0 382s agree=true    BITS n=1302 deadMax=0 deadNodes=304 groupWorkK=290740542 maxQueryWork=290723580 L=10.347 k=4 class=38.15 series=0.00 seriesAll=2.32 invocations=1 unresolved=
+22:49:44 pp-25-44 rc=0 606s agree=true    BITS n=1302 deadMax=0 deadNodes=620 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+22:56:53 pp-25-45 rc=0 429s agree=true    BITS n=1302 deadMax=0 deadNodes=46 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0
+23:02:34 pp-25-46 rc=0 341s agree=true    BITS n=1302 deadMax=0 deadNodes=239 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+23:10:31 pp-25-47 rc=0 477s agree=true    BITS n=1302 deadMax=0 deadNodes=357 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+23:19:36 pp-25-48 rc=0 545s agree=true    BITS n=1302 deadMax=0 deadNodes=680 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+23:32:15 pp-25-49 rc=0 759s agree=true    BITS n=1302 deadMax=0 deadNodes=967 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+23:39:25 pp-25-5 rc=0 430s agree=true    BITS n=1302 deadMax=0 deadNodes=20 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0
+23:50:30 pp-25-50 rc=0 665s agree=true    BITS n=1302 deadMax=0 deadNodes=940 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+23:55:38 pp-25-51 rc=0 308s agree=true    BITS n=1302 deadMax=0 deadNodes=66 groupWorkK=279420800 maxQueryWork=254892946 L=10.347 k=4 class=38.15 series=4.32 seriesAll=4.32 invocations=1 unresolved=0
+00:00:40 pp-25-52 rc=0 302s agree=true    BITS n=1302 deadMax=0 deadNodes=32 groupWorkK=279420800 maxQueryWork=254892946 L=10.347 k=4 class=38.15 series=4.32 seriesAll=4.32 invocations=1 unresolved=0
+00:11:43 pp-25-53 rc=0 663s agree=true    BITS n=1302 deadMax=0 deadNodes=100 groupWorkK=247133924 maxQueryWork=246509522 L=10.347 k=4 class=38.15 series=2.00 seriesAll=2.00 invocations=1 unresolved=
+00:44:47 pp-25-54 rc=0 1984s agree=true    BITS n=1302 deadMax=0 deadNodes=1312 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+00:53:35 pp-25-55 rc=0 528s agree=true    BITS n=1302 deadMax=0 deadNodes=77 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=0
+00:59:57 pp-25-56 rc=0 382s agree=true    BITS n=1302 deadMax=0 deadNodes=177 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+01:09:06 pp-25-57 rc=0 549s agree=true    BITS n=1302 deadMax=0 deadNodes=248 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+01:21:39 pp-25-58 rc=0 753s agree=true    BITS n=1302 deadMax=0 deadNodes=587 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+01:27:06 pp-25-59 rc=0 327s agree=true    BITS n=1302 deadMax=0 deadNodes=124 groupWorkK=250246076 maxQueryWork=247673882 L=10.347 k=4 class=38.15 series=3.32 seriesAll=3.32 invocations=1 unresolved=
+01:29:22 pp-25-6 rc=0 136s agree=true    BITS n=1302 deadMax=0 deadNodes=62 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=4.58 invocations=1 unresolved=0
+01:34:59 pp-25-60 rc=0 337s agree=true    BITS n=1302 deadMax=0 deadNodes=89 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0
+01:37:39 pp-25-61 rc=0 160s agree=true    BITS n=1302 deadMax=0 deadNodes=160 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+01:53:05 pp-25-62 rc=0 926s agree=true    BITS n=1302 deadMax=0 deadNodes=1265 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+02:12:05 pp-25-63 rc=0 1140s agree=true    BITS n=1302 deadMax=0 deadNodes=251 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+02:20:01 pp-25-64 rc=0 476s agree=true    BITS n=1302 deadMax=0 deadNodes=375 groupWorkK=247133924 maxQueryWork=246509522 L=10.347 k=4 class=38.15 series=2.00 seriesAll=2.00 invocations=1 unresolved=
+02:25:25 pp-25-65 rc=0 324s agree=true    BITS n=1302 deadMax=0 deadNodes=117 groupWorkK=250246076 maxQueryWork=247673882 L=10.347 k=4 class=38.15 series=3.32 seriesAll=3.32 invocations=1 unresolved=
+02:35:06 pp-25-66 rc=0 581s agree=true    BITS n=1302 deadMax=0 deadNodes=353 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+02:51:20 pp-25-67 rc=0 974s agree=true    BITS n=1302 deadMax=0 deadNodes=1230 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+02:52:37 pp-25-68 rc=0 77s agree=true    BITS n=1302 deadMax=0 deadNodes=70 groupWorkK=279420800 maxQueryWork=254892946 L=10.347 k=4 class=38.15 series=4.32 seriesAll=4.32 invocations=1 unresolved=0
+03:01:25 pp-25-69 rc=0 528s agree=true    BITS n=1302 deadMax=0 deadNodes=592 groupWorkK=290740542 maxQueryWork=290723580 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+03:11:48 pp-25-7 rc=0 623s agree=true    BITS n=1302 deadMax=0 deadNodes=32 groupWorkK=239944464 maxQueryWork=242923658 L=10.347 k=4 class=38.15 series=1.00 seriesAll=1.00 invocations=1 unresolved=0
+03:30:23 pp-25-70 rc=0 1115s agree=true    BITS n=1302 deadMax=0 deadNodes=1396 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+03:35:38 pp-25-71 rc=0 315s agree=true    BITS n=1302 deadMax=0 deadNodes=135 groupWorkK=279420800 maxQueryWork=254892946 L=10.347 k=4 class=38.15 series=4.32 seriesAll=4.32 invocations=1 unresolved=
+03:41:16 pp-25-72 rc=0 338s agree=true    BITS n=1302 deadMax=0 deadNodes=222 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+03:50:30 pp-25-73 rc=0 553s agree=true    BITS n=1302 deadMax=0 deadNodes=1342 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+04:03:54 pp-25-74 rc=0 804s agree=true    BITS n=1302 deadMax=0 deadNodes=1394 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved
+04:10:57 pp-25-75 rc=0 423s agree=true    BITS n=1302 deadMax=0 deadNodes=364 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+04:51:23 pp-25-76 rc=0 2426s agree=true    BITS n=1302 deadMax=0 deadNodes=1549 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+04:52:13 pp-25-77 rc=0 50s agree=true    BITS n=1302 deadMax=0 deadNodes=52 groupWorkK=279420800 maxQueryWork=254892946 L=10.347 k=4 class=38.15 series=4.32 seriesAll=4.32 invocations=1 unresolved=0
+04:57:25 pp-25-78 rc=0 312s agree=true    BITS n=1302 deadMax=0 deadNodes=181 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+05:09:36 pp-25-79 rc=0 731s agree=true    BITS n=1302 deadMax=0 deadNodes=638 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+05:17:38 pp-25-8 rc=0 482s agree=true    BITS n=1302 deadMax=0 deadNodes=185 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+05:22:59 pp-25-80 rc=0 321s agree=true    BITS n=1302 deadMax=0 deadNodes=177 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+05:24:47 pp-25-81 rc=0 108s agree=true    BITS n=1302 deadMax=0 deadNodes=139 groupWorkK=250246076 maxQueryWork=247673882 L=10.347 k=4 class=38.15 series=3.32 seriesAll=3.32 invocations=1 unresolved=
+05:51:19 pp-25-82 rc=0 1592s agree=true    BITS n=1302 deadMax=0 deadNodes=1393 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+05:57:13 pp-25-83 rc=0 354s agree=true    BITS n=1302 deadMax=0 deadNodes=83 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLe
+06:28:36 pp-25-84 rc=0 1883s agree=true    BITS n=1302 deadMax=0 deadNodes=1589 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+06:34:46 pp-25-85 rc=0 370s agree=true    BITS n=1302 deadMax=0 deadNodes=375 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+06:56:48 pp-25-86 rc=0 1322s agree=true    BITS n=1302 deadMax=0 deadNodes=1592 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+06:59:13 pp-25-87 rc=0 145s agree=true    BITS n=1302 deadMax=0 deadNodes=347 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+07:30:08 pp-25-88 rc=0 1855s agree=true    BITS n=1302 deadMax=0 deadNodes=1608 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+07:36:24 pp-25-89 rc=0 376s agree=true    BITS n=1302 deadMax=0 deadNodes=363 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+07:46:23 pp-25-9 rc=0 599s agree=true    BITS n=1302 deadMax=0 deadNodes=330 groupWorkK=247133924 maxQueryWork=246509522 L=10.347 k=4 class=38.15 series=2.00 seriesAll=2.00 invocations=1 unresolved=
+08:12:37 pp-25-90 rc=0 1574s agree=true    BITS n=1302 deadMax=0 deadNodes=1827 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+08:20:10 pp-25-91 rc=0 453s agree=true    BITS n=1302 deadMax=0 deadNodes=686 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+08:25:58 pp-25-92 rc=0 348s agree=true    BITS n=1302 deadMax=0 deadNodes=209 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+08:33:15 pp-25-93 rc=0 437s agree=true    BITS n=1302 deadMax=0 deadNodes=690 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+08:51:42 pp-25-94 rc=0 1107s agree=true    BITS n=1302 deadMax=0 deadNodes=1877 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+08:58:12 pp-25-95 rc=0 390s agree=true    BITS n=1302 deadMax=0 deadNodes=386 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+09:20:17 pp-25-96 rc=0 1325s agree=true    BITS n=1302 deadMax=0 deadNodes=1917 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+09:27:05 pp-25-97 rc=0 408s agree=true    BITS n=1302 deadMax=0 deadNodes=692 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refL
+09:33:28 pp-25-98 rc=0 383s agree=true    BITS n=1302 deadMax=0 deadNodes=269 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+09:36:05 pp-25-99 rc=0 157s agree=true    BITS n=1302 deadMax=0 deadNodes=160 groupWorkK=240479865 maxQueryWork=243213818 L=10.347 k=4 class=38.15 series=2.32 seriesAll=2.32 invocations=1 unresolved=
+09:37:04 pp-27-1 rc=0 59s agree=true    BITS n=1514 deadMax=0 deadNodes=0 groupWorkK=406969230 maxQueryWork=406914771 L=10.564 k=4 class=39.04 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 
+11:24:18 skip sts-7
+11:24:18 skip sts-9
+11:24:18 skip pg2-2
+11:24:19 skip pp-2-1
+11:24:19 skip CHH_cc(1-1)_22-1
+11:24:19 skip CHH_cc(1-1)_22-2
+11:24:19 skip pg2-3
+11:24:19 skip pp-3-1
+11:24:19 skip sts-13
+11:24:19 skip sts-15
+11:24:19 skip pg2-4
+11:24:19 skip pp-4-1
+11:24:19 skip CHH_cc(2-1)_44-1
+11:24:19 skip CHH_cc(2-1)_44-2
+11:24:19 skip sts-19
+11:24:19 skip pg2-5
+11:24:19 skip pp-5-1
+11:24:19 skip sts-21
+11:24:19 skip CHH_cc(2-2)_88-1
+11:24:19 skip CHH_cc(2-2)_88-2
+11:24:19 skip latin-sw-10-1
+11:24:19 skip latin-sw-10-10
+11:24:19 skip latin-sw-10-11
+11:24:19 skip latin-sw-10-2
+11:24:19 skip latin-sw-10-3
+11:24:19 skip latin-sw-10-4
+11:24:19 skip latin-sw-10-5
+11:24:19 skip latin-sw-10-6
+11:24:19 skip latin-sw-10-7
+11:24:19 skip latin-sw-10-8
+11:24:19 skip latin-sw-10-9
+11:24:19 skip sts-25
+11:24:19 skip pg2-7
+11:24:19 skip pp-7-1
+11:24:19 skip sts-27
+11:24:19 skip latin-sw-11-1
+11:24:19 skip latin-sw-11-10
+11:24:19 skip latin-sw-11-11
+11:24:19 skip latin-sw-11-2
+11:24:19 skip latin-sw-11-3
+11:24:19 skip latin-sw-11-4
+11:24:19 skip latin-sw-11-5
+11:24:19 skip latin-sw-11-6
+11:24:19 skip latin-sw-11-7
+11:24:19 skip latin-sw-11-8
+11:24:19 skip latin-sw-11-9
+11:24:19 skip CHH_cc(3-2)_132-1
+11:24:19 skip CHH_cc(3-2)_132-2
+11:24:19 skip latin-sw-12-1
+11:24:19 skip latin-sw-12-10
+11:24:19 skip latin-sw-12-11
+11:24:19 skip latin-sw-12-2
+11:24:19 skip latin-sw-12-3
+11:24:19 skip latin-sw-12-4
+11:24:19 skip latin-sw-12-5
+11:24:19 skip latin-sw-12-6
+11:24:19 skip latin-sw-12-7
+11:24:19 skip latin-sw-12-8
+11:24:19 skip latin-sw-12-9
+11:24:19 skip pg2-8
+11:24:19 skip pp-8-1
+11:24:19 skip sts-31
+11:24:19 skip latin-sw-13-1
+11:24:19 skip latin-sw-13-10
+11:24:19 skip latin-sw-13-11
+11:24:19 skip latin-sw-13-2
+11:24:19 skip latin-sw-13-3
+11:24:19 skip latin-sw-13-4
+11:24:19 skip latin-sw-13-5
+11:24:19 skip latin-sw-13-6
+11:24:19 skip latin-sw-13-7
+11:24:19 skip latin-sw-13-8
+11:24:19 skip latin-sw-13-9
+11:24:20 skip sts-33
+11:24:20 skip pg2-9
+11:24:20 skip pp-9-1
+11:24:20 skip pp-9-2
+11:24:20 skip pp-9-3
+11:24:20 skip pp-9-4
+11:24:20 skip latin-sw-14-1
+11:24:20 skip latin-sw-14-10
+11:24:20 skip latin-sw-14-11
+11:24:20 skip latin-sw-14-2
+11:24:20 skip latin-sw-14-3
+11:24:20 skip latin-sw-14-4
+11:24:20 skip latin-sw-14-5
+11:24:20 skip latin-sw-14-6
+11:24:20 skip latin-sw-14-7
+11:24:20 skip latin-sw-14-8
+11:24:20 skip latin-sw-14-9
+11:24:20 skip CHH_cc(3-3)_198-1
+11:24:20 skip CHH_cc(3-3)_198-2
+11:24:20 skip sts-37
+11:24:20 skip latin-sw-15-1
+11:24:20 skip latin-sw-15-10
+11:24:20 skip latin-sw-15-11
+11:24:20 skip latin-sw-15-2
+11:24:20 skip latin-sw-15-3
+11:24:20 skip latin-sw-15-4
+11:24:20 skip latin-sw-15-5
+11:24:20 skip latin-sw-15-6
+11:24:20 skip latin-sw-15-7
+11:24:20 skip latin-sw-15-8
+11:24:20 skip latin-sw-15-9
+11:24:20 skip sts-39
+11:24:20 skip latin-sw-16-1
+11:24:20 skip latin-sw-16-10
+11:24:20 skip latin-sw-16-11
+11:24:20 skip latin-sw-16-2
+11:24:20 skip latin-sw-16-3
+11:24:20 skip latin-sw-16-4
+11:24:20 skip latin-sw-16-5
+11:24:20 skip latin-sw-16-6
+11:24:20 skip latin-sw-16-7
+11:24:20 skip latin-sw-16-8
+11:24:20 skip latin-sw-16-9
+11:24:20 skip CHH_cc(4-3)_264-1
+11:24:20 skip CHH_cc(4-3)_264-2
+11:24:20 skip pg2-11
+11:24:20 skip pp-11-1
+11:24:20 skip latin-sw-17-1
+11:24:20 skip latin-sw-17-10
+11:24:20 skip latin-sw-17-11
+11:24:20 skip latin-sw-17-2
+11:24:20 skip latin-sw-17-3
+11:24:20 skip latin-sw-17-4
+11:24:20 skip latin-sw-17-5
+11:24:20 skip latin-sw-17-6
+11:24:20 skip latin-sw-17-7
+11:24:20 skip latin-sw-17-8
+11:24:20 skip latin-sw-17-9
+11:24:20 skip sts-43
+11:24:20 skip latin-sw-18-1
+11:24:20 skip latin-sw-18-10
+11:24:20 skip latin-sw-18-11
+11:24:20 skip latin-sw-18-2
+11:24:20 skip latin-sw-18-3
+11:24:20 skip latin-sw-18-4
+11:24:20 skip latin-sw-18-5
+11:24:20 skip latin-sw-18-6
+11:24:20 skip latin-sw-18-7
+11:24:20 skip latin-sw-18-8
+11:24:20 skip latin-sw-18-9
+11:24:20 skip sts-45
+11:24:20 skip CHH_cc(4-4)_352-1
+11:24:20 skip CHH_cc(4-4)_352-2
+11:24:20 skip latin-sw-19-1
+11:24:20 skip latin-sw-19-10
+11:24:20 skip latin-sw-19-11
+11:24:20 skip latin-sw-19-2
+11:24:21 skip latin-sw-19-3
+11:24:21 skip latin-sw-19-4
+11:24:21 skip latin-sw-19-5
+11:24:21 skip latin-sw-19-6
+11:24:21 skip latin-sw-19-7
+11:24:21 skip latin-sw-19-8
+11:24:21 skip latin-sw-19-9
+11:24:21 skip pg2-13
+11:24:21 skip pp-13-1
+11:24:21 skip sts-49
+11:24:21 skip latin-sw-20-1
+11:24:21 skip latin-sw-20-10
+11:24:21 skip latin-sw-20-11
+11:24:21 skip latin-sw-20-2
+11:24:21 skip latin-sw-20-3
+11:24:21 skip latin-sw-20-4
+11:24:21 skip latin-sw-20-5
+11:24:21 skip latin-sw-20-6
+11:24:21 skip latin-sw-20-7
+11:24:21 skip latin-sw-20-8
+11:24:21 skip latin-sw-20-9
+11:25:54 sts-51 rc=1 93s  
+11:25:54 skip CHH_cc(5-4)_440-1
+11:25:54 skip CHH_cc(5-4)_440-2
+11:25:54 skip latin-sw-21-1
+11:25:54 skip latin-sw-21-10
+11:25:54 skip latin-sw-21-11
+11:25:54 skip latin-sw-21-2
+11:25:54 skip latin-sw-21-3
+11:25:54 skip latin-sw-21-4
+11:25:55 skip latin-sw-21-5
+11:25:55 skip latin-sw-21-6
+11:25:55 skip latin-sw-21-7
+11:25:55 skip latin-sw-21-8
+11:25:55 skip latin-sw-21-9
+11:25:55 skip latin-sw-22-1
+11:25:55 skip latin-sw-22-10
+11:25:55 skip latin-sw-22-11
+11:25:55 skip latin-sw-22-2
+11:25:55 skip latin-sw-22-3
+11:25:55 skip latin-sw-22-4
+11:25:55 skip latin-sw-22-5
+11:25:55 skip latin-sw-22-6
+11:25:55 skip latin-sw-22-7
+11:25:55 skip latin-sw-22-8
+11:25:55 skip latin-sw-22-9
+11:25:55 skip sts-55
+11:25:55 skip latin-sw-23-1
+11:25:55 skip latin-sw-23-10
+11:25:55 skip latin-sw-23-11
+11:25:55 skip latin-sw-23-2
+11:25:55 skip latin-sw-23-3
+11:25:55 skip latin-sw-23-4
+11:25:55 skip latin-sw-23-5
+11:25:55 skip latin-sw-23-6
+11:25:55 skip latin-sw-23-7
+11:25:55 skip latin-sw-23-8
+11:25:55 skip latin-sw-23-9
+11:28:46 sts-57 rc=1 171s  
+11:28:46 skip pg2-16
+11:28:46 skip pp-16-1
+11:28:46 skip pp-16-10
+11:28:46 skip pp-16-11
+11:28:46 skip pp-16-12
+11:28:46 skip pp-16-13
+11:28:46 skip pp-16-14
+11:28:46 skip pp-16-15
+11:28:46 skip pp-16-16
+11:28:46 skip pp-16-17
+11:28:46 skip pp-16-18
+11:28:46 skip pp-16-19
+11:28:46 skip pp-16-2
+11:28:46 skip pp-16-20
+11:28:46 skip pp-16-21
+11:28:46 skip pp-16-22
+11:28:46 skip pp-16-3
+11:28:46 skip pp-16-4
+11:28:46 skip pp-16-5
+11:28:46 skip pp-16-6
+11:28:46 skip pp-16-7
+11:28:46 skip pp-16-8
+11:28:46 skip pp-16-9
+11:28:46 skip CHH_cc(5-5)_550-1
+11:28:46 skip CHH_cc(5-5)_550-2
+11:28:46 skip latin-sw-24-1
+11:28:46 skip latin-sw-24-10
+11:28:46 skip latin-sw-24-11
+11:28:46 skip latin-sw-24-2
+11:28:46 skip latin-sw-24-3
+11:28:46 skip latin-sw-24-4
+11:28:46 skip latin-sw-24-5
+11:28:46 skip latin-sw-24-6
+11:28:46 skip latin-sw-24-7
+11:28:46 skip latin-sw-24-8
+11:28:46 skip latin-sw-24-9
+11:28:46 skip sts-61
+11:28:46 skip pg2-17
+11:28:46 skip pp-17-1
+11:28:46 skip latin-sw-25-1
+11:28:47 skip latin-sw-25-10
+11:28:47 skip latin-sw-25-11
+11:28:47 skip latin-sw-25-2
+11:28:47 skip latin-sw-25-3
+11:28:47 skip latin-sw-25-4
+11:28:47 skip latin-sw-25-5
+11:28:47 skip latin-sw-25-6
+11:28:47 skip latin-sw-25-7
+11:28:47 skip latin-sw-25-8
+11:28:47 skip latin-sw-25-9
+11:33:06 sts-63 rc=1 259s  
+11:33:06 skip CHH_cc(6-5)_660-1
+11:33:06 skip CHH_cc(6-5)_660-2
+11:33:06 skip latin-sw-26-1
+11:33:07 skip latin-sw-26-10
+11:33:07 skip latin-sw-26-11
+11:33:07 skip latin-sw-26-2
+11:33:07 skip latin-sw-26-3
+11:33:07 skip latin-sw-26-4
+11:33:07 skip latin-sw-26-5
+11:33:07 skip latin-sw-26-6
+11:33:07 skip latin-sw-26-7
+11:33:07 skip latin-sw-26-8
+11:33:07 skip latin-sw-26-9
+11:33:07 skip latin-sw-27-1
+11:33:07 skip latin-sw-27-10
+11:33:07 skip latin-sw-27-11
+11:33:07 skip latin-sw-27-2
+11:33:07 skip latin-sw-27-3
+11:33:07 skip latin-sw-27-4
+11:33:07 skip latin-sw-27-5
+11:33:07 skip latin-sw-27-6
+11:33:07 skip latin-sw-27-7
+11:33:07 skip latin-sw-27-8
+11:33:07 skip latin-sw-27-9
+11:33:07 skip sts-67
+11:33:07 skip pg2-19
+11:33:07 skip pp-19-1
+11:33:07 skip sts-69
+11:33:07 skip latin-sw-28-1
+11:33:07 skip latin-sw-28-10
+11:33:07 skip latin-sw-28-11
+11:33:07 skip latin-sw-28-2
+11:33:07 skip latin-sw-28-3
+11:33:07 skip latin-sw-28-4
+11:33:07 skip latin-sw-28-5
+11:33:07 skip latin-sw-28-6
+11:33:07 skip latin-sw-28-7
+11:33:07 skip latin-sw-28-8
+11:33:07 skip latin-sw-28-9
+11:33:07 skip CHH_cc(6-6)_792-1
+11:33:07 skip CHH_cc(6-6)_792-2
+11:33:07 skip latin-sw-29-1
+11:33:07 skip latin-sw-29-10
+11:33:07 skip latin-sw-29-11
+11:33:07 skip latin-sw-29-2
+11:33:07 skip latin-sw-29-3
+11:33:07 skip latin-sw-29-4
+11:33:07 skip latin-sw-29-5
+11:33:07 skip latin-sw-29-6
+11:33:07 skip latin-sw-29-7
+11:33:07 skip latin-sw-29-8
+11:33:07 skip latin-sw-29-9
+11:33:07 skip sts-73
+11:33:07 skip latin-sw-30-1
+11:33:07 skip latin-sw-30-10
+11:33:07 skip latin-sw-30-11
+11:33:07 skip latin-sw-30-2
+11:33:07 skip latin-sw-30-3
+11:33:07 skip latin-sw-30-4
+11:33:07 skip latin-sw-30-5
+11:33:07 skip latin-sw-30-6
+11:33:07 skip latin-sw-30-7
+11:33:07 skip latin-sw-30-8
+11:33:07 skip latin-sw-30-9
+11:33:07 skip CHH_cc(7-6)_924-1
+11:33:07 skip CHH_cc(7-6)_924-2
+11:43:33 sts-75 rc=1 626s  
+11:44:59 skip sts-7
+11:44:59 skip sts-9
+11:44:59 skip pg2-2
+11:44:59 skip pp-2-1
+11:44:59 skip CHH_cc(1-1)_22-1
+11:44:59 skip CHH_cc(1-1)_22-2
+11:44:59 skip pg2-3
+11:44:59 skip pp-3-1
+11:44:59 skip sts-13
+11:44:59 skip sts-15
+11:44:59 skip pg2-4
+11:44:59 skip pp-4-1
+11:44:59 skip CHH_cc(2-1)_44-1
+11:44:59 skip CHH_cc(2-1)_44-2
+11:44:59 skip sts-19
+11:44:59 skip pg2-5
+11:44:59 skip pp-5-1
+11:44:59 skip sts-21
+11:44:59 skip CHH_cc(2-2)_88-1
+11:44:59 skip CHH_cc(2-2)_88-2
+11:44:59 skip latin-sw-10-1
+11:44:59 skip latin-sw-10-10
+11:44:59 skip latin-sw-10-11
+11:44:59 skip latin-sw-10-2
+11:44:59 skip latin-sw-10-3
+11:44:59 skip latin-sw-10-4
+11:44:59 skip latin-sw-10-5
+11:44:59 skip latin-sw-10-6
+11:44:59 skip latin-sw-10-7
+11:44:59 skip latin-sw-10-8
+11:44:59 skip latin-sw-10-9
+11:44:59 skip sts-25
+11:44:59 skip pg2-7
+11:44:59 skip pp-7-1
+11:44:59 skip sts-27
+11:44:59 skip latin-sw-11-1
+11:44:59 skip latin-sw-11-10
+11:44:59 skip latin-sw-11-11
+11:44:59 skip latin-sw-11-2
+11:44:59 skip latin-sw-11-3
+11:44:59 skip latin-sw-11-4
+11:44:59 skip latin-sw-11-5
+11:44:59 skip latin-sw-11-6
+11:44:59 skip latin-sw-11-7
+11:44:59 skip latin-sw-11-8
+11:44:59 skip latin-sw-11-9
+11:44:59 skip CHH_cc(3-2)_132-1
+11:44:59 skip CHH_cc(3-2)_132-2
+11:44:59 skip latin-sw-12-1
+11:44:59 skip latin-sw-12-10
+11:44:59 skip latin-sw-12-11
+11:44:59 skip latin-sw-12-2
+11:44:59 skip latin-sw-12-3
+11:44:59 skip latin-sw-12-4
+11:44:59 skip latin-sw-12-5
+11:44:59 skip latin-sw-12-6
+11:44:59 skip latin-sw-12-7
+11:44:59 skip latin-sw-12-8
+11:45:00 skip latin-sw-12-9
+11:45:00 skip pg2-8
+11:45:00 skip pp-8-1
+11:45:00 skip sts-31
+11:45:00 skip latin-sw-13-1
+11:45:00 skip latin-sw-13-10
+11:45:00 skip latin-sw-13-11
+11:45:00 skip latin-sw-13-2
+11:45:00 skip latin-sw-13-3
+11:45:00 skip latin-sw-13-4
+11:45:00 skip latin-sw-13-5
+11:45:00 skip latin-sw-13-6
+11:45:00 skip latin-sw-13-7
+11:45:00 skip latin-sw-13-8
+11:45:00 skip latin-sw-13-9
+11:45:00 skip sts-33
+11:45:00 skip pg2-9
+11:45:00 skip pp-9-1
+11:45:00 skip pp-9-2
+11:45:00 skip pp-9-3
+11:45:00 skip pp-9-4
+11:45:00 skip latin-sw-14-1
+11:45:00 skip latin-sw-14-10
+11:45:00 skip latin-sw-14-11
+11:45:00 skip latin-sw-14-2
+11:45:00 skip latin-sw-14-3
+11:45:00 skip latin-sw-14-4
+11:45:00 skip latin-sw-14-5
+11:45:00 skip latin-sw-14-6
+11:45:00 skip latin-sw-14-7
+11:45:00 skip latin-sw-14-8
+11:45:00 skip latin-sw-14-9
+11:45:00 skip CHH_cc(3-3)_198-1
+11:45:00 skip CHH_cc(3-3)_198-2
+11:45:00 skip sts-37
+11:45:00 skip latin-sw-15-1
+11:45:00 skip latin-sw-15-10
+11:45:00 skip latin-sw-15-11
+11:45:00 skip latin-sw-15-2
+11:45:00 skip latin-sw-15-3
+11:45:00 skip latin-sw-15-4
+11:45:00 skip latin-sw-15-5
+11:45:00 skip latin-sw-15-6
+11:45:00 skip latin-sw-15-7
+11:45:00 skip latin-sw-15-8
+11:45:00 skip latin-sw-15-9
+11:45:00 skip sts-39
+11:45:00 skip latin-sw-16-1
+11:45:00 skip latin-sw-16-10
+11:45:00 skip latin-sw-16-11
+11:45:00 skip latin-sw-16-2
+11:45:00 skip latin-sw-16-3
+11:45:00 skip latin-sw-16-4
+11:45:00 skip latin-sw-16-5
+11:45:00 skip latin-sw-16-6
+11:45:00 skip latin-sw-16-7
+11:45:00 skip latin-sw-16-8
+11:45:00 skip latin-sw-16-9
+11:45:00 skip CHH_cc(4-3)_264-1
+11:45:00 skip CHH_cc(4-3)_264-2
+11:45:00 skip pg2-11
+11:45:00 skip pp-11-1
+11:45:00 skip latin-sw-17-1
+11:45:00 skip latin-sw-17-10
+11:45:00 skip latin-sw-17-11
+11:45:00 skip latin-sw-17-2
+11:45:00 skip latin-sw-17-3
+11:45:00 skip latin-sw-17-4
+11:45:00 skip latin-sw-17-5
+11:45:00 skip latin-sw-17-6
+11:45:00 skip latin-sw-17-7
+11:45:00 skip latin-sw-17-8
+11:45:00 skip latin-sw-17-9
+11:45:00 skip sts-43
+11:45:00 skip latin-sw-18-1
+11:45:01 skip latin-sw-18-10
+11:45:01 skip latin-sw-18-11
+11:45:01 skip latin-sw-18-2
+11:45:01 skip latin-sw-18-3
+11:45:01 skip latin-sw-18-4
+11:45:01 skip latin-sw-18-5
+11:45:01 skip latin-sw-18-6
+11:45:01 skip latin-sw-18-7
+11:45:01 skip latin-sw-18-8
+11:45:01 skip latin-sw-18-9
+11:45:01 skip sts-45
+11:45:01 skip CHH_cc(4-4)_352-1
+11:45:01 skip CHH_cc(4-4)_352-2
+11:45:01 skip latin-sw-19-1
+11:45:01 skip latin-sw-19-10
+11:45:01 skip latin-sw-19-11
+11:45:01 skip latin-sw-19-2
+11:45:01 skip latin-sw-19-3
+11:45:01 skip latin-sw-19-4
+11:45:01 skip latin-sw-19-5
+11:45:01 skip latin-sw-19-6
+11:45:01 skip latin-sw-19-7
+11:45:01 skip latin-sw-19-8
+11:45:01 skip latin-sw-19-9
+11:45:01 skip pg2-13
+11:45:01 skip pp-13-1
+11:45:01 skip sts-49
+11:45:01 skip latin-sw-20-1
+11:45:01 skip latin-sw-20-10
+11:45:01 skip latin-sw-20-11
+11:45:01 skip latin-sw-20-2
+11:45:01 skip latin-sw-20-3
+11:45:01 skip latin-sw-20-4
+11:45:01 skip latin-sw-20-5
+11:45:01 skip latin-sw-20-6
+11:45:01 skip latin-sw-20-7
+11:45:01 skip latin-sw-20-8
+11:45:01 skip latin-sw-20-9
+11:45:06 sts-51 rc=0 5s agree=true    BITS n=425 deadMax=0 deadNodes=3 groupWorkK=83249098 maxQueryWork=74992929 L=8.731 k=1 class=8.73 series=5.58 seriesAll=5.58 invocations=1 unresolved=0 chiFa
+11:45:06 skip CHH_cc(5-4)_440-1
+11:45:06 skip CHH_cc(5-4)_440-2
+11:45:06 skip latin-sw-21-1
+11:45:06 skip latin-sw-21-10
+11:45:06 skip latin-sw-21-11
+11:45:06 skip latin-sw-21-2
+11:45:06 skip latin-sw-21-3
+11:45:06 skip latin-sw-21-4
+11:45:06 skip latin-sw-21-5
+11:45:06 skip latin-sw-21-6
+11:45:06 skip latin-sw-21-7
+11:45:06 skip latin-sw-21-8
+11:45:06 skip latin-sw-21-9
+11:45:07 skip latin-sw-22-1
+11:45:07 skip latin-sw-22-10
+11:45:07 skip latin-sw-22-11
+11:45:07 skip latin-sw-22-2
+11:45:07 skip latin-sw-22-3
+11:45:07 skip latin-sw-22-4
+11:45:07 skip latin-sw-22-5
+11:45:07 skip latin-sw-22-6
+11:45:07 skip latin-sw-22-7
+11:45:07 skip latin-sw-22-8
+11:45:07 skip latin-sw-22-9
+11:45:07 skip sts-55
+11:45:07 skip latin-sw-23-1
+11:45:07 skip latin-sw-23-10
+11:45:07 skip latin-sw-23-11
+11:45:07 skip latin-sw-23-2
+11:45:07 skip latin-sw-23-3
+11:45:07 skip latin-sw-23-4
+11:45:07 skip latin-sw-23-5
+11:45:07 skip latin-sw-23-6
+11:45:07 skip latin-sw-23-7
+11:45:07 skip latin-sw-23-8
+11:45:07 skip latin-sw-23-9
+11:45:12 sts-57 rc=0 5s agree=true    BITS n=532 deadMax=0 deadNodes=3 groupWorkK=143077982 maxQueryWork=130157693 L=9.055 k=1 class=9.06 series=5.75 seriesAll=5.75 invocations=1 unresolved=0 chi
+11:45:12 skip pg2-16
+11:45:12 skip pp-16-1
+11:45:12 skip pp-16-10
+11:45:12 skip pp-16-11
+11:45:12 skip pp-16-12
+11:45:12 skip pp-16-13
+11:45:12 skip pp-16-14
+11:45:12 skip pp-16-15
+11:45:12 skip pp-16-16
+11:45:12 skip pp-16-17
+11:45:12 skip pp-16-18
+11:45:12 skip pp-16-19
+11:45:12 skip pp-16-2
+11:45:12 skip pp-16-20
+11:45:12 skip pp-16-21
+11:45:12 skip pp-16-22
+11:45:12 skip pp-16-3
+11:45:12 skip pp-16-4
+11:45:12 skip pp-16-5
+11:45:12 skip pp-16-6
+11:45:12 skip pp-16-7
+11:45:12 skip pp-16-8
+11:45:13 skip pp-16-9
+11:45:13 skip CHH_cc(5-5)_550-1
+11:45:13 skip CHH_cc(5-5)_550-2
+11:45:13 skip latin-sw-24-1
+11:45:13 skip latin-sw-24-10
+11:45:13 skip latin-sw-24-11
+11:45:13 skip latin-sw-24-2
+11:45:13 skip latin-sw-24-3
+11:45:13 skip latin-sw-24-4
+11:45:13 skip latin-sw-24-5
+11:45:13 skip latin-sw-24-6
+11:45:13 skip latin-sw-24-7
+11:45:13 skip latin-sw-24-8
+11:45:13 skip latin-sw-24-9
+11:45:13 skip sts-61
+11:45:13 skip pg2-17
+11:45:13 skip pp-17-1
+11:45:13 skip latin-sw-25-1
+11:45:13 skip latin-sw-25-10
+11:45:13 skip latin-sw-25-11
+11:45:13 skip latin-sw-25-2
+11:45:13 skip latin-sw-25-3
+11:45:13 skip latin-sw-25-4
+11:45:13 skip latin-sw-25-5
+11:45:13 skip latin-sw-25-6
+11:45:13 skip latin-sw-25-7
+11:45:13 skip latin-sw-25-8
+11:45:13 skip latin-sw-25-9
+11:45:19 sts-63 rc=0 6s agree=true    BITS n=651 deadMax=0 deadNodes=9 groupWorkK=248970024 maxQueryWork=241510522 L=9.347 k=1 class=9.35 series=5.17 seriesAll=5.17 invocations=1 unresolved=0 chi
+11:45:19 skip CHH_cc(6-5)_660-1
+11:45:19 skip CHH_cc(6-5)_660-2
+11:45:19 skip latin-sw-26-1
+11:45:19 skip latin-sw-26-10
+11:45:19 skip latin-sw-26-11
+11:45:19 skip latin-sw-26-2
+11:45:19 skip latin-sw-26-3
+11:45:19 skip latin-sw-26-4
+11:45:19 skip latin-sw-26-5
+11:45:19 skip latin-sw-26-6
+11:45:19 skip latin-sw-26-7
+11:45:19 skip latin-sw-26-8
+11:45:19 skip latin-sw-26-9
+11:45:19 skip latin-sw-27-1
+11:45:19 skip latin-sw-27-10
+11:45:19 skip latin-sw-27-11
+11:45:19 skip latin-sw-27-2
+11:45:19 skip latin-sw-27-3
+11:45:19 skip latin-sw-27-4
+11:45:19 skip latin-sw-27-5
+11:45:19 skip latin-sw-27-6
+11:45:19 skip latin-sw-27-7
+11:45:19 skip latin-sw-27-8
+11:45:19 skip latin-sw-27-9
+11:45:19 skip sts-67
+11:45:19 skip pg2-19
+11:45:20 skip pp-19-1
+11:45:20 skip sts-69
+11:45:20 skip latin-sw-28-1
+11:45:20 skip latin-sw-28-10
+11:45:20 skip latin-sw-28-11
+11:45:20 skip latin-sw-28-2
+11:45:20 skip latin-sw-28-3
+11:45:20 skip latin-sw-28-4
+11:45:20 skip latin-sw-28-5
+11:45:20 skip latin-sw-28-6
+11:45:20 skip latin-sw-28-7
+11:45:20 skip latin-sw-28-8
+11:45:20 skip latin-sw-28-9
+11:45:20 skip CHH_cc(6-6)_792-1
+11:45:20 skip CHH_cc(6-6)_792-2
+11:45:20 skip latin-sw-29-1
+11:45:20 skip latin-sw-29-10
+11:45:20 skip latin-sw-29-11
+11:45:20 skip latin-sw-29-2
+11:45:20 skip latin-sw-29-3
+11:45:20 skip latin-sw-29-4
+11:45:20 skip latin-sw-29-5
+11:45:20 skip latin-sw-29-6
+11:45:20 skip latin-sw-29-7
+11:45:20 skip latin-sw-29-8
+11:45:20 skip latin-sw-29-9
+11:45:20 skip sts-73
+11:45:20 skip latin-sw-30-1
+11:45:20 skip latin-sw-30-10
+11:45:20 skip latin-sw-30-11
+11:45:20 skip latin-sw-30-2
+11:45:20 skip latin-sw-30-3
+11:45:20 skip latin-sw-30-4
+11:45:20 skip latin-sw-30-5
+11:45:20 skip latin-sw-30-6
+11:45:20 skip latin-sw-30-7
+11:45:20 skip latin-sw-30-8
+11:45:20 skip latin-sw-30-9
+11:45:20 skip CHH_cc(7-6)_924-1
+11:45:20 skip CHH_cc(7-6)_924-2
+11:45:27 sts-75 rc=0 7s agree=true    BITS n=925 deadMax=0 deadNodes=6 groupWorkK=539486440 maxQueryWork=510263286 L=9.853 k=1 class=9.85 series=5.91 seriesAll=5.91 invocations=1 unresolved=0 chi
+11:47:08 sts-79 rc=0 101s agree=true    BITS n=1027 deadMax=0 deadNodes=350 groupWorkK=608299293 maxQueryWork=608240750 L=10.004 k=1 class=10.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+11:47:08 skip CHH_cc(7-7)_1078-1
+11:47:08 skip CHH_cc(7-7)_1078-2
+11:47:08 skip pg2-23
+11:47:08 skip pp-23-1
+11:47:08 skip pg2-25
+11:47:08 skip pp-25-1
+11:47:08 skip pp-25-10
+11:47:08 skip pp-25-100
+11:47:08 skip pp-25-101
+11:47:08 skip pp-25-102
+11:47:08 skip pp-25-103
+11:47:08 skip pp-25-104
+11:47:08 skip pp-25-105
+11:47:08 skip pp-25-106
+11:47:08 skip pp-25-107
+11:47:08 skip pp-25-108
+11:47:08 skip pp-25-109
+11:47:08 skip pp-25-11
+11:47:08 skip pp-25-110
+11:47:08 skip pp-25-111
+11:47:08 skip pp-25-112
+11:47:08 skip pp-25-113
+11:47:08 skip pp-25-114
+11:47:08 skip pp-25-115
+11:47:08 skip pp-25-116
+11:47:08 skip pp-25-117
+11:47:08 skip pp-25-118
+11:47:08 skip pp-25-119
+11:47:08 skip pp-25-12
+11:47:08 skip pp-25-120
+11:47:09 skip pp-25-121
+11:47:09 skip pp-25-122
+11:47:09 skip pp-25-123
+11:47:09 skip pp-25-124
+11:47:09 skip pp-25-125
+11:47:09 skip pp-25-126
+11:47:09 skip pp-25-127
+11:47:09 skip pp-25-128
+11:47:09 skip pp-25-129
+11:47:09 skip pp-25-13
+11:47:09 skip pp-25-130
+11:47:09 skip pp-25-131
+11:47:09 skip pp-25-132
+11:47:09 skip pp-25-133
+11:47:09 skip pp-25-134
+11:47:09 skip pp-25-135
+11:47:09 skip pp-25-136
+11:47:09 skip pp-25-137
+11:47:09 skip pp-25-138
+11:47:09 skip pp-25-139
+11:47:09 skip pp-25-14
+11:47:09 skip pp-25-140
+11:47:09 skip pp-25-141
+11:47:09 skip pp-25-142
+11:47:09 skip pp-25-143
+11:47:09 skip pp-25-144
+11:47:09 skip pp-25-145
+11:47:09 skip pp-25-146
+11:47:09 skip pp-25-147
+11:47:09 skip pp-25-148
+11:47:09 skip pp-25-149
+11:47:09 skip pp-25-15
+11:47:09 skip pp-25-150
+11:47:09 skip pp-25-151
+11:47:09 skip pp-25-152
+11:47:09 skip pp-25-153
+11:47:09 skip pp-25-154
+11:47:09 skip pp-25-155
+11:47:09 skip pp-25-156
+11:47:09 skip pp-25-157
+11:47:09 skip pp-25-158
+11:47:09 skip pp-25-159
+11:47:09 skip pp-25-16
+11:47:09 skip pp-25-160
+11:47:09 skip pp-25-161
+11:47:09 skip pp-25-162
+11:47:09 skip pp-25-163
+11:47:09 skip pp-25-164
+11:47:09 skip pp-25-165
+11:47:09 skip pp-25-166
+11:47:09 skip pp-25-167
+11:47:09 skip pp-25-168
+11:47:09 skip pp-25-169
+11:47:09 skip pp-25-17
+11:47:09 skip pp-25-170
+11:47:09 skip pp-25-171
+11:47:09 skip pp-25-172
+11:47:09 skip pp-25-173
+11:47:09 skip pp-25-174
+11:47:09 skip pp-25-175
+11:47:09 skip pp-25-176
+11:47:09 skip pp-25-177
+11:47:09 skip pp-25-178
+11:47:09 skip pp-25-179
+11:47:09 skip pp-25-18
+11:47:09 skip pp-25-180
+11:47:09 skip pp-25-181
+11:47:09 skip pp-25-182
+11:47:09 skip pp-25-183
+11:47:09 skip pp-25-184
+11:47:09 skip pp-25-185
+11:47:10 skip pp-25-186
+11:47:10 skip pp-25-187
+11:47:10 skip pp-25-188
+11:47:10 skip pp-25-189
+11:47:10 skip pp-25-19
+11:47:10 skip pp-25-190
+11:47:10 skip pp-25-191
+11:47:10 skip pp-25-192
+11:47:10 skip pp-25-193
+11:47:10 skip pp-25-2
+11:47:10 skip pp-25-20
+11:47:10 skip pp-25-21
+11:47:10 skip pp-25-22
+11:47:10 skip pp-25-23
+11:47:10 skip pp-25-24
+11:47:10 skip pp-25-25
+11:47:10 skip pp-25-26
+11:47:10 skip pp-25-27
+11:47:10 skip pp-25-28
+11:47:10 skip pp-25-29
+11:47:10 skip pp-25-3
+11:47:10 skip pp-25-30
+11:47:10 skip pp-25-31
+11:47:10 skip pp-25-32
+11:47:10 skip pp-25-33
+11:47:10 skip pp-25-34
+11:47:10 skip pp-25-35
+11:47:10 skip pp-25-36
+11:47:10 skip pp-25-37
+11:47:10 skip pp-25-38
+11:47:10 skip pp-25-39
+11:47:10 skip pp-25-4
+11:47:10 skip pp-25-40
+11:47:10 skip pp-25-41
+11:47:10 skip pp-25-42
+11:47:10 skip pp-25-43
+11:47:10 skip pp-25-44
+11:47:10 skip pp-25-45
+11:47:10 skip pp-25-46
+11:47:10 skip pp-25-47
+11:47:10 skip pp-25-48
+11:47:10 skip pp-25-49
+11:47:10 skip pp-25-5
+11:47:10 skip pp-25-50
+11:47:10 skip pp-25-51
+11:47:10 skip pp-25-52
+11:47:10 skip pp-25-53
+11:47:10 skip pp-25-54
+11:47:10 skip pp-25-55
+11:47:10 skip pp-25-56
+11:47:10 skip pp-25-57
+11:47:10 skip pp-25-58
+11:47:10 skip pp-25-59
+11:47:10 skip pp-25-6
+11:47:10 skip pp-25-60
+11:47:10 skip pp-25-61
+11:47:10 skip pp-25-62
+11:47:10 skip pp-25-63
+11:47:10 skip pp-25-64
+11:47:10 skip pp-25-65
+11:47:10 skip pp-25-66
+11:47:10 skip pp-25-67
+11:47:10 skip pp-25-68
+11:47:10 skip pp-25-69
+11:47:10 skip pp-25-7
+11:47:10 skip pp-25-70
+11:47:10 skip pp-25-71
+11:47:10 skip pp-25-72
+11:47:10 skip pp-25-73
+11:47:10 skip pp-25-74
+11:47:10 skip pp-25-75
+11:47:10 skip pp-25-76
+11:47:11 skip pp-25-77
+11:47:11 skip pp-25-78
+11:47:11 skip pp-25-79
+11:47:11 skip pp-25-8
+11:47:11 skip pp-25-80
+11:47:11 skip pp-25-81
+11:47:11 skip pp-25-82
+11:47:11 skip pp-25-83
+11:47:11 skip pp-25-84
+11:47:11 skip pp-25-85
+11:47:11 skip pp-25-86
+11:47:11 skip pp-25-87
+11:47:11 skip pp-25-88
+11:47:11 skip pp-25-89
+11:47:11 skip pp-25-9
+11:47:11 skip pp-25-90
+11:47:11 skip pp-25-91
+11:47:11 skip pp-25-92
+11:47:11 skip pp-25-93
+11:47:11 skip pp-25-94
+11:47:11 skip pp-25-95
+11:47:11 skip pp-25-96
+11:47:11 skip pp-25-97
+11:47:11 skip pp-25-98
+11:47:11 skip pp-25-99
+11:47:11 skip pp-27-1
+11:58:31 pp-27-10 rc=143 680s  
+12:02:07 skip pp-2-1
+12:02:07 skip pp-3-1
+12:02:07 skip pp-4-1
+12:02:07 skip pp-5-1
+12:02:07 skip pp-7-1
+12:02:07 skip pp-8-1
+12:02:07 skip pp-9-1
+12:02:07 skip pp-9-2
+12:02:07 skip pp-9-3
+12:02:07 skip pp-9-4
+12:02:07 skip pp-11-1
+12:02:07 skip pp-13-1
+12:02:07 skip pp-16-1
+12:02:07 skip pp-16-10
+12:02:07 skip pp-16-11
+12:02:07 skip pp-16-12
+12:02:07 skip pp-16-13
+12:02:07 skip pp-16-14
+12:02:07 skip pp-16-15
+12:02:07 skip pp-16-16
+12:02:07 skip pp-16-17
+12:02:07 skip pp-16-18
+12:02:07 skip pp-16-19
+12:02:07 skip pp-16-2
+12:02:07 skip pp-16-20
+12:02:07 skip pp-16-21
+12:02:07 skip pp-16-22
+12:02:07 skip pp-16-3
+12:02:07 skip pp-16-4
+12:02:07 skip pp-16-5
+12:02:07 skip pp-16-6
+12:02:07 skip pp-16-7
+12:02:07 skip pp-16-8
+12:02:07 skip pp-16-9
+12:02:07 skip pp-17-1
+12:02:07 skip pp-19-1
+12:02:07 skip pp-23-1
+12:02:07 skip pp-25-1
+12:02:07 skip pp-25-10
+12:02:07 skip pp-25-100
+12:02:07 skip pp-25-101
+12:02:07 skip pp-25-102
+12:02:07 skip pp-25-103
+12:15:35 pp-25-104 rc=0 807s agree=true    BITS n=1302 deadMax=0 deadNodes=1702 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+12:15:35 skip pp-25-105
+12:28:52 pp-25-106 rc=0 797s agree=true    BITS n=1302 deadMax=0 deadNodes=1765 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+12:28:52 skip pp-25-107
+12:28:52 skip pp-25-108
+12:28:52 skip pp-25-109
+12:28:52 skip pp-25-11
+12:40:57 pp-25-110 rc=0 725s agree=true    BITS n=1302 deadMax=0 deadNodes=1627 groupWorkK=0 maxQueryWork=0 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 ref
+12:40:57 skip pp-25-111
+12:40:57 skip pp-25-112
+12:40:57 skip pp-25-113
+12:40:57 skip pp-25-114
+12:40:57 skip pp-25-115
+12:40:57 skip pp-25-116
+12:40:57 skip pp-25-117
+12:40:57 skip pp-25-118
+12:40:57 skip pp-25-119
+12:40:57 skip pp-25-12
+12:40:57 skip pp-25-120
+12:40:57 skip pp-25-121
+12:40:57 skip pp-25-122
+12:40:57 skip pp-25-123
+12:40:57 skip pp-25-124
+12:40:57 skip pp-25-125
+12:40:57 skip pp-25-126
+12:40:57 skip pp-25-127
+12:40:57 skip pp-25-128
+12:40:57 skip pp-25-129
+12:40:57 skip pp-25-13
+12:40:57 skip pp-25-130
+12:40:57 skip pp-25-131
+12:40:57 skip pp-25-132
+12:40:57 skip pp-25-133
+12:40:57 skip pp-25-134
+12:40:58 skip pp-25-135
+12:40:58 skip pp-25-136
+12:40:58 skip pp-25-137
+12:40:58 skip pp-25-138
+12:40:58 skip pp-25-139
+12:40:58 skip pp-25-14
+12:40:58 skip pp-25-140
+12:40:58 skip pp-25-141
+12:40:58 skip pp-25-142
+12:40:58 skip pp-25-143
+12:40:58 skip pp-25-144
+12:40:58 skip pp-25-145
+12:40:58 skip pp-25-146
+12:40:58 skip pp-25-147
+12:40:58 skip pp-25-148
+12:40:58 skip pp-25-149
+12:40:58 skip pp-25-15
+12:40:58 skip pp-25-150
+12:40:58 skip pp-25-151
+12:40:58 skip pp-25-152
+12:40:58 skip pp-25-153
+12:40:58 skip pp-25-154
+12:40:58 skip pp-25-155
+12:40:58 skip pp-25-156
+12:40:58 skip pp-25-157
+12:40:58 skip pp-25-158
+12:40:58 skip pp-25-159
+12:40:58 skip pp-25-16
+12:40:58 skip pp-25-160
+12:40:58 skip pp-25-161
+12:40:58 skip pp-25-162
+12:40:58 skip pp-25-163
+12:40:58 skip pp-25-164
+12:40:58 skip pp-25-165
+12:40:58 skip pp-25-166
+12:40:58 skip pp-25-167
+12:40:58 skip pp-25-168
+12:40:58 skip pp-25-169
+12:40:58 skip pp-25-17
+12:40:58 skip pp-25-170
+12:40:58 skip pp-25-171
+12:40:58 skip pp-25-172
+12:40:58 skip pp-25-173
+12:40:58 skip pp-25-174
+12:40:58 skip pp-25-175
+12:40:58 skip pp-25-176
+12:40:58 skip pp-25-177
+12:40:58 skip pp-25-178
+12:40:58 skip pp-25-179
+12:40:58 skip pp-25-18
+12:40:58 skip pp-25-180
+12:40:58 skip pp-25-181
+12:40:58 skip pp-25-182
+12:40:58 skip pp-25-183
+12:40:58 skip pp-25-184
+12:40:58 skip pp-25-185
+12:40:58 skip pp-25-186
+12:40:58 skip pp-25-187
+12:40:58 skip pp-25-188
+12:40:58 skip pp-25-189
+12:40:58 skip pp-25-19
+12:40:58 skip pp-25-190
+12:40:58 skip pp-25-191
+12:40:58 skip pp-25-192
+12:40:58 skip pp-25-193
+12:40:58 skip pp-25-2
+12:40:58 skip pp-25-20
+12:40:58 skip pp-25-21
+12:40:58 skip pp-25-22
+12:40:58 skip pp-25-23
+12:40:58 skip pp-25-24
+12:40:59 skip pp-25-25
+12:40:59 skip pp-25-26
+12:40:59 skip pp-25-27
+12:40:59 skip pp-25-28
+12:40:59 skip pp-25-29
+12:40:59 skip pp-25-3
+12:40:59 skip pp-25-30
+12:40:59 skip pp-25-31
+12:40:59 skip pp-25-32
+12:40:59 skip pp-25-33
+12:40:59 skip pp-25-34
+12:40:59 skip pp-25-35
+12:40:59 skip pp-25-36
+12:40:59 skip pp-25-37
+12:40:59 skip pp-25-38
+12:40:59 skip pp-25-39
+12:40:59 skip pp-25-4
+12:40:59 skip pp-25-40
+12:40:59 skip pp-25-41
+12:40:59 skip pp-25-42
+12:40:59 skip pp-25-43
+12:40:59 skip pp-25-44
+12:40:59 skip pp-25-45
+12:40:59 skip pp-25-46
+12:40:59 skip pp-25-47
+12:40:59 skip pp-25-48
+12:40:59 skip pp-25-49
+12:40:59 skip pp-25-5
+12:40:59 skip pp-25-50
+12:40:59 skip pp-25-51
+12:40:59 skip pp-25-52
+12:40:59 skip pp-25-53
+12:40:59 skip pp-25-54
+12:40:59 skip pp-25-55
+12:40:59 skip pp-25-56
+12:40:59 skip pp-25-57
+12:40:59 skip pp-25-58
+12:40:59 skip pp-25-59
+12:40:59 skip pp-25-6
+12:40:59 skip pp-25-60
+12:40:59 skip pp-25-61
+12:40:59 skip pp-25-62
+12:40:59 skip pp-25-63
+12:40:59 skip pp-25-64
+12:40:59 skip pp-25-65
+12:40:59 skip pp-25-66
+12:40:59 skip pp-25-67
+12:40:59 skip pp-25-68
+12:40:59 skip pp-25-69
+12:40:59 skip pp-25-7
+12:40:59 skip pp-25-70
+12:40:59 skip pp-25-71
+12:40:59 skip pp-25-72
+12:40:59 skip pp-25-73
+12:40:59 skip pp-25-74
+12:40:59 skip pp-25-75
+12:40:59 skip pp-25-76
+12:40:59 skip pp-25-77
+12:40:59 skip pp-25-78
+12:40:59 skip pp-25-79
+12:40:59 skip pp-25-8
+12:40:59 skip pp-25-80
+12:40:59 skip pp-25-81
+12:40:59 skip pp-25-82
+12:40:59 skip pp-25-83
+12:40:59 skip pp-25-84
+12:40:59 skip pp-25-85
+12:40:59 skip pp-25-86
+12:40:59 skip pp-25-87
+12:40:59 skip pp-25-88
+12:40:59 skip pp-25-89
+12:40:59 skip pp-25-9
+12:41:00 skip pp-25-90
+12:41:00 skip pp-25-91
+12:41:00 skip pp-25-92
+12:41:00 skip pp-25-93
+12:41:00 skip pp-25-94
+12:41:00 skip pp-25-95
+12:41:00 skip pp-25-96
+12:41:00 skip pp-25-97
+12:41:00 skip pp-25-98
+12:41:00 skip pp-25-99
+12:41:00 skip pp-27-1
+13:23:31 pp-27-10 rc=0 2551s agree=true    BITS n=1514 deadMax=0 deadNodes=360 groupWorkK=406766498 maxQueryWork=406745184 L=10.564 k=4 class=39.04 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+13:25:27 pp-27-11 rc=0 116s agree=true    BITS n=1514 deadMax=0 deadNodes=13 groupWorkK=406969230 maxQueryWork=406914771 L=10.564 k=4 class=39.04 series=1.58 seriesAll=1.58 invocations=1 unresolved=0
+13:33:54 pp-27-12 rc=0 507s agree=true    BITS n=1514 deadMax=0 deadNodes=12 groupWorkK=406969230 maxQueryWork=406914771 L=10.564 k=4 class=39.04 series=1.58 seriesAll=1.58 invocations=1 unresolved=0
+13:45:30 pp-27-13 rc=0 695s agree=true    BITS n=1514 deadMax=0 deadNodes=762 groupWorkK=406766498 maxQueryWork=406745184 L=10.564 k=4 class=39.04 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+13:47:52 pp-27-2 rc=0 142s agree=true    BITS n=1514 deadMax=0 deadNodes=19 groupWorkK=406766498 maxQueryWork=406745184 L=10.564 k=4 class=39.04 series=0.00 seriesAll=0.00 invocations=1 unresolved=0
+13:52:26 pp-27-3 rc=0 275s agree=true    BITS n=1514 deadMax=0 deadNodes=139 groupWorkK=406766498 maxQueryWork=406745184 L=10.564 k=4 class=39.04 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+14:05:25 pp-27-4 rc=0 778s agree=true    BITS n=1514 deadMax=0 deadNodes=212 groupWorkK=406766498 maxQueryWork=406745184 L=10.564 k=4 class=39.04 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+14:12:33 pp-27-5 rc=0 428s agree=true    BITS n=1514 deadMax=0 deadNodes=164 groupWorkK=406766498 maxQueryWork=406745184 L=10.564 k=4 class=39.04 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+16:34:03 skip pp-2-1
+16:34:03 skip pp-3-1
+16:34:03 skip pp-4-1
+16:34:03 skip pp-5-1
+16:34:03 skip pp-7-1
+16:34:03 skip pp-8-1
+16:34:03 skip pp-9-1
+16:34:03 skip pp-9-2
+16:34:03 skip pp-9-3
+16:34:03 skip pp-9-4
+16:34:03 skip pp-11-1
+16:34:03 skip pp-13-1
+16:34:03 skip pp-16-1
+16:34:03 skip pp-16-10
+16:34:03 skip pp-16-11
+16:34:03 skip pp-16-12
+16:34:03 skip pp-16-13
+16:34:03 skip pp-16-14
+16:34:03 skip pp-16-15
+16:34:03 skip pp-16-16
+16:34:03 skip pp-16-17
+16:34:03 skip pp-16-18
+16:34:03 skip pp-16-19
+16:34:03 skip pp-16-2
+16:34:03 skip pp-16-20
+16:34:03 skip pp-16-21
+16:34:03 skip pp-16-22
+16:34:03 skip pp-16-3
+16:34:03 skip pp-16-4
+16:34:03 skip pp-16-5
+16:34:03 skip pp-16-6
+16:34:03 skip pp-16-7
+16:34:03 skip pp-16-8
+16:34:03 skip pp-16-9
+16:34:04 skip pp-17-1
+16:34:04 skip pp-19-1
+16:34:04 skip pp-23-1
+16:34:04 skip pp-25-1
+16:34:04 skip pp-25-10
+16:34:04 skip pp-25-100
+16:34:04 skip pp-25-101
+16:34:04 skip pp-25-102
+16:34:04 skip pp-25-103
+16:34:04 skip pp-25-104
+16:34:04 skip pp-25-105
+16:34:04 skip pp-25-106
+16:34:04 skip pp-25-107
+16:34:04 skip pp-25-108
+16:34:04 skip pp-25-109
+16:34:04 skip pp-25-11
+16:34:04 skip pp-25-110
+16:34:04 skip pp-25-111
+16:34:04 skip pp-25-112
+16:34:04 skip pp-25-113
+16:34:04 skip pp-25-114
+16:34:04 skip pp-25-115
+16:34:04 skip pp-25-116
+16:34:04 skip pp-25-117
+16:34:04 skip pp-25-118
+16:34:04 skip pp-25-119
+16:34:04 skip pp-25-12
+16:34:04 skip pp-25-120
+16:34:04 skip pp-25-121
+16:34:04 skip pp-25-122
+16:34:04 skip pp-25-123
+16:34:04 skip pp-25-124
+16:34:04 skip pp-25-125
+16:34:04 skip pp-25-126
+16:34:04 skip pp-25-127
+16:34:04 skip pp-25-128
+16:34:04 skip pp-25-129
+16:34:04 skip pp-25-13
+16:34:04 skip pp-25-130
+16:34:04 skip pp-25-131
+16:34:04 skip pp-25-132
+16:34:04 skip pp-25-133
+16:34:04 skip pp-25-134
+16:34:04 skip pp-25-135
+16:34:04 skip pp-25-136
+16:34:04 skip pp-25-137
+16:34:04 skip pp-25-138
+16:34:04 skip pp-25-139
+16:34:04 skip pp-25-14
+16:34:04 skip pp-25-140
+16:34:04 skip pp-25-141
+16:34:04 skip pp-25-142
+16:34:04 skip pp-25-143
+16:34:04 skip pp-25-144
+16:34:04 skip pp-25-145
+16:34:04 skip pp-25-146
+16:34:04 skip pp-25-147
+16:34:04 skip pp-25-148
+16:34:04 skip pp-25-149
+16:34:04 skip pp-25-15
+16:34:04 skip pp-25-150
+16:34:04 skip pp-25-151
+16:34:04 skip pp-25-152
+16:34:04 skip pp-25-153
+16:34:04 skip pp-25-154
+16:34:04 skip pp-25-155
+16:34:04 skip pp-25-156
+16:34:04 skip pp-25-157
+16:34:04 skip pp-25-158
+16:34:04 skip pp-25-159
+16:34:04 skip pp-25-16
+16:34:04 skip pp-25-160
+16:34:04 skip pp-25-161
+16:34:04 skip pp-25-162
+16:34:04 skip pp-25-163
+16:34:05 skip pp-25-164
+16:34:05 skip pp-25-165
+16:34:05 skip pp-25-166
+16:34:05 skip pp-25-167
+16:34:05 skip pp-25-168
+16:34:05 skip pp-25-169
+16:34:05 skip pp-25-17
+16:34:05 skip pp-25-170
+16:34:05 skip pp-25-171
+16:34:05 skip pp-25-172
+16:34:05 skip pp-25-173
+16:34:05 skip pp-25-174
+16:34:05 skip pp-25-175
+16:34:05 skip pp-25-176
+16:34:05 skip pp-25-177
+16:34:05 skip pp-25-178
+16:34:05 skip pp-25-179
+16:34:05 skip pp-25-18
+16:34:05 skip pp-25-180
+16:34:05 skip pp-25-181
+16:34:05 skip pp-25-182
+16:34:05 skip pp-25-183
+16:34:05 skip pp-25-184
+16:34:05 skip pp-25-185
+16:34:05 skip pp-25-186
+16:34:05 skip pp-25-187
+16:34:05 skip pp-25-188
+16:34:05 skip pp-25-189
+16:34:05 skip pp-25-19
+16:34:05 skip pp-25-190
+16:34:05 skip pp-25-191
+16:34:05 skip pp-25-192
+16:34:05 skip pp-25-193
+16:34:05 skip pp-25-2
+16:34:05 skip pp-25-20
+16:34:05 skip pp-25-21
+16:34:05 skip pp-25-22
+16:34:05 skip pp-25-23
+16:34:05 skip pp-25-24
+16:34:05 skip pp-25-25
+16:34:05 skip pp-25-26
+16:34:05 skip pp-25-27
+16:34:05 skip pp-25-28
+16:34:05 skip pp-25-29
+16:34:05 skip pp-25-3
+16:34:05 skip pp-25-30
+16:34:05 skip pp-25-31
+16:34:05 skip pp-25-32
+16:34:05 skip pp-25-33
+16:34:05 skip pp-25-34
+16:34:05 skip pp-25-35
+16:34:05 skip pp-25-36
+16:34:05 skip pp-25-37
+16:34:05 skip pp-25-38
+16:34:05 skip pp-25-39
+16:34:05 skip pp-25-4
+16:34:05 skip pp-25-40
+16:34:05 skip pp-25-41
+16:34:05 skip pp-25-42
+16:34:05 skip pp-25-43
+16:34:05 skip pp-25-44
+16:34:05 skip pp-25-45
+16:34:05 skip pp-25-46
+16:34:05 skip pp-25-47
+16:34:05 skip pp-25-48
+16:34:05 skip pp-25-49
+16:34:05 skip pp-25-5
+16:34:05 skip pp-25-50
+16:34:05 skip pp-25-51
+16:34:05 skip pp-25-52
+16:34:05 skip pp-25-53
+16:34:05 skip pp-25-54
+16:34:05 skip pp-25-55
+16:34:05 skip pp-25-56
+16:34:06 skip pp-25-57
+16:34:06 skip pp-25-58
+16:34:06 skip pp-25-59
+16:34:06 skip pp-25-6
+16:34:06 skip pp-25-60
+16:34:06 skip pp-25-61
+16:34:06 skip pp-25-62
+16:34:06 skip pp-25-63
+16:34:06 skip pp-25-64
+16:34:06 skip pp-25-65
+16:34:06 skip pp-25-66
+16:34:06 skip pp-25-67
+16:34:06 skip pp-25-68
+16:34:06 skip pp-25-69
+16:34:06 skip pp-25-7
+16:34:06 skip pp-25-70
+16:34:06 skip pp-25-71
+16:34:06 skip pp-25-72
+16:34:06 skip pp-25-73
+16:34:06 skip pp-25-74
+16:34:06 skip pp-25-75
+16:34:06 skip pp-25-76
+16:34:06 skip pp-25-77
+16:34:06 skip pp-25-78
+16:34:06 skip pp-25-79
+16:34:06 skip pp-25-8
+16:34:06 skip pp-25-80
+16:34:06 skip pp-25-81
+16:34:06 skip pp-25-82
+16:34:06 skip pp-25-83
+16:34:06 skip pp-25-84
+16:34:06 skip pp-25-85
+16:34:06 skip pp-25-86
+16:34:06 skip pp-25-87
+16:34:06 skip pp-25-88
+16:34:06 skip pp-25-89
+16:34:06 skip pp-25-9
+16:34:06 skip pp-25-90
+16:34:06 skip pp-25-91
+16:34:06 skip pp-25-92
+16:34:06 skip pp-25-93
+16:34:06 skip pp-25-94
+16:34:06 skip pp-25-95
+16:34:06 skip pp-25-96
+16:34:06 skip pp-25-97
+16:34:06 skip pp-25-98
+16:34:06 skip pp-25-99
+16:34:06 skip pp-27-1
+16:34:06 skip pp-27-10
+16:34:06 skip pp-27-11
+16:34:06 skip pp-27-12
+16:34:06 skip pp-27-13
+16:34:06 skip pp-27-2
+16:34:06 skip pp-27-3
+16:34:06 skip pp-27-4
+16:34:06 skip pp-27-5
+19:10:22 skip pp-2-1
+19:10:22 skip pp-3-1
+19:10:22 skip pp-4-1
+19:10:22 skip pp-5-1
+19:10:22 skip pp-7-1
+19:10:22 skip pp-8-1
+19:10:22 skip pp-9-1
+19:10:22 skip pp-9-2
+19:10:22 skip pp-9-3
+19:10:22 skip pp-9-4
+19:10:22 skip pp-11-1
+19:10:22 skip pp-13-1
+19:10:22 skip pp-16-1
+19:10:22 skip pp-16-10
+19:10:22 skip pp-16-11
+19:10:22 skip pp-16-12
+19:10:22 skip pp-16-13
+19:10:22 skip pp-16-14
+19:10:22 skip pp-16-15
+19:10:22 skip pp-16-16
+19:10:22 skip pp-16-17
+19:10:22 skip pp-16-18
+19:10:22 skip pp-16-19
+19:10:22 skip pp-16-2
+19:10:22 skip pp-16-20
+19:10:22 skip pp-16-21
+19:10:22 skip pp-16-22
+19:10:22 skip pp-16-3
+19:10:22 skip pp-16-4
+19:10:22 skip pp-16-5
+19:10:22 skip pp-16-6
+19:10:22 skip pp-16-7
+19:10:22 skip pp-16-8
+19:10:22 skip pp-16-9
+19:10:22 skip pp-17-1
+19:10:22 skip pp-19-1
+19:10:22 skip pp-23-1
+19:10:22 skip pp-25-1
+19:10:22 skip pp-25-10
+19:10:22 skip pp-25-100
+19:10:22 skip pp-25-101
+19:10:22 skip pp-25-102
+19:10:22 skip pp-25-103
+19:10:22 skip pp-25-104
+19:10:22 skip pp-25-105
+19:10:22 skip pp-25-106
+19:10:22 skip pp-25-107
+19:10:22 skip pp-25-108
+19:10:22 skip pp-25-109
+19:10:22 skip pp-25-11
+19:10:22 skip pp-25-110
+19:10:22 skip pp-25-111
+19:10:22 skip pp-25-112
+19:10:22 skip pp-25-113
+19:10:22 skip pp-25-114
+19:10:22 skip pp-25-115
+19:10:22 skip pp-25-116
+19:10:22 skip pp-25-117
+19:10:22 skip pp-25-118
+19:10:23 skip pp-25-119
+19:10:23 skip pp-25-12
+19:10:23 skip pp-25-120
+19:10:23 skip pp-25-121
+19:10:23 skip pp-25-122
+19:10:23 skip pp-25-123
+19:10:23 skip pp-25-124
+19:10:23 skip pp-25-125
+19:10:23 skip pp-25-126
+19:10:23 skip pp-25-127
+19:10:23 skip pp-25-128
+19:10:23 skip pp-25-129
+19:10:23 skip pp-25-13
+19:10:23 skip pp-25-130
+19:10:23 skip pp-25-131
+19:10:23 skip pp-25-132
+19:10:23 skip pp-25-133
+19:10:23 skip pp-25-134
+19:10:23 skip pp-25-135
+19:10:23 skip pp-25-136
+19:10:23 skip pp-25-137
+19:10:23 skip pp-25-138
+19:10:23 skip pp-25-139
+19:10:23 skip pp-25-14
+19:10:23 skip pp-25-140
+19:10:23 skip pp-25-141
+19:10:23 skip pp-25-142
+19:10:23 skip pp-25-143
+19:10:23 skip pp-25-144
+19:10:23 skip pp-25-145
+19:10:23 skip pp-25-146
+19:10:23 skip pp-25-147
+19:10:23 skip pp-25-148
+19:10:23 skip pp-25-149
+19:10:23 skip pp-25-15
+19:10:23 skip pp-25-150
+19:10:23 skip pp-25-151
+19:10:23 skip pp-25-152
+19:10:23 skip pp-25-153
+19:10:23 skip pp-25-154
+19:10:23 skip pp-25-155
+19:10:23 skip pp-25-156
+19:10:23 skip pp-25-157
+19:10:23 skip pp-25-158
+19:10:23 skip pp-25-159
+19:10:23 skip pp-25-16
+19:10:23 skip pp-25-160
+19:10:23 skip pp-25-161
+19:10:23 skip pp-25-162
+19:10:23 skip pp-25-163
+19:10:23 skip pp-25-164
+19:10:23 skip pp-25-165
+19:10:23 skip pp-25-166
+19:10:23 skip pp-25-167
+19:10:23 skip pp-25-168
+19:10:23 skip pp-25-169
+19:10:23 skip pp-25-17
+19:10:23 skip pp-25-170
+19:10:23 skip pp-25-171
+19:10:23 skip pp-25-172
+19:10:23 skip pp-25-173
+19:10:23 skip pp-25-174
+19:10:23 skip pp-25-175
+19:10:23 skip pp-25-176
+19:10:23 skip pp-25-177
+19:10:23 skip pp-25-178
+19:10:23 skip pp-25-179
+19:10:23 skip pp-25-18
+19:10:24 skip pp-25-180
+19:10:24 skip pp-25-181
+19:10:24 skip pp-25-182
+19:10:24 skip pp-25-183
+19:10:24 skip pp-25-184
+19:10:24 skip pp-25-185
+19:10:24 skip pp-25-186
+19:10:24 skip pp-25-187
+19:10:24 skip pp-25-188
+19:10:24 skip pp-25-189
+19:10:24 skip pp-25-19
+19:10:24 skip pp-25-190
+19:10:24 skip pp-25-191
+19:10:24 skip pp-25-192
+19:10:24 skip pp-25-193
+19:10:24 skip pp-25-2
+19:10:24 skip pp-25-20
+19:10:24 skip pp-25-21
+19:10:24 skip pp-25-22
+19:10:24 skip pp-25-23
+19:10:24 skip pp-25-24
+19:10:24 skip pp-25-25
+19:10:24 skip pp-25-26
+19:10:24 skip pp-25-27
+19:10:24 skip pp-25-28
+19:10:24 skip pp-25-29
+19:10:24 skip pp-25-3
+19:10:24 skip pp-25-30
+19:10:24 skip pp-25-31
+19:10:24 skip pp-25-32
+19:10:24 skip pp-25-33
+19:10:24 skip pp-25-34
+19:10:24 skip pp-25-35
+19:10:24 skip pp-25-36
+19:10:24 skip pp-25-37
+19:10:24 skip pp-25-38
+19:10:24 skip pp-25-39
+19:10:24 skip pp-25-4
+19:10:24 skip pp-25-40
+19:10:24 skip pp-25-41
+19:10:24 skip pp-25-42
+19:10:24 skip pp-25-43
+19:10:24 skip pp-25-44
+19:10:24 skip pp-25-45
+19:10:24 skip pp-25-46
+19:10:24 skip pp-25-47
+19:10:24 skip pp-25-48
+19:10:24 skip pp-25-49
+19:10:24 skip pp-25-5
+19:10:24 skip pp-25-50
+19:10:24 skip pp-25-51
+19:10:24 skip pp-25-52
+19:10:24 skip pp-25-53
+19:10:24 skip pp-25-54
+19:10:24 skip pp-25-55
+19:10:24 skip pp-25-56
+19:10:24 skip pp-25-57
+19:10:24 skip pp-25-58
+19:10:24 skip pp-25-59
+19:10:24 skip pp-25-6
+19:10:24 skip pp-25-60
+19:10:24 skip pp-25-61
+19:10:24 skip pp-25-62
+19:10:24 skip pp-25-63
+19:10:24 skip pp-25-64
+19:10:24 skip pp-25-65
+19:10:24 skip pp-25-66
+19:10:24 skip pp-25-67
+19:10:24 skip pp-25-68
+19:10:24 skip pp-25-69
+19:10:25 skip pp-25-7
+19:10:25 skip pp-25-70
+19:10:25 skip pp-25-71
+19:10:25 skip pp-25-72
+19:10:25 skip pp-25-73
+19:10:25 skip pp-25-74
+19:10:25 skip pp-25-75
+19:10:25 skip pp-25-76
+19:10:25 skip pp-25-77
+19:10:25 skip pp-25-78
+19:10:25 skip pp-25-79
+19:10:25 skip pp-25-8
+19:10:25 skip pp-25-80
+19:10:25 skip pp-25-81
+19:10:25 skip pp-25-82
+19:10:25 skip pp-25-83
+19:10:25 skip pp-25-84
+19:10:25 skip pp-25-85
+19:10:25 skip pp-25-86
+19:10:25 skip pp-25-87
+19:10:25 skip pp-25-88
+19:10:25 skip pp-25-89
+19:10:25 skip pp-25-9
+19:10:25 skip pp-25-90
+19:10:25 skip pp-25-91
+19:10:25 skip pp-25-92
+19:10:25 skip pp-25-93
+19:10:25 skip pp-25-94
+19:10:25 skip pp-25-95
+19:10:25 skip pp-25-96
+19:10:25 skip pp-25-97
+19:10:25 skip pp-25-98
+19:10:25 skip pp-25-99
+19:10:25 skip pp-27-1
+19:10:25 skip pp-27-10
+19:10:25 skip pp-27-11
+19:10:25 skip pp-27-12
+19:10:25 skip pp-27-13
+19:10:25 skip pp-27-2
+19:10:25 skip pp-27-3
+19:10:25 skip pp-27-4
+19:10:25 skip pp-27-5
+19:27:37 pp-27-6 rc=0 1032s agree=true    BITS n=1514 deadMax=1 deadNodes=157 groupWorkK=406969230 maxQueryWork=406914771 L=10.564 k=4 class=39.04 series=1.58 seriesAll=1.58 invocations=1 unresolved=
+19:38:12 pp-27-7 rc=0 635s agree=true    BITS n=1514 deadMax=0 deadNodes=266 groupWorkK=406766498 maxQueryWork=406745184 L=10.564 k=4 class=39.04 series=0.00 seriesAll=0.00 invocations=1 unresolved=
+19:49:10 pp-27-8 rc=0 658s agree=true    BITS n=1514 deadMax=0 deadNodes=138 groupWorkK=406969230 maxQueryWork=406914771 L=10.564 k=4 class=39.04 series=1.58 seriesAll=1.58 invocations=1 unresolved=
+20:00:20 pp-27-9 rc=0 670s agree=true    BITS n=1514 deadMax=0 deadNodes=287 groupWorkK=406766498 maxQueryWork=406745184 L=10.564 k=4 class=39.04 series=0.00 seriesAll=0.00 invocations=1 unresolved=

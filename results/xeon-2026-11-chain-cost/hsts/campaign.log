@@ -1,0 +1,3 @@
+10:03:15 vc-S3-m25-stsrand-1 rc=0 332s     BITS n=1800 deadMax=0 deadNodes=0 groupWorkK=4160235604 maxQueryWork=7253370002 b2Abandons=0 glue=0/0/0/0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 L=10.814 k=1 class=2.58 series=3.00 ser
+10:25:55 vc-S3-m31-stsrand-1 rc=0 1360s     BITS n=2790 deadMax=0 deadNodes=0 groupWorkK=920843220 maxQueryWork=3841462651 b2Abandons=0 glue=0/0/0/0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 L=11.446 k=2 class=4.58 series=1.00 seri
+11:40:41 vc-S3-m37-stsrand-1 rc=0 4486s     BITS n=3996 deadMax=0 deadNodes=0 groupWorkK=2271467592 maxQueryWork=12620354347 b2Abandons=0 glue=0/0/0/0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 L=11.964 k=2 class=4.58 series=1.00 se

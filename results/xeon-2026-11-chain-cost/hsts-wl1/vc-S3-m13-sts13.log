@@ -1,0 +1,28 @@
+PROGRESS      0.3s level=1 start cand=3 (#2 of 312, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS      0.6s level=1 answer=true cand=3 tests=1 recNodes=0
+PROGRESS      0.6s level=1 start cand=4 (#3 of 312, inOrb=2, excluded=0, tests=1) recNodes=0
+PROGRESS      0.8s level=1 answer=true cand=4 tests=2 recNodes=0
+PROGRESS      0.8s level=1 start cand=7 (#5 of 312, inOrb=156, excluded=0, tests=2) recNodes=0
+PROGRESS      1.0s level=1 answer=false cand=7 tests=3 recNodes=0
+PROGRESS      1.0s level=0 start cand=1 (#2 of 468, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS      1.1s level=0 answer=true cand=1 tests=1 recNodes=1
+PROGRESS      1.1s level=0 start cand=6 (#7 of 468, inOrb=234, excluded=0, tests=1) recNodes=1
+PROGRESS      1.2s level=0 answer=false cand=6 tests=2 recNodes=2
+PROGRESS      1.4s level=0 answer=false cand=6 tests=3 recNodes=2
+== vc-S3-m13-sts13 n=468 colour=1-WL
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=468 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500008604 (6.9s)
+   depth 1: roots=[0] refinedClasses=15 mu=312 singletons=2 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500051660 (3.9s)
+   depth 2: roots=[0, 1] refinedClasses=29 mu=156 singletons=4 ours=EXACT |Aut(H)|=78.0 maxT=78 maxBase=2 groupWork=194968146 (1.4s)
+   orbit of r1=1: 156 of 312 candidates, 3 two-sided queries, 0 ruled out by fingerprint; refuted candidates by cut depth {1=1}, 1 needed a leaf query
+   orbit of r0=0: 234 of 468 candidates, 3 two-sided queries, 0 ruled out by fingerprint; refuted candidates by cut depth {2=1}, 1 needed a leaf query
+   search r1: refutations n=1 nodes sum=1 max=1 beta_max=0.00 perDepth=[1]; witnesses n=2 nodes sum=2 max=1 beta_max=0.00 perDepth=[2]
+   search r0: refutations n=1 nodes sum=3 max=3 beta_max=2.00 perDepth=[1, 2]; witnesses n=1 nodes sum=2 max=2 beta_max=1.00 perDepth=[1, 1]
+   stabiliser-orbit pruning (SC_STABPRUNE): 310 image nodes skipped
+   lookahead (SC_LOOKAHEAD): 0 candidates refuted at the candidate node, 0 lookahead refinements
+   generators known at the end: 6; two-sided queries in total: 6
+   DEAD heights {0=3, 1=1} per level [r1={0=1}, r0={0=2, 1=1}]
+   REL calls=0 cpuSec=0.0
+   BITS n=468 deadMax=1 deadNodes=4 groupWorkK=194968146 maxQueryWork=197000794 b2Abandons=0 glue=0/0/0/0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 L=8.870 k=2 class=17.16 series=6.29 seriesAll=6.29 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1] refClassBits=17.16 tuple=1.58 total=25.03 perL=2.821 perL2=0.318 nonOrbit=15.17 decided=2.00 orbits=[234, 156] decidedNeg=[1, 1] maxCandNodes=[3, 1] classes=[468, 312]
+   INVOCATIONS 1
+   |Aut| = 2.84731e+06  ours 12.481s

@@ -1,0 +1,11 @@
+== S2-5-65-000178 n=273
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=208 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500013674 (6.6s)
+   depth 1: roots=[0] refinedClasses=4 mu=192 singletons=1 ours=EXACT |Aut(H)|=20.0 maxT=20 maxBase=4 groupWork=448408872 (4.5s)
+   orbit of r0=0: 5 of 65 candidates, 5 two-sided queries, 4 ruled out by fingerprint
+   generators known at the end: 4; two-sided queries in total: 5
+   DEAD heights {0=4} per level [r0={0=4}]
+   REL calls=5 cpuSec=0.0
+   BITS n=273 deadMax=0 deadNodes=4 groupWorkK=448408872 maxQueryWork=456119979 b2Abandons=0 glue=0/0/0/0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 L=8.093 k=1 class=6.02 series=4.32 seriesAll=4.32 invocations=1 unresolved=0 chiFail=0 refLevels=[0] refClassBits=6.02 tuple=0.00 total=10.34 perL=1.278 perL2=0.158 nonOrbit=5.93 decided=2.32 orbits=[5] decidedNeg=[4] maxCandNodes=[1] classes=[65]
+   INVOCATIONS 1
+   |Aut| = 100.000  ours 11.501s  Traces 100.000  agree=true  traces 0.002s

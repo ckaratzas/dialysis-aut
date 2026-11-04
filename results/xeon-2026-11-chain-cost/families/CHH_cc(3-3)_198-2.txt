@@ -1,0 +1,10 @@
+== CHH_cc(3-3)_198-2 n=198
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=16 mu=48 singletons=1 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=164470320 (0.3s)
+   depth 1: roots=[38] refinedClasses=24 mu=24 singletons=3 ours=EXACT |Aut(H)|=4.1278242816E10 maxT=288 maxBase=4 groupWork=100549410 (0.6s)
+   orbit of r0=38: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 31; two-sided queries in total: 1
+   DEAD heights {} per level [r0={}]
+   BITS n=198 deadMax=0 deadNodes=0 groupWorkK=100549410 maxQueryWork=19904866 L=7.629 k=1 class=1.00 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=9.17 perL=1.202 perL2=0.158 nonOrbit=0.00 decided=0.00 orbits=[2] decidedNeg=[0] maxCandNodes=[1] classes=[2]
+   INVOCATIONS 1
+   |Aut| = 8.25565e+10  ours 1.913s  Traces 8.25565e+10  agree=true  traces 0.003s

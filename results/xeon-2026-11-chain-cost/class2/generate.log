@@ -1,0 +1,34 @@
+c2stress-rnd-p2-d3-e2-s1: order 32, |Z| = 4, |[G,G]| (sampled) = 4, [G,G] <= Z: True
+   wrote c2stress-rnd-p2-d3-e2-s1: N = 1024, m = 47616
+c2stress-rnd-p2-d3-e2-s2: order 32, |Z| = 4, |[G,G]| (sampled) = 4, [G,G] <= Z: True
+   wrote c2stress-rnd-p2-d3-e2-s2: N = 1024, m = 47616
+c2stress-rnd-p2-d3-e2-s3: order 32, |Z| = 4, |[G,G]| (sampled) = 4, [G,G] <= Z: True
+   wrote c2stress-rnd-p2-d3-e2-s3: N = 1024, m = 47616
+c2stress-rnd-p2-d4-e2-s1: order 64, |Z| = 4, |[G,G]| (sampled) = 4, [G,G] <= Z: True
+   wrote c2stress-rnd-p2-d4-e2-s1: N = 4096, m = 387072
+c2stress-rnd-p2-d4-e2-s2: order 64, |Z| = 4, |[G,G]| (sampled) = 4, [G,G] <= Z: True
+   wrote c2stress-rnd-p2-d4-e2-s2: N = 4096, m = 387072
+c2stress-rnd-p2-d4-e2-s3: order 64, |Z| = 4, |[G,G]| (sampled) = 4, [G,G] <= Z: True
+   wrote c2stress-rnd-p2-d4-e2-s3: N = 4096, m = 387072
+c2stress-rnd-p2-d4-e3-s1: order 128, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2stress-rnd-p2-d4-e3-s1: N = 16384, m = 3121152
+c2stress-rnd-p2-d4-e3-s2: order 128, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2stress-rnd-p2-d4-e3-s2: N = 16384, m = 3121152
+c2stress-rnd-p2-d4-e3-s3: order 128, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2stress-rnd-p2-d4-e3-s3: N = 16384, m = 3121152
+c2stress-rnd-p3-d3-e2-s1: order 243, |Z| = 9, |[G,G]| (sampled) = 9, [G,G] <= Z: True
+   wrote c2stress-rnd-p3-d3-e2-s1: N = 59049, m = 21434787
+c2stress-rnd-p3-d3-e2-s2: order 243, |Z| = 9, |[G,G]| (sampled) = 9, [G,G] <= Z: True
+   wrote c2stress-rnd-p3-d3-e2-s2: N = 59049, m = 21434787
+c2stress-rnd-p3-d3-e2-s3: order 243, |Z| = 9, |[G,G]| (sampled) = 9, [G,G] <= Z: True
+   wrote c2stress-rnd-p3-d3-e2-s3: N = 59049, m = 21434787
+c2stress-rnd-p2-d5-e3-s1: order 256, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2stress-rnd-p2-d5-e3-s1: N = 65536, m = 25067520
+c2stress-rnd-p2-d5-e3-s2: order 256, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2stress-rnd-p2-d5-e3-s2: N = 65536, m = 25067520
+c2stress-rnd-p2-d5-e3-s3: order 256, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2stress-rnd-p2-d5-e3-s3: N = 65536, m = 25067520
+c2stress-ctl-p3-d4-e1-s0: order 243, |Z| = 3, |[G,G]| (sampled) = 3, [G,G] <= Z: True
+   wrote c2stress-ctl-p3-d4-e1-s0: N = 59049, m = 21434787
+c2stress-ctl-p2-d6-e2-s0: order 256, |Z| = 4, |[G,G]| (sampled) = 2, [G,G] <= Z: True
+   wrote c2stress-ctl-p2-d6-e2-s0: N = 65536, m = 25067520

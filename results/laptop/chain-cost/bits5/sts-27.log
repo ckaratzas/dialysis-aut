@@ -1,0 +1,8 @@
+== sts-27 n=117
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=3 mu=81 singletons=0 ours=EXACT |Aut(H)|=486.0 maxT=1296 maxBase=6 groupWork=940257939 (1.2s)
+   generators known at the end: 6; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=117 deadMax=0 deadNodes=0 groupWorkK=940257939 maxQueryWork=0 L=6.870 k=0 class=0.00 series=10.34 seriesAll=10.34 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=10.34 perL=1.505 perL2=0.219 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 486.000  ours 4.992s  Traces 486.000  agree=true  traces 0.001s

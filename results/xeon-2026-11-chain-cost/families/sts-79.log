@@ -1,0 +1,10 @@
+== sts-79 n=1027 colour=1-WL
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=1027 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500154815 (3.6s)
+   depth 1: roots=[0] refinedClasses=3 mu=912 singletons=1 ours=EXACT |Aut(H)|=1.0 maxT=1 maxBase=1 groupWork=608299293 (96.6s)
+   orbit of r0=0: 3 of 1027 candidates, 351 two-sided queries, 350 ruled out by fingerprint
+   generators known at the end: 1; two-sided queries in total: 351
+   DEAD heights {0=350} per level [r0={0=350}]
+   BITS n=1027 deadMax=0 deadNodes=350 groupWorkK=608299293 maxQueryWork=608240750 L=10.004 k=1 class=10.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0] refClassBits=10.00 tuple=0.00 total=10.00 perL=1.000 perL2=0.100 nonOrbit=10.00 decided=8.46 orbits=[3] decidedNeg=[350] maxCandNodes=[1] classes=[1027]
+   INVOCATIONS 1
+   |Aut| = 3.00000  ours 100.514s  Traces 3.00000  agree=true  traces 0.14s

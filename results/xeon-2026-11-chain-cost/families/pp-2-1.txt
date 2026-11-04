@@ -1,0 +1,8 @@
+== pp-2-1 n=14
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=14 singletons=0 ours=EXACT |Aut(H)|=336.0 maxT=336 maxBase=3 groupWork=323274 closure=0/14 (0.2s)
+   generators known at the end: 6; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=14 deadMax=0 deadNodes=0 groupWorkK=323274 maxQueryWork=0 L=3.807 k=0 class=0.00 series=8.39 seriesAll=8.39 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=8.39 perL=2.204 perL2=0.579 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 336.000  ours 0.386s  Traces 336.000  agree=true  traces 0.001s

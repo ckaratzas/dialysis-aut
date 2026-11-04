@@ -1,0 +1,18 @@
+== CHH_cc(4-3)_264-1 n=264
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=72 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=240920100 (0.7s)
+   depth 1: roots=[16] refinedClasses=20 mu=48 singletons=2 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=288 maxBase=4 groupWork=248683860 (0.5s)
+   depth 2: roots=[16, 38] refinedClasses=24 mu=48 singletons=4 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=242283924 (0.5s)
+   depth 3: roots=[16, 38, 45] refinedClasses=28 mu=48 singletons=5 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=242109756 (0.5s)
+   depth 4: roots=[16, 38, 45, 48] refinedClasses=42 mu=48 singletons=25 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=241920828 (0.4s)
+   depth 5: roots=[16, 38, 45, 48, 90] refinedClasses=72 mu=24 singletons=48 ours=EXACT |Aut(H)|=4.95338913792E11 maxT=288 maxBase=4 groupWork=204278318 (2.1s)
+   orbit of r4=90: 48 of 48 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r3=48: 4 of 4 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=45: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=38: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=16: 6 of 6 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 44; two-sided queries in total: 11
+   DEAD heights {} per level [r4={}, r3={}, r2={}, r1={}, r0={}]
+   BITS n=264 deadMax=0 deadNodes=0 groupWorkK=204278318 maxQueryWork=31511754 L=8.044 k=5 class=12.75 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.32 total=23.25 perL=2.890 perL2=0.359 nonOrbit=0.00 decided=0.00 orbits=[6, 2, 3, 4, 48] decidedNeg=[0, 0, 0, 0, 0] maxCandNodes=[5, 4, 3, 2, 1] classes=[6, 2, 3, 4, 48]
+   INVOCATIONS 1
+   |Aut| = 3.42378e+15  ours 6.268s  Traces 3.42378e+15  agree=true  traces 0.002s

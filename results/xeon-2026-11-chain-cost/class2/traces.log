@@ -1,0 +1,14 @@
+TRACES c2stress-rnd-p2-d3-e2-s1 colour=none classes=1 colour_ms=0 |Aut|=1572864.0 traces_ms=72
+TRACES c2stress-rnd-p2-d3-e2-s2 colour=none classes=1 colour_ms=0 |Aut|=786432.0 traces_ms=65
+TRACES c2stress-rnd-p2-d3-e2-s3 colour=none classes=1 colour_ms=0 |Aut|=1179648.0 traces_ms=64
+TRACES c2stress-rnd-p2-d4-e2-s1 colour=none classes=1 colour_ms=1 |Aut|=2.5165824E7 traces_ms=593
+TRACES c2stress-rnd-p2-d4-e2-s2 colour=none classes=1 colour_ms=1 |Aut|=1.2582912E7 traces_ms=3235
+TRACES c2stress-rnd-p2-d4-e2-s3 colour=none classes=1 colour_ms=1 |Aut|=2.5165824E7 traces_ms=774
+TRACES c2stress-rnd-p2-d4-e3-s1 colour=none classes=1 colour_ms=1 |Aut|=4.02653184E8 traces_ms=38964
+TRACES c2stress-rnd-p2-d4-e3-s2 colour=none classes=1 colour_ms=1 |Aut|=4.02653184E8 traces_ms=47999
+TRACES c2stress-rnd-p2-d4-e3-s3 colour=none classes=1 colour_ms=0 |Aut|=2.415919104E9 traces_ms=11898
+TRACES c2stress-ctl-p3-d4-e1-s0 colour=none classes=1 colour_ms=1 |Aut|=2.97538935552E12 traces_ms=9077
+TRACES c2stress-rnd-p3-d3-e2-s1 colour=none classes=1 colour_ms=1 |Aut|=2.23154201664E11 traces_ms=43253
+TRACES c2stress-rnd-p3-d3-e2-s2 colour=none classes=1 colour_ms=1 |Aut|=2.23154201664E11 traces_ms=41323
+TRACES c2stress-rnd-p3-d3-e2-s3 colour=none classes=1 colour_ms=0 |Aut|=2.23154201664E11 traces_ms=20821
+TRACES c2stress-rnd-p2-d5-e3-s1 colour=none classes=1 colour_ms=2 |Aut|=1.2884901888E10 traces_ms=5257011

@@ -5,12 +5,80 @@ import dialysis.content.Content
 import dialysis.content.serialize
 import dialysis.decomposition.DecompositionStore
 import dialysis.decomposition.dialysis
+import dialysis.decomposition.remainderComponents
 import dialysis.graph.Graph
 import dialysis.util.boundedPool
 
 /** A single-colour initial coloring — the standard starting point for [initialPhase]/
  *  [colorRefine1WL] when no external invariant colouring is available. */
 fun uniformSeed(n: Int): Array<Content> = Array(n) { Content.Str("u") }
+
+/** PI_HASH_KEYS=1: Phase 2 keeps SHA-256 digests of its remainder keys (see remainderKeyOf in [initialPhase]). Still
+ *  Aut-invariant, but a different colouring from the default one in general (the order of the keys changes). */
+private val hashKeys: Boolean = System.getenv("PI_HASH_KEYS") == "1"
+
+/**
+ * PI_NO_STORE=1 (opt-in, default off): no [DecompositionStore]; dialysis(g, v) is recomputed whenever Phase 1 or Phase 2
+ * needs it (about twice the decomposition time, no disk). The store's scratch file has about 12 n bytes per vertex, so
+ * O(n^2) on disk: on sd(G) of the hidden-STS covers ~22 GB at m = 25, ~84 GB at m = 31, ~600 GB at m = 43. Same
+ * decompositions, so the same colouring.
+ */
+private val noStore: Boolean = System.getenv("PI_NO_STORE") == "1"
+
+
+private fun sha256Hex(s: String): String =
+    java.security.MessageDigest.getInstance("SHA-256").digest(s.toByteArray(Charsets.UTF_8))
+        .joinToString("") { "%02x".format(it) }
+
+private val rankScratch = ThreadLocal<IntArray>()
+private val csrScratch = ThreadLocal<IntArray>()
+
+/** g.inducedGraphOnly(verts).toCsr() in one pass: the same CSR (new ids in the order of [verts], neighbour lists
+ *  ascending), without the intermediate Graph. */
+private fun inducedCsr(g: Graph, verts: IntArray): Pair<IntArray, IntArray> {
+    var oldToNew = csrScratch.get()
+    if (oldToNew == null || oldToNew.size != g.n) { oldToNew = IntArray(g.n) { -1 }; csrScratch.set(oldToNew) }
+    verts.forEachIndexed { newId, old -> oldToNew[old] = newId }
+    val offsets = IntArray(verts.size + 1)
+    for (i in verts.indices) { var c = 0; for (w in g.adj[verts[i]]) if (oldToNew[w] >= 0) c++; offsets[i + 1] = offsets[i] + c }
+    val neighbours = IntArray(offsets[verts.size])
+    for (i in verts.indices) {
+        var k = offsets[i]
+        for (w in g.adj[verts[i]]) { val nw = oldToNew[w]; if (nw >= 0) neighbours[k++] = nw }
+        neighbours.sort(offsets[i], k)
+    }
+    for (old in verts) oldToNew[old] = -1
+    return offsets to neighbours
+}
+
+/** [rank] restricted to [comp] and renumbered 0..k-1 in rank order: what contentsToCompactInts gives for the colours
+ *  of [comp] when [rank] is the Content order of all colours. */
+private fun compactRanks(rank: IntArray, comp: IntArray): IntArray {
+    var scratch = rankScratch.get()
+    if (scratch == null || scratch.size != rank.size) { scratch = IntArray(rank.size) { -1 }; rankScratch.set(scratch) }
+    val distinct = IntArray(comp.size); var d = 0
+    for (x in comp) { val r = rank[x]; if (scratch[r] == -1) { scratch[r] = 0; distinct[d++] = r } }
+    distinct.sort(0, d)
+    for (i in 0 until d) scratch[distinct[i]] = i
+    val out = IntArray(comp.size) { scratch[rank[comp[it]]] }
+    for (i in 0 until d) scratch[distinct[i]] = -1
+    return out
+}
+
+/** Content.MSet(values.map { Content.Num(it) }).serialize(), without the Content objects: Num serialisations have
+ *  one fixed width and sort as the numbers do, so the sorted concatenation is the numerically sorted one. */
+private fun numMSetSerialized(values: IntArray): String {
+    val sorted = values.copyOf().also { it.sort() }
+    val sb = StringBuilder(8 + 22 * sorted.size).append('M').append(sorted.size).append(':')
+    var i = 0
+    while (i < sorted.size) {
+        val enc = Content.Num(sorted[i].toLong()).serialize()
+        var j = i
+        while (j < sorted.size && sorted[j] == sorted[i]) { sb.append(enc); j++ }
+        i = j
+    }
+    return sb.toString()
+}
 
 /**
  * The initial phase: a colour refinement stronger than plain 1-WL, used everywhere a stable
@@ -62,8 +130,16 @@ fun uniformSeed(n: Int): Array<Content> = Array(n) { Content.Str("u") }
  * justification, the same spirit as the SAT encoding's own `SKIPPED_TOO_LARGE` clause-count guard.
  *
  * [relevantVertexCount], if given, restricts what "progress" means for Phase 2's OWN early-stopping:
- * only vertices `0 until relevantVertexCount` count towards it (for a caller that only uses the colours of those
- * vertices). Phase 2 tracks the relevant-vertex class count after every cell and, once it
+ * only vertices `0 until relevantVertexCount` count towards it (see [Graph.subdivided]'s own
+ * invariant that a subdivision keeps the original graph's vertex ids `0 until g.n` unchanged, adding
+ * every new "edge" vertex ABOVE that range -- exactly the shape [dispatchColouring]'s non-bipartite
+ * branch calls this with, passing its own `g.n`). Measured directly on `sts-79`'s subdivision
+ * (2026-09-03): the relevant (original-vertex) class count was ALREADY at its final value (351,
+ * matching the true orbit count, independently confirmed by certified SAT) BEFORE Phase 2 processed
+ * even its first cell -- every one of the (up to `phase2CostGuard`-many) cells it then went on to
+ * process contributed nothing to the answer that actually mattered, because most of those cells are
+ * made up entirely of subdivision-only "edge" vertices that can never affect a colouring restricted
+ * to the original graph. Phase 2 tracks the relevant-vertex class count after every cell and, once it
  * goes [phase2StaleCellStreakGuard] consecutive cells without INCREASING, stops early -- a general,
  * foreknowledge-free signal (no need to know the true orbit count in advance, unlike the diagnostic
  * that found this), complementary to [phase2CostGuard]: the cost guard bounds total work regardless
@@ -84,7 +160,7 @@ fun initialPhase(
     chi: Array<Content>,
     runPhases23: Boolean = true,
     precomputedStore: DecompositionStore? = null,
-    phase2CostGuard: Long = 1_000_000_000L,
+    phase2CostGuard: Long = System.getenv("PI_PHASE2_GUARD")?.toLongOrNull() ?: 1_000_000_000L,   // env: opt-in override (hidden-STS m >= 25)
     relevantVertexCount: Int? = null,
     phase2StaleCellStreakGuard: Int = 200,
 ): StablePartition {
@@ -111,7 +187,9 @@ fun initialPhase(
                 "this call's own needsWork mask can differ from whatever built the store"
         }
     }
-    val store = precomputedStore ?: DecompositionStore.build(g, needsWork)
+    val store: DecompositionStore? = precomputedStore ?: if (noStore) null else DecompositionStore.build(g, needsWork)
+    fun decompositionOf(v: Int) = store?.get(v) ?: dialysis(g, v)
+    fun remainderOf(v: Int): List<IntArray> = store?.remainderComponents(v) ?: remainderComponents(g, v)
 
     // Phase 1: tree/orphan anchoring.
     //
@@ -129,21 +207,27 @@ fun initialPhase(
     // them all on heap blew up rnd-3-reg).
     val rootIdOf = IntArray(g.n) { -1 }
     val orphanCountOf = IntArray(g.n)
-    for (v in 0 until g.n) {
-        if (!needsWork[v]) continue
-        // 2026-10-04: the tree is T with its PARENT edges {x, parent(x)}, not G[T]. On a bipartite graph the two coincide
-        // (no edges inside a layer); on a non-bipartite graph G[T] also has the edges inside layers, is not a tree, and
-        // must not be handed to the tree canonisation.
-        val dec = store.get(v)
-        val treeVerts = dec.treeVerts; val orphanCount = dec.orphans.size
-        val treeOldToNew = HashMap<Int, Int>(treeVerts.size * 2).also { m -> treeVerts.forEachIndexed { i, x -> m[x] = i } }
-        val treeAdj = Array(treeVerts.size) { ArrayList<Int>(2) }
-        for (x in treeVerts) { val px = dec.parent[x]; if (px >= 0) { val a = treeOldToNew.getValue(x); val b = treeOldToNew.getValue(px); treeAdj[a].add(b); treeAdj[b].add(a) } }
-        val treeGraph = dialysis.graph.Graph(treeVerts.size, Array(treeVerts.size) { treeAdj[it].toIntArray().also { a -> a.sort() } }, Array(treeVerts.size) { "${treeVerts[it]}" })
-        val ahuColors = treeVerts.associate { origId -> treeOldToNew.getValue(origId) to chi[origId].serialize() }
-        val ahuResult = ColoredAHU.compute(treeGraph, ahuColors, root = treeOldToNew.getValue(v))
-        rootIdOf[v] = ahuResult.rootId
-        orphanCountOf[v] = orphanCount
+    // 2026-11-03: without a store the decompositions are computed in parallel batches (dialysis(g, v) is pure); the
+    // AHU step below stays sequential and in ascending v, as before (ColoredAHU's intern pool is shared).
+    for (batch in (0 until g.n).filter { needsWork[it] }.chunked(64)) {
+        val decs = if (store != null) batch.map { decompositionOf(it) }
+        else boundedPool.submit(java.util.concurrent.Callable {
+            batch.parallelStream().map { dialysis(g, it) }.collect(java.util.stream.Collectors.toList())
+        }).get()
+        for ((v, dec) in batch.zip(decs)) {
+            // 2026-10-04: the tree is T with its PARENT edges {x, parent(x)}, not G[T]. On a bipartite graph the two coincide
+            // (no edges inside a layer); on a non-bipartite graph G[T] also has the edges inside layers, is not a tree, and
+            // must not be handed to the tree canonisation.
+            val treeVerts = dec.treeVerts; val orphanCount = dec.orphans.size
+            val treeOldToNew = HashMap<Int, Int>(treeVerts.size * 2).also { m -> treeVerts.forEachIndexed { i, x -> m[x] = i } }
+            val treeAdj = Array(treeVerts.size) { ArrayList<Int>(2) }
+            for (x in treeVerts) { val px = dec.parent[x]; if (px >= 0) { val a = treeOldToNew.getValue(x); val b = treeOldToNew.getValue(px); treeAdj[a].add(b); treeAdj[b].add(a) } }
+            val treeGraph = dialysis.graph.Graph(treeVerts.size, Array(treeVerts.size) { treeAdj[it].toIntArray().also { a -> a.sort() } }, Array(treeVerts.size) { "${treeVerts[it]}" })
+            val ahuColors = treeVerts.associate { origId -> treeOldToNew.getValue(origId) to chi[origId].serialize() }
+            val ahuResult = ColoredAHU.compute(treeGraph, ahuColors, root = treeOldToNew.getValue(v))
+            rootIdOf[v] = ahuResult.rootId
+            orphanCountOf[v] = orphanCount
+        }
     }
     val canonicalRankOfRootId = canonicalRanks(rootIdOf.filter { it >= 0 }.distinct())
     val treeOrphanKey = arrayOfNulls<Content>(g.n)
@@ -170,6 +254,12 @@ fun initialPhase(
     fun relevantClassCount(): Int = (0 until relevantVertexCount!!).map { chi2[it] }.toHashSet().size
     var lastRelevantClassCount = relevantVertexCount?.let { relevantClassCount() }
     var cellsSinceRelevantImprovement = 0
+    // Rank of chi2[v] among chi2's distinct colours in Content order; reused until a cell changes chi2.
+    var chi2RankCache: IntArray? = null
+    fun chi2Ranks(): IntArray = chi2RankCache ?: run {
+        val order = chi2.toHashSet().sorted().withIndex().associate { (i, c) -> c to i }
+        IntArray(g.n) { order.getValue(chi2[it]) }.also { chi2RankCache = it }
+    }
     for (cell in p1.cells) {
         if (cell.size <= 1) continue   // anchor() is a no-op here too; skip building keys nobody needs
         // Cheap pre-check, see [phase2CostGuard]'s own doc: every member of an anchored cell shares
@@ -177,7 +267,7 @@ fun initialPhase(
         // for the whole cell without probing every member. This read is just an mmap lookup (see
         // DecompositionStore.remainderComponents), nowhere near the cost of colorRefine1WLColors
         // itself, so paying it even for a cell we go on to skip is negligible.
-        val representativeRemainderSize = store.remainderComponents(cell[0]).sumOf { it.size }.toLong()
+        val representativeRemainderSize = remainderOf(cell[0]).sumOf { it.size }.toLong()
         val estimatedCellCost = cell.size.toLong() * representativeRemainderSize
         if (phase2CostSoFar + estimatedCellCost > phase2CostGuard) {
             println(
@@ -200,8 +290,22 @@ fun initialPhase(
         // transient (this function's own stack frame), collectible right after serialize() runs,
         // instead of retained for every member of the cell simultaneously via precomputedKeys below
         // -- confirmed as the fix for the 15MB->5663MB blowup this replaced (measured on sts-51).
+        // 2026-11-03 fast path for expensive cells (cost >= n): the same key string, built from primitive arrays. The
+        // profile of m19 hidden-STS spent most of Phase 2 in Content.MSet serialisation (one 22-character string per
+        // vertex, sorted as strings) and in contentsToCompactInts; here chi2 is ranked once per cell in Content order
+        // and each component's ranks are recompacted, which is the kernel input contentsToCompactInts gives.
+        val rank = if (estimatedCellCost >= g.n) chi2Ranks() else null
         fun remainderKeyOf(v: Int): String {
-            val components = store.remainderComponents(v).map { comp ->
+            if (rank != null) {
+                val components = remainderOf(v).map { comp ->
+                    val (offsets, neighbours) = inducedCsr(g, comp)
+                    val stable = NativeWL1.compute1WLColorsFrom(offsets, neighbours, comp.size - 1, compactRanks(rank, comp))
+                    numMSetSerialized(stable)
+                }
+                val key = "M${components.size}:" + components.sorted().joinToString("")
+                return if (hashKeys) sha256Hex(key) else key
+            }
+            val components = remainderOf(v).map { comp ->
                 // inducedGraphOnly, not induced: this call's old->new map would be discarded
                 // immediately below, and induced()'s O(n) map allocation/init was measured as the
                 // dominant per-call cost here (thousands of these calls per instance).
@@ -209,7 +313,15 @@ fun initialPhase(
                 val compChi = Array(compGraph.n) { localId -> chi2[comp[localId]] }
                 Content.MSet(colorRefine1WLColors(compGraph, compChi).toList())
             }
-            return Content.MSet(components).serialize()
+            val key = Content.MSet(components).serialize()
+            // PI_HASH_KEYS=1 (opt-in, default off): keep the SHA-256 of the key instead of the key. precomputedKeys
+            // below holds one key per member of the cell at once; on sd(G) of the hidden-STS covers (m = 19: a cell of
+            // 17,442 edge vertices, keys of ~0.4 MB) that is ~7 GB. Equal keys give equal hashes and the hash is a
+            // fixed function of the key, so the colouring stays Aut-invariant. It is NOT the same colouring in general:
+            // anchor() orders the groups by key, the order names the new colours, and later cells' 1-WL keys depend on
+            // those names (the native kernel's ids are not name-independent), so hashing can change the final partition
+            // (mz-18: PI on G has 90 classes with string keys, 74 with digests). Measured equal on hidden-STS m = 13.
+            return if (hashKeys) sha256Hex(key) else key
         }
         // Every v in this cell reads the SAME (pre-anchor) chi2 snapshot -- none of these calls
         // mutate chi2 or depend on each other, only on the read-only DecompositionStore and plain
@@ -221,7 +333,7 @@ fun initialPhase(
                 .map { v -> v to remainderKeyOf(v) }
                 .collect(java.util.stream.Collectors.toMap({ it.first }, { it.second }))
         }).get()
-        if (anchor(chi2, cell) { v -> precomputedKeys.getValue(v) } > 0) refined = true
+        if (anchor(chi2, cell) { v -> precomputedKeys.getValue(v) } > 0) { refined = true; chi2RankCache = null }
 
         if (relevantVertexCount != null) {
             val newRelevantClassCount = relevantClassCount()
@@ -265,8 +377,8 @@ private fun canonicalRanks(ids: List<Int>): Map<Int, Int> =
  *  [StablePartition.decompositionOf]). Falls back to computing dialysis(g, v) fresh for a vertex
  *  the store's `needsWork` mask skipped -- an already-singleton-at-Phase-0 vertex can still end up
  *  as a chosen root later, so "not stored" must mean "compute now", never "unreachable". */
-private fun StablePartition.withDecompositions(g: Graph, store: DecompositionStore): StablePartition =
-    StablePartition(color, cells, decompositionOf = { v -> if (store.has(v)) store.get(v) else dialysis(g, v) })
+private fun StablePartition.withDecompositions(g: Graph, store: DecompositionStore?): StablePartition =
+    StablePartition(color, cells, decompositionOf = { v -> if (store != null && store.has(v)) store.get(v) else dialysis(g, v) })
 
 /**
  * Anchoring: groups [cls] (all sharing one colour) by [key], orders the groups by the canonical

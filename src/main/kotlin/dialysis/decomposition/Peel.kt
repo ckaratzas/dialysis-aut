@@ -250,11 +250,8 @@ fun pieceKey(g: Graph, pieceVertices: IntArray, colouring: Array<Content>): Cont
  * "T may contain a cycle on non-bipartite input" warning is about running AHU on the INDUCED
  * subgraph; building strictly from parent pointers sidesteps that by construction, at the cost of a
  * coarser signature that ignores those extra edges -- acceptable since this is only a heuristic).
- *
- * `internal`, not `private`: [dialysis.viz.DecompositionGraphviz] reuses this to render a QUOTIENT
- * piece's tree, the same rationale [defaultRootRule] is already `internal` for.
  */
-internal fun buildTreeOnlyGraph(treeVertices: IntArray, parent: Map<Int, Int>): Pair<Graph, Map<Int, Int>> {
+private fun buildTreeOnlyGraph(treeVertices: IntArray, parent: Map<Int, Int>): Pair<Graph, Map<Int, Int>> {
     val oldToNew = treeVertices.withIndex().associate { (i, v) -> v to i }
     val buckets = Array(treeVertices.size) { mutableListOf<Int>() }
     for (v in treeVertices) {

@@ -1,0 +1,17 @@
+c2stress-rnd-p2-d3-e2-s1 32 256
+c2stress-rnd-p2-d3-e2-s2 32 128
+c2stress-rnd-p2-d3-e2-s3 32 192
+c2stress-rnd-p2-d4-e2-s1 64 1024
+c2stress-rnd-p2-d4-e2-s2 64 512
+c2stress-rnd-p2-d4-e2-s3 64 1024
+c2stress-rnd-p2-d4-e3-s1 128 4096
+c2stress-rnd-p2-d4-e3-s2 128 4096
+c2stress-rnd-p2-d4-e3-s3 128 24576
+c2stress-rnd-p3-d3-e2-s1 243 629856
+c2stress-rnd-p3-d3-e2-s2 243 629856
+c2stress-rnd-p3-d3-e2-s3 243 629856
+c2stress-rnd-p2-d5-e3-s1 256 32768
+c2stress-rnd-p2-d5-e3-s2 256 32768
+c2stress-rnd-p2-d5-e3-s3 256 32768
+c2stress-ctl-p3-d4-e1-s0 243 8398080
+c2stress-ctl-p2-d6-e2-s0 256 330301440

@@ -34,7 +34,7 @@ import java.io.FileWriter
  *
  * Usage (orchestrator -- this is the one you actually run):
  * ```
- * java -cp graph-dialysis-1.0-all.jar dialysis.groupdiscovery.TracesBaselineRunnerKt \
+ * java -cp build/libs/dialysis-paper3.jar dialysis.groupdiscovery.TracesBaselineRunnerKt \
  *   --family=cfi-rigid-d3,cfi-rigid-z3,cfi-rigid-r2,cfi-rigid-t2,cfi-rigid-s2,cfi-rigid-z2,had,latin,grid,sts \
  *   --timeoutMs=3600000 --out=results/traces-baseline.csv
  *   [--minVertices=0] [--maxVertices=999999999]

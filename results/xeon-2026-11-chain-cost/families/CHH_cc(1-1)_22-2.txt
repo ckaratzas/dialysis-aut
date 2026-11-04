@@ -1,0 +1,8 @@
+== CHH_cc(1-1)_22-2 n=22
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=4 mu=12 singletons=1 ours=EXACT |Aut(H)|=12.0 maxT=12 maxBase=2 groupWork=50192 (0.1s)
+   generators known at the end: 3; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=22 deadMax=0 deadNodes=0 groupWorkK=50192 maxQueryWork=0 L=4.459 k=0 class=0.00 series=3.58 seriesAll=3.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=3.58 perL=0.804 perL2=0.180 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 12.0000  ours 0.377s  Traces 12.0000  agree=true  traces 0.001s

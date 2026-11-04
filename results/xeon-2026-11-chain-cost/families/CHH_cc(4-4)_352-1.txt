@@ -1,0 +1,20 @@
+== CHH_cc(4-4)_352-1 n=352
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=96 singletons=0 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=731520 (0.1s)
+   depth 1: roots=[16] refinedClasses=20 mu=72 singletons=2 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=288 maxBase=4 groupWork=342483440 (0.5s)
+   depth 2: roots=[16, 38] refinedClasses=24 mu=72 singletons=4 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=333672688 (0.4s)
+   depth 3: roots=[16, 38, 45] refinedClasses=28 mu=72 singletons=5 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=333432912 (0.4s)
+   depth 4: roots=[16, 38, 45, 48] refinedClasses=42 mu=72 singletons=25 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=333172816 (0.5s)
+   depth 5: roots=[16, 38, 45, 48, 90] refinedClasses=72 mu=48 singletons=48 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=288 maxBase=4 groupWork=343361264 (0.5s)
+   depth 6: roots=[16, 38, 45, 48, 90, 178] refinedClasses=102 mu=24 singletons=71 ours=EXACT |Aut(H)|=1.711891286065152E15 maxT=288 maxBase=4 groupWork=317391682 (2.3s)
+   orbit of r5=178: 48 of 48 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r4=90: 72 of 72 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r3=48: 4 of 4 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=45: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=38: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=16: 8 of 8 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 59; two-sided queries in total: 16
+   DEAD heights {} per level [r5={}, r4={}, r3={}, r2={}, r1={}, r0={}]
+   BITS n=352 deadMax=0 deadNodes=0 groupWorkK=317391682 maxQueryWork=54228302 L=8.459 k=6 class=19.34 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.58 total=30.09 perL=3.558 perL2=0.421 nonOrbit=0.00 decided=0.00 orbits=[8, 2, 3, 4, 72, 48] decidedNeg=[0, 0, 0, 0, 0, 0] maxCandNodes=[6, 5, 4, 3, 2, 1] classes=[8, 2, 3, 4, 72, 48]
+   INVOCATIONS 1
+   |Aut| = 1.13593e+21  ours 7.196s  Traces 1.13593e+21  agree=true  traces 0.005s

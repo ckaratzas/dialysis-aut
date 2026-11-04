@@ -1,0 +1,14 @@
+pp-16-6:greedy rc=0 32s agree=true groupWorkK=3212957052 k=172600747 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 k=4 tuple=2.00 
+pp-16-6:gen rc=0 32s agree=true groupWorkK=0 k=0 genFrameSwaps=1 genFrameCapHits=0 genFrameMaxUsed=21 k=4 tuple=2.00 
+pp-9-2 rc=0 28s agree=true groupWorkK=0 k=0 genFrameSwaps=1 genFrameCapHits=0 genFrameMaxUsed=5 k=4 tuple=2.00 
+pp-9-3 rc=0 27s agree=true groupWorkK=0 k=0 genFrameSwaps=1 genFrameCapHits=0 genFrameMaxUsed=5 k=4 tuple=2.00 
+pp-9-4 rc=0 27s agree=true groupWorkK=0 k=0 genFrameSwaps=1 genFrameCapHits=0 genFrameMaxUsed=6 k=4 tuple=2.00 
+pp-16-2 rc=0 132s agree=true groupWorkK=0 k=0 genFrameSwaps=1 genFrameCapHits=0 genFrameMaxUsed=21 k=4 tuple=2.00 
+pp-16-3 rc=0 91s agree=true groupWorkK=0 k=0 genFrameSwaps=1 genFrameCapHits=0 genFrameMaxUsed=19 k=4 tuple=2.00 
+pp-16-7 rc=0 24s agree=true groupWorkK=0 k=0 genFrameSwaps=1 genFrameCapHits=0 genFrameMaxUsed=21 k=4 tuple=2.00 
+pp-16-10 rc=0 48s agree=true groupWorkK=0 k=0 genFrameSwaps=1 genFrameCapHits=0 genFrameMaxUsed=21 k=4 tuple=2.00 
+pp-16-12 rc=0 56s agree=true groupWorkK=0 k=0 genFrameSwaps=1 genFrameCapHits=0 genFrameMaxUsed=5 k=4 tuple=2.00 
+pp-16-16 rc=0 61s agree=true groupWorkK=0 k=0 genFrameSwaps=1 genFrameCapHits=0 genFrameMaxUsed=6 k=4 tuple=2.00 
+pp-25-3 rc=0 437s agree=true groupWorkK=239767857 k=239750280 genFrameSwaps=0 genFrameCapHits=3 genFrameMaxUsed=0 k=4 tuple=2.00 
+pp-25-4 rc=0 1005s agree=true groupWorkK=0 k=0 genFrameSwaps=1 genFrameCapHits=0 genFrameMaxUsed=28 k=4 tuple=2.00 
+pp-25-5 rc=124 1200s  

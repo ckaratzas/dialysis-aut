@@ -8,7 +8,12 @@ Code, benchmark graphs, scripts and results for
 and its extension (see [Extension: practical algorithm with an explicit bound](#extension-practical-algorithm-with-an-explicit-bound))
 
 > C. I. Karatzas, *A practical graph isomorphism solver and an explicit quasi-polynomial bound*, preprint, Zenodo,
-> 2026. [doi:10.5281/zenodo.23558324](https://doi.org/10.5281/zenodo.23458588)
+> 2026. [doi:10.5281/zenodo.23558324](https://doi.org/10.5281/zenodo.23558324)
+
+and the third and final paper of the series (see [Third paper: the budgeted chain and its measurements](#third-paper-the-budgeted-chain-and-its-measurements))
+
+> C. I. Karatzas, *Counting the work of a stabiliser chain for graph isomorphism: a tighter cost bound, a
+> polynomial-time condition, and measurements*, preprint, 2026. DOI: to be added.
 
 The method computes the automorphism group of a graph exactly, with a verified generating set:
 
@@ -50,8 +55,9 @@ scripts/run_gradle.sh paperJar     # the same inside a memory-capped systemd sco
 ```
 
 The jar is self-contained (Kotlin runtime, jgrapht, native libraries, code). The native libraries are compiled with
-`-march=native`: build on the machine that runs the experiments. `./gradlew test` is disabled on purpose: the
-experiment classes in `src/test` are whole campaigns, run through the jar.
+`-march=native`: build on the machine that runs the experiments. The experiment drivers are in
+`src/main/kotlin/dialysis/campaign` and run through the jar; `src/test` holds unit tests of the group code, and
+`./gradlew test` stays disabled on purpose.
 
 ## Quick start
 
@@ -116,6 +122,12 @@ the paper's `grid-sw` is the folder `grid-w` (tori with wrap-around, orders (2m)
 - `results/laptop/`: the smaller experiments of the appendices, with their own README.
 - `results/xeon-2026-10-g2/`, `results/xeon-2026-10-class2/`: the second paper's Xeon runs (G2 attack on group-CFI
   graphs with the ablation of the leaf-group pruning; random class-2 groups up to order 256), each with a README.
+- `results/xeon-2026-11-chain-cost/`: the third paper's Xeon runs: `families_summary.txt` (one line per instance of chh,
+  pg, pp, sts, latin-sw, with the `BITS` fields), `families/` (logs), `tau_by_n.csv`, `class2/` (look mode, Traces,
+  `aut_gap.txt` with |P| and |Aut P| from GAP, `class2_tau.csv`), `hsts/` and `hsts-wl1/` (hidden-STS covers from the
+  PI and the 1-WL start).
+- `results/laptop/chain-cost/`: the third paper's laptop runs: `bits5/` (families), `hsts-pi/` (hidden-STS m = 13, 19),
+  `hsts-b2/` (m = 25 with the query budget enforced), `nauty-hsts.txt` (the nauty oracle on the covers).
 
 ## Numerical checks of the proofs
 
@@ -406,29 +418,86 @@ choice; nothing is written into the repository.
 The generators in `scripts/paper4/` produce diagnostic instances for the extension; they are not benchmark families and
 are not part of `graphs/`.
 
+## Third paper: the budgeted chain and its measurements
+
+The third paper bounds the work of one run of the stabiliser chain when every solve gets a fixed work budget, and
+measures the one quantity the bound leaves open, the size `tau` of the largest tuple search. Nothing below changes a
+group order computed by the first two papers' runs.
+
+What the code adds:
+
+- **Starting colouring.** For a non-bipartite graph the structural colouring PI is computed on the subdivision sd(G)
+  and restricted to V(G) when that has more classes than 1-WL(G), as in every published campaign
+  (`refinement/ColouringDispatch.kt`). `PI_ON_G=1` computes PI on G itself instead (the behaviour of this repository
+  from October 2026 until this change). Three opt-in switches bound PI's resources on large subdivisions:
+  `PI_HASH_KEYS=1` (Phase 2 keeps SHA-256 digests of its keys; still Aut-invariant, but the order of the keys can
+  change the colouring, e.g. 74 instead of 90 classes on `mz-18`), `PI_NO_STORE=1` (no on-disk decomposition store;
+  decompositions are recomputed), `PI_PHASE2_GUARD=<work>` (Phase 2 cost guard, default 1e9). PI's implementation was
+  also made about twice as fast with an identical colouring (checked by a hash of the colouring on every family tested).
+- **The chain's log.** Each run prints a `BITS` line: `k` (exact depth k*), `seriesAll` (sigma, bits), `tuple`
+  (log2 tau), `maxCandNodes` (the largest tuple search per level), `deadMax`, `deadNodes` (dead-node heights,
+  Condition R_t), `groupWorkK`, `maxQueryWork` (work units of the level solve and of the largest two-sided query),
+  `invocations`, `unresolved`, `chiFail`, `refLevels`, `refClassBits`, `b2Abandons`; and a `DEAD heights` line.
+- **The budget rule (BQ).** `SC_ENFORCE_B2=1` gives every two-sided query the level's work budget; an undecided
+  query abandons the depth. Default off (the paper's Remark on the implementation says when a run is a run of the
+  budgeted chain).
+- **Other chain switches used by the paper:** `SC_PRUNE=1` (automorphism pruning of the tuple search),
+  `SC_THREADS=<n>` (relative plane invariants in parallel; same result), `SC_NO_TRACES=1` (no inline Traces oracle),
+  `SC_GENFRAME=1` with `SC_GENFRAME_CAP` (generating-frame root rule on planes, measured but not the default).
+
+Reproducing the paper:
+
+| what | how | results |
+|---|---|---|
+| families (chh, pg, pp, sts, latin-sw) and class-2 groups, Xeon | `scripts/xeon/g2plus/run_g2plus.sh` (README there), then `tau_by_n.py`, `class2_tau.py`; `scripts/xeon/stress/aut_group_gap.py` writes the GAP input for \|Aut P\| | `results/xeon-2026-11-chain-cost/` |
+| hidden-STS covers | `scripts/xeon/hsts/run_hsts.sh` (instances in `inst/`, generator `scripts/paper4/gen_voltage_cover.py`); oracle: nauty | `results/xeon-2026-11-chain-cost/hsts*`, `results/laptop/chain-cost/hsts-*`, `nauty-hsts.txt` |
+| laptop family run | `java -jar build/libs/dialysis-paper3.jar chain` per instance (settings in `results/laptop/chain-cost/bits5/run_bits5.sh`) | `results/laptop/chain-cost/bits5/` |
+| group conjecture search | for N = 3..10: `geng -c N > gN.g6`, then `GS_G6=gN.g6 java -jar build/libs/dialysis-paper3.jar run GroupConjectureSearch candidateGroupSearch` | printed `GS DONE` line per N |
+| exact quadrangle census of the planes (appendix) | `TR_FILE=<plane> OUT=<orbits> java -jar build/libs/dialysis-paper3.jar run TracesOracle tracesFrameOrbits` (Traces as a helper for the symmetry reduction), then `scripts/chain-cost/planes/pp_exact_holes.py` and `pp_census_table.py` | `scripts/chain-cost/planes/pp_exact_holes.csv` |
+| generating root rule on planes (appendix, Remark "a generating root rule") | `results/laptop/chain-cost/genframe/run_genframe.sh` (`SC_GENFRAME=1`; greedy times from `bits5`) | `results/laptop/chain-cost/genframe/` |
+| harmonic split and coverage of collinear triples (appendix, "Evidence for L1") | `PER_TRIPLE=<file> python3 -I scripts/chain-cost/planes/pp_harmonic_split.py scripts/chain-cost/planes <orbits> <plane> <R> <out.csv>` (orbits as for the census), then `pp_harmonic_coverage.py` on the per-triple files | `scripts/chain-cost/planes/harmonic/` |
+
 ## Where things are
 
 | paper | code |
 |---|---|
-| dialysis, recursive decomposition, structural colouring PI | `dialysis/decomposition/Dialysis.kt`, `Peel.kt` (`dialysisPerSpec`, `peel`), `dialysis/refinement/InitialPhase.kt` (PI), `dialysis/refinement/ColouringDispatch.kt`, `dialysis/ahu/ColoredAHU.kt` |
-| refinement-derived groups `T_C` | `DecompositionCanonicalFormsTest.candidateRestrictions*`, `hashWlRounds`, `hashWlStableRound` |
-| algebraic solver, coset counting | `DecompositionCanonicalFormsTest.parityEquationsSeries`, `parityCampaign` (stage 1) |
-| starting colouring per family | `DecompositionCanonicalFormsTest.parityCampaign` (`SERIES_COLOUR`), `scripts/xeon/run_family.sh` (`COLOUR`) |
-| stabiliser chain, two-sided coset solve, orbit closure, automorphism pruning | `PieceProfileTest.stabiliserChain`, `runChain`, `nextRoot`, `frameRoot`, `OrbitPhase` (`SC_PRUNE`); `DecompositionCanonicalFormsTest.parityIsoBatch` |
-| dense class pairs (complement and combination) | `PieceProfileTest.complementDense`, `solveByComponents` |
-| decomposition-derived invariants, affine planes | `PieceProfileTest.relPlaneInv*`, `isNet`, `fullNet`, `planeClosure`, `affineCompletion`; `SliceGroupTest.rootInvariant` |
-| appendix: PI against 1-WL and 2-WL, starting colourings | `PartitionStrengthTest` |
+| dialysis, recursive decomposition, structural colouring PI | `dialysis/decomposition/Dialysis.kt`, `Peel.kt` (`dialysisPerSpec`, `peel`), `dialysis/refinement/InitialPhase.kt` (PI), `dialysis/refinement/ColouringDispatch.kt` (PI on sd(G) for non-bipartite graphs), `dialysis/ahu/ColoredAHU.kt` |
+| refinement-derived groups `T_C` | `dialysis/solver/CandidateSets.kt` (`candidateRestrictions`), `SeriesSolver.hashWlRounds`, `hashWlStableRound` |
+| algebraic solver, coset counting | `dialysis/solver/SeriesSolver.kt` (`parityEquationsSeries`, `parityEquationsSeriesBody`), `NormalSeries.kt`, `LinearAlgebra.kt`; stage 1: `dialysis/campaign/SeriesCampaign.parityCampaign` |
+| starting colouring per family | `SeriesCampaign.parityCampaign` (`SERIES_COLOUR`), `scripts/xeon/run_family.sh` (`COLOUR`) |
+| stabiliser chain, two-sided coset solve, orbit closure, automorphism pruning | `dialysis/chain/ChainEngine.kt` (`runChain`, `OrbitPhase`, `SC_PRUNE`), `ChainSupport.kt` (`nextRoot`, `frameRoot`), `dialysis/campaign/ChainCampaign.stabiliserChain`; `SeriesSolver.parityIsoBatch` |
+| dense class pairs (complement and combination) | `ChainSupport.complementDense`, `ChainEngine.solveByComponents` |
+| decomposition-derived invariants, affine planes | `dialysis/chain/PlaneInvariants.kt` (`isNet`, `fullNet`, `relPlaneInv0`, `rootInvariant`), `ChainEngine.relPlaneInv*`, `ChainSupport.planeClosure`, `affineCompletion` |
+| appendix: PI against 1-WL and 2-WL, starting colourings | `dialysis/campaign/PartitionStrength.kt` |
 | colour refinement backend | `dialysis/refinement/NativeWL1.kt` + `src/main/cpp/paige_tarjan_wl1.cpp` |
-| Traces (oracle only) | `dialysis/cl/TracesJni.kt`, `src/main/cpp/nauty_traces.cpp`, vendored nauty 2.9.3 in `src/main/cpp/nauty` |
+| Traces (oracle only) | `dialysis/cl/TracesJni.kt`, `src/main/cpp/nauty_traces.cpp`, vendored nauty 2.9.3 in `src/main/cpp/nauty`; drivers in `dialysis/campaign/TracesOracle.kt` |
 | extension: permutation groups, Luks | `dialysis/group/PermGroup.kt`, `dialysis/group/LuksIso.kt` (unit tests in `src/test/kotlin/dialysis/group/`) |
-| extension: (D) route, recursion, star route, fallback order | `DecompositionCanonicalFormsTest.invariantCut`, `luksAutOf`, `autRec`, `isoRec`, `autByComponents`, `luksStarAutOf`, `luksFallback` |
-| extension: series solver additions, candidate cap | `DecompositionCanonicalFormsTest.candidateRestrictions` (`SERIES_AUTPRUNE`), `parityEquationsSeriesBody` (`SERIES_DERIVE`, `SERIES_GENAUT`, `SERIES_CAND_WORK`) |
-| extension: leaf-group pruning, admissibility on V, Luks fallback order | `DecompositionCanonicalFormsTest.candidateRestrictions` (`SERIES_TCPRUNE`, `SERIES_ADMIT_V`), `parityEquationsSeriesBody` (`SERIES_TCGROUP`, `SERIES_LUKS_PLAIN`) |
-| extension: chain search for group tables | `PieceProfileTest` (`SC_STABPRUNE`, `SC_LOOKAHEAD`), `PairInvariantDiag` (diagnostic of the lookahead invariant) |
+| extension: (D) route, recursion, star route, fallback order | `dialysis/luks/LuksRoutes.kt` (`invariantCut`, `luksAutOf`, `autRec`, `isoRec`, `autByComponents`, `luksStarAutOf`, `luksFallback`) |
+| extension: affine-fibre route (Muzychuk-CFI) | `dialysis/luks/MuzychukRoute.kt`; driver `dialysis/campaign/MuzychukCampaign.muzFullAut` |
+| extension: series solver additions, candidate cap | `CandidateSets.candidateRestrictions` (`SERIES_AUTPRUNE`), `SeriesSolver.parityEquationsSeriesBody` (`SERIES_DERIVE`, `SERIES_GENAUT`, `SERIES_CAND_WORK`) |
+| extension: leaf-group pruning, admissibility on V, Luks fallback order | `CandidateSets.candidateRestrictions` (`SERIES_TCPRUNE`, `SERIES_ADMIT_V`), `SeriesSolver.parityEquationsSeriesBody` (`SERIES_TCGROUP`, `SERIES_LUKS_PLAIN`) |
+| extension: chain search for group tables | `ChainEngine` (`SC_STABPRUNE`, `SC_LOOKAHEAD`), `dialysis/campaign/PairInvariantDiag.kt` (diagnostic of the lookahead invariant) |
 | extension: scripts and generators | `scripts/paper4/`, `scripts/xeon/oct17/`, `scripts/xeon/stress/` |
+| third paper: budgeted chain (work budget, (BQ) switch, BITS line, dead-node heights) | `ChainEngine.runChain`, `OrbitPhase` (`SC_ENFORCE_B2`), `SeriesSolver` work meter (`work`, `workBudget`, `groupWork`) |
+| third paper: group conjecture search, plane census | `dialysis/campaign/GroupConjectureSearch.kt`, `TracesOracle.tracesFrameOrbits`, `scripts/chain-cost/planes/` |
+| older single-field solvers (`SOLVER` unset, `gfp`, `z3`) | `dialysis/solver/OlderSolvers.kt` |
 
-The experiment and solver code lives in the test source set (`src/test/kotlin/dialysis/experimental`) for historical
-reasons; it is compiled into the jar like the main code.
+### Code layout before November 2026
+
+Until November 2026 the solver and the chain lived in the test source set, in two large classes. They are now split
+into the packages above without changing what they compute (checked: identical output, apart from timings, on samples
+of every stage). The jar still accepts the old class names, so commands in the papers and older scripts work unchanged.
+
+| before (`src/test/kotlin/dialysis/experimental/`) | now (`src/main/kotlin/dialysis/`) |
+|---|---|
+| `DecompositionCanonicalFormsTest` | `solver/SeriesSolver.kt`, `CandidateSets.kt`, `NormalSeries.kt`, `LinearAlgebra.kt`, `Hashing.kt`, `ParityResult.kt`, `OlderSolvers.kt`; `luks/LuksRoutes.kt`; drivers in `campaign/SeriesCampaign.kt` |
+| `PieceProfileTest` | `chain/ChainEngine.kt`, `ChainSupport.kt`, `PlaneInvariants.kt`; drivers in `campaign/ChainCampaign.kt` |
+| `SliceGroupTest` (`rootInvariant`, group search) | `chain/PlaneInvariants.kt`; `campaign/GroupConjectureSearch.kt` |
+| `MuzychukRoute`, `MuzychukRouteTest` | `luks/MuzychukRoute.kt`, `campaign/MuzychukCampaign.kt` |
+| `TracesOracle`, `PartitionStrengthTest`, `PairInvariantDiag` | `campaign/TracesOracle.kt`, `campaign/PartitionStrength.kt`, `campaign/PairInvariantDiag.kt` |
+| `src/test/java/Paper3Main.java` | `src/main/java/Paper3Main.java` |
+
+One-off diagnostics that no paper, script or README used were removed (they remain in the git history).
 
 ## Licence
 
@@ -447,7 +516,7 @@ If you use this code or the results, please cite the preprint:
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.23552976},
-  url       = {https://doi.org/10.5281/zenodo.23146211},
+  url       = {https://doi.org/10.5281/zenodo.23552976},
   note      = {Preprint}
 }
 ```
@@ -461,7 +530,19 @@ and, for the extension:
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.23558324},
-  url       = {https://doi.org/10.5281/zenodo.23458588},
+  url       = {https://doi.org/10.5281/zenodo.23558324},
+  note      = {Preprint}
+}
+```
+
+and, for the third paper (DOI to be added):
+
+```
+@misc{karatzas2026counting,
+  author    = {Karatzas, Christos I.},
+  title     = {Counting the work of a stabiliser chain for graph isomorphism: a tighter cost bound, a
+               polynomial-time condition, and measurements},
+  year      = {2026},
   note      = {Preprint}
 }
 ```

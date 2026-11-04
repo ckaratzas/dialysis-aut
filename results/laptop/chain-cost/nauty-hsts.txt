@@ -1,0 +1,6 @@
+# nauty (dreadnaut 2.x, laptop, 2026-11-03) on the hidden-STS covers: |Aut| and orbits (oracle only)
+vc-S3-m13-sts13 2 orbits; grpsize=2847312
+vc-S3-m19-stsrand-1 171 orbits; grpsize=48; 4 gens; 22591 nodes (21884 bad leaves); maxlev=7
+vc-S3-m25-stsrand-1 300 orbits; grpsize=48; 4 gens; 40519 nodes
+vc-S3-m31-stsrand-1 465 orbits; grpsize=48; 4 gens; 185554 nodes (182273 bad leaves); maxlev=7
+vc-S3-m37-stsrand-1 666 orbits; grpsize=48; 4 gens; 597421 nodes (588731 bad leaves); maxlev=7

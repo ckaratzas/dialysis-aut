@@ -1,9 +1,9 @@
 #!/bin/bash
 # One family, two stages, resumable. This is the pipeline of the paper:
 #   stage 1  the algebraic (series) solver alone on every instance of the family
-#            (DecompositionCanonicalFormsTest.parityCampaign, SOLVER=seriesfull, no fallback, paper caps, 300 s);
+#            (SeriesCampaign.parityCampaign, SOLVER=seriesfull, no fallback, paper caps, 300 s);
 #   stage 2  the decomposition-guided stabiliser chain on every instance that stage 1 did not solve exactly
-#            (PieceProfileTest.stabiliserChain, one JVM per instance, PI start, retried from plain 1-WL
+#            (ChainCampaign.stabiliserChain, one JVM per instance, PI start, retried from plain 1-WL
 #            (SC_COLOUR=wl1) when the PI colouring runs out of memory; 1-WL start on r2/s2/t2, see COLOUR).
 # No Traces in stages 1 and 2 (our times are purely ours). The oracle / baseline is a SEPARATE job:
 #   ./run_traces.sh <family>   (uncoloured Traces, one process per instance); summarize.py joins the two.
@@ -38,8 +38,8 @@
 #                 (solver work units; the defaults equal ~10 s / ~60 s on the laptop)   [built into the jar]
 #   JAVA          java binary (>= 17)                                                [java]
 #   COLOUR        starting colouring of both stages: pi (our PI colouring) or wl1 (plain canonical 1-WL).
-#                 On cfi-rigid-r2/s2/t2 1-WL gives the same partition as PI at a fraction of the cost; with wl1,
-#                 stage 2 also runs from 1-WL directly.
+#                 On cfi-rigid-r2/s2/t2 1-WL gives the same partition as PI, and PI on the subdivision was nearly
+#                 all the time (t2-2880-01-1: PI 280 s, solve 2 s); with wl1, stage 2 also runs from 1-WL directly.
 #                 auto: stage 1 probes from 1-WL and computes PI only if the solver stops because no short base
 #                 breaks a class (or on time); stage 2 then starts from PI exactly for the instances that escalated.
 #                 The decision is recorded in series.csv, column stop_detail ("auto: ...").
@@ -60,7 +60,7 @@ case "$FAM" in cfi-rigid-r2|cfi-rigid-s2|cfi-rigid-t2) COLOUR=${COLOUR:-wl1} ;; 
 case "$COLOUR" in pi|wl1|auto) ;; *) echo "COLOUR must be pi, wl1 or auto"; exit 2 ;; esac
 echo "$COLOUR" > "$R/colour.txt"   # recorded for the paper's table (which colouring each family started from)
 echo "$(date +%T) [$FAM] starting colouring: $COLOUR"
-# TMP_DIR: where the PI colouring writes its temp files (up to a few GB per large instance; the default
+# TMP_DIR: where the PI colouring writes its temp files (up to a few GB per large non-bipartite instance; the default
 # /tmp may be too small or RAM-backed). Created if missing and made absolute (the script changes directory).
 TMPBASE=${TMP_DIR:-${TMPDIR:-/tmp}}
 mkdir -p "$TMPBASE" && TMPBASE=$(cd "$TMPBASE" && pwd) || { echo "cannot create TMP_DIR=$TMPBASE"; exit 2; }
@@ -89,11 +89,23 @@ if os.path.exists(csvp):                       # keep finished rows, drop ERROR_
     if len(keep) != len(rows):
         with open(csvp, 'w', newline='') as f: csv.writer(f).writerows(keep)
     done = {r[1] for r in keep[1:]}
-def eff(path):                                 # number of vertices (the PI colouring's memory is O(n^2))
+def eff(path):                                 # n if bipartite else n + m  (the colouring's graph size)
+    n = m = 0; adj = {}
     for line in open(path):
         t = line.split()
-        if t and t[0] == 'p': return int(t[2])
-    return 0
+        if not t: continue
+        if t[0] == 'p': n, m = int(t[2]), int(t[3])
+        elif t[0] == 'e': a, b = int(t[1]), int(t[2]); adj.setdefault(a, []).append(b); adj.setdefault(b, []).append(a)
+    col = {}
+    for s0 in range(1, n + 1):
+        if s0 in col: continue
+        col[s0] = 0; st = [s0]
+        while st:
+            u = st.pop()
+            for w in adj.get(u, []):
+                if w not in col: col[w] = 1 - col[u]; st.append(w)
+                elif col[w] == col[u]: return n + m
+    return n
 small, large = [], []
 for f in sorted(os.listdir(d)):
     p = os.path.join(d, f)

@@ -1,0 +1,9 @@
+# Paper 3, "How to refute", the group conjecture: every connected graph on N vertices (nauty geng -c N), chi = 1-WL,
+# every class of size > 1, T_C built as the series solver builds it; is T_C a group? (laptop, October 2026; driver
+# SliceGroupTest.candidateGroupSearch, now campaign/GroupConjectureSearch.candidateGroupSearch). One GS DONE line per N.
+# skipped = classes with |T_C| above the cap of 20,000; T_bigger_than_projAut = classes where T_C is larger than the
+# projection of Aut (still a group).
+N=7  GS DONE skipped(|T|>cap)=0 graphs=853 classes=1352 nonGroup=0 T_bigger_than_projAut=0 (of which base not discrete on V: 0) baseDiscretisesV=588
+N=8  GS DONE skipped(|T|>cap)=1 graphs=11117 classes=14307 nonGroup=0 T_bigger_than_projAut=2 (of which base not discrete on V: 0) baseDiscretisesV=6607
+N=9  GS DONE skipped(|T|>cap)=2 graphs=261080 classes=221522 nonGroup=0 T_bigger_than_projAut=8 (of which base not discrete on V: 0) baseDiscretisesV=117929
+N=10 GS DONE skipped(|T|>cap)=7 graphs=11716571 classes=5759832 nonGroup=0 T_bigger_than_projAut=284 (of which base not discrete on V: 162) baseDiscretisesV=3628223

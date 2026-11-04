@@ -1,0 +1,49 @@
+TRACE     0.0s heap=9M rss=53M load graphs/pp/pp-16-6
+TRACE     0.1s heap=19M rss=69M loaded n=546 m=4641; PI
+
+TRACE     1.3s heap=15M rss=175M colouring done: 1 classes
+TRACE     1.3s heap=16M rss=176M depth 0: refine, roots=[]
+TRACE     1.3s heap=16M rss=180M depth 0: OrbitPhase
+TRACE     1.3s heap=16M rss=182M depth 0: solve (1 refined classes)
+TRACE     8.2s heap=108M rss=327M depth 0: STOP_TIME |Aut(H)|=null maxT=0
+TRACE     8.2s heap=108M rss=327M depth 0: next root
+TRACE     8.2s heap=110M rss=327M depth 0: root 0, decompose part of 546
+TRACE     8.2s heap=111M rss=327M depth 1: refine, roots=[0]
+TRACE     8.2s heap=111M rss=327M depth 1: OrbitPhase
+TRACE     8.2s heap=111M rss=327M depth 1: solve (4 refined classes)
+TRACE    13.6s heap=57M rss=330M depth 1: STOP_TIME |Aut(H)|=null maxT=0
+TRACE    13.6s heap=57M rss=330M depth 1: next root
+TRACE    13.7s heap=59M rss=330M depth 1: root 1, decompose part of 546
+TRACE    13.7s heap=60M rss=330M depth 2: refine, roots=[0, 1]
+TRACE    13.7s heap=60M rss=330M depth 2: OrbitPhase
+TRACE    13.7s heap=60M rss=330M depth 2: solve (8 refined classes)
+TRACE    13.7s heap=64M rss=331M depth 2: STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0
+TRACE    13.7s heap=64M rss=331M depth 2: next root
+TRACE    13.7s heap=66M rss=331M depth 2: root 16, decompose part of 546
+TRACE    13.7s heap=66M rss=331M depth 3: refine, roots=[0, 1, 16]
+TRACE    13.7s heap=67M rss=331M depth 3: OrbitPhase
+TRACE    13.7s heap=67M rss=331M depth 3: solve (14 refined classes)
+TRACE    13.7s heap=72M rss=331M depth 3: STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0
+TRACE    13.7s heap=72M rss=331M depth 3: next root
+TRACE    13.7s heap=73M rss=331M depth 3: root 35, decompose part of 546
+TRACE    13.7s heap=74M rss=331M depth 4: refine, roots=[0, 1, 16, 35]
+TRACE    13.7s heap=75M rss=331M depth 4: OrbitPhase
+TRACE    13.7s heap=75M rss=331M depth 4: solve (546 refined classes)
+TRACE    31.6s heap=83M rss=384M depth 4: EXACT |Aut(H)|=1.0 maxT=0
+TRACE    31.6s heap=85M rss=384M Traces check
+== pp-16-6 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500024984 closure=0/546 (6.8s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500005328 closure=1/546 (5.5s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 35] refinedClasses=546 mu=1 singletons=546 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=546/546 (17.9s)
+   orbit of r3=35: 168 of 225 candidates, 3 two-sided queries, 21 ruled out by fingerprint
+   orbit of r2=16: 2 of 256 candidates, 1 two-sided queries, 6 ruled out by fingerprint
+   orbit of r1=1: 3 of 272 candidates, 1 two-sided queries, 6 ruled out by fingerprint
+   orbit of r0=0: 256 of 546 candidates, 2 two-sided queries, 5 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 7
+   DEAD heights {0=38} per level [r3={0=21}, r2={0=6}, r1={0=6}, r0={0=5}]
+   BITS n=546 deadMax=0 deadNodes=38 groupWorkK=0 maxQueryWork=0 genFrameSwaps=1 genFrameCapHits=0 genFrameMaxUsed=21 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=34.99 perL=3.849 perL2=0.423 nonOrbit=30.11 decided=12.66 orbits=[256, 3, 2, 168] decidedNeg=[5, 6, 6, 21] maxCandNodes=[4, 3, 2, 1] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 258048  ours 31.619s  Traces 258048  agree=true  traces 0.058s

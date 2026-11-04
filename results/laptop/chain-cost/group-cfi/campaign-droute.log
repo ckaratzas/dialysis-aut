@@ -1,0 +1,19 @@
+gcfi-S3-rc16-1 n=864 D rc=0 2s |Aut|=1296 traces=1296.0 | LUKSAUT gcfi-S3-rc16-1 |Aut(G)| = 1296 (generators verified) | luks: 16 pieces, 1 types, |Q| = 4, |image| = 1, 4 iso tes giants=0 maxGiantDeg=0
+gcfi-S3-rc16-1-tw n=864 D rc=0 1s |Aut|=432 traces=432.0 | LUKSAUT gcfi-S3-rc16-1-tw |Aut(G)| = 432 (generators verified) | luks: 16 pieces, 1 types, |Q| = 4, |image| = 1, 4 iso t giants=0 maxGiantDeg=0
+gcfi-S3-rc20-1 n=1080 D rc=0 2s |Aut|=1296 traces= | LUKSAUT gcfi-S3-rc20-1 |Aut(G)| = 1296 (generators verified) | luks: 20 pieces, 1 types, |Q| = 1 (all generators lift),  giants=0 maxGiantDeg=0
+gcfi-S3-rc20-1-tw n=1080 D rc=0 1s |Aut|=432 traces= | LUKSAUT gcfi-S3-rc20-1-tw |Aut(G)| = 432 (generators verified) | luks: 20 pieces, 1 types, |Q| = 1 (all generators lift) giants=0 maxGiantDeg=0
+gcfi-S3-rc24-1 n=1296 D rc=0 3s |Aut|=36 traces= | LUKSAUT gcfi-S3-rc24-1 |Aut(G)| = 36 (generators verified) | luks: 24 pieces, 1 types, |Q| = 2, |image| = 1, 2 iso tests giants=0 maxGiantDeg=0
+gcfi-S3-rc24-1 n=1296 D rc=0 3s |Aut|=36 traces= | LUKSAUT gcfi-S3-rc24-1 |Aut(G)| = 36 (generators verified) | luks: 24 pieces, 1 types, |Q| = 2, |image| = 1, 2 iso tests giants=0 maxGiantDeg=0
+gcfi-S3-rc24-1-tw n=1296 D rc=0 3s |Aut|=12 traces= | LUKSAUT gcfi-S3-rc24-1-tw |Aut(G)| = 12 (generators verified) | luks: 24 pieces, 1 types, |Q| = 2, |image| = 1, 2 iso te giants=0 maxGiantDeg=0
+gcfi-S3-rc16-1-U-iso n=1728 D rc=0 32s |Aut|=3359232 traces= | LUKSAUT gcfi-S3-rc16-1-U-iso |Aut(G)| = 3359232 (generators verified) | luks: 32 pieces, 1 types, |Q| = 32, |image| = 2, giants=0 maxGiantDeg=0
+gcfi-S3-rc16-1-U-tw n=1728 D rc=0 48s |Aut|=559872 traces= | LUKSAUT gcfi-S3-rc16-1-U-tw |Aut(G)| = 559872 (generators verified) | luks: 32 pieces, 1 types, |Q| = 32, |image| = 1, 3 giants=0 maxGiantDeg=0
+gcfi-A5-K4 n=15120 D rc=0 92s |Aut|=57600 traces=57600.0 | LUKSAUT gcfi-A5-K4 |Aut(G)| = 57600 (generators verified) | luks: 4 pieces, 1 types, |Q| = 24, |image| = 8, 9 iso tests, giants=7938 maxGiantDeg=5
+gcfi-A5-K4-tw n=15120 D rc=0 84s |Aut|=2880 traces=2880.0 | LUKSAUT gcfi-A5-K4-tw |Aut(G)| = 2880 (generators verified) | luks: 4 pieces, 1 types, |Q| = 24, |image| = 8, 9 iso test giants=8118 maxGiantDeg=5
+gcfi-A5-K33 n=22680 D rc=0 129s |Aut|=15552000 traces=1.5552E7 | LUKSAUT gcfi-A5-K33 |Aut(G)| = 15552000 (generators verified) | luks: 6 pieces, 1 types, |Q| = 72, |image| = 36, 8 iso t giants=11520 maxGiantDeg=5
+gcfi-A5-K33-tw n=22680 D rc=0 278s |Aut|=259200 traces= | LUKSAUT gcfi-A5-K33-tw |Aut(G)| = 259200 (generators verified) | luks: 6 pieces, 1 types, |Q| = 72, |image| = 12, 18 iso giants=25920 maxGiantDeg=5
+gcfi-A5-prism n=22680 D rc=0 163s |Aut|=1728000 traces=1728000.0 | LUKSAUT gcfi-A5-prism |Aut(G)| = 1728000 (generators verified) | luks: 6 pieces, 1 types, |Q| = 12, |image| = 4, 5 iso t giants=11160 maxGiantDeg=5
+gcfi-A5-prism-tw n=22680 D rc=0 182s |Aut|=86400 traces=86400.0 | LUKSAUT gcfi-A5-prism-tw |Aut(G)| = 86400 (generators verified) | luks: 6 pieces, 1 types, |Q| = 12, |image| = 4, 5 iso  giants=11160 maxGiantDeg=5
+gcfi-A5-cube n=30240 D rc=0 205s |Aut|=28800 traces= | LUKSAUT gcfi-A5-cube |Aut(G)| = 28800 (generators verified) | luks: 8 pieces, 1 types, |Q| = 48, |image| = 4, 17 iso tes giants=17676 maxGiantDeg=5
+gcfi-A5-cube-tw n=30240 D rc=0 194s |Aut|=1440 traces= | LUKSAUT gcfi-A5-cube-tw |Aut(G)| = 1440 (generators verified) | luks: 8 pieces, 1 types, |Q| = 48, |image| = 4, 17 iso t giants=17736 maxGiantDeg=5
+D route done
+ALLDONE

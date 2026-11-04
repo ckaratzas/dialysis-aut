@@ -130,6 +130,25 @@ class Graph(
      * if any component is non-bipartite. Used by [dialysis.util.randomRelabel]
      * and by tests that need to preserve bipartiteness under relabeling.
      */
+    /**
+     * Edge subdivision sd(G): one new vertex per edge, u-v becomes u-w-v. The original vertices keep their ids
+     * 0 until n; subdivision vertices get ids [n, n+m) in the order their edge is first seen (u < v). Used by
+     * [dialysis.refinement.dispatchColouring] to colour a non-bipartite graph.
+     */
+    fun subdivided(): Graph {
+        val edges = mutableListOf<Pair<Int, Int>>()
+        for (u in 0 until n) for (v in adj[u]) if (u < v) edges.add(u to v)
+        val bucket = Array(n + edges.size) { mutableListOf<Int>() }
+        edges.forEachIndexed { i, (u, v) ->
+            val w = n + i
+            bucket[u].add(w); bucket[w].add(u)
+            bucket[w].add(v); bucket[v].add(w)
+        }
+        val newAdj = Array(n + edges.size) { bucket[it].sorted().toIntArray() }
+        val newNames = Array(n + edges.size) { if (it < n) names[it] else "#${it - n}" }
+        return Graph(n + edges.size, newAdj, newNames)
+    }
+
     fun bipartition(): Pair<Set<Int>, Set<Int>>? {
         val side = IntArray(n) { -1 }
         val partA = mutableSetOf<Int>()

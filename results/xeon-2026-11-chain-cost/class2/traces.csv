@@ -1,0 +1,16 @@
+family,instance,n,m,colour,colour_classes,colour_ms,traces_order,traces_orbits,traces_ms,outcome
+stress_instances,c2stress-rnd-p2-d3-e2-s1,1024,47616,none,1,0,1572864.0,1,72,OK
+stress_instances,c2stress-rnd-p2-d3-e2-s2,1024,47616,none,1,0,786432.0,1,65,OK
+stress_instances,c2stress-rnd-p2-d3-e2-s3,1024,47616,none,1,0,1179648.0,1,64,OK
+stress_instances,c2stress-rnd-p2-d4-e2-s1,4096,387072,none,1,1,2.5165824E7,1,593,OK
+stress_instances,c2stress-rnd-p2-d4-e2-s2,4096,387072,none,1,1,1.2582912E7,1,3235,OK
+stress_instances,c2stress-rnd-p2-d4-e2-s3,4096,387072,none,1,1,2.5165824E7,1,774,OK
+stress_instances,c2stress-rnd-p2-d4-e3-s1,16384,3121152,none,1,1,4.02653184E8,1,38964,OK
+stress_instances,c2stress-rnd-p2-d4-e3-s2,16384,3121152,none,1,1,4.02653184E8,1,47999,OK
+stress_instances,c2stress-rnd-p2-d4-e3-s3,16384,3121152,none,1,0,2.415919104E9,1,11898,OK
+stress_instances,c2stress-ctl-p3-d4-e1-s0,59049,21434787,none,1,1,2.97538935552E12,1,9077,OK
+stress_instances,c2stress-rnd-p3-d3-e2-s1,59049,21434787,none,1,1,2.23154201664E11,1,43253,OK
+stress_instances,c2stress-rnd-p3-d3-e2-s2,59049,21434787,none,1,1,2.23154201664E11,1,41323,OK
+stress_instances,c2stress-rnd-p3-d3-e2-s3,59049,21434787,none,1,0,2.23154201664E11,1,20821,OK
+stress,c2stress-ctl-p2-d6-e2-s0,,,none,,,,,14400000,FAIL_137
+stress_instances,c2stress-rnd-p2-d5-e3-s1,65536,25067520,none,1,2,1.2884901888E10,1,5257011,OK

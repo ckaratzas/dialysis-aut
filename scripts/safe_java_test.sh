@@ -12,7 +12,7 @@
 U=$1; HEAP=$2; CLASS=$3; METHOD=$4; LOG=$5
 FLOOR=${FLOOR_MB:-2000}
 FILE_MB=${FILE_MB:-2048}
-R=/home/christos/IdeaProjects/dialysis-aut
+R=$(cd "$(dirname "$0")/.." && pwd)   # repository root
 cd $R || exit 1
 SCOPE_CAP=$((HEAP + 450))
 avail=$(awk '/MemAvailable/{print int($2/1024)}' /proc/meminfo)

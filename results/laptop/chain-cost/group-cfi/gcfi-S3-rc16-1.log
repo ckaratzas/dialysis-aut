@@ -1,0 +1,117 @@
+2026-11-01 19:20:38
+Full thread dump OpenJDK 64-Bit Server VM (25.0.4.1+1-1-22.04.4-Ubuntu mixed mode, sharing):
+
+Threads class SMR info:
+_java_thread_list=0x00007f03a8009670, length=10, elements={
+0x00007f04580194c0, 0x00007f0458100e30, 0x00007f0458101e70, 0x00007f0458103290,
+0x00007f0458104bb0, 0x00007f0458106430, 0x00007f0458108210, 0x00007f0458109c00,
+0x00007f04581162c0, 0x00007f04581195b0
+}
+
+"main" #3 [46635] prio=5 os_prio=0 cpu=1475869,46ms elapsed=1497,99s tid=0x00007f04580194c0 nid=46635 runnable  [0x00007f045e34b000]
+   java.lang.Thread.State: RUNNABLE
+	at dialysis.experimental.DecompositionCanonicalFormsTest.hashWlRounds$graph_dialysis_test(DecompositionCanonicalFormsTest.kt:1616)
+	at dialysis.experimental.DecompositionCanonicalFormsTest.crossCandidates$dfs(DecompositionCanonicalFormsTest.kt:3249)
+	at dialysis.experimental.DecompositionCanonicalFormsTest.crossCandidates$dfs(DecompositionCanonicalFormsTest.kt:3255)
+	at dialysis.experimental.DecompositionCanonicalFormsTest.crossCandidates(DecompositionCanonicalFormsTest.kt:3257)
+	at dialysis.experimental.DecompositionCanonicalFormsTest.parityEquationsSeriesBody$lambda$99$xiFor(DecompositionCanonicalFormsTest.kt:3877)
+	at dialysis.experimental.DecompositionCanonicalFormsTest.parityEquationsSeriesBody(DecompositionCanonicalFormsTest.kt:3936)
+	at dialysis.experimental.DecompositionCanonicalFormsTest.parityIsoBatch$graph_dialysis_test(DecompositionCanonicalFormsTest.kt:3214)
+	at dialysis.experimental.DecompositionCanonicalFormsTest.parityIsoBatch$graph_dialysis_test$default(DecompositionCanonicalFormsTest.kt:3202)
+	at dialysis.experimental.PieceProfileTest.runChain$graph_dialysis_test(PieceProfileTest.kt:1265)
+	at dialysis.experimental.PieceProfileTest.runChain$graph_dialysis_test$default(PieceProfileTest.kt:1210)
+	at dialysis.experimental.PieceProfileTest.stabiliserChain(PieceProfileTest.kt:958)
+	at java.lang.invoke.DirectMethodHandle$Holder.invokeSpecial(java.base@25.0.4.1/DirectMethodHandle$Holder)
+	at java.lang.invoke.LambdaForm$MH/0x0000000017046c00.invoke(java.base@25.0.4.1/LambdaForm$MH)
+	at java.lang.invoke.Invokers$Holder.invokeExact_MT(java.base@25.0.4.1/Invokers$Holder)
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl(java.base@25.0.4.1/DirectMethodHandleAccessor.java:154)
+	at jdk.internal.reflect.DirectMethodHandleAccessor.invoke(java.base@25.0.4.1/DirectMethodHandleAccessor.java:104)
+	at java.lang.reflect.Method.invoke(java.base@25.0.4.1/Method.java:565)
+	at Paper3Main.main(Paper3Main.java:29)
+
+"Reference Handler" #15 [46675] daemon prio=10 os_prio=0 cpu=0,83ms elapsed=1497,90s tid=0x00007f0458100e30 nid=46675 waiting on condition  [0x00007f043cce2000]
+   java.lang.Thread.State: RUNNABLE
+	at java.lang.ref.Reference.waitForReferencePendingList(java.base@25.0.4.1/Native Method)
+	at java.lang.ref.Reference.processPendingReferences(java.base@25.0.4.1/Reference.java:246)
+	at java.lang.ref.Reference$ReferenceHandler.run(java.base@25.0.4.1/Reference.java:208)
+
+"Finalizer" #16 [46676] daemon prio=8 os_prio=0 cpu=0,22ms elapsed=1497,90s tid=0x00007f0458101e70 nid=46676 in Object.wait()  [0x00007f043c9df000]
+   java.lang.Thread.State: WAITING (on object monitor)
+	at java.lang.Object.wait0(java.base@25.0.4.1/Native Method)
+	- waiting on <0x00000000af10d8f8> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.Object.wait(java.base@25.0.4.1/Object.java:389)
+	at java.lang.Object.wait(java.base@25.0.4.1/Object.java:351)
+	at java.lang.ref.ReferenceQueue.remove0(java.base@25.0.4.1/ReferenceQueue.java:137)
+	at java.lang.ref.ReferenceQueue.remove(java.base@25.0.4.1/ReferenceQueue.java:215)
+	- locked <0x00000000af10d8f8> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.ref.Finalizer$FinalizerThread.run(java.base@25.0.4.1/Finalizer.java:165)
+
+"Signal Dispatcher" #17 [46677] daemon prio=9 os_prio=0 cpu=0,18ms elapsed=1497,90s tid=0x00007f0458103290 nid=46677 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Service Thread" #18 [46678] daemon prio=9 os_prio=0 cpu=37,54ms elapsed=1497,90s tid=0x00007f0458104bb0 nid=46678 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Monitor Deflation Thread" #19 [46679] daemon prio=9 os_prio=0 cpu=140,99ms elapsed=1497,90s tid=0x00007f0458106430 nid=46679 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"C2 CompilerThread0" #20 [46680] daemon prio=9 os_prio=0 cpu=13930,04ms elapsed=1497,90s tid=0x00007f0458108210 nid=46680 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+   No compile task
+
+"C1 CompilerThread0" #28 [46681] daemon prio=9 os_prio=0 cpu=756,95ms elapsed=1497,90s tid=0x00007f0458109c00 nid=46681 waiting on condition  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+   No compile task
+
+"Notification Thread" #32 [46682] daemon prio=9 os_prio=0 cpu=0,08ms elapsed=1497,90s tid=0x00007f04581162c0 nid=46682 runnable  [0x0000000000000000]
+   java.lang.Thread.State: RUNNABLE
+
+"Common-Cleaner" #33 [46683] daemon prio=8 os_prio=0 cpu=1,39ms elapsed=1497,89s tid=0x00007f04581195b0 nid=46683 in Object.wait()  [0x00007f040bbfe000]
+   java.lang.Thread.State: TIMED_WAITING (on object monitor)
+	at java.lang.Object.wait0(java.base@25.0.4.1/Native Method)
+	- waiting on <0x00000000af10da38> (a java.lang.ref.ReferenceQueue$Lock)
+	at java.lang.Object.wait(java.base@25.0.4.1/Object.java:389)
+	at java.lang.ref.ReferenceQueue.remove0(java.base@25.0.4.1/ReferenceQueue.java:123)
+	at java.lang.ref.ReferenceQueue.remove(java.base@25.0.4.1/ReferenceQueue.java:201)
+	- locked <0x00000000af10da38> (a java.lang.ref.ReferenceQueue$Lock)
+	at jdk.internal.ref.CleanerImpl.run(java.base@25.0.4.1/CleanerImpl.java:146)
+	at java.lang.Thread.runWith(java.base@25.0.4.1/Thread.java:1487)
+	at java.lang.Thread.run(java.base@25.0.4.1/Thread.java:1474)
+	at jdk.internal.misc.InnocuousThread.run(java.base@25.0.4.1/InnocuousThread.java:148)
+
+"GC Thread#7" os_prio=0 cpu=4804,61ms elapsed=1491,29s tid=0x00007f041c044cd0 nid=46889 runnable  
+
+"GC Thread#6" os_prio=0 cpu=4801,49ms elapsed=1491,51s tid=0x00007f041c03cc70 nid=46867 runnable  
+
+"GC Thread#5" os_prio=0 cpu=4844,44ms elapsed=1491,51s tid=0x00007f041c03c4f0 nid=46866 runnable  
+
+"GC Thread#4" os_prio=0 cpu=4917,13ms elapsed=1491,62s tid=0x00007f041c02d6b0 nid=46865 runnable  
+
+"GC Thread#3" os_prio=0 cpu=4837,33ms elapsed=1492,36s tid=0x00007f041c025da0 nid=46816 runnable  
+
+"GC Thread#2" os_prio=0 cpu=4736,74ms elapsed=1493,00s tid=0x00007f041c01ea60 nid=46751 runnable  
+
+"GC Thread#1" os_prio=0 cpu=4734,55ms elapsed=1497,61s tid=0x00007f041c008b70 nid=46700 runnable  
+
+"VM Thread" os_prio=0 cpu=5454,73ms elapsed=1497,91s tid=0x00007f04580f6040 nid=46674 runnable  
+
+"VM Periodic Task Thread" os_prio=0 cpu=12,16ms elapsed=1497,92s tid=0x00007f04580e5a90 nid=46669 waiting on condition  
+
+"G1 Service" os_prio=0 cpu=500,62ms elapsed=1497,98s tid=0x00007f04580cfeb0 nid=46640 runnable  
+
+"G1 Refine#0" os_prio=0 cpu=0,11ms elapsed=1497,98s tid=0x00007f04580cecc0 nid=46639 runnable  
+
+"G1 Conc#0" os_prio=0 cpu=0,04ms elapsed=1497,98s tid=0x00007f04580773d0 nid=46638 runnable  
+
+"G1 Main Marker" os_prio=0 cpu=0,10ms elapsed=1497,98s tid=0x00007f0458076200 nid=46637 runnable  
+
+"GC Thread#0" os_prio=0 cpu=4959,69ms elapsed=1497,98s tid=0x00007f0458065580 nid=46636 runnable  
+
+JNI global refs: 17, weak refs: 0
+
+Heap
+ garbage-first heap   total reserved 1331200K, committed 348160K, used 184369K [0x00000000aec00000, 0x0000000100000000)
+  region size 1024K, 153 young (156672K), 1 survivors (1024K)
+ Metaspace       used 7173K, committed 7488K, reserved 1114112K
+  class space    used 387K, committed 512K, reserved 1048576K
+

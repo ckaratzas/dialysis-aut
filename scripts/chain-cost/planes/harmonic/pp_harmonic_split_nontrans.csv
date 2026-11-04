@@ -1,0 +1,4 @@
+plane,q,triples,mixed,covered,covered_mixed,fano_only_covered,odd_only_covered,unique_E,H_sizes,odd_with_E_eq_D3,seconds
+pp-27-13,27,1586,1086,2,0,0,2,2,1:2 24:24 25:6 26:1554,0,2525.1
+pp-25-119,25,1440,659,12,0,0,12,18,1:18 6:24 21:138 22:300 23:108 24:852,0,2252.8
+pp-25-62,25,1440,325,0,0,0,0,0,23:15 24:1425,0,2361.2

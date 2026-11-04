@@ -36,20 +36,18 @@ val buildNativeTraces = tasks.register<Exec>("buildNativeTraces") {
 }
 tasks.processResources { dependsOn(buildNativeAhu, buildNativeWl1, buildNativeTraces) }
 
-// The experiment entry points live in the test source set (src/test/kotlin/dialysis/experimental): they are JUnit
-// classes whose methods are whole campaigns driven by environment variables. They are run through the jar, never via
-// `gradle test` (that would start every campaign), so the test task is disabled.
+// The experiment entry points are in src/main (package dialysis.campaign) and run through the jar; src/test holds
+// unit tests of the group code only. The test task stays disabled (run those tests explicitly when needed).
 tasks.test { useJUnitPlatform(); enabled = false }   // useJUnitPlatform selects kotlin-test's JUnit 5 variant
 
 val paperJar = tasks.register<Jar>("paperJar") {
     description = "Self-contained executable jar: java -jar build/libs/dialysis-paper3.jar series|chain|oracle|traces|run"
     archiveFileName.set("dialysis-paper3.jar")
     destinationDirectory.set(layout.buildDirectory.dir("libs"))
-    dependsOn(tasks.named("testClasses"))
+    dependsOn(tasks.named("classes"))
     manifest { attributes("Main-Class" to "Paper3Main") }
     from(sourceSets.main.get().output)
-    from(sourceSets.test.get().output)
-    from({ configurations.testRuntimeClasspath.get().filter { it.name.endsWith(".jar") }.map { zipTree(it) } })
+    from({ configurations.runtimeClasspath.get().filter { it.name.endsWith(".jar") }.map { zipTree(it) } })
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     exclude("META-INF/*.SF", "META-INF/*.RSA", "META-INF/*.DSA", "META-INF/versions/**/module-info.class")
 }

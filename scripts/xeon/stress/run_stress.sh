@@ -27,7 +27,8 @@
 #   TRACES_TIMEOUT wall clock per Traces run (0 = skip Traces)                                         [14400]
 #   TRACES_HEAP    -Xmx of the Traces JVM (Traces itself is native and not bounded by it)              [8g]
 #   TMP_DIR        temp folder (each JVM gets its own subfolder, removed on exit)                      [system temp]
-#   JAR            the executable jar                                                                  [./dialysis-paper3-fpfast.jar]
+#   JAR            the executable jar                                       [./dialysis-paper3-fpfast.jar, else ./dialysis-paper3.jar]
+#   QUERY_MS       per-query time limit of the chain (SC_QUERY_MS); order 256 in look mode needed 28800000   [chain default]
 #   JAVA           java binary (>= 17)                                                                 [java]
 #   FASTNODE       1 = incremental numeric node colourings in the tuple search (same results, faster)  [1]
 #   XMS            initial heap of every JVM (keep small: a large default initial heap failed to commit) [2g]
@@ -36,7 +37,7 @@ HERE=$(cd "$(dirname "$0")" && pwd)
 SPECS=${SPECS:-default}; INST=${INST:-$HERE/stress_instances}; OUT=${OUT:-$HERE/stress_results}
 MODES=${MODES:-base reset}; JOBS=${JOBS:-2}; HEAP=${HEAP:-24g}; TIMEOUT_S=${TIMEOUT_S:-14400}
 TRACES_TIMEOUT=${TRACES_TIMEOUT:-14400}; TRACES_HEAP=${TRACES_HEAP:-8g}
-JAR=${JAR:-$HERE/dialysis-paper3-fpfast.jar}; JAVA=${JAVA:-java}; FASTNODE=${FASTNODE:-1}; XMS=${XMS:-2g}
+JAR=${JAR:-$HERE/dialysis-paper3-fpfast.jar}; [ -f "$JAR" ] || JAR=$HERE/dialysis-paper3.jar; QUERY_MS=${QUERY_MS:-}; JAVA=${JAVA:-java}; FASTNODE=${FASTNODE:-1}; XMS=${XMS:-2g}
 [ -f "$JAR" ] || { echo "jar not found: $JAR"; exit 2; }
 mkdir -p "$INST" "$OUT"
 TMPBASE=${TMP_DIR:-${TMPDIR:-/tmp}}; mkdir -p "$TMPBASE" && TMPBASE=$(cd "$TMPBASE" && pwd) || { echo "cannot create TMP_DIR"; exit 2; }
@@ -68,13 +69,13 @@ run_one() {   # $1 instance name, $2 mode
   echo "$(date +%T) START $name $mode"
   local t0=$(date +%s)
   env LD_PRELOAD=$JSIG SC_COLOUR=wl1 SC_MAXDEPTH=30 SC_NODE_INV=1 SC_FP_AFTER=8 SC_PRUNE=1 SC_TRACE=1 SC_PROGRESS=1 SC_NO_TRACES=1 \
-      SC_FASTNODE=$FASTNODE $extra SC_FILES="$INST/$name" OUT="$txt" \
+      SC_FASTNODE=$FASTNODE ${QUERY_MS:+SC_QUERY_MS=$QUERY_MS} $extra SC_FILES="$INST/$name" OUT="$txt" \
     timeout "$TIMEOUT_S" "$JAVA" -Xms$XMS -Xmx$HEAP -XX:+UseG1GC -Ddialysis.tmpDir=$jt -jar "$JAR" chain > "$OUT/chain_$name.$mode.log" 2>&1
   local rc=$?; rm -rf "$jt"
   [ $rc -eq 124 ] && echo "   TIMEOUT after ${TIMEOUT_S}s" >> "$txt"
   echo "$(date +%T) END $name $mode rc=$rc $(( $(date +%s) - t0 ))s $(grep -h '|Aut| =' "$txt" 2>/dev/null | tail -1)"
 }
-export -f run_one; export OUT INST RUNTMP JSIG JAVA HEAP TIMEOUT_S JAR FASTNODE XMS
+export -f run_one; export OUT INST RUNTMP JSIG JAVA HEAP TIMEOUT_S JAR FASTNODE XMS QUERY_MS
 
 for mode in $MODES; do for name in $LIST; do echo "$name $mode"; done; done |
   xargs -P "$JOBS" -L 1 bash -c 'run_one "$0" "$1"' | tee -a "$OUT/chain_campaign.log"
@@ -105,6 +106,8 @@ except Exception: print('-')" "$oa" "$ta")
     done
   done
   echo; echo "per-level search statistics (refutations / witnesses):"
-  for f in "$OUT"/chain_*.txt; do echo "== $(basename "$f")"; grep -hE 'RESET|EXACT|orbit of|search r' "$f"; done
+  for f in "$OUT"/chain_*.txt; do echo "== $(basename "$f")"; grep -hE 'RESET|EXACT|orbit of|search r|BITS' "$f"; done
+  echo; echo "chain bits (BITS lines; paper 5: beta_chain = sigma + log2 tau):"
+  for f in "$OUT"/chain_*.txt; do b=$(grep -h 'BITS' "$f" | tail -1); [ -n "$b" ] && echo "$(basename "$f" .txt) $b"; done
 } > "$OUT/summary.txt"
 echo "$(date +%T) done -> $OUT/summary.txt"

@@ -1,0 +1,11 @@
+== S2-7-175-000002 n=900
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=725 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500068300 (5.3s)
+   depth 1: roots=[0] refinedClasses=4 mu=696 singletons=1 ours=EXACT |Aut(H)|=6.0 maxT=6 maxBase=2 groupWork=2394910130 (9.2s)
+   orbit of r0=0: 175 of 175 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 4; two-sided queries in total: 2
+   DEAD heights {} per level [r0={}]
+   REL calls=2 cpuSec=0.0
+   BITS n=900 deadMax=0 deadNodes=0 groupWorkK=2394910130 maxQueryWork=2428204347 b2Abandons=0 glue=0/0/0/0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 L=9.814 k=1 class=7.45 series=2.58 seriesAll=2.58 invocations=1 unresolved=0 chiFail=0 refLevels=[0] refClassBits=7.45 tuple=0.00 total=10.04 perL=1.023 perL2=0.104 nonOrbit=0.00 decided=0.00 orbits=[175] decidedNeg=[0] maxCandNodes=[1] classes=[175]
+   INVOCATIONS 1
+   |Aut| = 1050.00  ours 15.838s  Traces 1050.00  agree=true  traces 0.021s

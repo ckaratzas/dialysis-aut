@@ -1,0 +1,16 @@
+== pp-25-71 n=1302
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=1302 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500098694 closure=0/1302 (4.7s)
+   depth 1: roots=[0] refinedClasses=4 mu=650 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500028386 closure=1/1302 (2.8s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=625 singletons=3 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500204156 closure=3/1302 (2.8s)
+   depth 3: roots=[0, 1, 2] refinedClasses=14 mu=576 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=20 maxBase=2 groupWork=269701488 closure=6/1302 (0.2s)
+   depth 4: roots=[0, 1, 2, 3] refinedClasses=124 mu=20 singletons=62 ours=EXACT |Aut(H)|=20.0 maxT=20 maxBase=1 groupWork=279420800 closure=62/1302 (296.8s)
+   orbit of r3=3: 1 of 576 candidates, 0 two-sided queries, 43 ruled out by fingerprint
+   orbit of r2=2: 1 of 625 candidates, 0 two-sided queries, 54 ruled out by fingerprint
+   orbit of r1=1: 8 of 650 candidates, 2 two-sided queries, 19 ruled out by fingerprint
+   orbit of r0=0: 25 of 1302 candidates, 1 two-sided queries, 19 ruled out by fingerprint
+   generators known at the end: 6; two-sided queries in total: 3
+   DEAD heights {0=135} per level [r3={0=43}, r2={0=54}, r1={0=19}, r0={0=19}]
+   BITS n=1302 deadMax=0 deadNodes=135 groupWorkK=279420800 maxQueryWork=254892946 L=10.347 k=4 class=38.15 series=4.32 seriesAll=4.32 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=38.15 tuple=2.00 total=44.47 perL=4.298 perL2=0.415 nonOrbit=38.11 decided=19.88 orbits=[25, 8, 1, 1] decidedNeg=[19, 19, 54, 43] maxCandNodes=[4, 3, 0, 0] classes=[1302, 650, 625, 576]
+   INVOCATIONS 1
+   |Aut| = 4000.00  ours 310.748s  Traces 4000.00  agree=true  traces 3.797s

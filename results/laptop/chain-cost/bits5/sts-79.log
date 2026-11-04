@@ -1,0 +1,9 @@
+initialPhase Phase 2: relevant-vertex plateau after 200/18486 non-singleton cells (200 consecutive cells with no increase to the 1027 relevant vertices' class count, currently 351) -- stopping Phase 2 early. Still sound: same reasoning as the cost guard above -- the remaining cells simply keep Phase 1's colouring for the vertices they would have touched.
+== sts-79 n=1027
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=351 mu=3 singletons=13 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=803312161 (1.3s)
+   generators known at the end: 1; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=1027 deadMax=0 deadNodes=0 groupWorkK=803312161 maxQueryWork=0 L=10.004 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=1.58 perL=0.158 perL2=0.016 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 3.00000  ours 551.724s  Traces 3.00000  agree=true  traces 0.15s

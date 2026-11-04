@@ -1,0 +1,9 @@
+initialPhase Phase 2: cost guard tripped after 5/6 non-singleton cells (cumulative estimated cost 1175893400 > guard 1000000000) -- stopping Phase 2 early. Still sound: Phase 2 is optional refinement on top of Phase 1's own result, so the vertices in the remaining cells simply keep Phase 1's colouring instead of Phase 2's finer one.
+== sts-69 n=782
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=759 singletons=0 ours=EXACT |Aut(H)|=1518.0 maxT=1518 maxBase=2 groupWork=2903553892 (8.8s)
+   generators known at the end: 4; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=782 deadMax=0 deadNodes=0 groupWorkK=2903553892 maxQueryWork=0 L=9.611 k=0 class=0.00 series=10.57 seriesAll=10.57 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=10.57 perL=1.100 perL2=0.114 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1518.00  ours 392.177s  Traces 1518.00  agree=true  traces 0.045s

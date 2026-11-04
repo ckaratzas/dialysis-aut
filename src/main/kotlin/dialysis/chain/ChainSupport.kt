@@ -1,0 +1,238 @@
+package dialysis.chain
+
+import dialysis.content.Content
+import dialysis.content.serialize
+import dialysis.decomposition.defaultRootRule
+import dialysis.decomposition.dialysisPerSpec
+import dialysis.graph.Graph
+import dialysis.refinement.colorRefine1WL
+import dialysis.solver.*
+import dialysis.util.GraphIO
+import java.io.File
+
+// Pure helpers of the chain: hashing and refinement, root rules, components and complements.
+
+internal fun h64(s: String): Long { var h = -0x3c5a2d1e7b9f4c11L; for (ch in s) { h = (h xor ch.code.toLong()) * 0x100000001b3L; h = h xor (h ushr 29) }; return h }
+
+internal val FP_MARK = h64("fingerprint-mark")
+
+internal fun mix64(x: Long): Long { var z = x + -0x61c8864680b583ebL; z = (z xor (z ushr 30)) * -0x40a7b892e31b1a47L; z = (z xor (z ushr 27)) * -0x6b2fb644ecceee15L; return z xor (z ushr 31) }
+
+// ───────────── Stage 2 (2026-09-29): decomposition-guided stabiliser chain, every level solved by OUR solver ─────────────
+
+/** Canonical hash-1-WL of G from PI colouring [col] with [marks] individualised (mark i -> its own colour). */
+internal fun refined(g: Graph, col: Array<Content>, marks: List<Int>): LongArray {
+    val c0 = LongArray(g.n) { h64(col[it].serialize()) }
+    marks.forEachIndexed { i, v -> c0[v] = h64("mark$i") }
+    var c = c0; var k = c.toSet().size
+    while (true) {
+        val nx = LongArray(g.n) { v -> var s = 0L; val xs = LongArray(g.adj[v].size) { c[g.adj[v][it]] }; xs.sort(); for (x in xs) s = s * 1000003L + x; h64("${c[v]}|$s") }
+        val k2 = nx.toSet().size; c = nx; if (k2 == k) return c; k = k2
+    }
+}
+
+internal fun asContent(c: LongArray) = Array(c.size) { Content.Num(c[it]) as Content }
+
+internal fun fnv64(s: String): Long { var h = -0x340d631b7bdddcdbL; for (ch in s) { h = h xor ch.code.toLong(); h *= 0x100000001b3L }; return h }
+
+/** Next root: lowest vertex of the smallest non-singleton refined class inside the LARGEST remainder part of the
+ *  recursion so far (decomposition-guided); falls back to the whole graph's smallest non-singleton class. */
+internal fun nextRoot(g: Graph, c: LongArray, part: IntArray, generalPosition: Boolean = false): Int? {
+    // generalPosition (the last decomposition had NO remainder: planes, affine planes): the lowest vertex of the LARGEST
+    // refined class, so the base points are in general position (the smallest class picks collinear points on planes:
+    // pg2-9 needed 12 roots and 845k extension queries). Otherwise decomposition-guided: smallest class in the part.
+    val cls = part.toList().groupBy { c[it] }.values.filter { it.size > 1 }.ifEmpty { (0 until g.n).groupBy { c[it] }.values.filter { it.size > 1 } }
+    if (cls.isEmpty()) return null
+    return if (generalPosition) cls.maxWith(compareBy<List<Int>>({ it.size }, { -it.min() })).min()
+           else cls.minWith(compareBy({ it.size }, { it.min() })).min()
+}
+
+/** True iff [g] is the incidence graph of a projective plane: bipartite, sides of equal size N = q^2+q+1, every vertex
+ *  of degree q+1, and every two vertices of one side have exactly one common neighbour (checked on the point side:
+ *  the lines cover every pair of points exactly once; the dual statement then follows by counting). */
+internal fun isProjectivePlane(g: Graph): Boolean {
+    val side0 = g.bipartition()?.first ?: return false
+    val pts = (0 until g.n).filter { it in side0 }; if (pts.size * 2 != g.n) return false
+    val q = g.adj[pts[0]].size - 1
+    if (q < 2 || pts.size != q * q + q + 1 || (0 until g.n).any { g.adj[it].size != q + 1 }) return false
+    val idx = IntArray(g.n) { -1 }; pts.forEachIndexed { i, v -> idx[v] = i }
+    val np = pts.size; val seen = java.util.BitSet(np * np)
+    for (l in 0 until g.n) if (l !in side0) { val on = g.adj[l]
+        for (a in on.indices) for (b in a + 1 until on.size) { val x = idx[on[a]] * np + idx[on[b]]; if (seen[x]) return false; seen[x] = true } }
+    return true
+}
+
+/** Join/meet closure of [roots] in a projective plane's incidence graph: the smallest vertex set containing the roots
+ *  and, for every two members of one side, their unique common neighbour (the line through two points, the meet of
+ *  two lines). Refinement with the roots individualised makes every member of this closure a singleton. */
+internal fun planeClosure(g: Graph, roots: List<Int>): BooleanArray {
+    val inC = BooleanArray(g.n); val side0 = g.bipartition()!!.first
+    val members = arrayOf(ArrayList<Int>(), ArrayList<Int>())
+    val queue = ArrayDeque<Int>()
+    fun add(v: Int) { if (!inC[v]) { inC[v] = true; queue.add(v) } }
+    roots.forEach(::add)
+    val mark = IntArray(g.n) { -1 }
+    while (queue.isNotEmpty()) {
+        val v = queue.removeFirst(); val sd = if (v in side0) 0 else 1
+        for (w in g.adj[v]) mark[w] = v
+        for (u in members[sd]) { for (w in g.adj[u]) if (mark[w] == v) { add(w); break } }
+        members[sd].add(v)
+    }
+    return inC
+}
+
+/** Lowest vertex of the smallest non-singleton class among [vs], or null. */
+internal fun smallestClassMin(c: LongArray, vs: Collection<Int>): Int? {
+    val size = HashMap<Long, Int>(); for (x in c) size.merge(x, 1, Int::plus)
+    return vs.filter { size.getValue(c[it]) > 1 }.groupBy { c[it] }.values.minWithOrNull(compareBy<List<Int>>({ it.size }, { it.min() }))?.min()
+}
+
+/** The line (maximum clique) through adjacent u, v in a block graph with 3 lines per vertex: u, v and the common
+ *  neighbours with at least |C| - [slack] neighbours inside C = N(u) n N(v) (Lemma 1: slack 3 for Latin square graphs,
+ *  Lemma 1': slack 5 for STS block graphs; the off-line common neighbours have at most 1 / 4). */
+internal fun lineThrough(g: Graph, u: Int, v: Int, slack: Int): Set<Int> {
+    val cn = g.adj[u].filter { java.util.Arrays.binarySearch(g.adj[v], it) >= 0 }.toHashSet()
+    return cn.filter { w -> g.adj[w].count { it in cn } >= cn.size - slack }.toHashSet().also { it.add(u); it.add(v) }
+}
+
+/** SC_ROOT=lineframe (Theorem (Latin squares), CLOSURE_BOUND_SPEC): r1 a neighbour of r0, r2 a neighbour of r0 off the
+ *  line l = l(r0, r1), then non-singleton cells of l. Null when it does not apply (the default rules take over). */
+internal fun lineFrameRoot(g: Graph, c: LongArray, roots: List<Int>): Int? {
+    if (roots.isEmpty()) return null
+    val x = roots[0]
+    if (roots.size == 1) return smallestClassMin(c, g.adj[x].toList())
+    val l = lineThrough(g, x, roots[1], 3)
+    if (roots.size == 2) return smallestClassMin(c, g.adj[x].filter { it !in l })
+    return smallestClassMin(c, l)
+}
+
+/** SC_ROOT=pointframe (Theorem (STS)): r1 a neighbour of r0 (common point p, pencil P), r2 a common neighbour of r0, r1
+ *  off P (pencil A = l(r0, r2)); then alternately t = a non-singleton block of P and t2 = a block of A adjacent to t
+ *  (2 candidates: the blocks through the identified point of A and one of t's other points). */
+internal fun pointFrameRoot(g: Graph, c: LongArray, roots: List<Int>): Int? {
+    if (roots.isEmpty()) return null
+    val x = roots[0]
+    if (roots.size == 1) return smallestClassMin(c, g.adj[x].toList())
+    val pen = lineThrough(g, x, roots[1], 5)
+    if (roots.size == 2) return smallestClassMin(c, g.adj[x].filter { it !in pen && java.util.Arrays.binarySearch(g.adj[roots[1]], it) >= 0 })
+    val a = lineThrough(g, x, roots[2], 5)
+    val t = roots.drop(3).lastOrNull { it in pen }
+    if (t != null) smallestClassMin(c, g.adj[t].filter { it in a && it != x })?.let { return it }
+    return smallestClassMin(c, pen)
+}
+
+/** FRAME root rule for projective planes (2026-10-01, Prop. "start-up" in paper3): the next root is a non-singleton
+ *  vertex that is neither in the join/meet closure of the roots nor incident with any member of it -- this gives a
+ *  quadrangle within five roots (q >= 4); null if no such vertex (then any vertex outside the closure will do). Among
+ *  the admissible vertices: the lowest one of the largest refined class. */
+internal fun frameRoot(g: Graph, c: LongArray, roots: List<Int>): Int? {
+    val clos = planeClosure(g, roots)
+    val size = HashMap<Long, Int>(); for (v in 0 until g.n) size.merge(c[v], 1, Int::plus)
+    // incident with no closure member; a singleton is allowed too (individualising it changes no colour but adds it
+    // to the closure, which is what the start-up lemma counts) -- non-singletons are preferred
+    val ok = (0 until g.n).filter { v -> !clos[v] && g.adj[v].none { clos[it] } }
+    if (ok.isEmpty()) return null
+    val nonSingle = ok.filter { size.getValue(c[it]) > 1 }
+    if (nonSingle.isEmpty()) return ok.min()
+    return nonSingle.groupBy { c[it] }.values.maxWith(compareBy<List<Int>>({ it.size }, { -it.min() })).min()
+}
+
+/** Vertices admissible after [roots] in the sense of [frameRoot]: outside the closure and incident with no member. */
+internal fun frameAdmissible(g: Graph, roots: List<Int>): List<Int> {
+    if (roots.isEmpty()) return (0 until g.n).toList()
+    val clos = planeClosure(g, roots)
+    return (0 until g.n).filter { v -> !clos[v] && g.adj[v].none { clos[it] } }
+}
+
+/** Pass-2 root rule: the non-singleton refined class with the FEWEST orbits of the known group K_(roots) (one orbit =
+ *  Condition A certified there), ties to the larger class; inside it the lowest vertex of the largest K-orbit. */
+internal fun knownGroupRoot(g: Graph, c: LongArray, k: List<IntArray>): Int? {
+    val par = IntArray(g.n) { it }
+    fun find(x: Int): Int { var y = x; while (par[y] != y) { par[y] = par[par[y]]; y = par[y] }; return y }
+    for (h in k) for (v in 0 until g.n) { val a = find(v); val bb = find(h[v]); if (a != bb) par[maxOf(a, bb)] = minOf(a, bb) }
+    val cls = (0 until g.n).groupBy { c[it] }.values.filter { it.size > 1 }
+    if (cls.isEmpty()) return null
+    val best = cls.minWith(compareBy<List<Int>>({ cl -> cl.map { find(it) }.toSet().size }, { -it.size }, { it.min() }))
+    val orbs = best.groupBy { find(it) }.values
+    return orbs.maxWith(compareBy<List<Int>>({ it.size }, { -it.min() })).min()
+}
+
+/** One instance of the chain (see [stabiliserChain]): |Aut| = prod |orbit_j| * |Aut(H)| by our solver only, or total = null
+ *  when no depth up to [maxDepth] is exact. [col] = PI colouring. No Traces in here. */
+/** If [g] is the incidence graph of an affine plane of order q >= 2 (q^2 points of degree q+1, q^2+q lines of degree q,
+ *  bipartite, two points on exactly one line), return its projective completion: one new point per parallel class of
+ *  lines (ids n..n+q) joined to the lines of its class, and one new line (id n+q+1) through the new points; together with
+ *  marker colours 0 = point, 1 = line, 2 = point at infinity, 3 = line at infinity. Every automorphism of the affine plane
+ *  extends uniquely to the completion and fixes the line at infinity, and every marker-preserving automorphism of the
+ *  completion restricts to one of the affine plane, so |Aut(G)| = |Aut(P, markers)|. Null if [g] is not an affine plane. */
+internal fun affineCompletion(g: Graph): Pair<Graph, IntArray>? {
+    val deg = IntArray(g.n) { g.adj[it].size }; val ds = deg.toSet()
+    if (ds.size != 2) return null
+    val q = ds.min(); if (q < 2 || ds.max() != q + 1) return null
+    val pts = (0 until g.n).filter { deg[it] == q + 1 }; val lines = (0 until g.n).filter { deg[it] == q }
+    if (pts.size != q * q || lines.size != q * q + q) return null
+    val isPt = BooleanArray(g.n); for (v in pts) isPt[v] = true
+    if ((0 until g.n).any { u -> g.adj[u].any { v -> isPt[u] == isPt[v] } }) return null
+    val seen = IntArray(g.n) { -1 }
+    for (p in pts) { var c = 0
+        for (l in g.adj[p]) for (x in g.adj[l]) if (x != p) { if (seen[x] == p) return null; seen[x] = p; c++ }
+        if (c != q * q - 1) return null }                       // every other point exactly once: two points, one line
+    val cls = IntArray(g.n) { -1 }; var k = 0
+    for (l in lines) { if (cls[l] >= 0) continue
+        val meets = HashSet<Int>(); for (x in g.adj[l]) for (m in g.adj[x]) meets.add(m)
+        for (m in lines) if (cls[m] < 0 && (m == l || m !in meets)) cls[m] = k
+        k++ }
+    if (k != q + 1 || (0 until k).any { c -> lines.count { cls[it] == c } != q }) return null
+    val n2 = g.n + q + 2; val inf = g.n + q + 1
+    val adj = Array(n2) { ArrayList<Int>() }
+    for (u in 0 until g.n) for (v in g.adj[u]) adj[u].add(v)
+    for (l in lines) { adj[l].add(g.n + cls[l]); adj[g.n + cls[l]].add(l) }
+    for (c in 0..q) { adj[g.n + c].add(inf); adj[inf].add(g.n + c) }
+    val marker = IntArray(n2) { v -> when { v == inf -> 3; v >= g.n -> 2; isPt[v] -> 0; else -> 1 } }
+    return Graph(n2, Array(n2) { adj[it].sorted().toIntArray() }, Array(n2) { if (it < g.n) g.names[it] else "inf$it" }) to marker
+}
+
+/** Connected components of [g], each as a sorted vertex array. */
+internal fun componentsOf(g: Graph): List<IntArray> {
+    val seen = BooleanArray(g.n); val out = ArrayList<IntArray>()
+    for (s0 in 0 until g.n) { if (seen[s0]) continue
+        val c = ArrayList<Int>(); val st = ArrayDeque(listOf(s0)); seen[s0] = true
+        while (st.isNotEmpty()) { val x = st.removeLast(); c.add(x); for (y in g.adj[x]) if (!seen[y]) { seen[y] = true; st.addLast(y) } }
+        out.add(c.sorted().toIntArray()) }
+    return out
+}
+
+/** The colouring a connected piece starts from: its PI colouring combined with the colours [chi] it inherits, refined.
+ *  Both parts are canonical, so isomorphic coloured pieces get the same colour histogram. */
+internal fun pieceColouring(sub: Graph, chi: Array<Content>): Array<Content> {
+    val pi = dialysis.refinement.dispatchColouring(sub).colouring
+    return colorRefine1WL(sub, Array(sub.n) { v -> Content.Num(fnv64(pi[v].serialize() + "|" + chi[v].serialize())) }).color
+}
+
+/** Replace every pair of colour classes of [col] (and every class's internal edges) that is more than half full by its
+ *  complement. For an invariant [col], a colour-preserving permutation preserves the edges between (or inside) classes iff
+ *  it preserves the non-edges, so Aut(G, col) = Aut(G', col) = Aut(G): the result is an exact, sparser stand-in for G. */
+internal fun complementDense(g: Graph, col: Array<Content>, tr: (String) -> Unit = {}): Graph {
+    val keyOf = HashMap<Content, Int>(); val cls = IntArray(g.n) { keyOf.getOrPut(col[it]) { keyOf.size } }
+    val k = keyOf.size; val size = LongArray(k); for (c in cls) size[c]++
+    val members = Array(k) { ArrayList<Int>() }; for (v in 0 until g.n) members[cls[v]].add(v)
+    val cnt = HashMap<Long, Long>()
+    for (u in 0 until g.n) for (v in g.adj[u]) if (u < v) { val a = minOf(cls[u], cls[v]); val b = maxOf(cls[u], cls[v]); cnt.merge(a.toLong() * k + b, 1L, Long::plus) }
+    val flip = HashSet<Long>()
+    for ((key, e) in cnt) { val a = (key / k).toInt(); val b = (key % k).toInt()
+        val possible = if (a == b) size[a] * (size[a] - 1) / 2 else size[a] * size[b]
+        // only between classes of at least two vertices (a pair of singletons carries no symmetry to expose)
+        if (size[a] >= 2 && size[b] >= 2 && 2 * e > possible) flip.add(key) }
+    if (flip.isEmpty()) { tr("complement: no dense class pair"); return g }
+    val adj = Array(g.n) { u ->
+        val out = ArrayList<Int>(); val cu = cls[u]
+        for (v in g.adj[u]) { val a = minOf(cu, cls[v]).toLong(); val b = maxOf(cu, cls[v]).toLong(); if (a * k + b !in flip) out.add(v) }
+        for (b in 0 until k) { val key = minOf(cu, b).toLong() * k + maxOf(cu, b); if (key !in flip) continue
+            for (v in members[b]) if (v != u && java.util.Arrays.binarySearch(g.adj[u], v) < 0) out.add(v) }
+        out.sort(); out.toIntArray() }
+    val g2 = Graph(g.n, adj, g.names)
+    // applied only when it removes at least half of the edges (tnn: -96%); a mild sparsification (chh: -22%) did not help
+    if (2L * g2.m > g.m) { tr("complement: ${flip.size} dense class pairs, m ${g.m} -> ${g2.m}: less than half removed, not applied"); return g }
+    tr("complement: ${flip.size} dense class pairs of ${cnt.size}, m ${g.m} -> ${g2.m}")
+    return g2
+}

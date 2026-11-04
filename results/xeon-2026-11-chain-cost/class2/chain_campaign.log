@@ -1,0 +1,34 @@
+20:37:05 START c2stress-rnd-p2-d3-e2-s1 look
+20:37:17 END c2stress-rnd-p2-d3-e2-s1 look rc=0 12s    |Aut| = 1.57286e+06  ours 12.289s
+20:37:17 START c2stress-rnd-p2-d3-e2-s2 look
+20:37:26 END c2stress-rnd-p2-d3-e2-s2 look rc=0 9s    |Aut| = 786432  ours 8.462s
+20:37:26 START c2stress-rnd-p2-d3-e2-s3 look
+20:37:35 END c2stress-rnd-p2-d3-e2-s3 look rc=0 9s    |Aut| = 1.17965e+06  ours 9.203s
+20:37:35 START c2stress-rnd-p2-d4-e2-s1 look
+20:38:02 END c2stress-rnd-p2-d4-e2-s1 look rc=0 27s    |Aut| = 2.51658e+07  ours 26.819s
+20:38:02 START c2stress-rnd-p2-d4-e2-s2 look
+20:38:27 END c2stress-rnd-p2-d4-e2-s2 look rc=0 25s    |Aut| = 1.25829e+07  ours 24.691s
+20:38:27 START c2stress-rnd-p2-d4-e2-s3 look
+20:38:50 END c2stress-rnd-p2-d4-e2-s3 look rc=0 23s    |Aut| = 2.51658e+07  ours 22.338s
+20:38:50 START c2stress-rnd-p2-d4-e3-s1 look
+20:43:04 END c2stress-rnd-p2-d4-e3-s1 look rc=0 254s    |Aut| = 4.02653e+08  ours 254.132s
+20:43:04 START c2stress-rnd-p2-d4-e3-s2 look
+20:46:30 END c2stress-rnd-p2-d4-e3-s2 look rc=0 206s    |Aut| = 4.02653e+08  ours 206.292s
+20:46:30 START c2stress-rnd-p2-d4-e3-s3 look
+20:49:21 END c2stress-rnd-p2-d4-e3-s3 look rc=0 171s    |Aut| = 2.41592e+09  ours 170.468s
+20:49:21 START c2stress-ctl-p3-d4-e1-s0 look
+20:55:14 END c2stress-ctl-p3-d4-e1-s0 look rc=0 353s    |Aut| = 2.97539e+12  ours 352.25s
+20:55:14 START c2stress-rnd-p3-d3-e2-s1 look
+21:12:35 END c2stress-rnd-p3-d3-e2-s1 look rc=0 1041s    |Aut| = 2.23154e+11  ours 1040.083s
+21:12:35 START c2stress-rnd-p3-d3-e2-s2 look
+21:24:43 END c2stress-rnd-p3-d3-e2-s2 look rc=0 728s    |Aut| = 2.23154e+11  ours 727.372s
+21:24:43 START c2stress-rnd-p3-d3-e2-s3 look
+21:35:59 END c2stress-rnd-p3-d3-e2-s3 look rc=0 676s    |Aut| = 2.23154e+11  ours 675.478s
+21:35:59 START c2stress-ctl-p2-d6-e2-s0 look
+21:48:52 END c2stress-ctl-p2-d6-e2-s0 look rc=0 773s    |Aut| = 1.29880e+14  ours 773.12s
+21:48:52 START c2stress-rnd-p2-d5-e3-s1 look
+23:41:45 END c2stress-rnd-p2-d5-e3-s1 look rc=0 6773s    |Aut| = 1.28849e+10  ours 6772.797s
+23:41:45 START c2stress-rnd-p2-d5-e3-s2 look
+01:33:52 END c2stress-rnd-p2-d5-e3-s2 look rc=0 6727s    |Aut| = 1.28849e+10  ours 6726.345s
+01:33:52 START c2stress-rnd-p2-d5-e3-s3 look
+03:30:11 END c2stress-rnd-p2-d5-e3-s3 look rc=0 6979s    |Aut| = 1.28849e+10  ours 6979.755s

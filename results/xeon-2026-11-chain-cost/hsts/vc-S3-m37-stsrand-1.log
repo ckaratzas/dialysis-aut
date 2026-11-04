@@ -1,0 +1,19 @@
+PROGRESS      3.1s level=1 start cand=3 (#2 of 4, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS      6.1s level=1 answer=true cand=3 tests=1 recNodes=0
+PROGRESS      6.1s level=0 start cand=1 (#2 of 6, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS      8.8s level=0 answer=true cand=1 tests=1 recNodes=1
+PROGRESS      8.8s level=0 start cand=2 (#3 of 6, inOrb=2, excluded=0, tests=1) recNodes=1
+PROGRESS     10.8s level=0 answer=true cand=2 tests=2 recNodes=2
+== vc-S3-m37-stsrand-1 n=3996
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=666 mu=6 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=48 maxBase=3 groupWork=4500870624 (1.8s)
+   depth 1: roots=[0] refinedClasses=1998 mu=4 singletons=1332 ours=STOP_TIME |Aut(H)|=null maxT=8 maxBase=2 groupWork=4500870624 (1.9s)
+   depth 2: roots=[0, 2] refinedClasses=3330 mu=2 singletons=2664 ours=EXACT |Aut(H)|=2.0 maxT=2 maxBase=1 groupWork=2271467592 (10.8s)
+   orbit of r1=2: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 6 of 6 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 4; two-sided queries in total: 3
+   DEAD heights {} per level [r1={}, r0={}]
+   REL calls=0 cpuSec=0.0
+   BITS n=3996 deadMax=0 deadNodes=0 groupWorkK=2271467592 maxQueryWork=12620354347 b2Abandons=0 glue=0/0/0/0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 L=11.964 k=2 class=4.58 series=1.00 seriesAll=5.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=1.00 total=6.58 perL=0.550 perL2=0.046 nonOrbit=0.00 decided=0.00 orbits=[6, 4] decidedNeg=[0, 0] maxCandNodes=[2, 1] classes=[6, 4]
+   INVOCATIONS 1
+   |Aut| = 48.0000  ours 4485.318s

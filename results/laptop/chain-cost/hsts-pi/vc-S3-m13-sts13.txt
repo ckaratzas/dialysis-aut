@@ -1,0 +1,11 @@
+== vc-S3-m13-sts13 n=468
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=234 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=1090716120 (1.7s)
+   depth 1: roots=[0] refinedClasses=158 mu=156 singletons=156 ours=EXACT |Aut(H)|=12168.0 maxT=12168 maxBase=2 groupWork=1529358288 (21.6s)
+   orbit of r0=0: 234 of 234 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 8; two-sided queries in total: 1
+   DEAD heights {} per level [r0={}]
+   REL calls=0 cpuSec=0.0
+   BITS n=468 deadMax=0 deadNodes=0 groupWorkK=1529358288 maxQueryWork=1367353518 b2Abandons=0 glue=0/0/0/0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 L=8.870 k=1 class=7.87 series=13.57 seriesAll=13.57 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=21.44 perL=2.417 perL2=0.272 nonOrbit=0.00 decided=0.00 orbits=[234] decidedNeg=[0] maxCandNodes=[1] classes=[234]
+   INVOCATIONS 1
+   |Aut| = 2.84731e+06  ours 32.796s

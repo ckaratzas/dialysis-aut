@@ -1,0 +1,1420 @@
+== CHH_cc(1-1)_22-1 n=22
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=4 mu=12 singletons=1 ours=EXACT |Aut(H)|=12.0 maxT=12 maxBase=2 groupWork=50192 (0.1s)
+   generators known at the end: 3; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=22 deadMax=0 deadNodes=0 groupWorkK=50192 maxQueryWork=0 L=4.459 k=0 class=0.00 series=3.58 seriesAll=3.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=3.58 perL=0.804 perL2=0.180 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 12.0000  ours 0.238s  Traces 12.0000  agree=true  traces 0.001s
+== CHH_cc(2-1)_44-1 n=44
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=12 singletons=2 ours=EXACT |Aut(H)|=144.0 maxT=12 maxBase=2 groupWork=222488 (0.1s)
+   generators known at the end: 6; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=44 deadMax=0 deadNodes=0 groupWorkK=222488 maxQueryWork=0 L=5.459 k=0 class=0.00 series=3.58 seriesAll=3.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=3.58 perL=0.657 perL2=0.120 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 144.000  ours 0.273s  Traces 144.000  agree=true  traces 0.001s
+== CHH_cc(2-2)_88-1 n=88
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=24 singletons=0 ours=EXACT |Aut(H)|=41472.0 maxT=288 maxBase=4 groupWork=31236956 (0.3s)
+   generators known at the end: 13; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=88 deadMax=0 deadNodes=0 groupWorkK=31236956 maxQueryWork=0 L=6.459 k=0 class=0.00 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=8.17 perL=1.265 perL2=0.196 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 41472.0  ours 0.632s  Traces 41472.0  agree=true  traces 0.002s
+== CHH_cc(3-2)_132-1 n=132
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=48 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=106709910 (0.4s)
+   depth 1: roots=[38] refinedClasses=16 mu=24 singletons=2 ours=EXACT |Aut(H)|=1.1943936E7 maxT=288 maxBase=4 groupWork=46133144 (0.4s)
+   orbit of r0=38: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 21; two-sided queries in total: 1
+   DEAD heights {} per level [r0={}]
+   BITS n=132 deadMax=0 deadNodes=0 groupWorkK=46133144 maxQueryWork=9250892 L=7.044 k=1 class=1.00 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=9.17 perL=1.302 perL2=0.185 nonOrbit=0.00 decided=0.00 orbits=[2] decidedNeg=[0] maxCandNodes=[1] classes=[2]
+   INVOCATIONS 1
+   |Aut| = 2.38879e+07  ours 1.304s  Traces 2.38879e+07  agree=true  traces 0.002s
+== CHH_cc(3-3)_198-1 n=198
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=72 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=164530800 (0.4s)
+   depth 1: roots=[38] refinedClasses=16 mu=48 singletons=1 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=288 maxBase=4 groupWork=169584912 (0.3s)
+   depth 2: roots=[38, 16] refinedClasses=20 mu=48 singletons=3 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=165214224 (0.3s)
+   depth 3: roots=[38, 16, 45] refinedClasses=24 mu=48 singletons=4 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=165095280 (0.3s)
+   depth 4: roots=[38, 16, 45, 48] refinedClasses=38 mu=48 singletons=24 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=164966256 (0.3s)
+   depth 5: roots=[38, 16, 45, 48, 68] refinedClasses=68 mu=24 singletons=49 ours=EXACT |Aut(H)|=7.1663616E7 maxT=288 maxBase=4 groupWork=34794480 (0.8s)
+   orbit of r4=68: 48 of 48 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r3=48: 4 of 4 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=45: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=16: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=38: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 31; two-sided queries in total: 9
+   DEAD heights {} per level [r4={}, r3={}, r2={}, r1={}, r0={}]
+   BITS n=198 deadMax=0 deadNodes=0 groupWorkK=34794480 maxQueryWork=7912146 L=7.629 k=5 class=11.75 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.32 total=22.25 perL=2.916 perL2=0.382 nonOrbit=0.00 decided=0.00 orbits=[3, 2, 3, 4, 48] decidedNeg=[0, 0, 0, 0, 0] maxCandNodes=[5, 4, 3, 2, 1] classes=[3, 2, 3, 4, 48]
+   INVOCATIONS 1
+   |Aut| = 2.47669e+11  ours 3.2s  Traces 2.47669e+11  agree=true  traces 0.002s
+== CHH_cc(4-3)_264-1 n=264
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=72 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=240920100 (0.7s)
+   depth 1: roots=[16] refinedClasses=20 mu=48 singletons=2 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=288 maxBase=4 groupWork=248683860 (0.5s)
+   depth 2: roots=[16, 38] refinedClasses=24 mu=48 singletons=4 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=242283924 (0.5s)
+   depth 3: roots=[16, 38, 45] refinedClasses=28 mu=48 singletons=5 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=242109756 (0.5s)
+   depth 4: roots=[16, 38, 45, 48] refinedClasses=42 mu=48 singletons=25 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=241920828 (0.4s)
+   depth 5: roots=[16, 38, 45, 48, 90] refinedClasses=72 mu=24 singletons=48 ours=EXACT |Aut(H)|=4.95338913792E11 maxT=288 maxBase=4 groupWork=204278318 (2.1s)
+   orbit of r4=90: 48 of 48 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r3=48: 4 of 4 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=45: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=38: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=16: 6 of 6 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 44; two-sided queries in total: 11
+   DEAD heights {} per level [r4={}, r3={}, r2={}, r1={}, r0={}]
+   BITS n=264 deadMax=0 deadNodes=0 groupWorkK=204278318 maxQueryWork=31511754 L=8.044 k=5 class=12.75 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.32 total=23.25 perL=2.890 perL2=0.359 nonOrbit=0.00 decided=0.00 orbits=[6, 2, 3, 4, 48] decidedNeg=[0, 0, 0, 0, 0] maxCandNodes=[5, 4, 3, 2, 1] classes=[6, 2, 3, 4, 48]
+   INVOCATIONS 1
+   |Aut| = 3.42378e+15  ours 6.268s  Traces 3.42378e+15  agree=true  traces 0.002s
+== CHH_cc(4-4)_352-1 n=352
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=96 singletons=0 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=731520 (0.1s)
+   depth 1: roots=[16] refinedClasses=20 mu=72 singletons=2 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=288 maxBase=4 groupWork=342483440 (0.5s)
+   depth 2: roots=[16, 38] refinedClasses=24 mu=72 singletons=4 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=333672688 (0.5s)
+   depth 3: roots=[16, 38, 45] refinedClasses=28 mu=72 singletons=5 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=333432912 (0.5s)
+   depth 4: roots=[16, 38, 45, 48] refinedClasses=42 mu=72 singletons=25 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=12 maxBase=2 groupWork=333172816 (0.6s)
+   depth 5: roots=[16, 38, 45, 48, 90] refinedClasses=72 mu=48 singletons=48 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=288 maxBase=4 groupWork=343361264 (0.6s)
+   depth 6: roots=[16, 38, 45, 48, 90, 178] refinedClasses=102 mu=24 singletons=71 ours=EXACT |Aut(H)|=1.711891286065152E15 maxT=288 maxBase=4 groupWork=317391682 (3.6s)
+   orbit of r5=178: 48 of 48 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r4=90: 72 of 72 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r3=48: 4 of 4 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=45: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=38: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=16: 8 of 8 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 59; two-sided queries in total: 16
+   DEAD heights {} per level [r5={}, r4={}, r3={}, r2={}, r1={}, r0={}]
+   BITS n=352 deadMax=0 deadNodes=0 groupWorkK=317391682 maxQueryWork=54228302 L=8.459 k=6 class=19.34 series=8.17 seriesAll=8.17 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.58 total=30.09 perL=3.558 perL2=0.421 nonOrbit=0.00 decided=0.00 orbits=[8, 2, 3, 4, 72, 48] decidedNeg=[0, 0, 0, 0, 0, 0] maxCandNodes=[6, 5, 4, 3, 2, 1] classes=[8, 2, 3, 4, 72, 48]
+   INVOCATIONS 1
+   |Aut| = 1.13593e+21  ours 8.285s  Traces 1.13593e+21  agree=true  traces 0.007s
+== CHH_cc(5-4)_440-1 n=440
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=144 singletons=0 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1000800 (0.1s)
+   depth 1: roots=[38] refinedClasses=20 mu=108 singletons=2 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=10368 maxBase=6 groupWork=451321880 (0.6s)
+   depth 2: roots=[38, 16] refinedClasses=24 mu=108 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=288 maxBase=4 groupWork=16474280 (0.0s)
+   depth 3: roots=[38, 16, 60] refinedClasses=28 mu=108 singletons=5 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=12 maxBase=2 groupWork=4420200 (0.0s)
+   depth 4: roots=[38, 16, 60, 67] refinedClasses=32 mu=108 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=12 maxBase=2 groupWork=4092160 (0.0s)
+   depth 5: roots=[38, 16, 60, 67, 70] refinedClasses=46 mu=108 singletons=26 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=12 maxBase=2 groupWork=3736320 (0.0s)
+   depth 6: roots=[38, 16, 60, 67, 70, 112] refinedClasses=76 mu=72 singletons=48 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=288 maxBase=4 groupWork=483261300 (0.6s)
+   depth 7: roots=[38, 16, 60, 67, 70, 112, 222] refinedClasses=106 mu=36 singletons=70 ours=STOP_TIME |Aut(H)|=4.259733324941639E20 maxT=10368 maxBase=6 groupWork=4507769668 (42.1s)
+   depth 8: roots=[38, 16, 60, 67, 70, 112, 222, 332] refinedClasses=128 mu=24 singletons=92 ours=EXACT |Aut(H)|=1.183259256928233E19 maxT=288 maxBase=4 groupWork=763213172 (5.7s)
+   orbit of r7=332: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r6=222: 72 of 72 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r5=112: 108 of 108 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r4=70: 4 of 4 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r3=67: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=60: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=16: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=38: 8 of 8 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 72; two-sided queries in total: 18
+   DEAD heights {} per level [r7={}, r6={}, r5={}, r4={}, r3={}, r2={}, r1={}, r0={}]
+   BITS n=440 deadMax=0 deadNodes=0 groupWorkK=763213172 maxQueryWork=109550332 L=8.781 k=8 class=27.26 series=8.17 seriesAll=13.34 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=3.00 total=38.43 perL=4.377 perL2=0.498 nonOrbit=0.00 decided=0.00 orbits=[8, 3, 2, 3, 4, 108, 72, 36] decidedNeg=[0, 0, 0, 0, 0, 0, 0, 0] maxCandNodes=[8, 7, 6, 5, 4, 3, 2, 1] classes=[8, 3, 2, 3, 4, 108, 72, 36]
+   INVOCATIONS 1
+   |Aut| = 1.90792e+27  ours 52.6s  Traces 1.90792e+27  agree=true  traces 0.025s
+== CHH_cc(5-5)_550-1 n=550
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=180 singletons=0 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1296000 (0.1s)
+   depth 1: roots=[38] refinedClasses=20 mu=144 singletons=2 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=10368 maxBase=6 groupWork=584445600 (0.7s)
+   depth 2: roots=[38, 16] refinedClasses=24 mu=144 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=288 maxBase=4 groupWork=21333600 (0.0s)
+   depth 3: roots=[38, 16, 60] refinedClasses=28 mu=144 singletons=5 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=12 maxBase=2 groupWork=5724000 (0.0s)
+   depth 4: roots=[38, 16, 60, 67] refinedClasses=32 mu=144 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=12 maxBase=2 groupWork=5299200 (0.0s)
+   depth 5: roots=[38, 16, 60, 67, 70] refinedClasses=46 mu=144 singletons=26 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=12 maxBase=2 groupWork=4838400 (0.0s)
+   depth 6: roots=[38, 16, 60, 67, 70, 112] refinedClasses=76 mu=108 singletons=48 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=288 maxBase=4 groupWork=39600000 (0.1s)
+   depth 7: roots=[38, 16, 60, 67, 70, 112, 222] refinedClasses=106 mu=72 singletons=70 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=288 maxBase=4 groupWork=660567600 (0.8s)
+   depth 8: roots=[38, 16, 60, 67, 70, 112, 222, 332] refinedClasses=136 mu=36 singletons=92 ours=STOP_TIME |Aut(H)|=3.533193209039593E25 maxT=10368 maxBase=6 groupWork=4519859574 (37.4s)
+   depth 9: roots=[38, 16, 60, 67, 70, 112, 222, 332, 442] refinedClasses=158 mu=24 singletons=114 ours=EXACT |Aut(H)|=9.814425580665536E23 maxT=288 maxBase=4 groupWork=1282955224 (8.2s)
+   orbit of r8=442: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r7=332: 72 of 72 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r6=222: 108 of 108 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r5=112: 144 of 144 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r4=70: 4 of 4 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r3=67: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=60: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=16: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=38: 10 of 10 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 90; two-sided queries in total: 22
+   DEAD heights {} per level [r8={}, r7={}, r6={}, r5={}, r4={}, r3={}, r2={}, r1={}, r0={}]
+   BITS n=550 deadMax=0 deadNodes=0 groupWorkK=1282955224 maxQueryWork=185928092 L=9.103 k=9 class=34.76 series=8.17 seriesAll=13.34 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=3.17 total=46.10 perL=5.064 perL2=0.556 nonOrbit=0.00 decided=0.00 orbits=[10, 3, 2, 3, 4, 144, 108, 72, 36] decidedNeg=[0, 0, 0, 0, 0, 0, 0, 0, 0] maxCandNodes=[9, 8, 7, 6, 5, 4, 3, 2, 1] classes=[10, 3, 2, 3, 4, 144, 108, 72, 36]
+   INVOCATIONS 1
+   |Aut| = 2.84852e+34  ours 51.429s  Traces 2.84852e+34  agree=true  traces 0.111s
+== CHH_cc(6-5)_660-1 n=660
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=180 singletons=0 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1695600 (0.1s)
+   depth 1: roots=[16] refinedClasses=20 mu=144 singletons=1 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=10368 maxBase=6 groupWork=786230880 (0.9s)
+   depth 2: roots=[16, 60] refinedClasses=24 mu=144 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=10368 maxBase=6 groupWork=765808320 (0.8s)
+   depth 3: roots=[16, 60, 38] refinedClasses=28 mu=144 singletons=4 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=288 maxBase=4 groupWork=29070120 (0.0s)
+   depth 4: roots=[16, 60, 38, 82] refinedClasses=32 mu=144 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=12 maxBase=2 groupWork=8647560 (0.0s)
+   depth 5: roots=[16, 60, 38, 82, 89] refinedClasses=36 mu=144 singletons=7 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=12 maxBase=2 groupWork=8091780 (0.0s)
+   depth 6: roots=[16, 60, 38, 82, 89, 92] refinedClasses=50 mu=144 singletons=27 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=12 maxBase=2 groupWork=7488900 (0.0s)
+   depth 7: roots=[16, 60, 38, 82, 89, 92, 134] refinedClasses=80 mu=108 singletons=49 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=10368 maxBase=6 groupWork=790865520 (0.8s)
+   depth 8: roots=[16, 60, 38, 82, 89, 92, 134, 266] refinedClasses=110 mu=72 singletons=71 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=10368 maxBase=6 groupWork=2341194990 (3.1s)
+   depth 9: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398] refinedClasses=140 mu=36 singletons=93 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4564706452 (189.1s)
+   depth 10: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398, 156] refinedClasses=162 mu=36 singletons=115 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4755777162 (139.6s)
+   depth 11: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398, 156, 288] refinedClasses=184 mu=36 singletons=137 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4837544408 (111.7s)
+   depth 12: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398, 156, 288, 420] refinedClasses=206 mu=36 singletons=159 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4810029766 (85.4s)
+   depth 13: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398, 156, 288, 420, 530] refinedClasses=228 mu=36 singletons=181 ours=STOP_TIME |Aut(H)|=4.239831850847512E26 maxT=10368 maxBase=6 groupWork=4518047887 (38.2s)
+   depth 14: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398, 156, 288, 420, 530, 552] refinedClasses=250 mu=24 singletons=203 ours=EXACT |Aut(H)|=1.1777310696798644E25 maxT=288 maxBase=4 groupWork=1408319122 (16.9s)
+   orbit of r13=552: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r12=530: 36 of 36 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r11=420: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r10=288: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r9=156: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r8=398: 72 of 72 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r7=266: 108 of 108 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r6=134: 144 of 144 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r5=92: 4 of 4 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r4=89: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r3=82: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=38: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=60: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=16: 15 of 15 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 110; two-sided queries in total: 39
+   DEAD heights {} per level [r13={}, r12={}, r11={}, r10={}, r9={}, r8={}, r7={}, r6={}, r5={}, r4={}, r3={}, r2={}, r1={}, r0={}]
+   BITS n=660 deadMax=0 deadNodes=0 groupWorkK=1408319122 maxQueryWork=235772142 L=9.366 k=14 class=57.02 series=8.17 seriesAll=13.34 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=3.81 total=69.00 perL=7.367 perL2=0.787 nonOrbit=0.00 decided=0.00 orbits=[15, 2, 3, 2, 3, 4, 144, 108, 72, 36, 36, 36, 36, 36] decidedNeg=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] maxCandNodes=[14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1] classes=[15, 2, 3, 2, 3, 4, 144, 108, 72, 36, 36, 36, 36, 36]
+   INVOCATIONS 1
+   |Aut| = 1.72239e+42  ours 590.915s  Traces 1.72239e+42  agree=true  traces 0.762s
+== CHH_cc(6-6)_792-1 n=792
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=216 singletons=0 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2112480 (0.1s)
+   depth 1: roots=[16] refinedClasses=20 mu=180 singletons=1 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=10368 maxBase=6 groupWork=979533504 (1.0s)
+   depth 2: roots=[16, 60] refinedClasses=24 mu=180 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=10368 maxBase=6 groupWork=954089856 (0.9s)
+   depth 3: roots=[16, 60, 38] refinedClasses=28 mu=180 singletons=4 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=288 maxBase=4 groupWork=36217296 (0.0s)
+   depth 4: roots=[16, 60, 38, 82] refinedClasses=32 mu=180 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=12 maxBase=2 groupWork=10773648 (0.0s)
+   depth 5: roots=[16, 60, 38, 82, 89] refinedClasses=36 mu=180 singletons=7 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=12 maxBase=2 groupWork=10081224 (0.0s)
+   depth 6: roots=[16, 60, 38, 82, 89, 92] refinedClasses=50 mu=180 singletons=27 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=12 maxBase=2 groupWork=9330120 (0.0s)
+   depth 7: roots=[16, 60, 38, 82, 89, 92, 134] refinedClasses=80 mu=144 singletons=49 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=10368 maxBase=6 groupWork=985307616 (1.2s)
+   depth 8: roots=[16, 60, 38, 82, 89, 92, 134, 266] refinedClasses=110 mu=108 singletons=71 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=10368 maxBase=6 groupWork=1961285112 (2.7s)
+   depth 9: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398] refinedClasses=140 mu=72 singletons=93 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=10368 maxBase=6 groupWork=3892778388 (4.1s)
+   depth 10: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398, 530] refinedClasses=170 mu=36 singletons=115 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4500016632 (5.6s)
+   depth 11: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398, 530, 156] refinedClasses=192 mu=36 singletons=137 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4500004896 (5.4s)
+   depth 12: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398, 530, 156, 288] refinedClasses=214 mu=36 singletons=159 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4628676798 (150.2s)
+   depth 13: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398, 530, 156, 288, 420] refinedClasses=236 mu=36 singletons=181 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4586324714 (112.8s)
+   depth 14: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398, 530, 156, 288, 420, 552] refinedClasses=258 mu=36 singletons=203 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4862292718 (76.3s)
+   depth 15: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398, 530, 156, 288, 420, 552, 662] refinedClasses=280 mu=36 singletons=225 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4511613346 (37.0s)
+   depth 16: roots=[16, 60, 38, 82, 89, 92, 134, 266, 398, 530, 156, 288, 420, 552, 662, 684] refinedClasses=302 mu=24 singletons=247 ours=EXACT |Aut(H)|=9.768572584352667E29 maxT=288 maxBase=4 groupWork=2166281850 (25.4s)
+   orbit of r15=684: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r14=662: 36 of 36 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r13=552: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r12=420: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r11=288: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r10=156: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r9=530: 72 of 72 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r8=398: 108 of 108 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r7=266: 144 of 144 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r6=134: 180 of 180 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r5=92: 4 of 4 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r4=89: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r3=82: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=38: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=60: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=16: 18 of 18 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 132; two-sided queries in total: 47
+   DEAD heights {} per level [r15={}, r14={}, r13={}, r12={}, r11={}, r10={}, r9={}, r8={}, r7={}, r6={}, r5={}, r4={}, r3={}, r2={}, r1={}, r0={}]
+   BITS n=792 deadMax=0 deadNodes=0 groupWorkK=2166281850 maxQueryWork=367302194 L=9.629 k=16 class=69.95 series=8.17 seriesAll=13.34 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=4.00 total=82.12 perL=8.528 perL2=0.886 nonOrbit=0.00 decided=0.00 orbits=[18, 2, 3, 2, 3, 4, 180, 144, 108, 72, 36, 36, 36, 36, 36, 36] decidedNeg=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] maxCandNodes=[16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1] classes=[18, 2, 3, 2, 3, 4, 180, 144, 108, 72, 36, 36, 36, 36, 36, 36]
+   INVOCATIONS 1
+   |Aut| = 1.11089e+51  ours 428.209s  Traces 1.11089e+51  agree=true  traces 11.89s
+== CHH_cc(7-6)_924-1 n=924
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=288 singletons=0 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2676240 (0.1s)
+   depth 1: roots=[38] refinedClasses=20 mu=240 singletons=1 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=1212745590 (1.2s)
+   depth 2: roots=[38, 82] refinedClasses=24 mu=240 singletons=3 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=1212745590 (1.1s)
+   depth 3: roots=[38, 82, 111] refinedClasses=28 mu=240 singletons=4 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=1212745590 (1.1s)
+   depth 4: roots=[38, 82, 111, 114] refinedClasses=42 mu=240 singletons=24 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=1212745590 (1.3s)
+   depth 5: roots=[38, 82, 111, 114, 156] refinedClasses=72 mu=192 singletons=46 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=1212745590 (1.5s)
+   depth 6: roots=[38, 82, 111, 114, 156, 310] refinedClasses=102 mu=144 singletons=68 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=1212745590 (1.5s)
+   depth 7: roots=[38, 82, 111, 114, 156, 310, 464] refinedClasses=132 mu=96 singletons=90 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=1212745590 (1.1s)
+   depth 8: roots=[38, 82, 111, 114, 156, 310, 464, 618] refinedClasses=162 mu=48 singletons=112 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=1212745590 (1.1s)
+   depth 9: roots=[38, 82, 111, 114, 156, 310, 464, 618, 2] refinedClasses=184 mu=48 singletons=134 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4500008352 (5.1s)
+   depth 10: roots=[38, 82, 111, 114, 156, 310, 464, 618, 2, 772] refinedClasses=206 mu=36 singletons=156 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4500008352 (4.2s)
+   depth 11: roots=[38, 82, 111, 114, 156, 310, 464, 618, 2, 772, 46] refinedClasses=228 mu=36 singletons=178 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4500038088 (5.1s)
+   depth 12: roots=[38, 82, 111, 114, 156, 310, 464, 618, 2, 772, 46, 178] refinedClasses=250 mu=36 singletons=200 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4500023220 (4.8s)
+   depth 13: roots=[38, 82, 111, 114, 156, 310, 464, 618, 2, 772, 46, 178, 200] refinedClasses=272 mu=36 singletons=222 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4500008352 (4.5s)
+   depth 14: roots=[38, 82, 111, 114, 156, 310, 464, 618, 2, 772, 46, 178, 200, 332] refinedClasses=294 mu=36 singletons=244 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4500038088 (5.3s)
+   depth 15: roots=[38, 82, 111, 114, 156, 310, 464, 618, 2, 772, 46, 178, 200, 332, 354] refinedClasses=316 mu=36 singletons=266 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4500023220 (4.2s)
+   depth 16: roots=[38, 82, 111, 114, 156, 310, 464, 618, 2, 772, 46, 178, 200, 332, 354, 486] refinedClasses=338 mu=36 singletons=288 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4500008352 (4.2s)
+   depth 17: roots=[38, 82, 111, 114, 156, 310, 464, 618, 2, 772, 46, 178, 200, 332, 354, 486, 508] refinedClasses=360 mu=36 singletons=310 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4500008352 (4.2s)
+   depth 18: roots=[38, 82, 111, 114, 156, 310, 464, 618, 2, 772, 46, 178, 200, 332, 354, 486, 508, 640] refinedClasses=382 mu=36 singletons=332 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4523563568 (125.3s)
+   depth 19: roots=[38, 82, 111, 114, 156, 310, 464, 618, 2, 772, 46, 178, 200, 332, 354, 486, 508, 640, 662] refinedClasses=404 mu=36 singletons=354 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4610862906 (77.5s)
+   depth 20: roots=[38, 82, 111, 114, 156, 310, 464, 618, 2, 772, 46, 178, 200, 332, 354, 486, 508, 640, 662, 794] refinedClasses=426 mu=36 singletons=376 ours=STOP_TIME |Aut(H)|=null maxT=10368 maxBase=6 groupWork=4504022796 (37.4s)
+   depth 21: roots=[38, 82, 111, 114, 156, 310, 464, 618, 2, 772, 46, 178, 200, 332, 354, 486, 508, 640, 662, 794, 816] refinedClasses=448 mu=24 singletons=398 ours=EXACT |Aut(H)|=1.6280954307254445E29 maxT=288 maxBase=4 groupWork=2256101696 (45.7s)
+   orbit of r20=816: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r19=794: 36 of 36 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r18=662: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r17=640: 36 of 36 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r16=508: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r15=486: 36 of 36 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r14=354: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r13=332: 36 of 36 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r12=200: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r11=178: 36 of 36 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r10=46: 36 of 36 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r9=772: 48 of 48 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r8=2: 48 of 48 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r7=618: 96 of 96 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r6=464: 144 of 144 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r5=310: 192 of 192 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r4=156: 240 of 240 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r3=114: 4 of 4 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=111: 3 of 3 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=82: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=38: 18 of 18 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 149; two-sided queries in total: 66
+   DEAD heights {} per level [r20={}, r19={}, r18={}, r17={}, r16={}, r15={}, r14={}, r13={}, r12={}, r11={}, r10={}, r9={}, r8={}, r7={}, r6={}, r5={}, r4={}, r3={}, r2={}, r1={}, r0={}]
+   BITS n=924 deadMax=0 deadNodes=0 groupWorkK=2256101696 maxQueryWork=467367074 L=9.852 k=21 class=106.04 series=8.17 seriesAll=13.34 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=4.39 total=118.60 perL=12.039 perL2=1.222 nonOrbit=0.00 decided=0.00 orbits=[18, 2, 3, 4, 240, 192, 144, 96, 48, 48, 36, 36, 36, 36, 36, 36, 36, 36, 36, 36, 36] decidedNeg=[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] maxCandNodes=[21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1] classes=[18, 2, 3, 4, 240, 192, 144, 96, 48, 48, 36, 36, 36, 36, 36, 36, 36, 36, 36, 36, 36]
+   INVOCATIONS 1
+   |Aut| = 1.35869e+61  ours 346.374s  Traces 1.35869e+61  agree=true  traces 217.733s
+== pg2-2 n=14
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=14 singletons=0 ours=EXACT |Aut(H)|=336.0 maxT=336 maxBase=3 groupWork=289668 closure=0/14 (0.1s)
+   generators known at the end: 5; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=14 deadMax=0 deadNodes=0 groupWorkK=289668 maxQueryWork=0 L=3.807 k=0 class=0.00 series=8.39 seriesAll=8.39 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=8.39 perL=2.204 perL2=0.579 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 336.000  ours 0.27s  Traces 336.000  agree=true  traces 0.001s
+== pg2-3 n=26
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=26 singletons=0 ours=EXACT |Aut(H)|=11232.0 maxT=11232 maxBase=5 groupWork=15969392 closure=0/26 (1.0s)
+   generators known at the end: 5; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=26 deadMax=0 deadNodes=0 groupWorkK=15969392 maxQueryWork=0 L=4.700 k=0 class=0.00 series=13.46 seriesAll=13.46 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=13.46 perL=2.863 perL2=0.609 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 11232.0  ours 1.134s  Traces 11232.0  agree=true  traces 0.001s
+== pg2-4 n=42
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=42 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=30780792 closure=0/42 (0.3s)
+   depth 1: roots=[0] refinedClasses=4 mu=20 singletons=1 ours=EXACT |Aut(H)|=5760.0 maxT=5760 maxBase=5 groupWork=1511825056 closure=1/42 (4.2s)
+   orbit of r0=0: 42 of 42 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 11; two-sided queries in total: 2
+   DEAD heights {} per level [r0={}]
+   BITS n=42 deadMax=0 deadNodes=0 groupWorkK=1511825056 maxQueryWork=22504973 L=5.392 k=1 class=5.39 series=12.49 seriesAll=12.49 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=17.88 perL=3.317 perL2=0.615 nonOrbit=0.00 decided=0.00 orbits=[42] decidedNeg=[0] maxCandNodes=[1] classes=[42]
+   INVOCATIONS 1
+   |Aut| = 241920  ours 4.685s  Traces 241920  agree=true  traces 0.001s
+== pg2-5 n=62
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=62 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=302160348 closure=0/62 (1.1s)
+   depth 1: roots=[0] refinedClasses=4 mu=30 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=12000 maxBase=6 groupWork=4500084183 closure=1/62 (12.0s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=25 singletons=3 ours=EXACT |Aut(H)|=400.0 maxT=400 maxBase=4 groupWork=81498178 closure=3/62 (0.7s)
+   orbit of r1=1: 30 of 30 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 62 of 62 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 10; two-sided queries in total: 4
+   DEAD heights {} per level [r1={}, r0={}]
+   BITS n=62 deadMax=0 deadNodes=0 groupWorkK=81498178 maxQueryWork=10217673 L=5.954 k=2 class=10.86 series=8.64 seriesAll=13.55 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=1.00 total=20.50 perL=3.444 perL2=0.578 nonOrbit=0.00 decided=0.00 orbits=[62, 30] decidedNeg=[0, 0] maxCandNodes=[2, 1] classes=[62, 30]
+   INVOCATIONS 1
+   |Aut| = 744000  ours 13.94s  Traces 744000  agree=true  traces 0.001s
+== pg2-7 n=114
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=114 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500004194 closure=0/114 (12.7s)
+   depth 1: roots=[0] refinedClasses=4 mu=56 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500000090 closure=1/114 (8.6s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=49 singletons=3 ours=STOP_TIME |Aut(H)|=null maxT=5040 maxBase=6 groupWork=4501602186 closure=3/114 (7.6s)
+   depth 3: roots=[0, 1, 7] refinedClasses=14 mu=36 singletons=6 ours=EXACT |Aut(H)|=36.0 maxT=720 maxBase=5 groupWork=1619113846 closure=6/114 (5.5s)
+   orbit of r2=7: 49 of 49 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 56 of 56 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 114 of 114 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 9; two-sided queries in total: 5
+   DEAD heights {} per level [r2={}, r1={}, r0={}]
+   BITS n=114 deadMax=0 deadNodes=0 groupWorkK=1619113846 maxQueryWork=25411086 L=6.833 k=3 class=18.25 series=9.49 seriesAll=12.30 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=1.58 total=29.33 perL=4.293 perL2=0.628 nonOrbit=0.00 decided=0.00 orbits=[114, 56, 49] decidedNeg=[0, 0, 0] maxCandNodes=[3, 2, 1] classes=[114, 56, 49]
+   INVOCATIONS 1
+   |Aut| = 1.12614e+07  ours 34.602s  Traces 1.12614e+07  agree=true  traces 0.002s
+== pg2-8 n=146
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=146 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500006160 closure=0/146 (12.1s)
+   depth 1: roots=[0] refinedClasses=4 mu=72 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500000320 closure=1/146 (7.3s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=64 singletons=3 ours=STOP_TIME |Aut(H)|=null maxT=9408 maxBase=6 groupWork=4500000320 closure=3/146 (6.6s)
+   depth 3: roots=[0, 1, 8] refinedClasses=14 mu=49 singletons=6 ours=STOP_TIME |Aut(H)|=null maxT=5040 maxBase=6 groupWork=4502969053 closure=6/146 (12.9s)
+   depth 4: roots=[0, 1, 8, 9] refinedClasses=30 mu=24 singletons=14 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=1453449 closure=14/146 (0.2s)
+   orbit of r3=9: 49 of 49 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=8: 64 of 64 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 72 of 72 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 146 of 146 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 8; two-sided queries in total: 7
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=146 deadMax=0 deadNodes=0 groupWorkK=1453449 maxQueryWork=1465706 L=7.190 k=4 class=24.97 series=1.58 seriesAll=13.20 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=28.56 perL=3.972 perL2=0.552 nonOrbit=0.00 decided=0.00 orbits=[146, 72, 64, 49] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[146, 72, 64, 49]
+   INVOCATIONS 1
+   |Aut| = 9.88969e+07  ours 39.29s  Traces 9.88969e+07  agree=true  traces 0.002s
+== pg2-9 n=182
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=182 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500003508 closure=0/182 (10.8s)
+   depth 1: roots=[0] refinedClasses=4 mu=90 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500005510 closure=1/182 (6.7s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=81 singletons=3 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=137669532 closure=3/182 (0.2s)
+   depth 3: roots=[0, 1, 9] refinedClasses=14 mu=64 singletons=6 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=206504298 closure=6/182 (0.3s)
+   depth 4: roots=[0, 1, 9, 10] refinedClasses=52 mu=6 singletons=26 ours=EXACT |Aut(H)|=2.0 maxT=2 maxBase=1 groupWork=2105480 closure=26/182 (0.5s)
+   orbit of r3=10: 64 of 64 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=9: 81 of 81 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 90 of 90 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 182 of 182 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 10; two-sided queries in total: 9
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=182 deadMax=0 deadNodes=0 groupWorkK=2105480 maxQueryWork=2192516 L=7.508 k=4 class=26.34 series=1.00 seriesAll=1.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=29.34 perL=3.908 perL2=0.521 nonOrbit=0.00 decided=0.00 orbits=[182, 90, 81, 64] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[182, 90, 81, 64]
+   INVOCATIONS 1
+   |Aut| = 1.69828e+08  ours 18.7s  Traces 1.69828e+08  agree=true  traces 0.002s
+== pg2-11 n=266
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=266 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=624960882 closure=0/266 (1.9s)
+   depth 1: roots=[0] refinedClasses=4 mu=132 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500006056 closure=1/266 (6.4s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=121 singletons=3 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=237834324 closure=3/266 (0.3s)
+   depth 3: roots=[0, 1, 11] refinedClasses=14 mu=100 singletons=6 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=356751486 closure=6/266 (0.4s)
+   depth 4: roots=[0, 1, 11, 12] refinedClasses=266 mu=1 singletons=266 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=266/266 (0.7s)
+   orbit of r3=12: 100 of 100 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=11: 121 of 121 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 132 of 132 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 266 of 266 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 7
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=266 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.055 k=4 class=28.66 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=30.66 perL=3.806 perL2=0.473 nonOrbit=0.00 decided=0.00 orbits=[266, 132, 121, 100] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[266, 132, 121, 100]
+   INVOCATIONS 1
+   |Aut| = 4.24855e+08  ours 10.337s  Traces 4.24855e+08  agree=true  traces 0.001s
+== pg2-13 n=366
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=366 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=991164600 closure=0/366 (2.5s)
+   depth 1: roots=[0] refinedClasses=4 mu=182 singletons=1 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=991115190 closure=1/366 (1.2s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=169 singletons=3 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=377657100 closure=3/366 (0.3s)
+   depth 3: roots=[0, 1, 13] refinedClasses=14 mu=144 singletons=6 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=566485650 closure=6/366 (0.4s)
+   depth 4: roots=[0, 1, 13, 14] refinedClasses=366 mu=1 singletons=366 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=366/366 (0.9s)
+   orbit of r3=14: 144 of 144 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=13: 169 of 169 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 182 of 182 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 366 of 366 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 7
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=366 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.516 k=4 class=30.59 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=32.59 perL=3.828 perL2=0.449 nonOrbit=0.00 decided=0.00 orbits=[366, 182, 169, 144] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[366, 182, 169, 144]
+   INVOCATIONS 1
+   |Aut| = 1.62107e+09  ours 6.377s  Traces 1.62107e+09  agree=true  traces 0.001s
+== pg2-16 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500015156 closure=0/546 (7.8s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500044640 closure=1/546 (5.5s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=4.0 maxT=4 maxBase=2 groupWork=42937340 closure=14/546 (4.5s)
+   orbit of r3=17: 225 of 225 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=16: 256 of 256 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 272 of 272 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 546 of 546 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 11; two-sided queries in total: 9
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=546 deadMax=0 deadNodes=0 groupWorkK=42937340 maxQueryWork=42843700 L=9.093 k=4 class=32.99 series=2.00 seriesAll=2.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=36.99 perL=4.069 perL2=0.447 nonOrbit=0.00 decided=0.00 orbits=[546, 272, 256, 225] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 3.42172e+10  ours 19.076s  Traces 3.42172e+10  agree=true  traces 0.004s
+== pg2-17 n=614
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=614 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=2104079760 closure=0/614 (3.7s)
+   depth 1: roots=[0] refinedClasses=4 mu=306 singletons=1 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=2103974766 closure=1/614 (2.5s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=289 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1679904 closure=3/614 (0.0s)
+   depth 3: roots=[0, 1, 17] refinedClasses=14 mu=256 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2519856 closure=6/614 (0.0s)
+   depth 4: roots=[0, 1, 17, 18] refinedClasses=614 mu=1 singletons=614 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=614/614 (3.7s)
+   orbit of r3=18: 256 of 256 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=17: 289 of 289 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 306 of 306 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 614 of 614 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 7
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=614 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.262 k=4 class=33.69 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=35.69 perL=3.854 perL2=0.416 nonOrbit=0.00 decided=0.00 orbits=[614, 306, 289, 256] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[614, 306, 289, 256]
+   INVOCATIONS 1
+   |Aut| = 1.39004e+10  ours 11.22s  Traces 1.39004e+10  agree=true  traces 0.002s
+== pg2-19 n=762
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=762 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=2885304618 closure=0/762 (5.8s)
+   depth 1: roots=[0] refinedClasses=4 mu=380 singletons=1 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=2885160600 closure=1/762 (4.0s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=361 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2304288 closure=3/762 (0.0s)
+   depth 3: roots=[0, 1, 19] refinedClasses=14 mu=324 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=3456432 closure=6/762 (0.0s)
+   depth 4: roots=[0, 1, 19, 20] refinedClasses=762 mu=1 singletons=762 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=762/762 (6.1s)
+   orbit of r3=20: 324 of 324 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=19: 361 of 361 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 380 of 380 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 762 of 762 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 7
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=762 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.574 k=4 class=34.98 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=36.98 perL=3.863 perL2=0.403 nonOrbit=0.00 decided=0.00 orbits=[762, 380, 361, 324] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[762, 380, 361, 324]
+   INVOCATIONS 1
+   |Aut| = 3.38681e+10  ours 17.37s  Traces 3.38681e+10  agree=true  traces 0.002s
+== pg2-23 n=1106
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=1106 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500258700 closure=0/1106 (7.4s)
+   depth 1: roots=[0] refinedClasses=4 mu=552 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500009850 closure=1/1106 (5.0s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=529 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=3981600 closure=3/1106 (0.0s)
+   depth 3: roots=[0, 1, 23] refinedClasses=14 mu=484 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=5972400 closure=6/1106 (0.0s)
+   depth 4: roots=[0, 1, 23, 24] refinedClasses=1106 mu=1 singletons=1106 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=1106/1106 (7.3s)
+   orbit of r3=24: 484 of 484 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=23: 529 of 529 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 552 of 552 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 1106 of 1106 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 7
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=1106 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=10.111 k=4 class=37.19 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=39.19 perL=3.875 perL2=0.383 nonOrbit=0.00 decided=0.00 orbits=[1106, 552, 529, 484] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[1106, 552, 529, 484]
+   INVOCATIONS 1
+   |Aut| = 1.56313e+11  ours 21.46s  Traces 1.56313e+11  agree=true  traces 0.003s
+== pg2-25 n=1302
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=1302 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500169002 closure=0/1302 (5.9s)
+   depth 1: roots=[0] refinedClasses=4 mu=650 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500098694 closure=1/1302 (4.9s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=625 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=5062176 closure=3/1302 (0.0s)
+   depth 3: roots=[0, 1, 25] refinedClasses=14 mu=576 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=7593264 closure=6/1302 (0.0s)
+   depth 4: roots=[0, 1, 25, 26] refinedClasses=124 mu=20 singletons=62 ours=EXACT |Aut(H)|=2.0 maxT=2 maxBase=1 groupWork=239944464 closure=62/1302 (28.6s)
+   orbit of r3=26: 576 of 576 candidates, 5 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=25: 625 of 625 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 650 of 650 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 1302 of 1302 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 11; two-sided queries in total: 10
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=1302 deadMax=0 deadNodes=0 groupWorkK=239944464 maxQueryWork=242923658 L=10.347 k=4 class=38.15 series=1.00 seriesAll=1.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=41.15 perL=3.977 perL2=0.384 nonOrbit=0.00 decided=0.00 orbits=[1302, 650, 625, 576] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[1302, 650, 625, 576]
+   INVOCATIONS 1
+   |Aut| = 6.09336e+11  ours 41.922s  Traces 6.09336e+11  agree=true  traces 0.011s
+== pp-2-1 n=14
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=14 singletons=0 ours=EXACT |Aut(H)|=336.0 maxT=336 maxBase=3 groupWork=323274 closure=0/14 (0.2s)
+   generators known at the end: 6; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=14 deadMax=0 deadNodes=0 groupWorkK=323274 maxQueryWork=0 L=3.807 k=0 class=0.00 series=8.39 seriesAll=8.39 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=8.39 perL=2.204 perL2=0.579 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 336.000  ours 0.337s  Traces 336.000  agree=true  traces 0.002s
+== pp-3-1 n=26
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=26 singletons=0 ours=EXACT |Aut(H)|=11232.0 maxT=11232 maxBase=5 groupWork=18215804 closure=0/26 (1.2s)
+   generators known at the end: 7; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=26 deadMax=0 deadNodes=0 groupWorkK=18215804 maxQueryWork=0 L=4.700 k=0 class=0.00 series=13.46 seriesAll=13.46 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=13.46 perL=2.863 perL2=0.609 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 11232.0  ours 1.451s  Traces 11232.0  agree=true  traces 0.001s
+== pp-4-1 n=42
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=42 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=30780792 closure=0/42 (0.3s)
+   depth 1: roots=[0] refinedClasses=4 mu=20 singletons=1 ours=EXACT |Aut(H)|=5760.0 maxT=5760 maxBase=5 groupWork=1511843056 closure=1/42 (4.6s)
+   orbit of r0=0: 42 of 42 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 11; two-sided queries in total: 2
+   DEAD heights {} per level [r0={}]
+   BITS n=42 deadMax=0 deadNodes=0 groupWorkK=1511843056 maxQueryWork=22504973 L=5.392 k=1 class=5.39 series=12.49 seriesAll=12.49 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=17.88 perL=3.317 perL2=0.615 nonOrbit=0.00 decided=0.00 orbits=[42] decidedNeg=[0] maxCandNodes=[1] classes=[42]
+   INVOCATIONS 1
+   |Aut| = 241920  ours 5.16s  Traces 241920  agree=true  traces 0.001s
+== pp-5-1 n=62
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=62 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=302914206 closure=0/62 (1.6s)
+   depth 1: roots=[0] refinedClasses=4 mu=30 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=12000 maxBase=6 groupWork=4500083700 closure=1/62 (13.1s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=25 singletons=3 ours=EXACT |Aut(H)|=400.0 maxT=400 maxBase=5 groupWork=99646322 closure=3/62 (1.1s)
+   orbit of r1=1: 30 of 30 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 62 of 62 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 10; two-sided queries in total: 4
+   DEAD heights {} per level [r1={}, r0={}]
+   BITS n=62 deadMax=0 deadNodes=0 groupWorkK=99646322 maxQueryWork=28365817 L=5.954 k=2 class=10.86 series=8.64 seriesAll=13.55 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=1.00 total=20.50 perL=3.444 perL2=0.578 nonOrbit=0.00 decided=0.00 orbits=[62, 30] decidedNeg=[0, 0] maxCandNodes=[2, 1] classes=[62, 30]
+   INVOCATIONS 1
+   |Aut| = 744000  ours 16.07s  Traces 744000  agree=true  traces 0.001s
+== pp-7-1 n=114
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=114 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500003168 closure=0/114 (12.3s)
+   depth 1: roots=[0] refinedClasses=4 mu=56 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500004194 closure=1/114 (9.6s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=49 singletons=3 ours=STOP_TIME |Aut(H)|=null maxT=5040 maxBase=7 groupWork=4501171746 closure=3/114 (8.0s)
+   depth 3: roots=[0, 1, 2] refinedClasses=14 mu=36 singletons=6 ours=EXACT |Aut(H)|=36.0 maxT=720 maxBase=5 groupWork=1619113846 closure=6/114 (4.2s)
+   orbit of r2=2: 49 of 49 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 56 of 56 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 114 of 114 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 9; two-sided queries in total: 5
+   DEAD heights {} per level [r2={}, r1={}, r0={}]
+   BITS n=114 deadMax=0 deadNodes=0 groupWorkK=1619113846 maxQueryWork=25411086 L=6.833 k=3 class=18.25 series=9.49 seriesAll=12.30 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=1.58 total=29.33 perL=4.293 perL2=0.628 nonOrbit=0.00 decided=0.00 orbits=[114, 56, 49] decidedNeg=[0, 0, 0] maxCandNodes=[3, 2, 1] classes=[114, 56, 49]
+   INVOCATIONS 1
+   |Aut| = 1.12614e+07  ours 34.269s  Traces 1.12614e+07  agree=true  traces 0.001s
+== pp-8-1 n=146
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=146 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500000320 closure=0/146 (12.3s)
+   depth 1: roots=[0] refinedClasses=4 mu=72 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500003240 closure=1/146 (8.3s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=64 singletons=3 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500004700 closure=3/146 (6.8s)
+   depth 3: roots=[0, 1, 2] refinedClasses=14 mu=49 singletons=6 ours=STOP_TIME |Aut(H)|=null maxT=5040 maxBase=6 groupWork=4500326699 closure=6/146 (13.4s)
+   depth 4: roots=[0, 1, 2, 24] refinedClasses=30 mu=24 singletons=14 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=1453449 closure=14/146 (0.2s)
+   orbit of r3=24: 49 of 49 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=2: 64 of 64 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 72 of 72 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 146 of 146 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 8; two-sided queries in total: 7
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=146 deadMax=0 deadNodes=0 groupWorkK=1453449 maxQueryWork=1465706 L=7.190 k=4 class=24.97 series=1.58 seriesAll=12.30 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=28.56 perL=3.972 perL2=0.552 nonOrbit=0.00 decided=0.00 orbits=[146, 72, 64, 49] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[146, 72, 64, 49]
+   INVOCATIONS 1
+   |Aut| = 9.88969e+07  ours 41.279s  Traces 9.88969e+07  agree=true  traces 0.001s
+== pp-9-1 n=182
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=182 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500007512 closure=0/182 (10.8s)
+   depth 1: roots=[0] refinedClasses=4 mu=90 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500005510 closure=1/182 (7.9s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=81 singletons=3 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500007512 closure=3/182 (6.7s)
+   depth 3: roots=[0, 1, 2] refinedClasses=14 mu=64 singletons=6 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=206504298 closure=6/182 (0.2s)
+   depth 4: roots=[0, 1, 2, 27] refinedClasses=52 mu=6 singletons=26 ours=EXACT |Aut(H)|=2.0 maxT=2 maxBase=1 groupWork=2105480 closure=26/182 (0.4s)
+   orbit of r3=27: 64 of 64 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=2: 81 of 81 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 90 of 90 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 182 of 182 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 8; two-sided queries in total: 7
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=182 deadMax=0 deadNodes=0 groupWorkK=2105480 maxQueryWork=2192516 L=7.508 k=4 class=26.34 series=1.00 seriesAll=1.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=29.34 perL=3.908 perL2=0.521 nonOrbit=0.00 decided=0.00 orbits=[182, 90, 81, 64] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[182, 90, 81, 64]
+   INVOCATIONS 1
+   |Aut| = 1.69828e+08  ours 26.321s  Traces 1.69828e+08  agree=true  traces 0.001s
+== pp-9-2 n=182
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=182 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500007512 closure=0/182 (12.9s)
+   depth 1: roots=[0] refinedClasses=4 mu=90 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500005510 closure=1/182 (6.9s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=81 singletons=3 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500007512 closure=3/182 (8.1s)
+   depth 3: roots=[0, 1, 2] refinedClasses=14 mu=64 singletons=6 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=206504298 closure=6/182 (0.3s)
+   depth 4: roots=[0, 1, 2, 27] refinedClasses=30 mu=35 singletons=14 ours=EXACT |Aut(H)|=1.0 maxT=1 maxBase=1 groupWork=2403346 closure=14/182 (1.6s)
+   orbit of r3=27: 1 of 64 candidates, 0 two-sided queries, 63 ruled out by fingerprint
+   orbit of r2=2: 48 of 81 candidates, 3 two-sided queries, 8 ruled out by fingerprint
+   orbit of r1=1: 72 of 90 candidates, 1 two-sided queries, 3 ruled out by fingerprint
+   orbit of r0=0: 90 of 182 candidates, 1 two-sided queries, 3 ruled out by fingerprint
+   generators known at the end: 5; two-sided queries in total: 5
+   DEAD heights {0=77} per level [r3={0=63}, r2={0=8}, r1={0=3}, r0={0=3}]
+   BITS n=182 deadMax=0 deadNodes=77 groupWorkK=2403346 maxQueryWork=2402400 L=7.508 k=4 class=26.34 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=26.34 tuple=2.00 total=28.34 perL=3.775 perL2=0.503 nonOrbit=21.87 decided=13.17 orbits=[90, 72, 48, 1] decidedNeg=[3, 3, 8, 63] maxCandNodes=[4, 3, 2, 0] classes=[182, 90, 81, 64]
+   INVOCATIONS 1
+   |Aut| = 311040  ours 30.067s  Traces 311040  agree=true  traces 0.003s
+== pp-9-3 n=182
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=182 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500007512 closure=0/182 (12.8s)
+   depth 1: roots=[0] refinedClasses=4 mu=90 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500005510 closure=1/182 (6.9s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=81 singletons=3 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500007512 closure=3/182 (7.2s)
+   depth 3: roots=[0, 1, 2] refinedClasses=14 mu=64 singletons=6 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=206504298 closure=6/182 (0.2s)
+   depth 4: roots=[0, 1, 2, 27] refinedClasses=52 mu=6 singletons=26 ours=EXACT |Aut(H)|=1.0 maxT=1 maxBase=1 groupWork=2083081 closure=26/182 (0.5s)
+   orbit of r3=27: 6 of 64 candidates, 2 two-sided queries, 20 ruled out by fingerprint
+   orbit of r2=2: 64 of 81 candidates, 3 two-sided queries, 4 ruled out by fingerprint
+   orbit of r1=1: 10 of 90 candidates, 1 two-sided queries, 3 ruled out by fingerprint
+   orbit of r0=0: 81 of 182 candidates, 1 two-sided queries, 3 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 7
+   DEAD heights {0=30} per level [r3={0=20}, r2={0=4}, r1={0=3}, r0={0=3}]
+   BITS n=182 deadMax=0 deadNodes=30 groupWorkK=2083081 maxQueryWork=2082080 L=7.508 k=4 class=26.34 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=26.34 tuple=2.00 total=28.34 perL=3.775 perL2=0.503 nonOrbit=23.06 decided=10.71 orbits=[81, 10, 64, 6] decidedNeg=[3, 3, 4, 20] maxCandNodes=[4, 3, 2, 1] classes=[182, 90, 81, 64]
+   INVOCATIONS 1
+   |Aut| = 311040  ours 27.934s  Traces 311040  agree=true  traces 0.003s
+== pp-9-4 n=182
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=182 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500007512 closure=0/182 (11.8s)
+   depth 1: roots=[0] refinedClasses=4 mu=90 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500005510 closure=1/182 (6.9s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=81 singletons=3 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500007512 closure=3/182 (8.0s)
+   depth 3: roots=[0, 1, 2] refinedClasses=14 mu=64 singletons=6 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=206504298 closure=6/182 (0.3s)
+   depth 4: roots=[0, 1, 2, 27] refinedClasses=52 mu=6 singletons=26 ours=EXACT |Aut(H)|=1.0 maxT=1 maxBase=1 groupWork=2083081 closure=26/182 (0.9s)
+   orbit of r3=27: 3 of 64 candidates, 1 two-sided queries, 30 ruled out by fingerprint
+   orbit of r2=2: 16 of 81 candidates, 2 two-sided queries, 7 ruled out by fingerprint
+   orbit of r1=1: 9 of 90 candidates, 1 two-sided queries, 6 ruled out by fingerprint
+   orbit of r0=0: 156 of 182 candidates, 2 two-sided queries, 3 ruled out by fingerprint
+   generators known at the end: 6; two-sided queries in total: 6
+   DEAD heights {0=46} per level [r3={0=30}, r2={0=7}, r1={0=6}, r0={0=3}]
+   BITS n=182 deadMax=0 deadNodes=46 groupWorkK=2083081 maxQueryWork=2082080 L=7.508 k=4 class=26.34 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=26.34 tuple=2.00 total=28.34 perL=3.775 perL2=0.503 nonOrbit=23.11 decided=12.76 orbits=[156, 9, 16, 3] decidedNeg=[3, 6, 7, 30] maxCandNodes=[4, 3, 2, 1] classes=[182, 90, 81, 64]
+   INVOCATIONS 1
+   |Aut| = 67392.0  ours 28.102s  Traces 67392.0  agree=true  traces 0.004s
+== pp-11-1 n=266
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=266 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=624960882 closure=0/266 (1.6s)
+   depth 1: roots=[0] refinedClasses=4 mu=132 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500006056 closure=1/266 (7.6s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=121 singletons=3 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=237834324 closure=3/266 (0.3s)
+   depth 3: roots=[0, 1, 11] refinedClasses=14 mu=100 singletons=6 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=356751486 closure=6/266 (0.4s)
+   depth 4: roots=[0, 1, 11, 12] refinedClasses=266 mu=1 singletons=266 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=266/266 (0.5s)
+   orbit of r3=12: 100 of 100 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=11: 121 of 121 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 132 of 132 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 266 of 266 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 7
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=266 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.055 k=4 class=28.66 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=30.66 perL=3.806 perL2=0.473 nonOrbit=0.00 decided=0.00 orbits=[266, 132, 121, 100] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[266, 132, 121, 100]
+   INVOCATIONS 1
+   |Aut| = 4.24855e+08  ours 10.798s  Traces 4.24855e+08  agree=true  traces 0.002s
+== pp-13-1 n=366
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=366 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=991164600 closure=0/366 (2.1s)
+   depth 1: roots=[0] refinedClasses=4 mu=182 singletons=1 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=991115190 closure=1/366 (1.4s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=169 singletons=3 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=377657100 closure=3/366 (0.4s)
+   depth 3: roots=[0, 1, 13] refinedClasses=14 mu=144 singletons=6 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=566485650 closure=6/366 (0.6s)
+   depth 4: roots=[0, 1, 13, 14] refinedClasses=366 mu=1 singletons=366 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=366/366 (1.2s)
+   orbit of r3=14: 144 of 144 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=13: 169 of 169 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 182 of 182 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 366 of 366 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 7
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=366 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.516 k=4 class=30.59 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=32.59 perL=3.828 perL2=0.449 nonOrbit=0.00 decided=0.00 orbits=[366, 182, 169, 144] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[366, 182, 169, 144]
+   INVOCATIONS 1
+   |Aut| = 1.62107e+09  ours 6.327s  Traces 1.62107e+09  agree=true  traces 0.002s
+== pp-16-1 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500024984 closure=0/546 (7.2s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500005328 closure=1/546 (5.1s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 17] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 17, 34] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=4.0 maxT=4 maxBase=1 groupWork=35625308 closure=14/546 (3.3s)
+   orbit of r3=34: 225 of 225 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=17: 256 of 256 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 272 of 272 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 546 of 546 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 10; two-sided queries in total: 8
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=546 deadMax=0 deadNodes=0 groupWorkK=35625308 maxQueryWork=35531668 L=9.093 k=4 class=32.99 series=2.00 seriesAll=2.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=36.99 perL=4.069 perL2=0.447 nonOrbit=0.00 decided=0.00 orbits=[546, 272, 256, 225] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 3.42172e+10  ours 16.784s  Traces 3.42172e+10  agree=true  traces 0.003s
+== pp-16-2 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500024984 closure=0/546 (8.6s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500054468 closure=1/546 (5.5s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=2.0 maxT=2 maxBase=2 groupWork=72359808 closure=14/546 (120.9s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 116 ruled out by fingerprint
+   orbit of r2=16: 16 of 256 candidates, 3 two-sided queries, 9 ruled out by fingerprint
+   orbit of r1=1: 9 of 272 candidates, 2 two-sided queries, 7 ruled out by fingerprint
+   orbit of r0=0: 512 of 546 candidates, 3 two-sided queries, 4 ruled out by fingerprint
+   generators known at the end: 9; two-sided queries in total: 8
+   DEAD heights {0=136} per level [r3={0=116}, r2={0=9}, r1={0=7}, r0={0=4}]
+   BITS n=546 deadMax=0 deadNodes=136 groupWorkK=72359808 maxQueryWork=72357146 L=9.093 k=4 class=32.99 series=1.00 seriesAll=1.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=35.99 perL=3.959 perL2=0.435 nonOrbit=28.90 decided=15.51 orbits=[512, 9, 16, 1] decidedNeg=[4, 7, 9, 116] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 147456  ours 136.171s  Traces 147456  agree=true  traces 0.071s
+== pp-16-3 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500024984 closure=0/546 (7.5s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500054468 closure=1/546 (5.4s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=2.0 maxT=2 maxBase=1 groupWork=33598176 closure=14/546 (31.1s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 116 ruled out by fingerprint
+   orbit of r2=16: 144 of 256 candidates, 4 two-sided queries, 2 ruled out by fingerprint
+   orbit of r1=1: 6 of 272 candidates, 1 two-sided queries, 5 ruled out by fingerprint
+   orbit of r0=0: 512 of 546 candidates, 3 two-sided queries, 4 ruled out by fingerprint
+   generators known at the end: 9; two-sided queries in total: 8
+   DEAD heights {0=127} per level [r3={0=116}, r2={0=2}, r1={0=5}, r0={0=4}]
+   BITS n=546 deadMax=0 deadNodes=127 groupWorkK=33598176 maxQueryWork=33595514 L=9.093 k=4 class=32.99 series=1.00 seriesAll=1.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=35.99 perL=3.959 perL2=0.435 nonOrbit=27.82 decided=13.36 orbits=[512, 6, 144, 1] decidedNeg=[4, 5, 2, 116] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 884736  ours 45.126s  Traces 884736  agree=true  traces 0.033s
+== pp-16-4 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500034812 closure=0/546 (7.4s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500005328 closure=1/546 (5.7s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=12.0 maxT=12 maxBase=1 groupWork=35349372 closure=14/546 (21.1s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 26 ruled out by fingerprint
+   orbit of r2=16: 4 of 256 candidates, 2 two-sided queries, 17 ruled out by fingerprint
+   orbit of r1=1: 75 of 272 candidates, 2 two-sided queries, 3 ruled out by fingerprint
+   orbit of r0=0: 256 of 546 candidates, 1 two-sided queries, 5 ruled out by fingerprint
+   generators known at the end: 8; two-sided queries in total: 5
+   DEAD heights {0=51} per level [r3={0=26}, r2={0=17}, r1={0=3}, r0={0=5}]
+   BITS n=546 deadMax=0 deadNodes=51 groupWorkK=35349372 maxQueryWork=34485060 L=9.093 k=4 class=32.99 series=3.58 seriesAll=3.58 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=38.58 perL=4.243 perL2=0.467 nonOrbit=31.61 decided=13.51 orbits=[256, 75, 4, 1] decidedNeg=[5, 3, 17, 26] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 921600  ours 35.728s  Traces 921600  agree=true  traces 0.03s
+== pp-16-5 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500024984 closure=0/546 (7.8s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500054468 closure=1/546 (5.0s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=12.0 maxT=12 maxBase=1 groupWork=35349372 closure=14/546 (21.7s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 26 ruled out by fingerprint
+   orbit of r2=16: 64 of 256 candidates, 4 two-sided queries, 1 ruled out by fingerprint
+   orbit of r1=1: 15 of 272 candidates, 1 two-sided queries, 3 ruled out by fingerprint
+   orbit of r0=0: 80 of 546 candidates, 2 two-sided queries, 5 ruled out by fingerprint
+   generators known at the end: 10; two-sided queries in total: 7
+   DEAD heights {0=35} per level [r3={0=26}, r2={0=1}, r1={0=3}, r0={0=5}]
+   BITS n=546 deadMax=0 deadNodes=35 groupWorkK=35349372 maxQueryWork=34485060 L=9.093 k=4 class=32.99 series=3.58 seriesAll=3.58 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=38.58 perL=4.243 perL2=0.467 nonOrbit=32.28 decided=10.34 orbits=[80, 15, 64, 1] decidedNeg=[5, 3, 1, 26] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 921600  ours 35.85s  Traces 921600  agree=true  traces 0.023s
+== pp-16-6 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500024984 closure=0/546 (8.0s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500005328 closure=1/546 (4.2s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=168.0 maxT=168 maxBase=2 groupWork=3212957052 closure=14/546 (17.3s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 5 ruled out by fingerprint
+   orbit of r2=16: 2 of 256 candidates, 1 two-sided queries, 6 ruled out by fingerprint
+   orbit of r1=1: 3 of 272 candidates, 1 two-sided queries, 6 ruled out by fingerprint
+   orbit of r0=0: 256 of 546 candidates, 2 two-sided queries, 5 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 4
+   DEAD heights {0=22} per level [r3={0=5}, r2={0=6}, r1={0=6}, r0={0=5}]
+   BITS n=546 deadMax=0 deadNodes=22 groupWorkK=3212957052 maxQueryWork=172600747 L=9.093 k=4 class=32.99 series=7.39 seriesAll=7.39 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=42.39 perL=4.662 perL2=0.513 nonOrbit=32.07 decided=10.78 orbits=[256, 3, 2, 1] decidedNeg=[5, 6, 6, 5] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 258048  ours 30.631s  Traces 258048  agree=true  traces 0.04s
+== pp-16-7 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500044640 closure=0/546 (7.7s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500015156 closure=1/546 (5.5s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=168.0 maxT=168 maxBase=2 groupWork=3212957052 closure=14/546 (27.2s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 5 ruled out by fingerprint
+   orbit of r2=16: 32 of 256 candidates, 3 two-sided queries, 1 ruled out by fingerprint
+   orbit of r1=1: 1 of 272 candidates, 0 two-sided queries, 4 ruled out by fingerprint
+   orbit of r0=0: 48 of 546 candidates, 3 two-sided queries, 5 ruled out by fingerprint
+   generators known at the end: 9; two-sided queries in total: 6
+   DEAD heights {0=15} per level [r3={0=5}, r2={0=1}, r1={0=4}, r0={0=5}]
+   BITS n=546 deadMax=0 deadNodes=15 groupWorkK=3212957052 maxQueryWork=172600747 L=9.093 k=4 class=32.99 series=7.39 seriesAll=7.39 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=42.39 perL=4.662 perL2=0.513 nonOrbit=32.68 decided=8.49 orbits=[48, 1, 32, 1] decidedNeg=[5, 4, 1, 5] maxCandNodes=[4, 0, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 258048  ours 41.653s  Traces 258048  agree=true  traces 0.066s
+== pp-16-8 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500024984 closure=0/546 (7.6s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500054468 closure=1/546 (6.0s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=24.0 maxT=24 maxBase=2 groupWork=175685196 closure=14/546 (57.8s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 15 ruled out by fingerprint
+   orbit of r2=16: 2 of 256 candidates, 1 two-sided queries, 14 ruled out by fingerprint
+   orbit of r1=1: 21 of 272 candidates, 2 two-sided queries, 6 ruled out by fingerprint
+   orbit of r0=0: 256 of 546 candidates, 2 two-sided queries, 5 ruled out by fingerprint
+   generators known at the end: 9; two-sided queries in total: 5
+   DEAD heights {0=40} per level [r3={0=15}, r2={0=14}, r1={0=6}, r0={0=5}]
+   BITS n=546 deadMax=0 deadNodes=40 groupWorkK=175685196 maxQueryWork=172015278 L=9.093 k=4 class=32.99 series=4.58 seriesAll=4.58 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=39.58 perL=4.353 perL2=0.479 nonOrbit=31.97 decided=13.30 orbits=[256, 21, 2, 1] decidedNeg=[5, 6, 14, 15] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 258048  ours 72.696s  Traces 258048  agree=true  traces 0.036s
+== pp-16-9 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500024984 closure=0/546 (7.6s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500054468 closure=1/546 (5.2s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=24.0 maxT=24 maxBase=2 groupWork=175685196 closure=14/546 (24.5s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 15 ruled out by fingerprint
+   orbit of r2=16: 32 of 256 candidates, 3 two-sided queries, 2 ruled out by fingerprint
+   orbit of r1=1: 7 of 272 candidates, 1 two-sided queries, 4 ruled out by fingerprint
+   orbit of r0=0: 48 of 546 candidates, 3 two-sided queries, 5 ruled out by fingerprint
+   generators known at the end: 11; two-sided queries in total: 7
+   DEAD heights {0=26} per level [r3={0=15}, r2={0=2}, r1={0=4}, r0={0=5}]
+   BITS n=546 deadMax=0 deadNodes=26 groupWorkK=175685196 maxQueryWork=172015278 L=9.093 k=4 class=32.99 series=4.58 seriesAll=4.58 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=39.58 perL=4.353 perL2=0.479 nonOrbit=32.65 decided=10.49 orbits=[48, 7, 32, 1] decidedNeg=[5, 4, 2, 15] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 258048  ours 38.543s  Traces 258048  agree=true  traces 0.045s
+== pp-16-10 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500024984 closure=0/546 (7.5s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500054468 closure=1/546 (5.4s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=24.0 maxT=24 maxBase=2 groupWork=175685196 closure=14/546 (21.9s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 15 ruled out by fingerprint
+   orbit of r2=16: 1 of 256 candidates, 0 two-sided queries, 22 ruled out by fingerprint
+   orbit of r1=1: 9 of 272 candidates, 2 two-sided queries, 9 ruled out by fingerprint
+   orbit of r0=0: 256 of 546 candidates, 2 two-sided queries, 7 ruled out by fingerprint
+   generators known at the end: 8; two-sided queries in total: 4
+   DEAD heights {0=53} per level [r3={0=15}, r2={0=22}, r1={0=9}, r0={0=7}]
+   BITS n=546 deadMax=0 deadNodes=53 groupWorkK=175685196 maxQueryWork=172015278 L=9.093 k=4 class=32.99 series=4.58 seriesAll=4.58 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=39.58 perL=4.353 perL2=0.479 nonOrbit=32.04 decided=14.85 orbits=[256, 9, 1, 1] decidedNeg=[7, 9, 22, 15] maxCandNodes=[4, 3, 0, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 55296.0  ours 36.165s  Traces 55296.0  agree=true  traces 0.103s
+== pp-16-11 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500054468 closure=0/546 (8.0s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500024984 closure=1/546 (5.0s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=24.0 maxT=24 maxBase=2 groupWork=175685196 closure=14/546 (22.9s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 15 ruled out by fingerprint
+   orbit of r2=16: 16 of 256 candidates, 2 two-sided queries, 3 ruled out by fingerprint
+   orbit of r1=1: 3 of 272 candidates, 1 two-sided queries, 6 ruled out by fingerprint
+   orbit of r0=0: 48 of 546 candidates, 3 two-sided queries, 7 ruled out by fingerprint
+   generators known at the end: 10; two-sided queries in total: 6
+   DEAD heights {0=31} per level [r3={0=15}, r2={0=3}, r1={0=6}, r0={0=7}]
+   BITS n=546 deadMax=0 deadNodes=31 groupWorkK=175685196 maxQueryWork=172015278 L=9.093 k=4 class=32.99 series=4.58 seriesAll=4.58 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=39.58 perL=4.353 perL2=0.479 nonOrbit=32.77 decided=11.81 orbits=[48, 3, 16, 1] decidedNeg=[7, 6, 3, 15] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 55296.0  ours 37.041s  Traces 55296.0  agree=true  traces 0.139s
+== pp-16-12 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500044640 closure=0/546 (7.5s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500015156 closure=1/546 (4.9s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=8.0 maxT=8 maxBase=1 groupWork=34261480 closure=14/546 (42.4s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 33 ruled out by fingerprint
+   orbit of r2=16: 3 of 256 candidates, 1 two-sided queries, 37 ruled out by fingerprint
+   orbit of r1=1: 15 of 272 candidates, 1 two-sided queries, 6 ruled out by fingerprint
+   orbit of r0=0: 256 of 546 candidates, 2 two-sided queries, 7 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 4
+   DEAD heights {0=83} per level [r3={0=33}, r2={0=37}, r1={0=6}, r0={0=7}]
+   BITS n=546 deadMax=0 deadNodes=83 groupWorkK=34261480 maxQueryWork=33881988 L=9.093 k=4 class=32.99 series=3.00 seriesAll=3.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=37.99 perL=4.178 perL2=0.460 nonOrbit=32.00 decided=16.14 orbits=[256, 15, 3, 1] decidedNeg=[7, 6, 37, 33] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 92160.0  ours 56.174s  Traces 92160.0  agree=true  traces 0.06s
+== pp-16-13 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500044640 closure=0/546 (7.7s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500015156 closure=1/546 (6.0s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=8.0 maxT=8 maxBase=1 groupWork=34261480 closure=14/546 (35.7s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 33 ruled out by fingerprint
+   orbit of r2=16: 48 of 256 candidates, 3 two-sided queries, 3 ruled out by fingerprint
+   orbit of r1=1: 15 of 272 candidates, 1 two-sided queries, 3 ruled out by fingerprint
+   orbit of r0=0: 16 of 546 candidates, 1 two-sided queries, 7 ruled out by fingerprint
+   generators known at the end: 8; two-sided queries in total: 5
+   DEAD heights {0=46} per level [r3={0=33}, r2={0=3}, r1={0=3}, r0={0=7}]
+   BITS n=546 deadMax=0 deadNodes=46 groupWorkK=34261480 maxQueryWork=33881988 L=9.093 k=4 class=32.99 series=3.00 seriesAll=3.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=37.99 perL=4.178 perL2=0.460 nonOrbit=32.58 decided=12.09 orbits=[16, 15, 48, 1] decidedNeg=[7, 3, 3, 33] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 92160.0  ours 50.553s  Traces 92160.0  agree=true  traces 0.065s
+== pp-16-14 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500054468 closure=0/546 (7.5s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500024984 closure=1/546 (4.6s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500054468 closure=3/546 (5.8s)
+   depth 3: roots=[0, 1, 2] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 2, 5] refinedClasses=546 mu=1 singletons=546 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=546/546 (35.1s)
+   orbit of r3=5: 1 of 225 candidates, 0 two-sided queries, 224 ruled out by fingerprint
+   orbit of r2=2: 2 of 256 candidates, 1 two-sided queries, 138 ruled out by fingerprint
+   orbit of r1=1: 96 of 272 candidates, 3 two-sided queries, 12 ruled out by fingerprint
+   orbit of r0=0: 12 of 546 candidates, 1 two-sided queries, 13 ruled out by fingerprint
+   generators known at the end: 5; two-sided queries in total: 5
+   DEAD heights {0=387} per level [r3={0=224}, r2={0=138}, r1={0=12}, r0={0=13}]
+   BITS n=546 deadMax=0 deadNodes=387 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=34.99 perL=3.849 perL2=0.423 nonOrbit=32.34 decided=22.44 orbits=[12, 96, 2, 1] decidedNeg=[13, 12, 138, 224] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 2304.00  ours 54.729s  Traces 2304.00  agree=true  traces 0.711s
+== pp-16-15 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500083952 closure=0/546 (6.2s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500083952 closure=1/546 (5.0s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=546 mu=1 singletons=546 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=546/546 (82.9s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 224 ruled out by fingerprint
+   orbit of r2=16: 2 of 256 candidates, 1 two-sided queries, 188 ruled out by fingerprint
+   orbit of r1=1: 6 of 272 candidates, 1 two-sided queries, 37 ruled out by fingerprint
+   orbit of r0=0: 192 of 546 candidates, 2 two-sided queries, 13 ruled out by fingerprint
+   generators known at the end: 4; two-sided queries in total: 4
+   DEAD heights {0=462} per level [r3={0=224}, r2={0=188}, r1={0=37}, r0={0=13}]
+   BITS n=546 deadMax=0 deadNodes=462 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=34.99 perL=3.849 perL2=0.423 nonOrbit=32.34 decided=24.43 orbits=[192, 6, 2, 1] decidedNeg=[13, 37, 188, 224] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 2304.00  ours 95.209s  Traces 2304.00  agree=true  traces 0.266s
+== pp-16-16 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500024984 closure=0/546 (7.9s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500005328 closure=1/546 (4.3s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500054468 closure=3/546 (5.5s)
+   depth 3: roots=[0, 1, 2] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=1 maxBase=2 groupWork=41346396 closure=6/546 (0.1s)
+   depth 4: roots=[0, 1, 2, 3] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=1.0 maxT=1 maxBase=1 groupWork=33262629 closure=14/546 (75.9s)
+   orbit of r3=3: 1 of 225 candidates, 0 two-sided queries, 224 ruled out by fingerprint
+   orbit of r2=2: 2 of 256 candidates, 1 two-sided queries, 158 ruled out by fingerprint
+   orbit of r1=1: 144 of 272 candidates, 3 two-sided queries, 10 ruled out by fingerprint
+   orbit of r0=0: 12 of 546 candidates, 1 two-sided queries, 11 ruled out by fingerprint
+   generators known at the end: 5; two-sided queries in total: 5
+   DEAD heights {0=403} per level [r3={0=224}, r2={0=158}, r1={0=10}, r0={0=11}]
+   BITS n=546 deadMax=0 deadNodes=403 groupWorkK=33262629 maxQueryWork=33257952 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=34.99 perL=3.849 perL2=0.423 nonOrbit=31.88 decided=22.17 orbits=[12, 144, 2, 1] decidedNeg=[11, 10, 158, 224] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 3456.00  ours 95.043s  Traces 3456.00  agree=true  traces 0.31s
+== pp-16-17 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500083952 closure=0/546 (5.7s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500083952 closure=1/546 (5.2s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=546 mu=1 singletons=546 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=546/546 (101.0s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 224 ruled out by fingerprint
+   orbit of r2=16: 2 of 256 candidates, 1 two-sided queries, 214 ruled out by fingerprint
+   orbit of r1=1: 9 of 272 candidates, 2 two-sided queries, 25 ruled out by fingerprint
+   orbit of r0=0: 192 of 546 candidates, 2 two-sided queries, 11 ruled out by fingerprint
+   generators known at the end: 5; two-sided queries in total: 5
+   DEAD heights {0=474} per level [r3={0=224}, r2={0=214}, r1={0=25}, r0={0=11}]
+   BITS n=546 deadMax=0 deadNodes=474 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=34.99 perL=3.849 perL2=0.423 nonOrbit=32.32 decided=23.85 orbits=[192, 9, 2, 1] decidedNeg=[11, 25, 214, 224] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 3456.00  ours 113.245s  Traces 3456.00  agree=true  traces 0.221s
+== pp-16-18 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500083952 closure=0/546 (6.1s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500083952 closure=1/546 (4.9s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500083952 closure=3/546 (3.9s)
+   depth 3: roots=[0, 1, 2] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=1 maxBase=1 groupWork=22201452 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 2, 3] refinedClasses=546 mu=1 singletons=546 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=546/546 (56.0s)
+   orbit of r3=3: 1 of 225 candidates, 0 two-sided queries, 224 ruled out by fingerprint
+   orbit of r2=2: 3 of 256 candidates, 1 two-sided queries, 97 ruled out by fingerprint
+   orbit of r1=1: 16 of 272 candidates, 2 two-sided queries, 28 ruled out by fingerprint
+   orbit of r0=0: 80 of 546 candidates, 1 two-sided queries, 9 ruled out by fingerprint
+   generators known at the end: 4; two-sided queries in total: 4
+   DEAD heights {0=358} per level [r3={0=224}, r2={0=97}, r1={0=28}, r0={0=9}]
+   BITS n=546 deadMax=0 deadNodes=358 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=34.99 perL=3.849 perL2=0.423 nonOrbit=32.68 decided=22.61 orbits=[80, 16, 3, 1] decidedNeg=[9, 28, 97, 224] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 3840.00  ours 72.458s  Traces 3840.00  agree=true  traces 0.369s
+== pp-16-19 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500005328 closure=0/546 (7.7s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500034812 closure=1/546 (5.3s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=30 mu=168 singletons=14 ours=EXACT |Aut(H)|=1.0 maxT=1 maxBase=1 groupWork=34048869 closure=14/546 (18.7s)
+   orbit of r3=17: 3 of 225 candidates, 1 two-sided queries, 81 ruled out by fingerprint
+   orbit of r2=16: 8 of 256 candidates, 2 two-sided queries, 22 ruled out by fingerprint
+   orbit of r1=1: 4 of 272 candidates, 1 two-sided queries, 14 ruled out by fingerprint
+   orbit of r0=0: 40 of 546 candidates, 2 two-sided queries, 11 ruled out by fingerprint
+   generators known at the end: 6; two-sided queries in total: 6
+   DEAD heights {0=128} per level [r3={0=81}, r2={0=22}, r1={0=14}, r0={0=11}]
+   BITS n=546 deadMax=0 deadNodes=128 groupWorkK=34048869 maxQueryWork=34044192 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=34.99 perL=3.849 perL2=0.423 nonOrbit=32.82 decided=18.37 orbits=[40, 4, 8, 3] decidedNeg=[11, 14, 22, 81] maxCandNodes=[4, 3, 2, 1] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 3840.00  ours 32.861s  Traces 3840.00  agree=true  traces 0.292s
+== pp-16-20 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500083952 closure=0/546 (5.7s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500083952 closure=1/546 (3.7s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=546 mu=1 singletons=546 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=546/546 (226.0s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 224 ruled out by fingerprint
+   orbit of r2=16: 1 of 256 candidates, 0 two-sided queries, 255 ruled out by fingerprint
+   orbit of r1=1: 48 of 272 candidates, 4 two-sided queries, 30 ruled out by fingerprint
+   orbit of r0=0: 256 of 546 candidates, 1 two-sided queries, 5 ruled out by fingerprint
+   generators known at the end: 5; two-sided queries in total: 5
+   DEAD heights {0=514} per level [r3={0=224}, r2={0=255}, r1={0=30}, r0={0=5}]
+   BITS n=546 deadMax=0 deadNodes=514 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=34.99 perL=3.849 perL2=0.423 nonOrbit=31.81 decided=23.35 orbits=[256, 48, 1, 1] decidedNeg=[5, 30, 255, 224] maxCandNodes=[4, 3, 0, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 12288.0  ours 236.917s  Traces 12288.0  agree=true  traces 0.319s
+== pp-16-21 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500083952 closure=0/546 (5.4s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500083952 closure=1/546 (4.2s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=546 mu=1 singletons=546 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=546/546 (119.3s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 224 ruled out by fingerprint
+   orbit of r2=16: 8 of 256 candidates, 3 two-sided queries, 87 ruled out by fingerprint
+   orbit of r1=1: 6 of 272 candidates, 1 two-sided queries, 19 ruled out by fingerprint
+   orbit of r0=0: 256 of 546 candidates, 4 two-sided queries, 5 ruled out by fingerprint
+   generators known at the end: 8; two-sided queries in total: 8
+   DEAD heights {0=335} per level [r3={0=224}, r2={0=87}, r1={0=19}, r0={0=5}]
+   BITS n=546 deadMax=0 deadNodes=335 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=34.99 perL=3.849 perL2=0.423 nonOrbit=32.02 decided=21.18 orbits=[256, 6, 8, 1] decidedNeg=[5, 19, 87, 224] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 12288.0  ours 130.195s  Traces 12288.0  agree=true  traces 0.292s
+== pp-16-22 n=546
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=546 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500083952 closure=0/546 (6.2s)
+   depth 1: roots=[0] refinedClasses=4 mu=272 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500083952 closure=1/546 (3.7s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=256 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1415232 closure=3/546 (0.0s)
+   depth 3: roots=[0, 1, 16] refinedClasses=14 mu=225 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2122848 closure=6/546 (0.0s)
+   depth 4: roots=[0, 1, 16, 17] refinedClasses=546 mu=1 singletons=546 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=546/546 (86.7s)
+   orbit of r3=17: 1 of 225 candidates, 0 two-sided queries, 224 ruled out by fingerprint
+   orbit of r2=16: 36 of 256 candidates, 3 two-sided queries, 12 ruled out by fingerprint
+   orbit of r1=1: 4 of 272 candidates, 1 two-sided queries, 12 ruled out by fingerprint
+   orbit of r0=0: 128 of 546 candidates, 3 two-sided queries, 8 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 7
+   DEAD heights {0=256} per level [r3={0=224}, r2={0=12}, r1={0=12}, r0={0=8}]
+   BITS n=546 deadMax=0 deadNodes=256 groupWorkK=0 maxQueryWork=0 L=9.093 k=4 class=32.99 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=32.99 tuple=2.00 total=34.99 perL=3.849 perL2=0.423 nonOrbit=32.38 decided=18.38 orbits=[128, 4, 36, 1] decidedNeg=[8, 12, 12, 224] maxCandNodes=[4, 3, 2, 0] classes=[546, 272, 256, 225]
+   INVOCATIONS 1
+   |Aut| = 18432.0  ours 97.752s  Traces 18432.0  agree=true  traces 0.296s
+== pp-17-1 n=614
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=614 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=2104079760 closure=0/614 (4.5s)
+   depth 1: roots=[0] refinedClasses=4 mu=306 singletons=1 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=2103974766 closure=1/614 (3.2s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=289 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=1679904 closure=3/614 (0.0s)
+   depth 3: roots=[0, 1, 17] refinedClasses=14 mu=256 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2519856 closure=6/614 (0.0s)
+   depth 4: roots=[0, 1, 17, 18] refinedClasses=614 mu=1 singletons=614 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=614/614 (3.0s)
+   orbit of r3=18: 256 of 256 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=17: 289 of 289 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 306 of 306 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 614 of 614 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 7
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=614 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.262 k=4 class=33.69 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=35.69 perL=3.854 perL2=0.416 nonOrbit=0.00 decided=0.00 orbits=[614, 306, 289, 256] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[614, 306, 289, 256]
+   INVOCATIONS 1
+   |Aut| = 1.39004e+10  ours 12.301s  Traces 1.39004e+10  agree=true  traces 0.002s
+== pp-19-1 n=762
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=762 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=2885304618 closure=0/762 (4.7s)
+   depth 1: roots=[0] refinedClasses=4 mu=380 singletons=1 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=2885160600 closure=1/762 (4.2s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=361 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=2304288 closure=3/762 (0.0s)
+   depth 3: roots=[0, 1, 19] refinedClasses=14 mu=324 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=3456432 closure=6/762 (0.0s)
+   depth 4: roots=[0, 1, 19, 20] refinedClasses=762 mu=1 singletons=762 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=762/762 (5.8s)
+   orbit of r3=20: 324 of 324 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=19: 361 of 361 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 380 of 380 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 762 of 762 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 7
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=762 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.574 k=4 class=34.98 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=36.98 perL=3.863 perL2=0.403 nonOrbit=0.00 decided=0.00 orbits=[762, 380, 361, 324] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[762, 380, 361, 324]
+   INVOCATIONS 1
+   |Aut| = 3.38681e+10  ours 16.594s  Traces 3.38681e+10  agree=true  traces 0.001s
+== pp-23-1 n=1106
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=1106 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500258700 closure=0/1106 (7.7s)
+   depth 1: roots=[0] refinedClasses=4 mu=552 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500009850 closure=1/1106 (5.0s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=529 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=3981600 closure=3/1106 (0.0s)
+   depth 3: roots=[0, 1, 23] refinedClasses=14 mu=484 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=5972400 closure=6/1106 (0.0s)
+   depth 4: roots=[0, 1, 23, 24] refinedClasses=1106 mu=1 singletons=1106 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 closure=1106/1106 (6.3s)
+   orbit of r3=24: 484 of 484 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=23: 529 of 529 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 552 of 552 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 1106 of 1106 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 7; two-sided queries in total: 7
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=1106 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=10.111 k=4 class=37.19 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=39.19 perL=3.875 perL2=0.383 nonOrbit=0.00 decided=0.00 orbits=[1106, 552, 529, 484] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[1106, 552, 529, 484]
+   INVOCATIONS 1
+   |Aut| = 1.56313e+11  ours 21.134s  Traces 1.56313e+11  agree=true  traces 0.003s
+== pp-25-1 n=1302
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=1302 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500063540 closure=0/1302 (6.3s)
+   depth 1: roots=[0] refinedClasses=4 mu=650 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500169002 closure=1/1302 (4.9s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=625 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=5062176 closure=3/1302 (0.0s)
+   depth 3: roots=[0, 1, 5] refinedClasses=14 mu=576 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=7593264 closure=6/1302 (0.0s)
+   depth 4: roots=[0, 1, 5, 6] refinedClasses=124 mu=20 singletons=62 ours=EXACT |Aut(H)|=2.0 maxT=2 maxBase=1 groupWork=239944464 closure=62/1302 (23.9s)
+   orbit of r3=6: 576 of 576 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=5: 625 of 625 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 650 of 650 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 1302 of 1302 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 10; two-sided queries in total: 9
+   DEAD heights {} per level [r3={}, r2={}, r1={}, r0={}]
+   BITS n=1302 deadMax=0 deadNodes=0 groupWorkK=239944464 maxQueryWork=242923658 L=10.347 k=4 class=38.15 series=1.00 seriesAll=1.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=2.00 total=41.15 perL=3.977 perL2=0.384 nonOrbit=0.00 decided=0.00 orbits=[1302, 650, 625, 576] decidedNeg=[0, 0, 0, 0] maxCandNodes=[4, 3, 2, 1] classes=[1302, 650, 625, 576]
+   INVOCATIONS 1
+   |Aut| = 6.09336e+11  ours 37.735s  Traces 6.09336e+11  agree=true  traces 0.007s
+== pp-25-3 n=1302
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=1302 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500169002 closure=0/1302 (5.3s)
+   depth 1: roots=[0] refinedClasses=4 mu=650 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500098694 closure=1/1302 (4.9s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=625 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=5062176 closure=3/1302 (0.0s)
+   depth 3: roots=[0, 1, 25] refinedClasses=14 mu=576 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=7593264 closure=6/1302 (0.0s)
+   depth 4: roots=[0, 1, 25, 26] refinedClasses=124 mu=20 singletons=62 ours=EXACT |Aut(H)|=1.0 maxT=1 maxBase=1 groupWork=239767857 closure=62/1302 (38.9s)
+   orbit of r3=26: 96 of 576 candidates, 2 two-sided queries, 7 ruled out by fingerprint
+   orbit of r2=25: 625 of 625 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 5 of 650 candidates, 1 two-sided queries, 2 ruled out by fingerprint
+   orbit of r0=0: 6 of 1302 candidates, 1 two-sided queries, 5 ruled out by fingerprint
+   generators known at the end: 5; two-sided queries in total: 5
+   DEAD heights {0=14} per level [r3={0=7}, r2={}, r1={0=2}, r0={0=5}]
+   BITS n=1302 deadMax=0 deadNodes=14 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=38.15 tuple=2.00 total=40.15 perL=3.880 perL2=0.375 nonOrbit=28.59 decided=7.17 orbits=[6, 5, 625, 96] decidedNeg=[5, 2, 0, 7] maxCandNodes=[4, 3, 2, 1] classes=[1302, 650, 625, 576]
+   INVOCATIONS 1
+   |Aut| = 1.80000e+06  ours 50.978s  Traces 1.80000e+06  agree=true  traces 0.358s
+== pp-25-4 n=1302
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=1302 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500028386 closure=0/1302 (5.1s)
+   depth 1: roots=[0] refinedClasses=4 mu=650 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500028386 closure=1/1302 (4.8s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=625 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=5062176 closure=3/1302 (0.0s)
+   depth 3: roots=[0, 1, 25] refinedClasses=14 mu=576 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=7593264 closure=6/1302 (0.0s)
+   depth 4: roots=[0, 1, 25, 26] refinedClasses=124 mu=20 singletons=62 ours=EXACT |Aut(H)|=1.0 maxT=1 maxBase=1 groupWork=239767857 closure=62/1302 (711.5s)
+   orbit of r3=26: 2 of 576 candidates, 1 two-sided queries, 304 ruled out by fingerprint
+   orbit of r2=25: 150 of 625 candidates, 3 two-sided queries, 4 ruled out by fingerprint
+   orbit of r1=1: 24 of 650 candidates, 4 two-sided queries, 6 ruled out by fingerprint
+   orbit of r0=0: 500 of 1302 candidates, 2 two-sided queries, 5 ruled out by fingerprint
+   generators known at the end: 10; two-sided queries in total: 10
+   DEAD heights {0=319} per level [r3={0=304}, r2={0=4}, r1={0=6}, r0={0=5}]
+   BITS n=1302 deadMax=0 deadNodes=319 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=38.15 tuple=2.00 total=40.15 perL=3.880 perL2=0.375 nonOrbit=37.00 decided=15.97 orbits=[500, 24, 150, 2] decidedNeg=[5, 6, 4, 304] maxCandNodes=[4, 3, 2, 1] classes=[1302, 650, 625, 576]
+   INVOCATIONS 1
+   |Aut| = 3.60000e+06  ours 725.061s  Traces 3.60000e+06  agree=true  traces 0.566s
+== pp-25-5 n=1302
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=1302 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=4436469954 closure=0/1302 (7.4s)
+   depth 1: roots=[0] refinedClasses=4 mu=650 singletons=1 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=4436153568 closure=1/1302 (5.8s)
+   depth 2: roots=[0, 1] refinedClasses=8 mu=625 singletons=3 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=5062176 closure=3/1302 (0.0s)
+   depth 3: roots=[0, 1, 5] refinedClasses=14 mu=576 singletons=6 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=7593264 closure=6/1302 (0.0s)
+   depth 4: roots=[0, 1, 5, 6] refinedClasses=124 mu=20 singletons=62 ours=EXACT |Aut(H)|=1.0 maxT=1 maxBase=1 groupWork=239767857 closure=62/1302 (858.8s)
+   orbit of r3=6: 480 of 576 candidates, 4 two-sided queries, 8 ruled out by fingerprint
+   orbit of r2=5: 625 of 625 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=1: 2 of 650 candidates, 1 two-sided queries, 2 ruled out by fingerprint
+   orbit of r0=0: 6 of 1302 candidates, 2 two-sided queries, 5 ruled out by fingerprint
+   generators known at the end: 8; two-sided queries in total: 8
+   DEAD heights {0=20} per level [r3={0=8}, r2={}, r1={0=5}, r0={0=7}]
+   BITS n=1302 deadMax=0 deadNodes=20 groupWorkK=239767857 maxQueryWork=239750280 L=10.347 k=4 class=38.15 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3] refClassBits=38.15 tuple=2.58 total=40.73 perL=3.937 perL2=0.381 nonOrbit=26.28 decided=8.34 orbits=[6, 2, 625, 480] decidedNeg=[5, 5, 0, 8] maxCandNodes=[6, 3, 2, 1] classes=[1302, 650, 625, 576]
+   INVOCATIONS 1
+   |Aut| = 3.60000e+06  ours 874.133s  Traces 3.60000e+06  agree=true  traces 0.151s
+== sts-7 n=7
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=7 singletons=0 ours=EXACT |Aut(H)|=5040.0 maxT=5040 maxBase=6 groupWork=4164601 (0.4s)
+   generators known at the end: 6; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=7 deadMax=0 deadNodes=0 groupWorkK=4164601 maxQueryWork=0 L=2.807 k=0 class=0.00 series=12.30 seriesAll=12.30 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=12.30 perL=4.381 perL2=1.561 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 5040.00  ours 0.555s  Traces 5040.00  agree=true  traces 0.001s
+== sts-9 n=12
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=12 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=9423840 (0.1s)
+   depth 1: roots=[0] refinedClasses=3 mu=9 singletons=1 ours=EXACT |Aut(H)|=2592.0 maxT=1296 maxBase=6 groupWork=18626118 (0.2s)
+   orbit of r0=0: 12 of 12 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 10; two-sided queries in total: 1
+   DEAD heights {} per level [r0={}]
+   BITS n=12 deadMax=0 deadNodes=0 groupWorkK=18626118 maxQueryWork=3357640 L=3.585 k=1 class=3.58 series=10.34 seriesAll=10.34 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=13.92 perL=3.884 perL2=1.083 nonOrbit=0.00 decided=0.00 orbits=[12] decidedNeg=[0] maxCandNodes=[1] classes=[12]
+   INVOCATIONS 1
+   |Aut| = 31104.0  ours 0.519s  Traces 31104.0  agree=true  traces 0.001s
+== sts-13 n=26
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=13 singletons=0 ours=EXACT |Aut(H)|=39.0 maxT=39 maxBase=2 groupWork=393938 (0.1s)
+   generators known at the end: 2; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=26 deadMax=0 deadNodes=0 groupWorkK=393938 maxQueryWork=0 L=4.700 k=0 class=0.00 series=5.29 seriesAll=5.29 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=5.29 perL=1.124 perL2=0.239 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 39.0000  ours 0.348s  Traces 39.0000  agree=true  traces 0.001s
+== sts-15 n=35
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=30 singletons=0 ours=EXACT |Aut(H)|=60.0 maxT=120 maxBase=4 groupWork=2426483 (0.1s)
+   generators known at the end: 4; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=35 deadMax=0 deadNodes=0 groupWorkK=2426483 maxQueryWork=0 L=5.129 k=0 class=0.00 series=6.91 seriesAll=6.91 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=6.91 perL=1.347 perL2=0.263 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 60.0000  ours 0.605s  Traces 60.0000  agree=true  traces 0.001s
+== sts-19 n=57
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=21 mu=3 singletons=3 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=557208 (0.1s)
+   generators known at the end: 1; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=57 deadMax=0 deadNodes=0 groupWorkK=557208 maxQueryWork=0 L=5.833 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=1.58 perL=0.272 perL2=0.047 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 3.00000  ours 1.104s  Traces 3.00000  agree=true  traces 0.001s
+== sts-21 n=70
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=63 singletons=0 ours=EXACT |Aut(H)|=126.0 maxT=126 maxBase=2 groupWork=3491540 (0.2s)
+   generators known at the end: 4; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=70 deadMax=0 deadNodes=0 groupWorkK=3491540 maxQueryWork=0 L=6.129 k=0 class=0.00 series=6.98 seriesAll=6.98 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=6.98 perL=1.138 perL2=0.186 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 126.000  ours 1.837s  Traces 126.000  agree=true  traces 0.001s
+== sts-25 n=100
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=36 mu=3 singletons=4 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=2291299 (0.1s)
+   generators known at the end: 1; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=100 deadMax=0 deadNodes=0 groupWorkK=2291299 maxQueryWork=0 L=6.644 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=1.58 perL=0.239 perL2=0.036 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 3.00000  ours 3.193s  Traces 3.00000  agree=true  traces 0.001s
+== sts-27 n=117
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=3 mu=81 singletons=0 ours=EXACT |Aut(H)|=486.0 maxT=1296 maxBase=6 groupWork=940257939 (1.2s)
+   generators known at the end: 6; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=117 deadMax=0 deadNodes=0 groupWorkK=940257939 maxQueryWork=0 L=6.870 k=0 class=0.00 series=10.34 seriesAll=10.34 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=10.34 perL=1.505 perL2=0.219 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 486.000  ours 4.992s  Traces 486.000  agree=true  traces 0.001s
+== sts-31 n=155
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=55 mu=3 singletons=5 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=6903599 (0.1s)
+   generators known at the end: 1; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=155 deadMax=0 deadNodes=0 groupWorkK=6903599 maxQueryWork=0 L=7.276 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=1.58 perL=0.218 perL2=0.030 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 3.00000  ours 6.216s  Traces 3.00000  agree=true  traces 0.004s
+== sts-33 n=176
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=165 singletons=0 ours=EXACT |Aut(H)|=330.0 maxT=330 maxBase=2 groupWork=42297858 (0.4s)
+   generators known at the end: 4; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=176 deadMax=0 deadNodes=0 groupWorkK=42297858 maxQueryWork=0 L=7.459 k=0 class=0.00 series=8.37 seriesAll=8.37 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=8.37 perL=1.122 perL2=0.150 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 330.000  ours 7.464s  Traces 330.000  agree=true  traces 0.002s
+== sts-37 n=222
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=78 mu=3 singletons=6 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=17053767 (0.2s)
+   generators known at the end: 1; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=222 deadMax=0 deadNodes=0 groupWorkK=17053767 maxQueryWork=0 L=7.794 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=1.58 perL=0.203 perL2=0.026 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 3.00000  ours 8.418s  Traces 3.00000  agree=true  traces 0.007s
+== sts-39 n=247
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=234 singletons=0 ours=EXACT |Aut(H)|=468.0 maxT=468 maxBase=2 groupWork=109015342 (0.9s)
+   generators known at the end: 5; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=247 deadMax=0 deadNodes=0 groupWorkK=109015342 maxQueryWork=0 L=7.948 k=0 class=0.00 series=8.87 seriesAll=8.87 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=8.87 perL=1.116 perL2=0.140 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 468.000  ours 20.478s  Traces 468.000  agree=true  traces 0.005s
+== sts-43 n=301
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=105 mu=3 singletons=7 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=36692521 (0.2s)
+   generators known at the end: 1; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=301 deadMax=0 deadNodes=0 groupWorkK=36692521 maxQueryWork=0 L=8.234 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=1.58 perL=0.192 perL2=0.023 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 3.00000  ours 17.089s  Traces 3.00000  agree=true  traces 0.007s
+== sts-45 n=330
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=4 mu=180 singletons=0 ours=EXACT |Aut(H)|=360.0 maxT=720 maxBase=4 groupWork=2972624106 (2.6s)
+   generators known at the end: 6; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=330 deadMax=0 deadNodes=0 groupWorkK=2972624106 maxQueryWork=0 L=8.366 k=0 class=0.00 series=9.49 seriesAll=9.49 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=9.49 perL=1.135 perL2=0.136 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 360.000  ours 48.11s  Traces 360.000  agree=true  traces 0.009s
+== sts-49 n=392
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=136 mu=3 singletons=8 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=71322773 (0.3s)
+   generators known at the end: 1; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=392 deadMax=0 deadNodes=0 groupWorkK=71322773 maxQueryWork=0 L=8.615 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=1.58 perL=0.184 perL2=0.021 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 3.00000  ours 41.253s  Traces 3.00000  agree=true  traces 0.016s
+== sts-55 n=495
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=171 mu=3 singletons=9 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=128261268 (0.4s)
+   generators known at the end: 1; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=495 deadMax=0 deadNodes=0 groupWorkK=128261268 maxQueryWork=0 L=8.951 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=1.58 perL=0.177 perL2=0.020 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 3.00000  ours 73.53s  Traces 3.00000  agree=true  traces 0.024s
+== sts-61 n=610
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=210 mu=3 singletons=10 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=216893158 (0.5s)
+   generators known at the end: 1; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=610 deadMax=0 deadNodes=0 groupWorkK=216893158 maxQueryWork=0 L=9.253 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=1.58 perL=0.171 perL2=0.019 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 3.00000  ours 138.774s  Traces 3.00000  agree=true  traces 0.035s
+== sts-67 n=737
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=253 mu=3 singletons=11 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=348933641 (0.7s)
+   generators known at the end: 1; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=737 deadMax=0 deadNodes=0 groupWorkK=348933641 maxQueryWork=0 L=9.526 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=1.58 perL=0.166 perL2=0.017 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 3.00000  ours 233.366s  Traces 3.00000  agree=true  traces 0.052s
+== sts-73 n=876
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=300 mu=3 singletons=12 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=538689096 (0.8s)
+   generators known at the end: 1; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=876 deadMax=0 deadNodes=0 groupWorkK=538689096 maxQueryWork=0 L=9.775 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=1.58 perL=0.162 perL2=0.017 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 3.00000  ours 355.659s  Traces 3.00000  agree=true  traces 0.074s
+== sts-79 n=1027
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=351 mu=3 singletons=13 ours=EXACT |Aut(H)|=3.0 maxT=3 maxBase=1 groupWork=803312161 (1.3s)
+   generators known at the end: 1; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=1027 deadMax=0 deadNodes=0 groupWorkK=803312161 maxQueryWork=0 L=10.004 k=0 class=0.00 series=1.58 seriesAll=1.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=1.58 perL=0.158 perL2=0.016 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 3.00000  ours 551.724s  Traces 3.00000  agree=true  traces 0.15s
+== latin-sw-10-1 n=100
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=100 mu=1 singletons=100 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.0s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=100 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 2.872s  Traces 1.00000  agree=true  traces 0.002s
+== latin-sw-11-1 n=121
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=121 mu=1 singletons=121 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.0s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=121 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=6.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 3.006s  Traces 1.00000  agree=true  traces 0.002s
+== latin-sw-12-1 n=144
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=144 mu=1 singletons=144 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.0s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=144 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 4.527s  Traces 1.00000  agree=true  traces 0.002s
+== latin-sw-13-1 n=169
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=169 mu=1 singletons=169 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.0s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=169 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 3.077s  Traces 1.00000  agree=true  traces 0.005s
+== latin-sw-14-1 n=196
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=196 mu=1 singletons=196 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.0s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=196 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 4.818s  Traces 1.00000  agree=true  traces 0.005s
+== latin-sw-15-1 n=225
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=225 mu=1 singletons=225 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.0s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=225 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=7.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 4.67s  Traces 1.00000  agree=true  traces 0.006s
+== latin-sw-16-1 n=256
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=256 mu=1 singletons=256 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.1s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=256 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.000 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 6.721s  Traces 1.00000  agree=true  traces 0.01s
+== latin-sw-17-1 n=289
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=289 mu=1 singletons=289 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.1s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=289 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.175 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 10.433s  Traces 1.00000  agree=true  traces 0.013s
+== latin-sw-18-1 n=324
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=324 mu=1 singletons=324 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.1s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=324 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.340 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 13.374s  Traces 1.00000  agree=true  traces 0.017s
+== latin-sw-19-1 n=361
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=361 mu=1 singletons=361 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.1s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=361 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.496 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 17.356s  Traces 1.00000  agree=true  traces 0.021s
+== latin-sw-20-1 n=400
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=400 mu=1 singletons=400 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.0s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=400 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.644 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 24.538s  Traces 1.00000  agree=true  traces 0.019s
+== latin-sw-21-1 n=441
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=441 mu=1 singletons=441 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.1s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=441 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.785 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 32.262s  Traces 1.00000  agree=true  traces 0.033s
+== latin-sw-22-1 n=484
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=484 mu=1 singletons=484 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.1s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=484 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=8.919 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 42.871s  Traces 1.00000  agree=true  traces 0.039s
+== latin-sw-23-1 n=529
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=529 mu=1 singletons=529 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.0s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=529 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.047 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 55.178s  Traces 1.00000  agree=true  traces 0.032s
+== latin-sw-24-1 n=576
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=576 mu=1 singletons=576 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.1s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=576 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.170 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 64.491s  Traces 1.00000  agree=true  traces 0.038s
+== latin-sw-25-1 n=625
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=625 mu=1 singletons=625 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.1s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=625 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.288 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 83.084s  Traces 1.00000  agree=true  traces 0.044s
+== latin-sw-26-1 n=676
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=676 mu=1 singletons=676 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.1s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=676 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.401 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 107.03s  Traces 1.00000  agree=true  traces 0.076s
+== latin-sw-27-1 n=729
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=729 mu=1 singletons=729 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.1s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=729 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.510 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 134.266s  Traces 1.00000  agree=true  traces 0.061s
+== latin-sw-28-1 n=784
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=784 mu=1 singletons=784 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.1s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=784 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.615 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 159.462s  Traces 1.00000  agree=true  traces 0.101s
+== latin-sw-29-1 n=841
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=841 mu=1 singletons=841 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.1s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=841 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.716 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 190.712s  Traces 1.00000  agree=true  traces 0.084s
+== latin-sw-30-1 n=900
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=900 mu=1 singletons=900 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (0.1s)
+   generators known at the end: 0; two-sided queries in total: 0
+   DEAD heights {} per level []
+   BITS n=900 deadMax=0 deadNodes=0 groupWorkK=0 maxQueryWork=0 L=9.814 k=0 class=0.00 series=0.00 seriesAll=0.00 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=0.00 perL=0.000 perL2=0.000 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1.00000  ours 234.711s  Traces 1.00000  agree=true  traces 0.094s
