@@ -75,6 +75,8 @@ open class ChainEngine {
      *  cap is counted in genFrameCapHits (BITS), so a run states whether the uncapped rule was followed. Opt-in because it is
      *  slower (laptop 2026-10-31: no gain on pp-9/16, pp-25-4 726 -> 1005 s; the time is in the orbit phase at depth 4). */
     var b2Abandons = 0; var genFrameSwaps = 0; var genFrameCapHits = 0; var genFrameMaxUsed = 0L
+    /** SC_ROOT=peel/peelc: the pending root and the number of root-free decomposition steps (picks already fixed by c). */
+    internal var peelPick: Int? = null; internal var peelFree = 0
 
     internal var genFrameLeft = 0L
 
@@ -775,13 +777,35 @@ open class ChainEngine {
                 val deadAll = sortedMapOf<Int, Int>().also { m -> for (h in ph.deadHist) for ((a, b) in h) m.merge(a, b, Int::plus) }
                 sb.appendLine("   DEAD heights ${deadAll} per level ${(k - 1 downTo 0).map { "r$it=${ph.deadHist[it]}" }}")
                 sb.appendLine("   REL calls=${relCalls.get()} cpuSec=${"%.1f".format(relNanos.get() / 1e9)}")
-                sb.appendLine("   BITS n=${g.n} deadMax=${deadAll.keys.maxOrNull() ?: 0} deadNodes=${deadAll.values.sum()} groupWorkK=${solver.groupWork} maxQueryWork=${ph.maxQueryWork} b2Abandons=$b2Abandons genFrameSwaps=$genFrameSwaps genFrameCapHits=$genFrameCapHits genFrameMaxUsed=$genFrameMaxUsed L=${"%.3f".format(bL)} k=$k class=${"%.2f".format(classBits)} series=${"%.2f".format(seriesBits)} seriesAll=${"%.2f".format(lg(maxTAll.toDouble()))} invocations=${ChainStats.invocations} unresolved=${ph.unknownAt.sum()} chiFail=${ph.chiFail} refLevels=${refLevels ?: "na"} refClassBits=${refBits?.let { "%.2f".format(it) } ?: "na"} tuple=${"%.2f".format(tupleBits)} total=${"%.2f".format(bits)} perL=${"%.3f".format(bits / bL)} perL2=${"%.3f".format(bits / (bL * bL))} nonOrbit=${"%.2f".format((0 until k).sumOf { lg(1.0 + ph.candCount[it] - ph.orbitSize[it]) })} decided=${"%.2f".format((0 until k).sumOf { lg(1.0 + ph.decidedNeg[it]) })} orbits=${ph.orbitSize.toList()} decidedNeg=${ph.decidedNeg.toList()} maxCandNodes=${ph.maxCandNodes.toList()} classes=${ph.candCount.toList()}")
+                sb.appendLine("   BITS n=${g.n} deadMax=${deadAll.keys.maxOrNull() ?: 0} deadNodes=${deadAll.values.sum()} groupWorkK=${solver.groupWork} maxQueryWork=${ph.maxQueryWork} b2Abandons=$b2Abandons genFrameSwaps=$genFrameSwaps genFrameCapHits=$genFrameCapHits genFrameMaxUsed=$genFrameMaxUsed peelFree=$peelFree L=${"%.3f".format(bL)} k=$k class=${"%.2f".format(classBits)} series=${"%.2f".format(seriesBits)} seriesAll=${"%.2f".format(lg(maxTAll.toDouble()))} invocations=${ChainStats.invocations} unresolved=${ph.unknownAt.sum()} chiFail=${ph.chiFail} refLevels=${refLevels ?: "na"} refClassBits=${refBits?.let { "%.2f".format(it) } ?: "na"} tuple=${"%.2f".format(tupleBits)} total=${"%.2f".format(bits)} perL=${"%.3f".format(bits / bL)} perL2=${"%.3f".format(bits / (bL * bL))} nonOrbit=${"%.2f".format((0 until k).sumOf { lg(1.0 + ph.candCount[it] - ph.orbitSize[it]) })} decided=${"%.2f".format((0 until k).sumOf { lg(1.0 + ph.decidedNeg[it]) })} orbits=${ph.orbitSize.toList()} decidedNeg=${ph.decidedNeg.toList()} maxCandNodes=${ph.maxCandNodes.toList()} classes=${ph.candCount.toList()}")
                 break
             }
             if (planeRemove) { while (siblings.isNotEmpty() && siblings.first().any { it in roots }) siblings.removeFirst()
                 if (siblings.isNotEmpty()) part = siblings.removeFirst() }
             tr("depth $k: next root")
-            val nr0 = (when (System.getenv("SC_ROOT")) { "lineframe" -> lineFrameRoot(g, c, roots); "pointframe" -> pointFrameRoot(g, c, roots); "random" -> randomRoot(c); else -> null })
+            // SC_ROOT=peel / peelc (2026-11-07, experimental: Peel's root rule on the component 1-WL): the root is the lowest vertex
+            // of the smallest class of 1-WL on G[part], seeded by col (peel) or by the marked refinement c (peelc). A pick that is
+            // a singleton of c is fixed already: decompose from it without adding a root and continue in its largest remainder.
+            val peelSeed = when (System.getenv("SC_ROOT")) { "peel" -> 1; "peelc" -> 2; else -> 0 }
+            if (peelSeed > 0) {
+                val csize = HashMap<Long, Int>(); for (x in c) csize.merge(x, 1, Int::plus)
+                var guard = 0
+                while (part.size > 1 && guard++ < g.n) {
+                    val (sp, _) = g.induced(part)
+                    val wl = colorRefine1WL(sp, Array(sp.n) { if (peelSeed == 1) col[part[it]] else Content.Num(c[part[it]]) })
+                    if (sp.m == sp.n - 1 || wl.isDiscrete()) break
+                    val loc = (0 until sp.n).groupBy { wl.color[it] }.values.minWith(compareBy({ it.size }, { it.min() })).min()
+                    if (csize.getValue(c[part[loc]]) > 1) { peelPick = part[loc]; break }
+                    val d = dialysisPerSpec(sp, loc)
+                    part = d.remainderComps.maxByOrNull { it.size }?.let { cc -> IntArray(cc.size) { part[cc[it]] } } ?: break
+                    peelFree++
+                }
+            }
+            val nr0 = (when (System.getenv("SC_ROOT")) { "lineframe" -> lineFrameRoot(g, c, roots); "pointframe" -> pointFrameRoot(g, c, roots); "random" -> randomRoot(c); "peel", "peelc" -> peelPick.also { peelPick = null }
+                // SC_ROOT=largest (2026-11-07, experimental): lowest vertex of the largest non-singleton class of c
+                "largest" -> { val sz = HashMap<Long, Int>(); for (x in c) sz.merge(x, 1, Int::plus); val mu = sz.values.max()
+                    if (mu <= 1) null else (0 until g.n).first { sz.getValue(c[it]) == mu } }
+                else -> null })
                 ?: (if (planeMode && generalPos && roots.isNotEmpty()) frameRoot(g, c, roots) else null)
                 ?: (if (seedStab != null) knownGroupRoot(g, c, seedStab(roots)) else null)
                 ?: nextRoot(g, c, part, generalPos)

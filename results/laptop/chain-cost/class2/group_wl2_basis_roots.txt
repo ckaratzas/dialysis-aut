@@ -1,0 +1,268 @@
+roots [9, 42, 6, 33] central [False, False, False, False]
+class2 p=2 d=4 e=2 seed=2 n=64 seq_seed=1 k=4 nodes=1264 dead=584 deadTops=72 maxDeadHeight=2 tested=572 maxRounds=3 2s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 36
+    ('dead top h=1', 'group-wl2 split') 24
+    ('dead top h=2', 'group-wl2 split') 12
+roots [10, 49, 12] central [False, False, False]
+class2 p=2 d=3 e=3 seed=1 n=64 seq_seed=1 k=3 nodes=1968 dead=216 deadTops=24 maxDeadHeight=1 tested=524 maxRounds=3 3s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=1', 'group-wl2 split') 24
+roots [9, 42, 6, 33] central [False, False, False, False]
+class2 p=2 d=4 e=2 seed=1 n=64 seq_seed=1 k=4 nodes=1964 dead=604 deadTops=156 maxDeadHeight=2 tested=656 maxRounds=3 2s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 128
+    ('dead top h=1', 'group-wl2 split') 12
+    ('dead top h=2', 'group-wl2 split') 16
+roots [10, 49, 12] central [False, False, False]
+class2 p=2 d=3 e=3 seed=2 n=64 seq_seed=1 k=3 nodes=1968 dead=216 deadTops=24 maxDeadHeight=1 tested=524 maxRounds=3 1s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=1', 'group-wl2 split') 24
+roots [18, 77, 123, 11, 65] central [False, False, False, False, False]
+class2 p=2 d=5 e=2 seed=2 n=128 seq_seed=1 k=5 nodes=7904 dead=5176 deadTops=216 maxDeadHeight=3 tested=716 maxRounds=3 12s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 68
+    ('dead top h=1', 'group-wl2 split') 104
+    ('dead top h=2', 'group-wl2 split') 24
+    ('dead top h=3', 'group-wl2 split') 20
+roots [18, 77, 123, 11, 65] central [False, False, False, False, False]
+class2 p=2 d=5 e=2 seed=1 n=128 seq_seed=1 k=5 nodes=9624 dead=6896 deadTops=272 maxDeadHeight=3 tested=772 maxRounds=3 9s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 192
+    ('dead top h=1', 'group-wl2 split') 8
+    ('dead top h=2', 'group-wl2 split') 48
+    ('dead top h=3', 'group-wl2 split') 24
+roots [19, 84, 12, 65] central [False, False, False, False]
+class2 p=2 d=4 e=3 seed=1 n=128 seq_seed=1 k=4 nodes=8599 dead=3919 deadTops=1231 maxDeadHeight=1 tested=1731 maxRounds=3 12s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 1095
+    ('dead top h=1', 'group-wl2 split') 136
+roots [19, 84, 12, 65] central [False, False, False, False]
+class2 p=2 d=4 e=3 seed=2 n=128 seq_seed=1 k=4 nodes=8184 dead=3504 deadTops=176 maxDeadHeight=2 tested=676 maxRounds=3 11s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 96
+    ('dead top h=1', 'group-wl2 split') 56
+    ('dead top h=2', 'group-wl2 split') 24
+roots [36, 155, 246, 21, 130] central [False, False, False, False, False]
+class2 p=2 d=5 e=3 seed=1 n=256 seq_seed=1 k=5 nodes=49447 dead=11999 deadTops=1887 maxDeadHeight=2 tested=2387 maxRounds=3 92s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 1863
+    ('dead top h=2', 'group-wl2 split') 24
+roots [35, 150, 231, 235, 21, 130] central [False, False, False, False, False, False]
+class2 p=2 d=6 e=2 seed=1 n=256 seq_seed=1 k=6 nodes=57864 dead=38752 deadTops=1216 maxDeadHeight=4 tested=1716 maxRounds=3 77s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 16
+    ('dead top h=1', 'group-wl2 split') 956
+    ('dead top h=2', 'group-wl2 split') 232
+    ('dead top h=3', 'group-wl2 split') 4
+    ('dead top h=4', 'group-wl2 split') 8
+roots [35, 150, 231, 235, 21, 130] central [False, False, False, False, False, False]
+class2 p=2 d=6 e=2 seed=2 n=256 seq_seed=1 k=6 nodes=65152 dead=54232 deadTops=536 maxDeadHeight=4 tested=1036 maxRounds=3 69s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 192
+    ('dead top h=1', 'group-wl2 split') 128
+    ('dead top h=2', 'group-wl2 split') 84
+    ('dead top h=3', 'group-wl2 split') 124
+    ('dead top h=4', 'group-wl2 split') 8
+roots [5, 25, 6] central [False, False, False]
+class2 p=2 d=3 e=2 seed=1 n=32 seq_seed=1 k=3 nodes=395 dead=67 deadTops=67 maxDeadHeight=0 tested=395 maxRounds=2 0s
+    ('alive', 'group-wl2 same') 328
+    ('dead top h=0', 'group-wl2 split') 67
+roots [5, 25, 6] central [False, False, False]
+class2 p=2 d=3 e=2 seed=2 n=32 seq_seed=1 k=3 nodes=208 dead=60 deadTops=20 maxDeadHeight=1 tested=168 maxRounds=2 0s
+    ('alive', 'group-wl2 same') 148
+    ('dead top h=0', 'group-wl2 split') 8
+    ('dead top h=1', 'group-wl2 split') 12
+roots [5, 25, 6] central [False, False, False]
+class2 p=2 d=3 e=2 seed=3 n=32 seq_seed=1 k=3 nodes=312 dead=60 deadTops=12 maxDeadHeight=1 tested=264 maxRounds=3 0s
+    ('alive', 'group-wl2 same') 252
+    ('dead top h=1', 'group-wl2 split') 12
+roots [59, 62, 4, 9] central [False, False, False, False]
+class2 p=2 d=4 e=2 seed=1 n=64 seq_seed=2 k=4 nodes=1644 dead=284 deadTops=92 maxDeadHeight=1 tested=592 maxRounds=3 1s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 72
+    ('dead top h=1', 'group-wl2 split') 20
+roots [59, 62, 4, 9] central [False, False, False, False]
+class2 p=2 d=4 e=2 seed=2 n=64 seq_seed=2 k=4 nodes=1200 dead=524 deadTops=60 maxDeadHeight=2 tested=560 maxRounds=3 2s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 20
+    ('dead top h=1', 'group-wl2 split') 32
+    ('dead top h=2', 'group-wl2 split') 8
+roots [63, 4, 10] central [False, False, False]
+class2 p=2 d=3 e=3 seed=1 n=64 seq_seed=2 k=3 nodes=1968 dead=216 deadTops=24 maxDeadHeight=1 tested=524 maxRounds=3 1s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=1', 'group-wl2 split') 24
+roots [63, 4, 10] central [False, False, False]
+class2 p=2 d=3 e=3 seed=2 n=64 seq_seed=2 k=3 nodes=1935 dead=199 deadTops=199 maxDeadHeight=0 tested=699 maxRounds=3 2s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 199
+roots [126, 117, 123, 9, 22] central [False, False, False, False, False]
+class2 p=2 d=5 e=2 seed=1 n=128 seq_seed=2 k=5 nodes=7832 dead=5104 deadTops=176 maxDeadHeight=2 tested=676 maxRounds=3 8s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 32
+    ('dead top h=1', 'group-wl2 split') 64
+    ('dead top h=2', 'group-wl2 split') 80
+roots [126, 117, 123, 9, 22] central [False, False, False, False, False]
+class2 p=2 d=5 e=2 seed=2 n=128 seq_seed=2 k=5 nodes=6815 dead=4171 deadTops=139 maxDeadHeight=3 tested=639 maxRounds=3 9s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 96
+    ('dead top h=1', 'group-wl2 split') 23
+    ('dead top h=2', 'group-wl2 split') 12
+    ('dead top h=3', 'group-wl2 split') 8
+roots [118, 124, 9, 23] central [False, False, False, False]
+class2 p=2 d=4 e=3 seed=1 n=128 seq_seed=2 k=4 nodes=10344 dead=5664 deadTops=288 maxDeadHeight=2 tested=788 maxRounds=3 11s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 128
+    ('dead top h=1', 'group-wl2 split') 144
+    ('dead top h=2', 'group-wl2 split') 16
+roots [118, 124, 9, 23] central [False, False, False, False]
+class2 p=2 d=4 e=3 seed=2 n=128 seq_seed=2 k=4 nodes=8184 dead=3504 deadTops=112 maxDeadHeight=2 tested=612 maxRounds=3 11s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 16
+    ('dead top h=1', 'group-wl2 split') 72
+    ('dead top h=2', 'group-wl2 split') 24
+roots [36, 155, 246, 21, 130] central [False, False, False, False, False]
+class2 p=2 d=5 e=3 seed=2 n=256 seq_seed=1 k=5 nodes=57816 dead=20368 deadTops=400 maxDeadHeight=2 tested=900 maxRounds=3 73s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 64
+    ('dead top h=1', 'group-wl2 split') 216
+    ('dead top h=2', 'group-wl2 split') 120
+roots [248, 227, 232, 17, 31, 43] central [False, False, False, False, False, False]
+class2 p=2 d=6 e=2 seed=1 n=256 seq_seed=2 k=6 nodes=60344 dead=38512 deadTops=624 maxDeadHeight=4 tested=1124 maxRounds=3 54s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 40
+    ('dead top h=1', 'group-wl2 split') 408
+    ('dead top h=2', 'group-wl2 split') 88
+    ('dead top h=3', 'group-wl2 split') 84
+    ('dead top h=4', 'group-wl2 split') 4
+roots [248, 227, 232, 17, 31, 43] central [False, False, False, False, False, False]
+class2 p=2 d=6 e=2 seed=2 n=256 seq_seed=2 k=6 nodes=41695 dead=30775 deadTops=4311 maxDeadHeight=2 tested=4811 maxRounds=3 76s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 3456
+    ('dead top h=1', 'group-wl2 split') 803
+    ('dead top h=2', 'group-wl2 split') 52
+roots [252, 235, 248, 18, 45] central [False, False, False, False, False]
+class2 p=2 d=5 e=3 seed=1 n=256 seq_seed=2 k=5 nodes=46312 dead=8864 deadTops=768 maxDeadHeight=2 tested=1268 maxRounds=3 76s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 560
+    ('dead top h=1', 'group-wl2 split') 160
+    ('dead top h=2', 'group-wl2 split') 48
+roots [252, 235, 248, 18, 45] central [False, False, False, False, False]
+class2 p=2 d=5 e=3 seed=2 n=256 seq_seed=2 k=5 nodes=47576 dead=10128 deadTops=784 maxDeadHeight=2 tested=1284 maxRounds=3 76s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 576
+    ('dead top h=1', 'group-wl2 split') 144
+    ('dead top h=2', 'group-wl2 split') 64
+roots [31, 2, 4] central [False, False, False]
+class2 p=2 d=3 e=2 seed=1 n=32 seq_seed=2 k=3 nodes=308 dead=16 deadTops=16 maxDeadHeight=0 tested=308 maxRounds=2 0s
+    ('alive', 'group-wl2 same') 292
+    ('dead top h=0', 'group-wl2 split') 16
+roots [31, 2, 4] central [False, False, False]
+class2 p=2 d=3 e=2 seed=2 n=32 seq_seed=2 k=3 nodes=176 dead=8 deadTops=8 maxDeadHeight=0 tested=176 maxRounds=2 0s
+    ('alive', 'group-wl2 same') 168
+    ('dead top h=0', 'group-wl2 split') 8
+roots [31, 2, 4] central [False, False, False]
+class2 p=2 d=3 e=2 seed=3 n=32 seq_seed=2 k=3 nodes=295 dead=51 deadTops=51 maxDeadHeight=0 tested=295 maxRounds=3 0s
+    ('alive', 'group-wl2 same') 244
+    ('dead top h=0', 'group-wl2 split') 51
+roots [17, 43, 46, 18] central [False, False, False, False]
+class2 p=2 d=4 e=2 seed=1 n=64 seq_seed=3 k=4 nodes=1644 dead=284 deadTops=156 maxDeadHeight=1 tested=656 maxRounds=3 1s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 132
+    ('dead top h=1', 'group-wl2 split') 24
+roots [17, 43, 46, 18] central [False, False, False, False]
+class2 p=2 d=4 e=2 seed=2 n=64 seq_seed=3 k=4 nodes=1136 dead=456 deadTops=104 maxDeadHeight=1 tested=604 maxRounds=3 2s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 36
+    ('dead top h=1', 'group-wl2 split') 68
+roots [18, 51, 20] central [False, False, False]
+class2 p=2 d=3 e=3 seed=1 n=64 seq_seed=3 k=3 nodes=1968 dead=216 deadTops=24 maxDeadHeight=1 tested=524 maxRounds=3 1s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=1', 'group-wl2 split') 24
+roots [18, 51, 20] central [False, False, False]
+class2 p=2 d=3 e=3 seed=2 n=64 seq_seed=3 k=3 nodes=1968 dead=216 deadTops=24 maxDeadHeight=1 tested=524 maxRounds=3 2s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=1', 'group-wl2 split') 24
+roots [31, 80, 78, 22, 93] central [False, False, False, False, False]
+class2 p=2 d=5 e=2 seed=1 n=128 seq_seed=3 k=5 nodes=7303 dead=4579 deadTops=99 maxDeadHeight=3 tested=599 maxRounds=3 8s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 35
+    ('dead top h=2', 'group-wl2 split') 60
+    ('dead top h=3', 'group-wl2 split') 4
+roots [31, 80, 78, 22, 93] central [False, False, False, False, False]
+class2 p=2 d=5 e=2 seed=2 n=128 seq_seed=3 k=5 nodes=7071 dead=4427 deadTops=267 maxDeadHeight=3 tested=767 maxRounds=3 8s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 131
+    ('dead top h=1', 'group-wl2 split') 96
+    ('dead top h=2', 'group-wl2 split') 36
+    ('dead top h=3', 'group-wl2 split') 4
+roots [33, 87, 93, 34] central [False, False, False, False]
+class2 p=2 d=4 e=3 seed=1 n=128 seq_seed=3 k=4 nodes=7784 dead=3104 deadTops=416 maxDeadHeight=1 tested=916 maxRounds=3 11s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 320
+    ('dead top h=1', 'group-wl2 split') 96
+roots [33, 87, 93, 34] central [False, False, False, False]
+class2 p=2 d=4 e=3 seed=2 n=128 seq_seed=3 k=4 nodes=8184 dead=3504 deadTops=240 maxDeadHeight=2 tested=740 maxRounds=3 11s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 144
+    ('dead top h=1', 'group-wl2 split') 72
+    ('dead top h=2', 'group-wl2 split') 24
+roots [36, 164, 25] central [False, False, False]
+class2 p=3 d=3 e=2 seed=3 n=243 seq_seed=1 k=3 nodes=676754 dead=35162 deadTops=170 maxDeadHeight=1 tested=670 maxRounds=2 38s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 8
+    ('dead top h=1', 'group-wl2 split') 162
+roots [61, 156, 148, 38, 126, 243] central [False, False, False, False, False, False]
+class2 p=2 d=6 e=2 seed=1 n=256 seq_seed=3 k=6 nodes=68536 dead=46704 deadTops=304 maxDeadHeight=4 tested=804 maxRounds=2 53s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 72
+    ('dead top h=1', 'group-wl2 split') 64
+    ('dead top h=2', 'group-wl2 split') 108
+    ('dead top h=3', 'group-wl2 split') 48
+    ('dead top h=4', 'group-wl2 split') 12
+roots [61, 156, 148, 38, 126, 243] central [False, False, False, False, False, False]
+class2 p=2 d=6 e=2 seed=2 n=256 seq_seed=3 k=6 nodes=49024 dead=38124 deadTops=428 maxDeadHeight=4 tested=928 maxRounds=3 54s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 96
+    ('dead top h=1', 'group-wl2 split') 144
+    ('dead top h=2', 'group-wl2 split') 124
+    ('dead top h=3', 'group-wl2 split') 44
+    ('dead top h=4', 'group-wl2 split') 20
+roots [229, 16, 35] central [False, False, False]
+class2 p=3 d=3 e=2 seed=3 n=243 seq_seed=2 k=3 nodes=676754 dead=35072 deadTops=23408 maxDeadHeight=1 tested=5500 maxRounds=2 51s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 4928
+    ('dead top h=1', 'group-wl2 split') 72
+roots [62, 162, 159, 45, 186] central [False, False, False, False, False]
+class2 p=2 d=5 e=3 seed=2 n=256 seq_seed=3 k=5 nodes=58968 dead=21520 deadTops=912 maxDeadHeight=3 tested=1412 maxRounds=3 77s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 776
+    ('dead top h=1', 'group-wl2 split') 48
+    ('dead top h=2', 'group-wl2 split') 80
+    ('dead top h=3', 'group-wl2 split') 8
+roots [9, 26, 12] central [False, False, False]
+class2 p=2 d=3 e=2 seed=1 n=32 seq_seed=3 k=3 nodes=404 dead=76 deadTops=12 maxDeadHeight=1 tested=340 maxRounds=2 0s
+    ('alive', 'group-wl2 same') 328
+    ('dead top h=0', 'group-wl2 split') 4
+    ('dead top h=1', 'group-wl2 split') 8
+roots [9, 26, 12] central [False, False, False]
+class2 p=2 d=3 e=2 seed=2 n=32 seq_seed=3 k=3 nodes=239 dead=75 deadTops=11 maxDeadHeight=1 tested=175 maxRounds=3 0s
+    ('alive', 'group-wl2 same') 164
+    ('dead top h=0', 'group-wl2 split') 3
+    ('dead top h=1', 'group-wl2 split') 8
+roots [9, 26, 12] central [False, False, False]
+class2 p=2 d=3 e=2 seed=3 n=32 seq_seed=3 k=3 nodes=312 dead=60 deadTops=12 maxDeadHeight=1 tested=264 maxRounds=3 0s
+    ('alive', 'group-wl2 same') 252
+    ('dead top h=1', 'group-wl2 split') 12
+roots [62, 162, 159, 45, 186] central [False, False, False, False, False]
+class2 p=2 d=5 e=3 seed=1 n=256 seq_seed=3 k=5 nodes=62552 dead=25104 deadTops=1808 maxDeadHeight=3 tested=2308 maxRounds=3 99s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 1088
+    ('dead top h=1', 'group-wl2 split') 696
+    ('dead top h=2', 'group-wl2 split') 16
+    ('dead top h=3', 'group-wl2 split') 8
+roots [63, 170, 209] central [False, False, False]
+class2 p=3 d=3 e=2 seed=3 n=243 seq_seed=3 k=3 nodes=676754 dead=35162 deadTops=170 maxDeadHeight=1 tested=670 maxRounds=2 44s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 8
+    ('dead top h=1', 'group-wl2 split') 162

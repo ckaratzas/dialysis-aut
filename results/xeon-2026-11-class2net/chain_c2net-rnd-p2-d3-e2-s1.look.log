@@ -1,0 +1,59 @@
+TRACE     0.1s heap=6M rss=58M load /home/linux/class2net-xeon/net_instances/c2net-rnd-p2-d3-e2-s1
+TRACE     0.2s heap=19M rss=79M loaded n=1120 m=3072; 1-WL
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.refinement.NativeWL1 in an unnamed module (file:/home/linux/class2net-xeon/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+TRACE     0.3s heap=22M rss=86M colouring done: 2 classes
+TRACE     0.3s heap=24M rss=87M depth 0: refine, roots=[]
+TRACE     0.3s heap=26M rss=89M depth 0: OrbitPhase
+TRACE     0.4s heap=26M rss=91M depth 0: solve (2 refined classes)
+Smallest 96, pick:1024: [1024, 1025, 1026, 1027, 1028, 1029, 1030, 1031, 1032, 1033, 1034, 1035, 1036, 1037, 1038, 1039, 1040, 1041, 1042, 1043, 1044, 1045, 1046, 1047, 1048, 1049, 1050, 1051, 1052, 1053, 1054, 1055, 1056, 1057, 1058, 1059, 1060, 1061, 1062, 1063, 1064, 1065, 1066, 1067, 1068, 1069, 1070, 1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080, 1081, 1082, 1083, 1084, 1085, 1086, 1087, 1088, 1089, 1090, 1091, 1092, 1093, 1094, 1095, 1096, 1097, 1098, 1099, 1100, 1101, 1102, 1103, 1104, 1105, 1106, 1107, 1108, 1109, 1110, 1111, 1112, 1113, 1114, 1115, 1116, 1117, 1118, 1119]
+TRACE    13.1s heap=752M rss=2421M depth 0: STOP_TIME |Aut(H)|=null maxT=0
+TRACE    13.1s heap=752M rss=2421M depth 0: next root
+TRACE    13.1s heap=752M rss=2421M depth 0: root 1024, decompose part of 1120
+TRACE    13.1s heap=752M rss=2421M depth 1: refine, roots=[1024]
+TRACE    13.1s heap=752M rss=2421M depth 1: OrbitPhase
+TRACE    13.1s heap=752M rss=2421M depth 1: solve (5 refined classes)
+Smallest 1, pick:1024: [1024]
+TRACE    17.8s heap=1620M rss=4591M depth 1: STOP_TIME |Aut(H)|=null maxT=0
+TRACE    17.8s heap=1620M rss=4591M depth 1: next root
+TRACE    17.8s heap=1620M rss=4591M depth 1: root 32, decompose part of 33
+TRACE    17.8s heap=1620M rss=4591M depth 2: refine, roots=[1024, 32]
+TRACE    17.8s heap=1620M rss=4591M depth 2: OrbitPhase
+TRACE    17.8s heap=1620M rss=4591M depth 2: solve (29 refined classes)
+Smallest 1, pick:32: [32]
+PROGRESS      0.5s level=1 start cand=33 (#2 of 992, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS      0.8s level=1 answer=true cand=33 tests=1 recNodes=0
+PROGRESS      0.8s level=1 start cand=34 (#3 of 992, inOrb=4, excluded=0, tests=1) recNodes=0
+PROGRESS      1.1s level=1 answer=true cand=34 tests=2 recNodes=0
+PROGRESS      1.1s level=1 start cand=64 (#33 of 992, inOrb=32, excluded=0, tests=2) recNodes=0
+PROGRESS      1.1s level=1 start cand=96 (#65 of 992, inOrb=32, excluded=256, tests=2) recNodes=0
+PROGRESS      1.1s level=1 answer=false cand=96 tests=3 recNodes=0
+PROGRESS      1.1s level=1 start cand=192 (#161 of 992, inOrb=32, excluded=512, tests=3) recNodes=0
+PROGRESS      1.4s level=1 answer=true cand=192 tests=4 recNodes=0
+PROGRESS      1.4s level=1 start cand=224 (#193 of 992, inOrb=256, excluded=512, tests=4) recNodes=0
+PROGRESS      1.4s level=1 answer=false cand=224 tests=5 recNodes=0
+PROGRESS      1.4s level=1 start cand=256 (#225 of 992, inOrb=256, excluded=640, tests=5) recNodes=0
+PROGRESS      1.4s level=1 start cand=768 (#737 of 992, inOrb=256, excluded=704, tests=5) recNodes=0
+PROGRESS      1.4s level=0 start cand=1025 (#2 of 96, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS      1.6s level=0 answer=true cand=1025 tests=1 recNodes=1
+TRACE    19.5s heap=975M rss=4622M depth 2: EXACT |Aut(H)|=64.0 maxT=64
+== c2net-rnd-p2-d3-e2-s1 n=1120 colour=1-WL
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=1024 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500048000 (12.7s)
+   depth 1: roots=[1024] refinedClasses=5 mu=992 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500004416 (4.7s)
+   depth 2: roots=[1024, 32] refinedClasses=29 mu=672 singletons=8 ours=EXACT |Aut(H)|=64.0 maxT=64 maxBase=3 groupWork=243054980 (1.6s)
+   orbit of r1=32: 256 of 992 candidates, 5 two-sided queries, 0 ruled out by fingerprint, 3 nodes pruned by invariant; refuted candidates by cut depth {1=5}, 2 needed a leaf query
+   orbit of r0=1024: 96 of 96 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   search r1: refutations n=5 nodes sum=5 max=1 beta_max=0.00 perDepth=[5]; witnesses n=3 nodes sum=3 max=1 beta_max=0.00 perDepth=[3]
+   search r0: refutations -; witnesses n=1 nodes sum=2 max=2 beta_max=1.00 perDepth=[1, 1]
+   stabiliser-orbit pruning (SC_STABPRUNE): 0 image nodes skipped
+   lookahead (SC_LOOKAHEAD): 0 candidates refuted at the candidate node, 0 lookahead refinements
+   generators known at the end: 10; two-sided queries in total: 6
+   DEAD heights {0=5} per level [r1={0=5}, r0={}]
+   REL calls=11 cpuSec=0.0
+   BITS n=1120 deadMax=0 deadNodes=5 groupWorkK=243054980 maxQueryWork=235578820 b2Abandons=0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 peelFree=0 L=10.129 k=2 class=16.54 series=6.00 seriesAll=6.00 invocations=1 unresolved=0 chiFail=0 refLevels=[1] refClassBits=9.95 tuple=1.00 total=23.54 perL=2.324 perL2=0.229 nonOrbit=9.53 decided=2.58 orbits=[96, 256] decidedNeg=[0, 5] maxCandNodes=[2, 1] classes=[96, 992]
+   INVOCATIONS 1
+   |Aut| = 1.57286e+06  ours 19.473s

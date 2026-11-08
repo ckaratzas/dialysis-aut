@@ -1,0 +1,51 @@
+19:26:27 START c2net-rnd-p2-d3-e2-s1 look
+19:26:27 START c2net-rnd-p2-d3-e2-s2 look
+19:26:47 END c2net-rnd-p2-d3-e2-s1 look rc=0 20s    |Aut| = 1.57286e+06  ours 19.473s
+19:26:47 START c2net-rnd-p2-d3-e2-s3 look
+19:26:49 END c2net-rnd-p2-d3-e2-s2 look rc=0 22s    |Aut| = 786432  ours 21.315s
+19:26:49 START c2net-rnd-p2-d4-e2-s1 look
+19:27:00 END c2net-rnd-p2-d3-e2-s3 look rc=0 13s    |Aut| = 1.17965e+06  ours 12.819s
+19:27:00 START c2net-rnd-p2-d4-e2-s2 look
+19:27:39 END c2net-rnd-p2-d4-e2-s2 look rc=0 39s    |Aut| = 1.25829e+07  ours 38.5s
+19:27:39 START c2net-rnd-p2-d4-e2-s3 look
+19:27:39 END c2net-rnd-p2-d4-e2-s1 look rc=0 50s    |Aut| = 2.51658e+07  ours 49.921s
+19:27:39 START c2net-rnd-p2-d4-e3-s1 look
+19:28:17 END c2net-rnd-p2-d4-e2-s3 look rc=0 38s    |Aut| = 2.51658e+07  ours 37.999s
+19:28:17 START c2net-rnd-p2-d4-e3-s2 look
+19:28:29 END c2net-rnd-p2-d4-e3-s1 look rc=0 50s    |Aut| = 4.02653e+08  ours 50.271s
+19:28:29 START c2net-rnd-p2-d4-e3-s3 look
+19:29:03 END c2net-rnd-p2-d4-e3-s2 look rc=0 46s    |Aut| = 4.02653e+08  ours 45.947s
+19:29:03 START c2net-ctl-p3-d4-e1-s0 look
+19:29:21 END c2net-rnd-p2-d4-e3-s3 look rc=0 52s    |Aut| = 2.41592e+09  ours 51.293s
+19:29:21 START c2net-rnd-p3-d3-e2-s1 look
+19:29:51 END c2net-ctl-p3-d4-e1-s0 look rc=0 48s    |Aut| = 2.97539e+12  ours 47.549s
+19:29:51 START c2net-rnd-p3-d3-e2-s2 look
+19:31:22 END c2net-rnd-p3-d3-e2-s2 look rc=0 91s    |Aut| = 2.23154e+11  ours 91.643s
+19:31:22 START c2net-rnd-p3-d3-e2-s3 look
+19:31:24 END c2net-rnd-p3-d3-e2-s1 look rc=0 123s    |Aut| = 2.23154e+11  ours 122.725s
+19:31:24 START c2net-ctl-p2-d6-e2-s0 look
+19:32:59 END c2net-rnd-p3-d3-e2-s3 look rc=0 97s    |Aut| = 2.23154e+11  ours 96.844s
+19:32:59 START c2net-rnd-p2-d5-e3-s1 look
+19:33:34 END c2net-ctl-p2-d6-e2-s0 look rc=0 130s    |Aut| = 1.29880e+14  ours 129.222s
+19:33:34 START c2net-rnd-p2-d5-e3-s2 look
+19:38:13 END c2net-rnd-p2-d5-e3-s1 look rc=0 314s    |Aut| = 1.28849e+10  ours 312.934s
+19:38:13 START c2net-rnd-p2-d5-e3-s3 look
+19:38:33 END c2net-rnd-p2-d5-e3-s2 look rc=0 299s    |Aut| = 1.28849e+10  ours 299.277s
+19:38:33 START c2net-rnd-p2-d5-e4-s1 look
+19:44:10 END c2net-rnd-p2-d5-e3-s3 look rc=0 357s    |Aut| = 1.28849e+10  ours 357.767s
+19:44:10 START c2net-rnd-p2-d5-e4-s2 look
+19:59:21 END c2net-rnd-p2-d5-e4-s1 look rc=137 1248s 
+19:59:21 START c2net-rnd-p2-d5-e4-s3 look
+20:15:10 END c2net-rnd-p2-d5-e4-s2 look rc=137 1860s 
+20:15:10 START c2net-rnd-p2-d6-e3-s1 look
+20:45:00 END c2net-rnd-p2-d5-e4-s3 look rc=137 2739s 
+20:45:00 START c2net-rnd-p2-d6-e3-s2 look
+20:45:07 END c2net-rnd-p2-d6-e3-s1 look rc=137 1797s 
+20:45:07 START c2net-rnd-p2-d6-e3-s3 look
+21:07:40 START c2net-rnd-p2-d5-e4-s1 look
+22:05:53 END c2net-rnd-p2-d5-e4-s1 look rc=0 3493s    |Aut| = 1.64927e+12  ours 3490.47s
+22:05:53 START c2net-rnd-p2-d6-e3-s1 look
+06:47:32 skip c2net-rnd-p2-d5-e4-s1 look (done)
+06:47:32 skip c2net-rnd-p2-d6-e3-s1 look (done)
+06:47:32 START c2net-rnd-p3-d4-e2-s1 look
+08:51:18 END c2net-rnd-p3-d4-e2-s1 look rc=0 7426s    |Aut| = 9.64026e+13  ours 7425.981s

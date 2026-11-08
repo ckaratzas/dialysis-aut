@@ -1,0 +1,3 @@
+D4 q=8: 3906 tuples, 108 1-WL classes, 0 tuples not marked-isomorphic to their class representative
+C2xC4 q=8: 3906 tuples, 108 1-WL classes, 0 tuples not marked-isomorphic to their class representative
+D5 q=10: 9702 tuples, 112 1-WL classes, 0 tuples not marked-isomorphic to their class representative

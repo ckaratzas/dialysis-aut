@@ -1,0 +1,25 @@
+class2 p=2 d=3 e=2 seed=1 n=32 N=1024 seq_seed=1 k=3 nodes=395 dead=67 maxDeadHeight=0 tested=54 577s
+    ('alive', 'wl1 -', 'wl2 same') 15
+    ('dead h=0', 'wl1 -', 'wl2 split') 19
+    ('dead h=0', 'wl1 same', 'wl2 split') 20
+class2 p=2 d=3 e=2 seed=1 n=32 N=1024 seq_seed=2 k=3 nodes=372 dead=80 maxDeadHeight=1 tested=54 580s
+    ('alive', 'wl1 -', 'wl2 same') 15
+    ('dead h=0', 'wl1 -', 'wl2 split') 19
+    ('dead h=0', 'wl1 same', 'wl2 split') 12
+    ('dead h=1', 'wl1 same', 'wl2 split') 8
+class2 p=2 d=3 e=2 seed=2 n=32 N=1024 seq_seed=1 k=4 nodes=432 dead=236 maxDeadHeight=2 tested=58 605s
+    ('alive', 'wl1 -', 'wl2 same') 15
+    ('dead h=0', 'wl1 -', 'wl2 split') 7
+    ('dead h=1', 'wl1 -', 'wl2 split') 16
+    ('dead h=1', 'wl1 same', 'wl2 split') 12
+    ('dead h=2', 'wl1 same', 'wl2 split') 8
+class2 p=3 d=2 e=1 seed=2 n=27 N=729 seq_seed=1 k=2 nodes=458 dead=2 maxDeadHeight=0 tested=17 94s
+    ('alive', 'wl1 same', 'wl2 same') 15
+    ('dead h=0', 'wl1 same', 'wl2 split') 2
+class2 p=3 d=2 e=1 seed=1 n=27 N=729 seq_seed=3 k=2 nodes=458 dead=2 maxDeadHeight=0 tested=17 98s
+    ('alive', 'wl1 same', 'wl2 same') 15
+    ('dead h=0', 'wl1 same', 'wl2 split') 2
+class2 p=2 d=3 e=2 seed=3 n=32 N=1024 seq_seed=1 k=3 nodes=312 dead=60 maxDeadHeight=0 tested=52 693s
+    ('alive', 'wl1 -', 'wl2 same') 15
+    ('dead h=0', 'wl1 -', 'wl2 split') 17
+    ('dead h=0', 'wl1 same', 'wl2 split') 20

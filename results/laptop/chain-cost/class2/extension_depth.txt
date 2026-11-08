@@ -1,0 +1,90 @@
+class2 p=2 d=3 e=2 seed=1 n=32 seq_seed=1: k=3 |K_i|=[4, 16, 32] |Aut G|=256 nodes/level=[20, 128, 256] maxDeadHeight=1 deadHist={0: 68, 1: 8} deadAt={1: 12, 2: 64} 0.1s
+class2 p=2 d=3 e=2 seed=2 n=32 seq_seed=2: k=4 |K_i|=[4, 8, 16, 32] |Aut G|=128 nodes/level=[16, 64, 64, 128] maxDeadHeight=2 deadHist={0: 84, 1: 8, 2: 4} deadAt={1: 8, 2: 56, 3: 32} 0.1s
+class2 p=2 d=3 e=2 seed=1 n=32 seq_seed=2: k=4 |K_i|=[4, 8, 16, 32] |Aut G|=256 nodes/level=[20, 40, 192, 256] maxDeadHeight=2 deadHist={0: 144, 1: 24, 2: 8} deadAt={1: 16, 2: 32, 3: 128} 0.1s
+class2 p=2 d=3 e=2 seed=2 n=32 seq_seed=1: k=4 |K_i|=[4, 8, 16, 32] |Aut G|=128 nodes/level=[16, 64, 192, 128] maxDeadHeight=2 deadHist={0: 192, 1: 40, 2: 4} deadAt={1: 12, 2: 48, 3: 176} 0.1s
+class2 p=2 d=3 e=2 seed=3 n=32 seq_seed=1: k=3 |K_i|=[4, 16, 32] |Aut G|=192 nodes/level=[24, 96, 192] maxDeadHeight=1 deadHist={0: 48, 1: 12} deadAt={1: 12, 2: 48} 0.1s
+class2 p=2 d=3 e=2 seed=3 n=32 seq_seed=2: k=5 |K_i|=[2, 4, 8, 16, 32] |Aut G|=192 nodes/level=[7, 42, 168, 96, 192] maxDeadHeight=2 deadHist={0: 192, 1: 42, 2: 3} deadAt={1: 3, 2: 30, 3: 156, 4: 48} 0.2s
+class2 p=2 d=4 e=2 seed=1 n=64 seq_seed=1: k=4 |K_i|=[4, 16, 32, 64] |Aut G|=1024 nodes/level=[44, 320, 512, 1024] maxDeadHeight=2 deadHist={0: 452, 1: 80, 2: 16} deadAt={1: 36, 2: 256, 3: 256} 0.7s
+class2 p=2 d=4 e=2 seed=2 n=64 seq_seed=2: k=4 |K_i|=[2, 16, 32, 64] |Aut G|=512 nodes/level=[15, 384, 256, 512] maxDeadHeight=1 deadHist={0: 515, 1: 56} deadAt={1: 11, 2: 368, 3: 192} 1.2s
+class2 p=2 d=4 e=2 seed=2 n=64 seq_seed=1: k=4 |K_i|=[4, 16, 32, 64] |Aut G|=512 nodes/level=[48, 320, 384, 512] maxDeadHeight=2 deadHist={0: 500, 1: 84, 2: 4} deadAt={1: 44, 2: 288, 3: 256} 1.4s
+class2 p=2 d=4 e=2 seed=1 n=64 seq_seed=2: k=5 |K_i|=[4, 8, 16, 32, 64] |Aut G|=1024 nodes/level=[44, 216, 768, 512, 1024] maxDeadHeight=2 deadHist={0: 984, 1: 140, 2: 16} deadAt={1: 28, 2: 152, 3: 704, 4: 256} 2.3s
+class2 p=2 d=4 e=2 seed=3 n=64 seq_seed=1: k=4 |K_i|=[4, 16, 32, 64] |Aut G|=1024 nodes/level=[44, 320, 512, 1024] maxDeadHeight=1 deadHist={0: 456, 1: 84} deadAt={1: 28, 2: 256, 3: 256} 1.7s
+class2 p=2 d=4 e=2 seed=3 n=64 seq_seed=2: k=5 |K_i|=[2, 8, 16, 32, 64] |Aut G|=1024 nodes/level=[19, 192, 384, 512, 1024] maxDeadHeight=1 deadHist={0: 515, 1: 192} deadAt={1: 3, 2: 128, 3: 320, 4: 256} 1.6s
+class2 p=2 d=3 e=3 seed=1 n=64 seq_seed=1: k=4 |K_i|=[2, 16, 32, 64] |Aut G|=1536 nodes/level=[15, 384, 1536, 1536] maxDeadHeight=1 deadHist={0: 1351, 1: 192} deadAt={1: 7, 2: 192, 3: 1344} 3.0s
+class2 p=2 d=3 e=3 seed=1 n=64 seq_seed=2: k=5 |K_i|=[4, 8, 16, 32, 64] |Aut G|=1536 nodes/level=[48, 288, 1152, 1536, 1536] maxDeadHeight=3 deadHist={0: 2304, 1: 408, 2: 24, 3: 24} deadAt={1: 24, 2: 264, 3: 1128, 4: 1344} 3.2s
+class2 p=2 d=3 e=3 seed=2 n=64 seq_seed=1: k=4 |K_i|=[4, 16, 32, 64] |Aut G|=1536 nodes/level=[48, 384, 1536, 1536] maxDeadHeight=2 deadHist={0: 1344, 1: 192, 2: 24} deadAt={1: 24, 2: 192, 3: 1344} 3.0s
+class2 p=2 d=3 e=3 seed=3 n=64 seq_seed=1: k=3 |K_i|=[4, 32, 64] |Aut G|=1024 nodes/level=[56, 1152, 1024] maxDeadHeight=1 deadHist={0: 1032, 1: 40} deadAt={1: 48, 2: 1024} 2.3s
+class2 p=2 d=3 e=3 seed=3 n=64 seq_seed=2: k=5 |K_i|=[4, 8, 16, 32, 64] |Aut G|=1024 nodes/level=[56, 336, 1344, 2048, 1024] maxDeadHeight=3 deadHist={0: 3008, 1: 384, 2: 192, 3: 24} deadAt={1: 40, 2: 320, 3: 1328, 4: 1920} 6.1s
+class2 p=2 d=4 e=3 seed=1 n=128 seq_seed=1: k=4 |K_i|=[4, 8, 32, 128] |Aut G|=4096 nodes/level=[104, 768, 2048, 4096] maxDeadHeight=2 deadHist={0: 2240, 1: 88, 2: 8} deadAt={1: 96, 2: 704, 3: 1536} 15.2s
+class2 p=2 d=3 e=3 seed=2 n=64 seq_seed=2: k=6 |K_i|=[2, 4, 8, 16, 32, 64] |Aut G|=1536 nodes/level=[15, 210, 2520, 20160, 1536, 1536] maxDeadHeight=3 deadHist={0: 21312, 1: 2544, 2: 306, 3: 7} deadAt={1: 7, 2: 186, 3: 2496, 4: 20136, 5: 1344} 23.2s
+class2 p=2 d=4 e=3 seed=2 n=128 seq_seed=1: k=4 |K_i|=[4, 16, 64, 128] |Aut G|=4096 nodes/level=[120, 1920, 2048, 4096] maxDeadHeight=1 deadHist={0: 3232, 1: 272} deadAt={1: 112, 2: 1856, 3: 1536} 24.0s
+class2 p=2 d=4 e=3 seed=1 n=128 seq_seed=2: k=4 |K_i|=[4, 32, 64, 128] |Aut G|=4096 nodes/level=[104, 3072, 3072, 4096] maxDeadHeight=2 deadHist={0: 5248, 1: 400, 2: 16} deadAt={1: 96, 2: 3008, 3: 2560} 31.9s
+class2 p=2 d=5 e=2 seed=1 n=128 seq_seed=1: k=5 |K_i|=[4, 16, 32, 64, 128] |Aut G|=2048 nodes/level=[88, 1216, 2048, 2048, 2048] maxDeadHeight=3 deadHist={0: 3808, 1: 772, 2: 132, 3: 8} deadAt={1: 80, 2: 1184, 3: 1920, 4: 1536} 15.3s
+class2 p=2 d=5 e=2 seed=1 n=128 seq_seed=2: k=5 |K_i|=[4, 16, 32, 64, 128] |Aut G|=2048 nodes/level=[88, 1600, 3840, 2048, 2048] maxDeadHeight=3 deadHist={0: 5568, 1: 1232, 2: 88, 3: 8} deadAt={1: 80, 2: 1568, 3: 3712, 4: 1536} 25.1s
+class2 p=2 d=4 e=3 seed=3 n=128 seq_seed=1: k=4 |K_i|=[4, 16, 64, 128] |Aut G|=24576 nodes/level=[120, 1536, 6144, 24576] maxDeadHeight=1 deadHist={0: 4272, 1: 48} deadAt={1: 96, 2: 1152, 3: 3072} 54.6s
+class2 p=2 d=4 e=3 seed=3 n=128 seq_seed=2: k=5 |K_i|=[4, 16, 32, 64, 128] |Aut G|=24576 nodes/level=[120, 1536, 6144, 3072, 24576] maxDeadHeight=2 deadHist={0: 5808, 1: 1152, 2: 24} deadAt={1: 72, 2: 1152, 3: 5760} 53.4s
+class2 p=2 d=5 e=2 seed=2 n=128 seq_seed=1: k=5 |K_i|=[4, 16, 32, 64, 128] |Aut G|=2048 nodes/level=[96, 1536, 2688, 2048, 2048] maxDeadHeight=3 deadHist={0: 4712, 1: 816, 2: 144, 3: 20} deadAt={1: 92, 2: 1504, 3: 2560, 4: 1536} 23.4s
+class2 p=2 d=5 e=2 seed=2 n=128 seq_seed=2: k=5 |K_i|=[4, 16, 32, 64, 128] |Aut G|=2048 nodes/level=[96, 1536, 2688, 2048, 2048] maxDeadHeight=3 deadHist={0: 4708, 1: 836, 2: 140, 3: 8} deadAt={1: 92, 2: 1504, 3: 2560, 4: 1536} 22.8s
+class2 p=2 d=4 e=3 seed=2 n=128 seq_seed=2: k=5 |K_i|=[4, 16, 32, 64, 128] |Aut G|=4096 nodes/level=[120, 1920, 7680, 8192, 4096] maxDeadHeight=3 deadHist={0: 14352, 1: 2624, 2: 280, 3: 8} deadAt={1: 112, 2: 1856, 3: 7616, 4: 7680} 100.6s
+class2 p=2 d=5 e=2 seed=3 n=128 seq_seed=2: k=5 |K_i|=[4, 16, 32, 64, 128] |Aut G|=6144 nodes/level=[96, 1728, 3072, 3072, 6144] maxDeadHeight=3 deadHist={0: 4800, 1: 996, 2: 120, 3: 24} deadAt={1: 84, 2: 1632, 3: 2688, 4: 1536} 32.9s
+class2 p=2 d=5 e=2 seed=3 n=128 seq_seed=1: k=5 |K_i|=[4, 16, 32, 64, 128] |Aut G|=6144 nodes/level=[96, 1344, 4992, 6144, 6144] maxDeadHeight=3 deadHist={0: 8460, 1: 1728, 2: 288, 3: 60} deadAt={1: 72, 2: 1248, 3: 4608, 4: 4608} 47.3s
+class2 p=2 d=5 e=3 seed=1 n=256 seq_seed=1: k=5 |K_i|=[2, 8, 64, 128, 256] |Aut G|=32768 nodes/level=[39, 2064, 4096, 4096, 32768] maxDeadHeight=2 deadHist={0: 5520, 1: 87, 2: 8} deadAt={1: 31, 2: 2000, 3: 3584} 182.2s
+class2 p=2 d=5 e=3 seed=2 n=256 seq_seed=1: k=5 |K_i|=[4, 16, 64, 128, 256] |Aut G|=32768 nodes/level=[216, 3840, 2048, 4096, 32768] maxDeadHeight=2 deadHist={0: 5144, 1: 352, 2: 24} deadAt={1: 208, 2: 3776, 3: 1536} 168.1s
+class2 p=2 d=5 e=3 seed=3 n=256 seq_seed=2: k=5 |K_i|=[4, 32, 64, 128, 256] |Aut G|=32768 nodes/level=[216, 17664, 9216, 4096, 32768] maxDeadHeight=2 deadHist={0: 25344, 1: 1120, 2: 48} deadAt={1: 208, 2: 17600, 3: 8704} 159.2s
+class2 p=2 d=5 e=3 seed=3 n=256 seq_seed=1: k=5 |K_i|=[4, 32, 64, 128, 256] |Aut G|=32768 nodes/level=[216, 17664, 15360, 4096, 32768] maxDeadHeight=2 deadHist={0: 30592, 1: 1920, 2: 144} deadAt={1: 208, 2: 17600, 3: 14848} 179.3s
+class2 p=2 d=5 e=3 seed=2 n=256 seq_seed=2: k=5 |K_i|=[4, 8, 64, 128, 256] |Aut G|=32768 nodes/level=[216, 3088, 19456, 8192, 32768] maxDeadHeight=3 deadHist={0: 23952, 1: 2104, 2: 208, 3: 8} deadAt={1: 208, 2: 3024, 3: 18944, 4: 4096} 342.4s
+class2 p=2 d=5 e=3 seed=1 n=256 seq_seed=2: k=5 |K_i|=[4, 16, 64, 128, 256] |Aut G|=32768 nodes/level=[216, 5376, 21504, 8192, 32768] maxDeadHeight=3 deadHist={0: 28736, 1: 1672, 2: 192, 3: 8} deadAt={1: 208, 2: 5312, 3: 20992, 4: 4096} 552.3s
+class2 p=2 d=4 e=4 seed=2 n=256 seq_seed=2: k=4 |K_i|=[4, 16, 128, 256] |Aut G|=65536 nodes/level=[224, 4608, 24576, 65536] maxDeadHeight=2 deadHist={0: 24128, 1: 864, 2: 48} deadAt={1: 208, 2: 4352, 3: 20480} 749.9s
+class2 p=2 d=4 e=4 seed=1 n=256 seq_seed=1: k=4 |K_i|=[4, 32, 128, 256] |Aut G|=65536 nodes/level=[240, 39936, 12288, 65536] maxDeadHeight=2 deadHist={0: 47360, 1: 704, 2: 32} deadAt={1: 224, 2: 39680, 3: 8192} 1021.6s
+class2 p=2 d=4 e=4 seed=2 n=256 seq_seed=1: k=4 |K_i|=[4, 32, 128, 256] |Aut G|=65536 nodes/level=[224, 27648, 24576, 65536] maxDeadHeight=2 deadHist={0: 46592, 1: 1440, 2: 48} deadAt={1: 208, 2: 27392, 3: 20480} 1112.3s
+class2 p=2 d=6 e=2 seed=1 n=256 seq_seed=1: k=6 |K_i|=[4, 16, 32, 64, 128, 256] |Aut G|=16384 nodes/level=[184, 5376, 23552, 22528, 8192, 16384] maxDeadHeight=4 deadHist={0: 44560, 1: 8456, 2: 1216, 3: 144, 4: 8} deadAt={1: 176, 2: 5312, 3: 23296, 4: 21504, 5: 4096} 401.9s
+class2 p=2 d=6 e=2 seed=1 n=256 seq_seed=2: k=6 |K_i|=[4, 16, 32, 64, 128, 256] |Aut G|=16384 nodes/level=[184, 5376, 14848, 6144, 8192, 16384] maxDeadHeight=4 deadHist={0: 24552, 1: 4192, 2: 488, 3: 56, 4: 8} deadAt={1: 176, 2: 5312, 3: 14592, 4: 5120, 5: 4096} 261.9s
+FAILED/TIMEOUT p=2 d=4 e=4 seed=1 seq=2
+class2 p=2 d=4 e=4 seed=3 n=256 seq_seed=1: k=4 |K_i|=[4, 32, 128, 256] |Aut G|=65536 nodes/level=[224, 30720, 32768, 65536] maxDeadHeight=2 deadHist={0: 57344, 1: 1984, 2: 16} deadAt={1: 208, 2: 30464, 3: 28672} 992.8s
+class2 p=2 d=6 e=2 seed=2 n=256 seq_seed=2: k=6 |K_i|=[4, 16, 32, 64, 128, 256] |Aut G|=8192 nodes/level=[192, 6208, 23040, 16384, 8192, 8192] maxDeadHeight=4 deadHist={0: 41480, 1: 8352, 2: 1244, 3: 192, 4: 20} deadAt={1: 184, 2: 6176, 3: 22912, 4: 15872, 5: 6144} 286.7s
+class2 p=2 d=6 e=2 seed=2 n=256 seq_seed=1: k=6 |K_i|=[4, 16, 32, 64, 128, 256] |Aut G|=8192 nodes/level=[192, 6208, 25600, 26624, 4096, 8192] maxDeadHeight=4 deadHist={0: 49216, 1: 9740, 2: 888, 3: 144, 4: 4} deadAt={1: 184, 2: 6176, 3: 25472, 4: 26112, 5: 2048} 543.5s
+class2 p=2 d=6 e=2 seed=3 n=256 seq_seed=1: k=6 |K_i|=[2, 16, 32, 64, 128, 256] |Aut G|=16384 nodes/level=[71, 5888, 23552, 36864, 24576, 16384] maxDeadHeight=4 deadHist={0: 67699, 1: 14800, 2: 2628, 3: 336, 4: 32} deadAt={1: 55, 2: 5824, 3: 23296, 4: 35840, 5: 20480} 458.8s
+class2 p=2 d=6 e=2 seed=3 n=256 seq_seed=2: k=6 |K_i|=[4, 16, 32, 64, 128, 256] |Aut G|=16384 nodes/level=[184, 5376, 15872, 22528, 20480, 16384] maxDeadHeight=4 deadHist={0: 49896, 1: 8316, 2: 1248, 3: 184, 4: 20} deadAt={1: 176, 2: 5344, 3: 15744, 4: 22016, 5: 16384} 688.8s
+FAILED/TIMEOUT p=2 d=4 e=4 seed=3 seq=2
+FAILED/TIMEOUT p=2 d=6 e=3 seed=1 seq=1
+FAILED/TIMEOUT p=2 d=6 e=3 seed=1 seq=2
+FAILED/TIMEOUT p=2 d=6 e=3 seed=2 seq=1
+FAILED/TIMEOUT p=2 d=6 e=3 seed=2 seq=2
+FAILED/TIMEOUT p=2 d=6 e=3 seed=3 seq=1
+FAILED/TIMEOUT p=2 d=6 e=3 seed=3 seq=2
+FAILED/TIMEOUT p=2 d=5 e=4 seed=1 seq=1
+FAILED/TIMEOUT p=2 d=5 e=4 seed=1 seq=2
+FAILED/TIMEOUT p=2 d=5 e=4 seed=2 seq=1
+class2 p=3 d=2 e=1 seed=1 n=27 seq_seed=1: k=2 |K_i|=[3, 27] |Aut G|=432 nodes/level=[26, 432] maxDeadHeight=0 deadHist={0: 2} deadAt={1: 2} 0.0s
+class2 p=3 d=2 e=1 seed=1 n=27 seq_seed=2: k=3 |K_i|=[3, 9, 27] |Aut G|=432 nodes/level=[26, 192, 432] maxDeadHeight=1 deadHist={0: 144, 1: 24} deadAt={1: 24, 2: 144} 0.1s
+class2 p=3 d=2 e=1 seed=2 n=27 seq_seed=1: k=2 |K_i|=[3, 27] |Aut G|=432 nodes/level=[26, 432] maxDeadHeight=0 deadHist={0: 2} deadAt={1: 2} 0.0s
+class2 p=3 d=2 e=1 seed=2 n=27 seq_seed=2: k=3 |K_i|=[3, 9, 27] |Aut G|=432 nodes/level=[26, 192, 432] maxDeadHeight=1 deadHist={0: 144, 1: 24} deadAt={1: 24, 2: 144} 0.1s
+class2 p=3 d=2 e=1 seed=3 n=27 seq_seed=1: k=2 |K_i|=[3, 27] |Aut G|=432 nodes/level=[26, 432] maxDeadHeight=0 deadHist={0: 2} deadAt={1: 2} 0.0s
+class2 p=3 d=2 e=1 seed=3 n=27 seq_seed=2: k=3 |K_i|=[3, 9, 27] |Aut G|=432 nodes/level=[26, 192, 432] maxDeadHeight=1 deadHist={0: 144, 1: 24} deadAt={1: 24, 2: 144} 0.1s
+FAILED/TIMEOUT p=2 d=5 e=4 seed=2 seq=2
+FAILED/TIMEOUT p=2 d=5 e=4 seed=3 seq=1
+FAILED/TIMEOUT p=2 d=5 e=4 seed=3 seq=2
+class2 p=3 d=3 e=2 seed=1 n=243 seq_seed=1: k=3 |K_i|=[3, 27, 243] |Aut G|=629856 nodes/level=[242, 46656, 629856] maxDeadHeight=1 deadHist={0: 35000, 1: 72} deadAt={1: 80, 2: 34992} 1367.3s
+class2 p=3 d=3 e=2 seed=2 n=243 seq_seed=1: k=3 |K_i|=[3, 27, 243] |Aut G|=629856 nodes/level=[242, 46656, 629856] maxDeadHeight=1 deadHist={0: 35000, 1: 72} deadAt={1: 80, 2: 34992} 1322.0s
+FAILED/TIMEOUT p=3 d=3 e=2 seed=1 seq=2
+FAILED/TIMEOUT p=3 d=3 e=2 seed=2 seq=2
+class2 p=3 d=3 e=2 seed=3 n=243 seq_seed=1: k=3 |K_i|=[3, 27, 243] |Aut G|=629856 nodes/level=[242, 46656, 629856] maxDeadHeight=1 deadHist={0: 35000, 1: 72} deadAt={1: 80, 2: 34992} 1384.4s
+class2 p=3 d=3 e=2 seed=3 n=243 seq_seed=2: k=4 |K_i|=[3, 9, 27, 243] |Aut G|=629856 nodes/level=[242, 11424, 46656, 629856] maxDeadHeight=2 deadHist={0: 44976, 1: 152, 2: 72} deadAt={1: 80, 2: 10128, 3: 34992} 1416.1s
+FAILED/TIMEOUT p=3 d=4 e=1 seed=1 seq=1
+FAILED/TIMEOUT p=3 d=4 e=1 seed=1 seq=2
+FAILED/TIMEOUT p=3 d=4 e=1 seed=2 seq=1
+FAILED/TIMEOUT p=3 d=4 e=1 seed=2 seq=2
+FAILED/TIMEOUT p=3 d=4 e=1 seed=3 seq=1
+FAILED/TIMEOUT p=3 d=4 e=1 seed=3 seq=2
+FAILED/TIMEOUT p=3 d=3 e=3 seed=1 seq=1
+FAILED/TIMEOUT p=3 d=3 e=3 seed=1 seq=2
+FAILED/TIMEOUT p=3 d=3 e=3 seed=2 seq=1
+FAILED/TIMEOUT p=3 d=3 e=3 seed=2 seq=2
+FAILED/TIMEOUT p=3 d=3 e=3 seed=3 seq=1
+FAILED/TIMEOUT p=3 d=3 e=3 seed=3 seq=2
+FAILED/TIMEOUT p=3 d=4 e=2 seed=1 seq=1
+FAILED/TIMEOUT p=3 d=4 e=2 seed=1 seq=2
+FAILED/TIMEOUT p=3 d=4 e=2 seed=2 seq=1
+FAILED/TIMEOUT p=3 d=4 e=2 seed=2 seq=2
+FAILED/TIMEOUT p=3 d=4 e=2 seed=3 seq=1
+FAILED/TIMEOUT p=3 d=4 e=2 seed=3 seq=2

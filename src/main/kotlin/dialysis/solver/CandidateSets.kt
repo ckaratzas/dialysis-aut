@@ -36,7 +36,7 @@ internal fun SeriesSolver.candidateRestrictions(g: Graph, c: IntArray, seedFor: 
         base.add(c[(when (baseRule) { 1 -> nonTriv.maxBy { it.size }; 2 -> nonTriv.minBy { it.size }; else -> nonTriv.first() }).min()])
     }
     val depth = base.size; lastBaseLen = depth; lastBase = base.toList()
-    val sortedPref = prefCol.map { it.sorted() }
+    val sortedPref = prefCol.map { it.copyOf().also { a -> a.sort() } }
     val perms = mutableListOf<List<Int>>()
     var nodes = 0L
     // SERIES_AUTPRUNE=1 (2026-10-06, CLOSURE_BOUND_SPEC "generator-based T_C"): verified automorphisms of (G, baseline)
@@ -210,7 +210,7 @@ internal fun SeriesSolver.candidateRestrictions(g: Graph, c: IntArray, seedFor: 
         if (perms.size > maxCandidates) throw StopReason("STOP_TOO_MANY_CANDIDATES", "class of size ${c.size}: more than $maxCandidates candidate restrictions (base length $depth)")
         if (d > 0) {
             val col = hashWlRounds(g, seedFor(tuple), prefT[d - 1]); val onC = LongArray(c.size) { col[c[it]] }
-            if (onC.sorted() != sortedPref[d - 1] || (admitV && !col.copyOf().also { it.sort() }.contentEquals(prefSortedV[d - 1]))) {
+            if (!onC.copyOf().also { it.sort() }.contentEquals(sortedPref[d - 1]) || (admitV && !col.copyOf().also { it.sort() }.contentEquals(prefSortedV[d - 1]))) {
                 excludedCounter[0]++; if (autPrune) deadAt[d]++
                 if (nogoodDiag > 0 && d >= 3) nogoodProbe(tuple)
                 if (nogoodOn && d >= 3) nogoodLearn(tuple); return }
@@ -381,7 +381,7 @@ internal fun SeriesSolver.candidatesForBase(g: Graph, c: IntArray, seedFor: (Lis
         prefT.add(t); prefCol.add(LongArray(c.size) { col[c[it]] })
     }
     val depth = base.size
-    val sortedPref = prefCol.map { it.sorted() }
+    val sortedPref = prefCol.map { it.copyOf().also { a -> a.sort() } }
     val perms = mutableListOf<List<Int>>()
     var nodes = 0L
     fun dfs(tuple: MutableList<Int>) {
@@ -390,7 +390,7 @@ internal fun SeriesSolver.candidatesForBase(g: Graph, c: IntArray, seedFor: (Lis
         if (perms.size > maxCandidates) throw StopReason("STOP_TOO_MANY_CANDIDATES", "class of size ${c.size}: more than $maxCandidates candidate restrictions (base length $depth)")
         if (d > 0) {
             val col = hashWlRounds(g, seedFor(tuple), prefT[d - 1]); val onC = LongArray(c.size) { col[c[it]] }
-            if (onC.sorted() != sortedPref[d - 1]) { excludedCounter[0]++; return }
+            if (!onC.copyOf().also { it.sort() }.contentEquals(sortedPref[d - 1])) { excludedCounter[0]++; return }
             if (d == depth) {
                 val where = HashMap<Long, Int>().apply { onC.forEachIndexed { i, x -> put(x, i) } }
                 perms.add(List(c.size) { i -> where.getValue(prefCol[depth - 1][i]) }); return

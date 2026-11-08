@@ -13,8 +13,12 @@ Every group is self-checked (associativity on samples, identity, |Z(G)|, |[G,G]|
 The Latin square graph has N = n^2 vertices (cells of the Cayley table), cells adjacent iff they share a row, a column
 or a symbol; degree 3(n-1).
 
-Usage:  python3 gen_class2_stress.py OUTDIR [SPEC ...]      (pure Python, no numpy; existing files are skipped)
+Usage:  python3 gen_class2_stress.py [--net] OUTDIR [SPEC ...]      (pure Python, no numpy; existing files are skipped)
         SPEC = p,d,e,seed   (e.g. 3,3,2,1)   or   'default' for the planned Xeon set (see DEFAULT below).
+        --net writes the incidence graph of the net (rows, columns, symbols) instead: N = n^2 points of degree 3 and
+        3n lines of degree n, 3N edges, named c2net-... The lines of the Latin square graph are its n-cliques (n >= 11),
+        and 1-WL separates points from lines by degree (n > 3), so the automorphism group and the chain run equal the
+        chain's SC_NET=1 path on the Latin square graph (2026-11-07), without the 3N(n-1)/2 edges of the dense graph.
 """
 import os
 import random
@@ -131,9 +135,40 @@ def write_latin_graph(L, path):
     return N, m
 
 
+def write_net_graph(L, path):
+    n = len(L); N = n * n; m = 3 * N
+    col_of = [[0] * n for _ in range(n)]   # col_of[s][r] = c with L[r][c] = s
+    for r in range(n):
+        for c, s in enumerate(L[r]):
+            col_of[s][r] = c
+    # line numbers in the order cliqueGeometry (ChainSupport.kt) finds them on the Latin square graph: points u = r*n+c in
+    # order, neighbours v > u in increasing order, a new line at the first edge it contains (the level-0 tuple search of
+    # the chain depends on this numbering, so the run equals the SC_NET=1 run on the dense graph)
+    key = {}   # ('r', r) / ('c', c) / ('s', s) -> line number
+    for u in range(N):
+        if len(key) == 3 * n:
+            break
+        r, c = divmod(u, n); s = L[r][c]; cs = col_of[s]
+        nb = [(r * n + c2, ('r', r)) for c2 in range(n) if c2 != c] + [(r2 * n + c, ('c', c)) for r2 in range(n) if r2 != r] \
+            + [(r2 * n + cs[r2], ('s', s)) for r2 in range(n) if r2 != r]
+        for v, k in sorted(nb):
+            if v > u and k not in key:
+                key[k] = len(key)
+    tmp = path + '.part'
+    with open(tmp, 'w') as f:
+        f.write(f'p edge {N + 3 * n} {m}\n')
+        for r in range(n):
+            # point (r, c) = r*n + c + 1; its row, column and symbol lines N + key + 1
+            f.write(''.join(f'e {r * n + c + 1} {N + key["r", r] + 1}\ne {r * n + c + 1} {N + key["c", c] + 1}\n'
+                            f'e {r * n + c + 1} {N + key["s", L[r][c]] + 1}\n' for c in range(n)))
+    os.replace(tmp, path)
+    return N + 3 * n, m
+
+
 def main():
-    out = sys.argv[1]; os.makedirs(out, exist_ok=True)
-    specs = sys.argv[2:] or ['default']
+    args = sys.argv[1:]; net = '--net' in args; args = [a for a in args if a != '--net']
+    out = args[0]; os.makedirs(out, exist_ok=True)
+    specs = args[1:] or ['default']
     todo = []
     for sp in specs:
         if sp == 'default':
@@ -143,7 +178,7 @@ def main():
             p, d, e, s = map(int, sp.split(':')[-1].split(','))
             todo.append((kind, p, d, e, s))
     for kind, p, d, e, seed in todo:
-        name = f"c2stress-{kind}-p{p}-d{d}-e{e}-s{seed}"
+        name = f"{'c2net' if net else 'c2stress'}-{kind}-p{p}-d{d}-e{e}-s{seed}"
         path = os.path.join(out, name)
         if os.path.exists(path):
             print(f"{name}: exists, skipped", flush=True)
@@ -154,7 +189,7 @@ def main():
         print(f"{name}: order {len(L)}, |Z| = {z}, |[G,G]| (sampled) = {cm}, [G,G] <= Z: {cls2}", flush=True)
         if not cls2:
             raise SystemExit(f"{name}: not class 2")
-        N, m = write_latin_graph(L, path)
+        N, m = (write_net_graph if net else write_latin_graph)(L, path)
         print(f"   wrote {name}: N = {N}, m = {m}", flush=True)
 
 

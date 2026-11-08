@@ -213,7 +213,7 @@ open class SeriesSolver {
                                 posIn: IntArray, cap: Int, base: List<Int>, maxCandidates: Int): List<List<Int>> {
         val prefT = ArrayList<Int>(); val prefCol = ArrayList<LongArray>()
         for (k in 1..base.size) { val sd = seedDom(base.subList(0, k)); val t = hashWlStableRound(g, sd, cap); val col = hashWlRounds(g, sd, t); prefT.add(t); prefCol.add(LongArray(c.size) { col[c[it]] }) }
-        val depth = base.size; val sortedPref = prefCol.map { it.sorted() }
+        val depth = base.size; val sortedPref = prefCol.map { it.copyOf().also { a -> a.sort() } }
         val perms = mutableListOf<List<Int>>(); var nodes = 0L
         fun dfs(tuple: MutableList<Int>) {
             if (++nodes > 5_000_000L) throw StopReason("STOP_CANDIDATE_NODES", "cross candidates: more than 5M partial maps")
@@ -223,7 +223,7 @@ open class SeriesSolver {
             val d = tuple.size
             if (d > 0) {
                 val col = hashWlRounds(g, seedImg(tuple), prefT[d - 1]); val on = LongArray(cImg.size) { col[cImg[it]] }
-                if (on.sorted() != sortedPref[d - 1]) return
+                if (!on.copyOf().also { it.sort() }.contentEquals(sortedPref[d - 1])) return
                 if (d == depth) { val where = HashMap<Long, Int>().apply { on.forEachIndexed { i, x -> put(x, i) } }
                     perms.add(List(c.size) { i -> where.getValue(prefCol[depth - 1][i]) }); return }
                 val want = prefCol[d - 1][posIn[base[d]]]
@@ -1038,7 +1038,7 @@ open class SeriesSolver {
             base.add(cells.minWith(compareBy({ it.size }, { it.min() })).min())
         }
         val lenB = base.size
-        val sortedPref = prefCol.map { it.sorted() }
+        val sortedPref = prefCol.map { it.copyOf().also { a -> a.sort() } }
         fun isAut(sg: IntArray) = (0 until g.n).all { u -> g.adj[u].all { x -> g.adj[sg[u]].contains(sg[x]) } }
         var nodes = 0
         /** Explicit automorphism with image tuple extending [tuple] (length = current depth), or null (exhaustive). */
@@ -1047,7 +1047,7 @@ open class SeriesSolver {
             if (System.currentTimeMillis() > deadline) throw StopReason("STOP_TIME", "time budget exceeded in the automorphism search")
             val j = tuple.size
             val col = hashWlRounds(g, seedFor(tuple), prefT[j])
-            if (col.sorted() != sortedPref[j]) return null
+            if (!col.copyOf().also { it.sort() }.contentEquals(sortedPref[j])) return null
             if (j == lenB) {
                 val where = HashMap<Long, Int>(g.n * 2).apply { col.forEachIndexed { v, x -> put(x, v) } }
                 val sg = IntArray(g.n) { v -> where.getValue(prefCol[lenB][v]) }

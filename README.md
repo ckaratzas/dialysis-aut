@@ -14,7 +14,7 @@ and the third and final paper of the series (see [Third paper: the budgeted chai
 
 > C. I. Karatzas, *Counting the work of a stabiliser chain for graph isomorphism: a tighter cost bound, a
 > polynomial-time condition, and measurements*, preprint, Zenodo, 2026.
-> [doi:10.5281/zenodo.23942799](https://doi.org/10.5281/zenodo.23942799)
+> [doi:10.5281/zenodo.24051474](https://doi.org/10.5281/zenodo.24051474)
 
 The method computes the automorphism group of a graph exactly, with a verified generating set:
 
@@ -128,7 +128,10 @@ the paper's `grid-sw` is the folder `grid-w` (tori with wrap-around, orders (2m)
   `aut_gap.txt` with |P| and |Aut P| from GAP, `class2_tau.csv`), `hsts/` and `hsts-wl1/` (hidden-STS covers from the
   PI and the 1-WL start).
 - `results/laptop/chain-cost/`: the third paper's laptop runs: `bits5/` (families), `hsts-pi/` (hidden-STS m = 13, 19),
-  `hsts-b2/` (m = 25 with the query budget enforced), `nauty-hsts.txt` (the nauty oracle on the covers).
+  `hsts-b2/` (m = 25 with the query budget enforced), `nauty-hsts.txt` (the nauty oracle on the covers), `class2/`
+  (version 2: node-test experiments on group tables, README in `scripts/chain-cost/class2/`).
+- `results/xeon-2026-11-class2net/`: the third paper's version 2 class-2 rerun on the net incidence graphs
+  (`SC_NET`), orders 32 to 729, with a README.
 
 ## Numerical checks of the proofs
 
@@ -256,6 +259,8 @@ ONE_PATH=graph.dimacs ONE_DEADLINE_S=1200 scripts/safe_java_test.sh s1 1000 \
 | `ONE_PATH`, `ONE_DEADLINE_S`, `ONE_USE_PI`, `ONE_MAX_BASE`, `ONE_MAX_CAND` | - | `seriesOne`: instance, deadline, PI or 1-WL start, caps |
 | `SC_FASTNODE`, `SC_RESET`, `SC_RESET_SKIP` | 0 | chain (`PieceProfileTest`): cached-domain node checks, adaptive reset (class-2 stress runs) |
 | `SC_STABPRUNE`, `SC_LOOKAHEAD`, `SC_LOOK_FRAC` | 0, 0, 1.0 | chain: stabiliser-orbit pruning of refuted images; canonical-cell lookahead and its work share |
+| `SC_NET` | 0 | chain: run on the point-line incidence graph of a certified clique geometry (net) |
+| `SC_ROOT` | - | chain: alternative root rule (`largest`, `peel`, `peelc`, `lineframe`, `pointframe`, `random`) |
 | `SC_QUERY_MS` | 3600000 | chain: query-phase budget in ms |
 
 ### Worked examples
@@ -445,11 +450,20 @@ What the code adds:
 - **Other chain switches used by the paper:** `SC_PRUNE=1` (automorphism pruning of the tuple search),
   `SC_THREADS=<n>` (relative plane invariants in parallel; same result), `SC_NO_TRACES=1` (no inline Traces oracle),
   `SC_GENFRAME=1` with `SC_GENFRAME_CAP` (generating-frame root rule on planes, measured but not the default).
+- **Version 2 (November 2026).** `SC_NET=1`: when the graph is the collinearity graph of a partial linear space that
+  `cliqueGeometry` (`chain/ChainSupport.kt`) certifies (lines = cliques of one size s partitioning the
+  edges, r lines per point, s >= r^2 + 2; e.g. a Latin square graph of order at least 11), the chain runs on its
+  point-line incidence graph with the lines marked: same automorphism group, far fewer edges (Latin square graph of
+  order q: 3q^2 instead of 3q^2(q-1)/2). `SC_ROOT=largest|peel|peelc`: experimental alternative root rules, not used in
+  the paper and not the default. The series solver's candidate filters compare sorted
+  primitive arrays instead of boxed lists (same result, faster). Default runs are unchanged.
 
 Reproducing the paper:
 
 | what | how | results |
 |---|---|---|
+| class-2 groups on the net incidence graphs (version 2, Table tab:class2tau "net"), Xeon | `scripts/xeon/class2net/run_class2net.sh` (README there; `gen_class2_stress.py --net`) | `results/xeon-2026-11-class2net/` |
+| class 2 and group isomorphism (version 2, Section sec:class2gpi): P_K, survival, extension depth, group 2-WL and 3-WL node tests | Python scripts in `scripts/chain-cost/class2/` (README there) | `results/laptop/chain-cost/class2/` |
 | families (chh, pg, pp, sts, latin-sw) and class-2 groups, Xeon | `scripts/xeon/g2plus/run_g2plus.sh` (README there), then `tau_by_n.py`, `class2_tau.py`; `scripts/xeon/stress/aut_group_gap.py` writes the GAP input for \|Aut P\| | `results/xeon-2026-11-chain-cost/` |
 | hidden-STS covers | `scripts/xeon/hsts/run_hsts.sh` (instances in `inst/`, generator `scripts/paper4/gen_voltage_cover.py`); oracle: nauty | `results/xeon-2026-11-chain-cost/hsts*`, `results/laptop/chain-cost/hsts-*`, `nauty-hsts.txt` |
 | laptop family run | `java -jar build/libs/dialysis-paper3.jar chain` per instance (settings in `results/laptop/chain-cost/bits5/run_bits5.sh`) | `results/laptop/chain-cost/bits5/` |
@@ -545,8 +559,8 @@ and, for the third paper:
                polynomial-time condition, and measurements},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.23942799},
-  url       = {https://doi.org/10.5281/zenodo.23942799},
+  doi       = {10.5281/zenodo.24051474},
+  url       = {https://doi.org/10.5281/zenodo.24051474},
   note      = {Preprint}
 }
 ```

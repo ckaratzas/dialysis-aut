@@ -1,0 +1,28 @@
+roots [229, 227, 16] central [False, False, False]
+marked triple types: 93 (41s)
+   dead, 2-WL same    images (182, 1) -> 3-WL split after 0 rounds, 6s
+   dead, 2-WL same    images (2, 84) -> 3-WL split after 0 rounds, 4s
+   dead, 2-WL same    images (192, 200) -> 3-WL split after 0 rounds, 3s
+   dead, 2-WL same    images (237, 114) -> 3-WL split after 0 rounds, 4s
+   dead, 2-WL same    images (136, 103) -> 3-WL split after 0 rounds, 4s
+   dead, 2-WL same    images (154, 121) -> 3-WL split after 0 rounds, 4s
+   dead, 2-WL same    images (118, 2) -> 3-WL split after 0 rounds, 4s
+   dead, 2-WL same    images (101, 1) -> 3-WL split after 0 rounds, 3s
+   dead, 2-WL same    images (136, 51) -> 3-WL split after 0 rounds, 3s
+   dead, 2-WL same    images (75, 47) -> 3-WL split after 0 rounds, 4s
+   dead, 2-WL same    images (195, 190) -> 3-WL split after 0 rounds, 4s
+   dead, 2-WL same    images (143, 47) -> 3-WL split after 0 rounds, 4s
+   dead, 2-WL split   images (154, 176) -> 3-WL split after 0 rounds, 4s
+   dead, 2-WL split   images (228, 9) -> 3-WL split after 0 rounds, 4s
+   dead, 2-WL split   images (159, 194) -> 3-WL split after 0 rounds, 3s
+   dead, 2-WL split   images (13, 43) -> 3-WL split after 0 rounds, 4s
+   alive              images (28, 210) -> 3-WL same after 4 rounds, 128s
+   alive              images (83, 150) -> 3-WL same after 4 rounds, 126s
+   alive              images (166, 13) -> 3-WL same after 4 rounds, 128s
+   alive              images (163, 210) -> 3-WL same after 4 rounds, 130s
+   alive              images (208, 48) -> 3-WL same after 4 rounds, 124s
+   alive              images (130, 175) -> 3-WL same after 4 rounds, 124s
+class2 p=3 d=3 e=2 seed=3 n=243 roots=[229, 227, 16] level=2 levelTops=23328 maxRounds=4 863s
+    ('alive', 'group-wl3 same') 6
+    ('dead, 2-WL same', 'group-wl3 split') 12
+    ('dead, 2-WL split', 'group-wl3 split') 4

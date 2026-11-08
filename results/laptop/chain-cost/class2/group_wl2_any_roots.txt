@@ -1,0 +1,72 @@
+class2 p=2 d=4 e=2 seed=1 n=64 seq_seed=1 k=4 nodes=1900 dead=540 deadTops=28 maxDeadHeight=2 tested=528 maxRounds=3 2s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 4
+    ('dead top h=1', 'group-wl2 split') 8
+    ('dead top h=2', 'group-wl2 split') 16
+class2 p=2 d=4 e=2 seed=2 n=64 seq_seed=1 k=4 nodes=1328 dead=648 deadTops=72 maxDeadHeight=2 tested=572 maxRounds=3 3s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 36
+    ('dead top h=1', 'group-wl2 split') 24
+    ('dead top h=2', 'group-wl2 split') 12
+class2 p=2 d=3 e=3 seed=1 n=64 seq_seed=1 k=4 nodes=3408 dead=1632 deadTops=336 maxDeadHeight=1 tested=836 maxRounds=3 2s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 240
+    ('dead top h=1', 'group-wl2 split') 96
+class2 p=2 d=3 e=3 seed=2 n=64 seq_seed=1 k=4 nodes=3408 dead=1632 deadTops=144 maxDeadHeight=2 tested=644 maxRounds=3 2s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 same') 24
+    ('dead top h=0', 'group-wl2 split') 24
+    ('dead top h=1', 'group-wl2 same') 48
+    ('dead top h=1', 'group-wl2 split') 24
+    ('dead top h=2', 'group-wl2 split') 24
+class2 p=2 d=5 e=2 seed=1 n=128 seq_seed=1 k=5 nodes=7320 dead=4592 deadTops=272 maxDeadHeight=3 tested=772 maxRounds=3 9s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 96
+    ('dead top h=1', 'group-wl2 split') 120
+    ('dead top h=2', 'group-wl2 split') 48
+    ('dead top h=3', 'group-wl2 split') 8
+class2 p=2 d=4 e=3 seed=1 n=128 seq_seed=1 k=4 nodes=6504 dead=1824 deadTops=96 maxDeadHeight=2 tested=596 maxRounds=3 11s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 24
+    ('dead top h=1', 'group-wl2 split') 64
+    ('dead top h=2', 'group-wl2 split') 8
+class2 p=2 d=5 e=2 seed=2 n=128 seq_seed=1 k=5 nodes=10720 dead=7992 deadTops=408 maxDeadHeight=3 tested=908 maxRounds=3 9s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 292
+    ('dead top h=1', 'group-wl2 split') 48
+    ('dead top h=2', 'group-wl2 split') 36
+    ('dead top h=3', 'group-wl2 split') 32
+class2 p=2 d=4 e=3 seed=2 n=128 seq_seed=1 k=4 nodes=9208 dead=4528 deadTops=816 maxDeadHeight=2 tested=1316 maxRounds=3 8s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 736
+    ('dead top h=1', 'group-wl2 split') 48
+    ('dead top h=2', 'group-wl2 split') 32
+class2 p=2 d=6 e=2 seed=1 n=256 seq_seed=1 k=6 nodes=68536 dead=49424 deadTops=528 maxDeadHeight=4 tested=1028 maxRounds=3 76s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 8
+    ('dead top h=1', 'group-wl2 split') 240
+    ('dead top h=2', 'group-wl2 split') 228
+    ('dead top h=3', 'group-wl2 split') 44
+    ('dead top h=4', 'group-wl2 split') 8
+class2 p=2 d=6 e=2 seed=2 n=256 seq_seed=1 k=6 nodes=65664 dead=54744 deadTops=408 maxDeadHeight=4 tested=908 maxRounds=3 75s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 128
+    ('dead top h=1', 'group-wl2 split') 68
+    ('dead top h=2', 'group-wl2 split') 92
+    ('dead top h=3', 'group-wl2 split') 88
+    ('dead top h=4', 'group-wl2 split') 32
+class2 p=2 d=5 e=3 seed=1 n=256 seq_seed=1 k=5 nodes=76760 dead=39312 deadTops=1168 maxDeadHeight=3 tested=1668 maxRounds=3 79s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 896
+    ('dead top h=1', 'group-wl2 split') 184
+    ('dead top h=2', 'group-wl2 split') 80
+    ('dead top h=3', 'group-wl2 split') 8
+class2 p=2 d=5 e=3 seed=2 n=256 seq_seed=1 k=5 nodes=53208 dead=15760 deadTops=848 maxDeadHeight=2 tested=1348 maxRounds=3 100s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 88
+    ('dead top h=1', 'group-wl2 split') 680
+    ('dead top h=2', 'group-wl2 split') 80
+class2 p=3 d=3 e=2 seed=3 n=243 seq_seed=2 k=3 nodes=676754 dead=35162 deadTops=170 maxDeadHeight=1 tested=670 maxRounds=2 48s
+    ('alive', 'group-wl2 same') 500
+    ('dead top h=0', 'group-wl2 split') 8
+    ('dead top h=1', 'group-wl2 split') 162

@@ -13,7 +13,9 @@ out = []
 for spec in sys.argv[2:] or DEFAULT:
     kind, *v = spec.split(","); p, d, e, s = map(int, v)
     L = table(p, d, e, extraspecial_beta(p, d, e) if kind == "ctl" else random_beta(p, d, e, s)); n = len(L)
-    perms = ",".join("PermList([" + ",".join(str(L[x][g] + 1) for x in range(n)) + "])" for g in range(1, n))
+    # the d basis elements p^i (i < d) generate P (they span P/Phi(P) = F_p^d); all n - 1 elements for small n as before
+    gens = range(1, n) if n <= 256 else [p ** i for i in range(d)]
+    perms = ",".join("PermList([" + ",".join(str(L[x][g] + 1) for x in range(n)) + "])" for g in gens)
     name = f"c2stress-{kind}-p{p}-d{d}-e{e}-s{s}"
     out.append(f'G:=Group([{perms}]);; Print("{name} ", Size(G), " ", Size(AutomorphismGroup(G)), "\\n");')
 open(sys.argv[1], "w").write("\n".join(out) + "\nQUIT;\n")

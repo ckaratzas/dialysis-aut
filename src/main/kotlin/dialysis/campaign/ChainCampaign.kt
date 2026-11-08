@@ -57,13 +57,18 @@ class ChainCampaign : ChainEngine() {
             // the frame rule and the net invariants apply (SC_AFFINE=0 disables)
             val affine = if (System.getenv("SC_AFFINE") != "0") affineCompletion(g0) else null
             if (affine != null) tr("affine plane: completed to a projective plane, n ${g0.n} -> ${affine.first.n}")
-            val chiG = if (affine == null && System.getenv("SC_COMPLEMENT") == "1") colorRefine1WL(g0, dialysis.refinement.uniformSeed(g0.n)).color else null
-            val g = affine?.first ?: if (chiG != null) complementDense(g0, chiG, ::tr) else g0
+            // SC_NET=1 (2026-11-07): run the chain on the point-line incidence graph of
+            // g's clique geometry (lines marked) when cliqueGeometry certifies one; same |Aut|, ~deg/r times fewer edges
+            val net = if (affine == null && System.getenv("SC_NET") == "1") cliqueGeometry(g0) else null
+            if (System.getenv("SC_NET") == "1") tr(if (net == null) "clique geometry: none, chain on G" else "clique geometry: ${net.lines} lines of size ${net.s}, r=${net.r}, parallel classes ${net.classes}; incidence n=${net.inc.n} m=${net.inc.m}")
+            val chiG = if (affine == null && net == null && System.getenv("SC_COMPLEMENT") == "1") colorRefine1WL(g0, dialysis.refinement.uniformSeed(g0.n)).color else null
+            val g = affine?.first ?: net?.inc ?: if (chiG != null) complementDense(g0, chiG, ::tr) else g0
             tr("loaded n=${g.n} m=${g.m}; ${if (wl1Colour) "1-WL" else "PI"}")
             // when the complement was applied, G' is sparse (PI is cheap there) and usually disconnected: PI separates pieces
             // that 1-WL cannot, and from 1-WL the orbit phase has to refute candidates in the wrong pieces one by one
             // (tnn 182: 11 queries and 16 s from PI, > 20 min from 1-WL) -- so PI on G' regardless of SC_COLOUR
-            val col0 = if (wl1Colour && g === g0) colorRefine1WL(g, dialysis.refinement.uniformSeed(g.n)).color
+            val col0 = if (net != null) colorRefine1WL(g, Array(g.n) { Content.Num(net.marker[it].toLong()) as Content }).color
+                      else if (wl1Colour && g === g0) colorRefine1WL(g, dialysis.refinement.uniformSeed(g.n)).color
                       else dialysis.refinement.dispatchColouring(g).colouring
             // complement mode: Aut(G') = Aut(G) only for permutations that keep G's classes, so the colouring of G' is combined
             // with G's 1-WL classes and refined (G' can be disconnected, and then Aut(G') alone could mix pieces of different classes)
@@ -90,6 +95,13 @@ class ChainCampaign : ChainEngine() {
                     val edges0 = HashSet<Long>(); for (u in 0 until g0.n) for (v in g0.adj[u]) edges0.add(u.toLong() * g0.n + v)
                     val bad = res.gens.count { p -> (0 until g0.n).any { u -> p[u] >= g0.n || affine.second[p[u]] != affine.second[u] || g0.adj[u].any { v -> p[v] >= g0.n || (p[u].toLong() * g0.n + p[v]) !in edges0 } } }
                     sb.appendLine("   affine mode: ${res.gens.size - bad} of ${res.gens.size} generators verified on the original graph" + (if (bad > 0) "  ** FAILED **" else ""))
+                }
+            }
+            if (net != null) {
+                sb.appendLine("   clique geometry (SC_NET): chain on the incidence graph, ${net.lines} lines of size ${net.s}, r=${net.r}, parallel classes ${net.classes}, n ${g0.n} -> ${g.n}, m ${g0.m} -> ${g.m}")
+                if (res.total != null) {
+                    val bad = res.gens.count { p -> (0 until g0.n).any { u -> p[u] >= g0.n || g0.adj[u].any { v -> p[v] >= g0.n || java.util.Arrays.binarySearch(g0.adj[p[u]], p[v]) < 0 } } }
+                    sb.appendLine("   net mode: ${res.gens.size - bad} of ${res.gens.size} generators verified on the original graph" + (if (bad > 0) "  ** FAILED **" else ""))
                 }
             }
             if (res.total == null) { sb.appendLine("   no exact depth within $maxDepth"); out.appendText(sb.toString()); print(sb); continue }

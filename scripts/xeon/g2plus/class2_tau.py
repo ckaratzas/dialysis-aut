@@ -3,6 +3,8 @@
 
 usage: class2_tau.py <g2plus_results/class2>   -> writes <dir>/class2_tau.csv, prints one line per instance and the
 local slopes of log2 tau_max against log2 N over the random p = 2 orders (worst seed per order).
+Net instances (c2net-..., gen_class2_stress.py --net, 2026-11-07): N stays |P|^2 (the Latin square graph) so the slopes
+compare with the paper's table; n_run is the vertex count of the graph the chain ran on (N + 3|P|).
 
 Reads chain_<inst>.look.txt (BITS: n = N, k = k*, deadMax; maxCandNodes = nodes of the largest tuple search per level,
 tau = their max), traces.csv (Traces as the oracle, outcome OK) and aut_gap.txt (from scripts/xeon/stress/aut_group_gap.py:
@@ -24,9 +26,9 @@ for path in sorted(glob.glob(f"{d}/chain_*.look.txt")):
     bits = dict(re.findall(r"(\w+)=(\S+)", re.search(r"BITS.*", t).group(0)))
     cand = [int(x) for x in re.search(r"maxCandNodes=\[([^\]]*)\]", t).group(1).split(",")]
     ours = float(re.search(r"\|Aut\| = (\S+)", t).group(1))
-    g, a = gap[inst]; closed = g * g * 6 * a
-    N, tau = int(bits["n"]), max(cand)
-    rows.append(dict(instance=inst, order=g, N=N, k=int(bits["k"]), tau=tau, logN_tau=round(math.log2(tau) / math.log2(N), 3),
+    g, a = gap[inst.replace("c2net-", "c2stress-", 1)]; closed = g * g * 6 * a
+    N, tau = g * g, max(cand)
+    rows.append(dict(instance=inst, order=g, N=N, n_run=int(bits["n"]), k=int(bits["k"]), tau=tau, logN_tau=round(math.log2(tau) / math.log2(N), 3),
                      tau_level=cand.index(tau), dead_max=int(bits["deadMax"]), aut_ours=ours, aut_closed=closed,
                      ours_eq_closed=abs(ours / closed - 1) < 1e-5,
                      traces=traces.get(inst, ""), traces_eq_closed=(abs(traces[inst] / closed - 1) < 1e-9) if inst in traces else ""))

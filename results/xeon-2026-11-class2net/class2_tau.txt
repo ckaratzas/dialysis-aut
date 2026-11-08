@@ -1,0 +1,24 @@
+c2net-ctl-p2-d6-e2-s0 256 65536 k* 9 tau 35 logN 0.321 dead 1 ours=closed True traces=closed not answered
+c2net-ctl-p3-d4-e1-s0 243 59049 k* 5 tau 9 logN 0.2 dead 1 ours=closed True traces=closed not answered
+c2net-rnd-p2-d3-e2-s1 32 1024 k* 2 tau 2 logN 0.1 dead 0 ours=closed True traces=closed not answered
+c2net-rnd-p2-d3-e2-s2 32 1024 k* 2 tau 2 logN 0.1 dead 0 ours=closed True traces=closed not answered
+c2net-rnd-p2-d3-e2-s3 32 1024 k* 2 tau 2 logN 0.1 dead 0 ours=closed True traces=closed not answered
+c2net-rnd-p2-d4-e2-s1 64 4096 k* 3 tau 22 logN 0.372 dead 1 ours=closed True traces=closed not answered
+c2net-rnd-p2-d4-e2-s2 64 4096 k* 3 tau 18 logN 0.347 dead 1 ours=closed True traces=closed not answered
+c2net-rnd-p2-d4-e2-s3 64 4096 k* 3 tau 18 logN 0.347 dead 1 ours=closed True traces=closed not answered
+c2net-rnd-p2-d4-e3-s1 128 16384 k* 6 tau 262 logN 0.574 dead 3 ours=closed True traces=closed not answered
+c2net-rnd-p2-d4-e3-s2 128 16384 k* 6 tau 69 logN 0.436 dead 3 ours=closed True traces=closed not answered
+c2net-rnd-p2-d4-e3-s3 128 16384 k* 6 tau 140 logN 0.509 dead 2 ours=closed True traces=closed not answered
+c2net-rnd-p2-d5-e3-s1 256 65536 k* 7 tau 602 logN 0.577 dead 5 ours=closed True traces=closed not answered
+c2net-rnd-p2-d5-e3-s2 256 65536 k* 7 tau 890 logN 0.612 dead 5 ours=closed True traces=closed not answered
+c2net-rnd-p2-d5-e3-s3 256 65536 k* 7 tau 1122 logN 0.633 dead 4 ours=closed True traces=closed not answered
+c2net-rnd-p2-d5-e4-s1 512 262144 k* 7 tau 777 logN 0.533 dead 3 ours=closed True traces=closed not answered
+c2net-rnd-p2-d6-e3-s1 512 262144 k* 8 tau 2590 logN 0.63 dead 3 ours=closed True traces=closed not answered
+c2net-rnd-p3-d3-e2-s1 243 59049 k* 6 tau 238 logN 0.498 dead 4 ours=closed True traces=closed not answered
+c2net-rnd-p3-d3-e2-s2 243 59049 k* 5 tau 163 logN 0.464 dead 2 ours=closed True traces=closed not answered
+c2net-rnd-p3-d3-e2-s3 243 59049 k* 5 tau 59 logN 0.371 dead 3 ours=closed True traces=closed not answered
+c2net-rnd-p3-d4-e2-s1 729 531441 k* 6 tau 595 logN 0.485 dead 3 ours=closed True traces=closed True
+# p=2 worst seed: N 1024 -> 4096: local slope 1.73
+# p=2 worst seed: N 4096 -> 16384: local slope 1.79
+# p=2 worst seed: N 16384 -> 65536: local slope 1.05
+# p=2 worst seed: N 65536 -> 262144: local slope 0.60

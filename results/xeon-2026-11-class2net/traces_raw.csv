@@ -1,0 +1,3 @@
+stress,c2net-rnd-p2-d5-e4-s1,,,none,,,,,3600000,FAIL_137
+stress,c2net-rnd-p2-d6-e3-s1,,,none,,,,,3600000,FAIL_137
+net_instances,c2net-rnd-p3-d4-e2-s1,533628,1594323,none,1,9,9.6402615118848E13,2,37606,OK

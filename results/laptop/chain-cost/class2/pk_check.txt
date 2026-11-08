@@ -1,0 +1,8 @@
+class2-p2-d3-e2-s1 n=32 roots=2 |K|=4 P_K equitable=True Z classes in R=1 |Z|=672 mu=672
+class2-p2-d3-e2-s1 n=32 roots=3 |K|=32 P_K equitable=True Z classes in R=0 |Z|=0 mu=1
+class2-p2-d3-e2-s2 n=32 roots=2 |K|=8 P_K equitable=True Z classes in R=1 |Z|=384 mu=384
+class2-p2-d3-e2-s2 n=32 roots=3 |K|=32 P_K equitable=True Z classes in R=0 |Z|=0 mu=1
+class2-p3-d2-e1-s1 n=27 roots=2 |K|=9 P_K equitable=True Z classes in R=1 |Z|=162 mu=162
+class2-p3-d2-e1-s1 n=27 roots=3 |K|=27 P_K equitable=True Z classes in R=0 |Z|=0 mu=1
+Z16 n=16 roots=2 |K|=16 P_K equitable=True Z classes in R=0 |Z|=0 mu=1
+Z15 n=15 roots=2 |K|=15 P_K equitable=True Z classes in R=0 |Z|=0 mu=1

@@ -192,6 +192,55 @@ internal fun affineCompletion(g: Graph): Pair<Graph, IntArray>? {
     return Graph(n2, Array(n2) { adj[it].sorted().toIntArray() }, Array(n2) { if (it < g.n) g.names[it] else "inf$it" }) to marker
 }
 
+/** Clique geometry of [g] (SC_NET, 2026-11-07): [inc] = point-line incidence graph
+ *  (points 0..n-1, lines n..n+lines-1), [marker] 0 = point, 1 = line; [classes] = parallel classes of lines if "disjoint or
+ *  equal" is an equivalence (the S_k these classes carry is the parity data of the lift), else 0. */
+internal class CliqueGeometry(val inc: Graph, val marker: IntArray, val s: Int, val r: Int, val lines: Int, val classes: Int)
+
+/** Lines of [g]: from an uncovered edge uv, T = N(u) ∩ N(v), line = {u, v} + the w in T adjacent to at least half of T.
+ *  Accepted only if the lines are cliques of one size s that partition the edges, every vertex lies on r = deg/(s-1) lines,
+ *  and s >= r^2 + 2. Then a clique not inside a line has at most 1 + r^2 < s vertices (a point z off a line L meets L's
+ *  points through distinct lines of z, so <= r per line, and the clique minus z lies on the r lines through z), hence the
+ *  lines are exactly the s-cliques of g: an Aut-invariant family whatever the edge order. Two points share at most one line,
+ *  so the restriction to points is injective (trivial kernel), Aut(inc, marker) restricted to points = Aut(g), and adjacency
+ *  = collinearity. Null when the conditions fail (the chain then runs on g). */
+internal fun cliqueGeometry(g: Graph): CliqueGeometry? {
+    val n = g.n; if (n == 0 || g.m == 0) return null
+    val deg0 = g.adj[0].size; if ((0 until n).any { g.adj[it].size != deg0 }) return null
+    val lineAt = Array(n) { IntArray(g.adj[it].size) { -1 } }
+    val mark = IntArray(n) { -1 }; val lines = ArrayList<IntArray>()
+    fun pos(u: Int, v: Int) = java.util.Arrays.binarySearch(g.adj[u], v)
+    for (u in 0 until n) for (iu in g.adj[u].indices) {
+        val v = g.adj[u][iu]; if (v < u || lineAt[u][iu] >= 0) continue
+        val id = lines.size
+        for (x in g.adj[u]) mark[x] = 2 * id
+        val t = g.adj[v].filter { mark[it] == 2 * id }; for (x in t) mark[x] = 2 * id + 1
+        val k = ArrayList<Int>(); k.add(u); k.add(v)
+        for (w in t) if (g.adj[w].count { mark[it] == 2 * id + 1 } * 2 >= t.size) k.add(w)
+        val line = k.sorted().toIntArray()
+        if (lines.isNotEmpty() && line.size != lines[0].size) return null
+        for (a in line.indices) for (b in a + 1 until line.size) {
+            val x = line[a]; val y = line[b]; val px = pos(x, y); if (px < 0) return null   // not a clique
+            val py = pos(y, x); if (lineAt[x][px] >= 0 || lineAt[y][py] >= 0) return null   // edge on two lines
+            lineAt[x][px] = id; lineAt[y][py] = id }
+        lines.add(line)
+    }
+    val s = lines[0].size; if (s < 3 || deg0 % (s - 1) != 0) return null
+    val r = deg0 / (s - 1); if (s < r * r + 2) return null
+    val nl = lines.size; val adj = Array(n + nl) { ArrayList<Int>() }
+    for ((i, l) in lines.withIndex()) for (p in l) { adj[p].add(n + i); adj[n + i].add(p) }
+    val inc = Graph(n + nl, Array(n + nl) { adj[it].sorted().toIntArray() }, Array(n + nl) { if (it < n) g.names[it] else "line${it - n}" })
+    // parallel classes: lines through no common point; an equivalence iff every class is pairwise disjoint and covers the points
+    val cls = IntArray(nl) { -1 }; var nc = 0; var ok = true
+    for (i in 0 until nl) { if (cls[i] >= 0) continue
+        val meets = HashSet<Int>(); for (p in lines[i]) for (m in adj[p]) meets.add(m - n)
+        val members = (0 until nl).filter { cls[it] < 0 && (it == i || it !in meets) }
+        val cover = members.sumOf { lines[it].size }; val pts = HashSet<Int>(); for (m in members) for (p in lines[m]) pts.add(p)
+        if (pts.size != cover || cover != n) ok = false
+        for (m in members) cls[m] = nc; nc++ }
+    return CliqueGeometry(inc, IntArray(n + nl) { if (it < n) 0 else 1 }, s, r, nl, if (ok) nc else 0)
+}
+
 /** Connected components of [g], each as a sorted vertex array. */
 internal fun componentsOf(g: Graph): List<IntArray> {
     val seen = BooleanArray(g.n); val out = ArrayList<IntArray>()

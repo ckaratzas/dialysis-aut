@@ -32,12 +32,15 @@
 #   JAVA           java binary (>= 17)                                                                 [java]
 #   FASTNODE       1 = incremental numeric node colourings in the tuple search (same results, faster)  [1]
 #   XMS            initial heap of every JVM (keep small: a large default initial heap failed to commit) [2g]
+#   NET            1 = instances are the net incidence graphs (gen_class2_stress.py --net, names c2net-...): same chain
+#                  run as SC_NET=1 on the Latin square graph (2026-11-07), 3N edges instead of 3N(n-1)/2            [0]
 set -u
 HERE=$(cd "$(dirname "$0")" && pwd)
 SPECS=${SPECS:-default}; INST=${INST:-$HERE/stress_instances}; OUT=${OUT:-$HERE/stress_results}
 MODES=${MODES:-base reset}; JOBS=${JOBS:-2}; HEAP=${HEAP:-24g}; TIMEOUT_S=${TIMEOUT_S:-14400}
 TRACES_TIMEOUT=${TRACES_TIMEOUT:-14400}; TRACES_HEAP=${TRACES_HEAP:-8g}
-JAR=${JAR:-$HERE/dialysis-paper3-fpfast.jar}; [ -f "$JAR" ] || JAR=$HERE/dialysis-paper3.jar; QUERY_MS=${QUERY_MS:-}; JAVA=${JAVA:-java}; FASTNODE=${FASTNODE:-1}; XMS=${XMS:-2g}
+JAR=${JAR:-$HERE/dialysis-paper3-fpfast.jar}; [ -f "$JAR" ] || JAR=$HERE/dialysis-paper3.jar; QUERY_MS=${QUERY_MS:-}; JAVA=${JAVA:-java}; FASTNODE=${FASTNODE:-1}; XMS=${XMS:-2g}; NET=${NET:-0}
+PFX=c2stress; NETARG=""; [ "$NET" = 1 ] && { PFX=c2net; NETARG=--net; }
 [ -f "$JAR" ] || { echo "jar not found: $JAR"; exit 2; }
 mkdir -p "$INST" "$OUT"
 TMPBASE=${TMP_DIR:-${TMPDIR:-/tmp}}; mkdir -p "$TMPBASE" && TMPBASE=$(cd "$TMPBASE" && pwd) || { echo "cannot create TMP_DIR"; exit 2; }
@@ -47,13 +50,13 @@ JAVA_HOME_GUESS=$(dirname "$(dirname "$(readlink -f "$(command -v "$JAVA")")")")
 JSIG=$JAVA_HOME_GUESS/lib/server/libjsig.so; [ -f "$JSIG" ] || JSIG=""
 
 echo "$(date +%T) generating instances ($SPECS) -> $INST"
-python3 "$HERE/gen_class2_stress.py" "$INST" $SPECS | tee -a "$OUT/generate.log" || { echo "generation failed"; exit 1; }
+python3 "$HERE/gen_class2_stress.py" $NETARG "$INST" $SPECS | tee -a "$OUT/generate.log" || { echo "generation failed"; exit 1; }
 # the instances to run: those named by SPECS (all generated instances only for SPECS=default)
 if [ "$SPECS" = default ]; then
-  NAMES=$(ls "$INST" | grep '^c2stress-')
+  NAMES=$(ls "$INST" | grep "^$PFX-")
 else
   NAMES=$(for sp in $SPECS; do kind=rnd; case $sp in ctl:*) kind=ctl; sp=${sp#ctl:};; esac
-            IFS=, read p d e s <<< "$sp"; echo "c2stress-$kind-p$p-d$d-e$e-s$s"; done)
+            IFS=, read p d e s <<< "$sp"; echo "$PFX-$kind-p$p-d$d-e$e-s$s"; done)
 fi
 LIST=$(for f in $NAMES; do [ -f "$INST/$f" ] || { echo "missing instance $f" >&2; continue; }
          echo "$(head -1 "$INST/$f" | awk '{print $3}') $f"; done | sort -n | awk '{print $2}')

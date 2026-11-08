@@ -1,0 +1,76 @@
+c2net-rnd-p2-d3-e2-s1: order 32, |Z| = 4, |[G,G]| (sampled) = 4, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d3-e2-s1: N = 1120, m = 3072
+c2net-rnd-p2-d3-e2-s2: order 32, |Z| = 4, |[G,G]| (sampled) = 4, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d3-e2-s2: N = 1120, m = 3072
+c2net-rnd-p2-d3-e2-s3: order 32, |Z| = 4, |[G,G]| (sampled) = 4, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d3-e2-s3: N = 1120, m = 3072
+c2net-rnd-p2-d4-e2-s1: order 64, |Z| = 4, |[G,G]| (sampled) = 4, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d4-e2-s1: N = 4288, m = 12288
+c2net-rnd-p2-d4-e2-s2: order 64, |Z| = 4, |[G,G]| (sampled) = 4, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d4-e2-s2: N = 4288, m = 12288
+c2net-rnd-p2-d4-e2-s3: order 64, |Z| = 4, |[G,G]| (sampled) = 4, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d4-e2-s3: N = 4288, m = 12288
+c2net-rnd-p2-d4-e3-s1: order 128, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d4-e3-s1: N = 16768, m = 49152
+c2net-rnd-p2-d4-e3-s2: order 128, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d4-e3-s2: N = 16768, m = 49152
+c2net-rnd-p2-d4-e3-s3: order 128, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d4-e3-s3: N = 16768, m = 49152
+c2net-rnd-p3-d3-e2-s1: order 243, |Z| = 9, |[G,G]| (sampled) = 9, [G,G] <= Z: True
+   wrote c2net-rnd-p3-d3-e2-s1: N = 59778, m = 177147
+c2net-rnd-p3-d3-e2-s2: order 243, |Z| = 9, |[G,G]| (sampled) = 9, [G,G] <= Z: True
+   wrote c2net-rnd-p3-d3-e2-s2: N = 59778, m = 177147
+c2net-rnd-p3-d3-e2-s3: order 243, |Z| = 9, |[G,G]| (sampled) = 9, [G,G] <= Z: True
+   wrote c2net-rnd-p3-d3-e2-s3: N = 59778, m = 177147
+c2net-rnd-p2-d5-e3-s1: order 256, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d5-e3-s1: N = 66304, m = 196608
+c2net-rnd-p2-d5-e3-s2: order 256, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d5-e3-s2: N = 66304, m = 196608
+c2net-rnd-p2-d5-e3-s3: order 256, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d5-e3-s3: N = 66304, m = 196608
+c2net-ctl-p3-d4-e1-s0: order 243, |Z| = 3, |[G,G]| (sampled) = 3, [G,G] <= Z: True
+   wrote c2net-ctl-p3-d4-e1-s0: N = 59778, m = 177147
+c2net-ctl-p2-d6-e2-s0: order 256, |Z| = 4, |[G,G]| (sampled) = 2, [G,G] <= Z: True
+   wrote c2net-ctl-p2-d6-e2-s0: N = 66304, m = 196608
+c2net-rnd-p2-d6-e3-s1: order 512, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d6-e3-s1: N = 263680, m = 786432
+c2net-rnd-p2-d6-e3-s2: order 512, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d6-e3-s2: N = 263680, m = 786432
+c2net-rnd-p2-d6-e3-s3: order 512, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d6-e3-s3: N = 263680, m = 786432
+c2net-rnd-p2-d5-e4-s1: order 512, |Z| = 16, |[G,G]| (sampled) = 16, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d5-e4-s1: N = 263680, m = 786432
+c2net-rnd-p2-d5-e4-s2: order 512, |Z| = 16, |[G,G]| (sampled) = 16, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d5-e4-s2: N = 263680, m = 786432
+c2net-rnd-p2-d5-e4-s3: order 512, |Z| = 16, |[G,G]| (sampled) = 16, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d5-e4-s3: N = 263680, m = 786432
+c2net-rnd-p3-d4-e2-s1: order 729, |Z| = 9, |[G,G]| (sampled) = 9, [G,G] <= Z: True
+   wrote c2net-rnd-p3-d4-e2-s1: N = 533628, m = 1594323
+c2net-rnd-p3-d4-e2-s2: order 729, |Z| = 9, |[G,G]| (sampled) = 9, [G,G] <= Z: True
+   wrote c2net-rnd-p3-d4-e2-s2: N = 533628, m = 1594323
+c2net-rnd-p3-d4-e2-s3: order 729, |Z| = 9, |[G,G]| (sampled) = 9, [G,G] <= Z: True
+   wrote c2net-rnd-p3-d4-e2-s3: N = 533628, m = 1594323
+c2net-rnd-p3-d3-e3-s1: order 729, |Z| = 27, |[G,G]| (sampled) = 27, [G,G] <= Z: True
+   wrote c2net-rnd-p3-d3-e3-s1: N = 533628, m = 1594323
+c2net-rnd-p3-d3-e3-s2: order 729, |Z| = 27, |[G,G]| (sampled) = 27, [G,G] <= Z: True
+   wrote c2net-rnd-p3-d3-e3-s2: N = 533628, m = 1594323
+c2net-rnd-p3-d3-e3-s3: order 729, |Z| = 27, |[G,G]| (sampled) = 27, [G,G] <= Z: True
+   wrote c2net-rnd-p3-d3-e3-s3: N = 533628, m = 1594323
+c2net-rnd-p2-d7-e3-s1: order 1024, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d7-e3-s1: N = 1051648, m = 3145728
+c2net-rnd-p2-d7-e3-s2: order 1024, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d7-e3-s2: N = 1051648, m = 3145728
+c2net-rnd-p2-d7-e3-s3: order 1024, |Z| = 8, |[G,G]| (sampled) = 8, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d7-e3-s3: N = 1051648, m = 3145728
+c2net-rnd-p2-d6-e4-s1: order 1024, |Z| = 16, |[G,G]| (sampled) = 16, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d6-e4-s1: N = 1051648, m = 3145728
+c2net-rnd-p2-d6-e4-s2: order 1024, |Z| = 16, |[G,G]| (sampled) = 16, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d6-e4-s2: N = 1051648, m = 3145728
+c2net-rnd-p2-d6-e4-s3: order 1024, |Z| = 16, |[G,G]| (sampled) = 16, [G,G] <= Z: True
+   wrote c2net-rnd-p2-d6-e4-s3: N = 1051648, m = 3145728
+c2net-rnd-p2-d6-e3-s1: exists, skipped
+c2net-rnd-p2-d5-e4-s1: exists, skipped
+c2net-rnd-p3-d4-e2-s1: exists, skipped
+c2net-rnd-p2-d6-e3-s1: exists, skipped
+c2net-rnd-p2-d5-e4-s1: exists, skipped
+c2net-rnd-p3-d4-e2-s1: exists, skipped

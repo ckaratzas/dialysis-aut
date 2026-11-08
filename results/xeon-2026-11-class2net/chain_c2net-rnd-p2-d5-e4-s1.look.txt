@@ -1,0 +1,32 @@
+== c2net-rnd-p2-d5-e4-s1 n=263680 colour=1-WL
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=262144 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4516061696 (10.2s)
+   depth 1: roots=[262144] refinedClasses=5 mu=261632 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4510552064 (6.0s)
+   depth 2: roots=[262144, 512] refinedClasses=29 mu=256032 singletons=8 ours=STOP_TIME |Aut(H)|=null maxT=2 maxBase=1 groupWork=4516061696 (10.7s)
+   depth 3: roots=[262144, 512, 514] refinedClasses=643 mu=215040 singletons=48 ours=STOP_TIME |Aut(H)|=null maxT=2 maxBase=1 groupWork=4506878976 (6.3s)
+   depth 4: roots=[262144, 512, 514, 516] refinedClasses=8675 mu=98304 singletons=160 ours=STOP_TIME |Aut(H)|=null maxT=2 maxBase=1 groupWork=4503205888 (6.2s)
+   depth 5: roots=[262144, 512, 514, 516, 520] refinedClasses=33714 mu=512 singletons=304 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=1 groupWork=4506878976 (7.2s)
+   depth 6: roots=[262144, 512, 514, 516, 520, 528] refinedClasses=132120 mu=2 singletons=560 ours=STOP_TIME |Aut(H)|=null maxT=2 maxBase=1 groupWork=4508715520 (15.2s)
+   depth 7: roots=[262144, 512, 514, 516, 520, 528, 513] refinedClasses=263680 mu=1 singletons=263680 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (3420.7s)
+   orbit of r6=513: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r5=528: 16 of 256 candidates, 4 two-sided queries, 0 ruled out by fingerprint, 67 nodes pruned by invariant; refuted candidates by cut depth {1=67}, 0 needed a leaf query
+   orbit of r4=520: 16 of 384 candidates, 4 two-sided queries, 0 ruled out by fingerprint, 47 nodes pruned by invariant; refuted candidates by cut depth {1=47}, 0 needed a leaf query
+   orbit of r3=516: 16 of 480 candidates, 4 two-sided queries, 0 ruled out by fingerprint, 99 nodes pruned by invariant; refuted candidates by cut depth {1=60, 2=1}, 0 needed a leaf query
+   orbit of r2=514: 16 of 508 candidates, 4 two-sided queries, 0 ruled out by fingerprint, 1302 nodes pruned by invariant; refuted candidates by cut depth {1=27, 2=21, 3=5}, 0 needed a leaf query
+   orbit of r1=512: 8192 of 261632 candidates, 9 two-sided queries, 0 ruled out by fingerprint, 2865 nodes pruned by invariant; refuted candidates by cut depth {1=17, 3=26, 4=2}, 0 needed a leaf query
+   orbit of r0=262144: 1536 of 1536 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   search r6: refutations -; witnesses n=1 nodes sum=1 max=1 beta_max=0.00 perDepth=[1]
+   search r5: refutations n=67 nodes sum=67 max=1 beta_max=0.00 perDepth=[67]; witnesses n=4 nodes sum=8 max=2 beta_max=1.00 perDepth=[4, 4]
+   search r4: refutations n=47 nodes sum=47 max=1 beta_max=0.00 perDepth=[47]; witnesses n=4 nodes sum=12 max=3 beta_max=1.00 perDepth=[4, 4, 4]
+   search r3: refutations n=61 nodes sum=99 max=39 beta_max=38.00 perDepth=[61, 38]; witnesses n=4 nodes sum=16 max=4 beta_max=1.00 perDepth=[4, 4, 4, 4]
+   search r2: refutations n=53 nodes sum=1301 max=49 beta_max=48.00 perDepth=[53, 1111, 137]; witnesses n=4 nodes sum=26 max=7 beta_max=3.00 perDepth=[4, 10, 4, 4, 4]
+   search r1: refutations n=45 nodes sum=1445 max=51 beta_max=49.00 perDepth=[45, 36, 1302, 62]; witnesses n=9 nodes sum=1534 max=777 beta_max=41.80 perDepth=[9, 44, 1248, 200, 24, 9]
+   search r0: refutations -; witnesses n=1 nodes sum=7 max=7 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1]
+   stabiliser-orbit pruning (SC_STABPRUNE): 21530 image nodes skipped
+   lookahead (SC_LOOKAHEAD): 55 candidates refuted at the candidate node, 30492 lookahead refinements
+   generators known at the end: 27; two-sided queries in total: 27
+   DEAD heights {0=4325, 1=80, 2=38, 3=2} per level [r6={}, r5={0=67}, r4={0=47}, r3={0=98, 1=1}, r2={0=1276, 1=26, 2=5}, r1={0=2837, 1=53, 2=33, 3=2}, r0={}]
+   REL calls=26391 cpuSec=1560.1
+   BITS n=263680 deadMax=3 deadNodes=4445 groupWorkK=0 maxQueryWork=0 b2Abandons=0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 peelFree=0 L=18.008 k=7 class=64.06 series=0.00 seriesAll=5.00 invocations=1 unresolved=0 chiFail=0 refLevels=[1, 2, 3, 4, 5] refClassBits=52.48 tuple=9.60 total=73.66 perL=4.091 perL2=0.227 nonOrbit=52.20 decided=28.91 orbits=[1536, 8192, 16, 16, 16, 16, 2] decidedNeg=[0, 45, 53, 61, 47, 67, 0] maxCandNodes=[7, 777, 49, 39, 3, 2, 1] classes=[1536, 261632, 508, 480, 384, 256, 2]
+   INVOCATIONS 1
+   |Aut| = 1.64927e+12  ours 3490.47s
