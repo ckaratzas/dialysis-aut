@@ -3,18 +3,18 @@
 Code, benchmark graphs, scripts and results for
 
 > C. I. Karatzas, *Refinement-Derived Algebraic Computation of Graph Automorphism Groups*, preprint, Zenodo, 2026.
-> [doi:10.5281/zenodo.23552976](https://doi.org/10.5281/zenodo.23552976)
+> [doi:10.5281/zenodo.23146210](https://doi.org/10.5281/zenodo.23146210)
 
 and its extension (see [Extension: practical algorithm with an explicit bound](#extension-practical-algorithm-with-an-explicit-bound))
 
 > C. I. Karatzas, *A practical graph isomorphism solver and an explicit quasi-polynomial bound*, preprint, Zenodo,
-> 2026. [doi:10.5281/zenodo.23558324](https://doi.org/10.5281/zenodo.23558324)
+> 2026. [doi:10.5281/zenodo.23336665](https://doi.org/10.5281/zenodo.23336665)
 
 and the third and final paper of the series (see [Third paper: the budgeted chain and its measurements](#third-paper-the-budgeted-chain-and-its-measurements))
 
 > C. I. Karatzas, *Counting the work of a stabiliser chain for graph isomorphism: a tighter cost bound, a
 > polynomial-time condition, and measurements*, preprint, Zenodo, 2026.
-> [doi:10.5281/zenodo.24051474](https://doi.org/10.5281/zenodo.24051474)
+> [doi:10.5281/zenodo.23942798](https://doi.org/10.5281/zenodo.23942798)
 
 The method computes the automorphism group of a graph exactly, with a verified generating set:
 
@@ -530,8 +530,8 @@ If you use this code or the results, please cite the preprint:
   title     = {Refinement-Derived Algebraic Computation of Graph Automorphism Groups},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.23552976},
-  url       = {https://doi.org/10.5281/zenodo.23552976},
+  doi       = {10.5281/zenodo.23146210},
+  url       = {https://doi.org/10.5281/zenodo.23146210},
   note      = {Preprint}
 }
 ```
@@ -544,8 +544,8 @@ and, for the extension:
   title     = {A practical graph isomorphism solver and an explicit quasi-polynomial bound},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.23558324},
-  url       = {https://doi.org/10.5281/zenodo.23558324},
+  doi       = {10.5281/zenodo.23336665},
+  url       = {https://doi.org/10.5281/zenodo.23336665},
   note      = {Preprint}
 }
 ```
@@ -559,8 +559,8 @@ and, for the third paper:
                polynomial-time condition, and measurements},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.24051474},
-  url       = {https://doi.org/10.5281/zenodo.24051474},
+  doi       = {10.5281/zenodo.23942798},
+  url       = {https://doi.org/10.5281/zenodo.23942798},
   note      = {Preprint}
 }
-```
+``
