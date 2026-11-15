@@ -1,0 +1,121 @@
+09:05:23 START lpnet-grp-p2-d4-e2-s1
+09:05:23 START lpnet-grp-p2-d4-e2-s2
+09:06:04 END lpnet-grp-p2-d4-e2-s2 rc=0 41s    |Aut| = 1.25829e+07  ours 40.188s
+09:06:04 START lpnet-grp-p2-d4-e2-s3
+09:06:12 END lpnet-grp-p2-d4-e2-s1 rc=0 49s    |Aut| = 2.51658e+07  ours 48.557s
+09:06:12 START lpnet-cub-p2-d4-e2-s1
+09:06:43 END lpnet-grp-p2-d4-e2-s3 rc=0 39s    |Aut| = 2.51658e+07  ours 39.536s
+09:06:43 START lpnet-cub-p2-d4-e2-s2
+09:07:42 END lpnet-cub-p2-d4-e2-s1 rc=0 90s    |Aut| = 131072  ours 89.792s
+09:07:42 START lpnet-cub-p2-d4-e2-s3
+09:08:28 END lpnet-cub-p2-d4-e2-s2 rc=0 105s    |Aut| = 131072  ours 103.95s
+09:08:28 START lpnet-rnd-p2-d4-e2-s1
+09:09:32 END lpnet-cub-p2-d4-e2-s3 rc=0 110s    |Aut| = 131072  ours 109.28s
+09:09:32 START lpnet-rnd-p2-d4-e2-s2
+09:10:06 END lpnet-rnd-p2-d4-e2-s1 rc=0 98s    |Aut| = 4096.00  ours 98.628s
+09:10:06 START lpnet-rnd-p2-d4-e2-s3
+09:11:14 END lpnet-rnd-p2-d4-e2-s2 rc=0 102s    |Aut| = 4096.00  ours 102.751s
+09:11:14 START lpnet-cml-p3-d3-e1-s1
+09:12:07 END lpnet-rnd-p2-d4-e2-s3 rc=0 121s    |Aut| = 4096.00  ours 120.807s
+09:12:07 START lpnet-cml-p3-d3-e1-s2
+09:12:31 END lpnet-cml-p3-d3-e1-s1 rc=0 77s    |Aut| = 4.42159e+08  ours 76.743s
+09:12:31 START lpnet-cml-p3-d3-e1-s3
+09:13:28 END lpnet-cml-p3-d3-e1-s2 rc=0 81s    |Aut| = 4.42159e+08  ours 80.437s
+09:13:28 START lpnet-grp-p2-d4-e3-s1
+09:13:44 END lpnet-cml-p3-d3-e1-s3 rc=0 73s    |Aut| = 4.42159e+08  ours 72.903s
+09:13:44 START lpnet-grp-p2-d4-e3-s2
+09:14:18 END lpnet-grp-p2-d4-e3-s1 rc=0 50s    |Aut| = 4.02653e+08  ours 49.868s
+09:14:18 START lpnet-grp-p2-d4-e3-s3
+09:14:31 END lpnet-grp-p2-d4-e3-s2 rc=0 47s    |Aut| = 4.02653e+08  ours 46.843s
+09:14:31 START lpnet-cub-p2-d4-e3-s1
+09:15:07 END lpnet-grp-p2-d4-e3-s3 rc=0 49s    |Aut| = 2.41592e+09  ours 48.933s
+09:15:07 START lpnet-cub-p2-d4-e3-s2
+09:31:20 END lpnet-cub-p2-d4-e3-s2 rc=0 973s    |Aut| = 8.38861e+06  ours 972.947s
+09:31:20 START lpnet-cub-p2-d4-e3-s3
+09:32:17 END lpnet-cub-p2-d4-e3-s1 rc=0 1066s    |Aut| = 8.38861e+06  ours 1065.814s
+09:32:17 START lpnet-rnd-p2-d4-e3-s1
+09:47:40 END lpnet-cub-p2-d4-e3-s3 rc=0 980s    |Aut| = 8.38861e+06  ours 979.648s
+09:47:40 START lpnet-rnd-p2-d4-e3-s2
+12:03:55 END lpnet-rnd-p2-d4-e3-s1 rc=0 9098s    |Aut| = 262144  ours 9097.663s
+12:03:55 START lpnet-rnd-p2-d4-e3-s3
+12:17:52 END lpnet-rnd-p2-d4-e3-s2 rc=0 9012s    |Aut| = 262144  ours 9011.851s
+12:17:52 START lpnet-grp-p3-d3-e2-s1
+12:19:53 END lpnet-grp-p3-d3-e2-s1 rc=0 121s    |Aut| = 2.23154e+11  ours 120.8s
+12:19:53 START lpnet-grp-p3-d3-e2-s2
+12:21:20 END lpnet-grp-p3-d3-e2-s2 rc=0 87s    |Aut| = 2.23154e+11  ours 87.443s
+12:21:21 START lpnet-grp-p3-d3-e2-s3
+12:22:54 END lpnet-grp-p3-d3-e2-s3 rc=0 93s    |Aut| = 2.23154e+11  ours 93.11s
+12:22:54 START lpnet-cub-p3-d3-e2-s1
+13:46:11 END lpnet-rnd-p2-d4-e3-s3 rc=0 6136s    |Aut| = 262144  ours 6135.924s
+13:46:11 START lpnet-cub-p3-d3-e2-s2
+17:47:16 END lpnet-cub-p3-d3-e2-s1 rc=0 19462s    |Aut| = 3.18865e+06  ours 19462.276s
+17:47:16 START lpnet-cub-p3-d3-e2-s3
+19:23:44 END lpnet-cub-p3-d3-e2-s2 rc=0 20253s    |Aut| = 3.18865e+06  ours 20252.966s
+19:23:44 START lpnet-cml-p3-d4-e1-s1
+01:33:43 END lpnet-cml-p3-d4-e1-s1 rc=0 22199s    |Aut| = 6.44668e+11  ours 22198.652s
+01:33:43 START lpnet-cml-p3-d4-e1-s2
+01:37:25 END lpnet-cml-p3-d4-e1-s2 rc=0 222s    |Aut| = 6.44668e+11  ours 221.917s
+01:37:25 START lpnet-cml-p3-d4-e1-s3
+03:48:31 END lpnet-cml-p3-d4-e1-s3 rc=0 7866s    |Aut| = 6.44668e+11  ours 7865.219s
+03:48:31 START lpnet-cml-p3-d3-e2-s1
+04:00:06 END lpnet-cml-p3-d3-e2-s1 rc=137 695s 
+04:00:06 START lpnet-cml-p3-d3-e2-s2
+05:47:16 END lpnet-cub-p3-d3-e2-s3 rc=124 43200s 
+05:47:16 START lpnet-cml-p3-d3-e2-s3
+06:02:06 END lpnet-cml-p3-d3-e2-s2 rc=0 7320s    |Aut| = 6.44668e+11  ours 7320.033s
+06:02:06 START lpnet-grp-p2-d5-e3-s1
+06:07:23 END lpnet-grp-p2-d5-e3-s1 rc=0 317s    |Aut| = 1.28849e+10  ours 316.439s
+06:07:23 START lpnet-grp-p2-d5-e3-s2
+06:10:24 END lpnet-cml-p3-d3-e2-s3 rc=0 1388s    |Aut| = 6.44668e+11  ours 1387.96s
+06:10:24 START lpnet-grp-p2-d5-e3-s3
+06:12:32 END lpnet-grp-p2-d5-e3-s2 rc=0 309s    |Aut| = 1.28849e+10  ours 306.674s
+06:12:32 START lpnet-cub-p2-d5-e3-s1
+06:16:25 END lpnet-grp-p2-d5-e3-s3 rc=0 361s    |Aut| = 1.28849e+10  ours 360.546s
+06:16:25 START lpnet-cub-p2-d5-e3-s2
+10:11:33 skip lpnet-grp-p2-d4-e2-s2 (done)
+10:11:33 skip lpnet-grp-p2-d4-e2-s1 (done)
+10:11:33 skip lpnet-grp-p2-d4-e2-s3 (done)
+10:11:33 skip lpnet-cub-p2-d4-e2-s1 (done)
+10:11:33 skip lpnet-cub-p2-d4-e2-s2 (done)
+10:11:33 skip lpnet-cub-p2-d4-e2-s3 (done)
+10:11:33 skip lpnet-rnd-p2-d4-e2-s2 (done)
+10:11:33 skip lpnet-rnd-p2-d4-e2-s1 (done)
+10:11:33 skip lpnet-rnd-p2-d4-e2-s3 (done)
+10:11:33 skip lpnet-cml-p3-d3-e1-s1 (done)
+10:11:33 skip lpnet-cml-p3-d3-e1-s2 (done)
+10:11:33 skip lpnet-cml-p3-d3-e1-s3 (done)
+10:11:33 skip lpnet-grp-p2-d4-e3-s1 (done)
+10:11:33 skip lpnet-grp-p2-d4-e3-s2 (done)
+10:11:33 skip lpnet-grp-p2-d4-e3-s3 (done)
+10:11:33 skip lpnet-cub-p2-d4-e3-s1 (done)
+10:11:33 skip lpnet-cub-p2-d4-e3-s2 (done)
+10:11:33 skip lpnet-cub-p2-d4-e3-s3 (done)
+10:11:33 skip lpnet-rnd-p2-d4-e3-s1 (done)
+10:11:33 skip lpnet-rnd-p2-d4-e3-s2 (done)
+10:11:33 skip lpnet-rnd-p2-d4-e3-s3 (done)
+10:11:33 skip lpnet-grp-p3-d3-e2-s1 (done)
+10:11:33 skip lpnet-grp-p3-d3-e2-s2 (done)
+10:11:33 skip lpnet-grp-p3-d3-e2-s3 (done)
+10:11:33 skip lpnet-cub-p3-d3-e2-s1 (done)
+10:11:33 skip lpnet-cub-p3-d3-e2-s3 (done)
+10:11:33 skip lpnet-cub-p3-d3-e2-s2 (done)
+10:11:33 skip lpnet-cml-p3-d4-e1-s1 (done)
+10:11:33 skip lpnet-cml-p3-d4-e1-s2 (done)
+10:11:33 skip lpnet-cml-p3-d4-e1-s3 (done)
+10:11:33 START lpnet-cml-p3-d3-e2-s1
+10:11:33 skip lpnet-cml-p3-d3-e2-s2 (done)
+10:11:33 skip lpnet-cml-p3-d3-e2-s3 (done)
+10:11:33 skip lpnet-grp-p2-d5-e3-s1 (done)
+10:11:33 skip lpnet-grp-p2-d5-e3-s2 (done)
+10:11:33 skip lpnet-grp-p2-d5-e3-s3 (done)
+10:11:33 START lpnet-cub-p2-d5-e3-s1
+10:15:04 skip lpnet-grp-p2-d5-e3-s1 (done)
+10:15:04 skip lpnet-cml-p3-d4-e1-s1 (done)
+10:15:04 skip lpnet-grp-p2-d5-e3-s2 (done)
+10:15:04 skip lpnet-grp-p2-d5-e3-s3 (done)
+10:15:04 START lpnet-grp-p2-d6-e3-s1
+10:15:04 START lpnet-grp-p2-d6-e3-s2
+10:15:05 END lpnet-grp-p2-d6-e3-s1 rc=124 1s 
+10:15:05 END lpnet-grp-p2-d6-e3-s2 rc=124 1s 
+10:15:05 START lpnet-grp-p2-d6-e3-s3
+10:15:06 END lpnet-grp-p2-d6-e3-s3 rc=124 1s 

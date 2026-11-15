@@ -130,6 +130,9 @@ the paper's `grid-sw` is the folder `grid-w` (tori with wrap-around, orders (2m)
 - `results/laptop/chain-cost/`: the third paper's laptop runs: `bits5/` (families), `hsts-pi/` (hidden-STS m = 13, 19),
   `hsts-b2/` (m = 25 with the query budget enforced), `nauty-hsts.txt` (the nauty oracle on the covers), `class2/`
   (version 2: node-test experiments on group tables, README in `scripts/chain-cost/class2/`).
+- `results/loop_results/`: the third paper's version 3 Xeon run on class-2 loops (`scripts/xeon/loops/`, README there).
+- `results/laptop/chain-cost/v3/`: the third paper's version 3 laptop runs (CFI over Z4/Z8 with generator pruning, the
+  loops table under two root rules, the check against Moorhouse's plane tables), with a README.
 - `results/xeon-2026-11-class2net/`: the third paper's version 2 class-2 rerun on the net incidence graphs
   (`SC_NET`), orders 32 to 729, with a README.
 
@@ -457,11 +460,21 @@ What the code adds:
   order q: 3q^2 instead of 3q^2(q-1)/2). `SC_ROOT=largest|peel|peelc`: experimental alternative root rules, not used in
   the paper and not the default. The series solver's candidate filters compare sorted
   primitive arrays instead of boxed lists (same result, faster). Default runs are unchanged.
+- **Version 3 (November 2026).** Three opt-in switches, used by the CFI-over-Z4/Z8 and loops tables; default runs are
+  unchanged. `SC_TRACEREF=1` (with `SC_FASTNODE=1`): the node test refines from the parent's ordered partition, records
+  the refinement's events (cell positions and neighbour counts, never vertex names) and stops at the first event that
+  differs from the root side (`chain/OrdRefiner.kt`). `SC_SAT_DESCENT=1`: no level solve before the discrete depth (the
+  name is historical; no SAT solver is involved). `SC_ROOT=gen2`: the two-step root rule of the loops section
+  (`genRoot` in `chain/ChainSupport.kt`; `SC_GEN_A`, `SC_GEN_B` = 24, 12 candidates). `gen_group_cfi.py` now also
+  builds CFI graphs over Z4 and Z8.
 
 Reproducing the paper:
 
 | what | how | results |
 |---|---|---|
+| CFI over Z4/Z8 with generator pruning (version 3, Section sec:rescue, paragraph "With generator pruning") | `scripts/paper4/gen_group_cfi.py OUT Z4:rcB-1 Z4:rcB-1:tw`, `scripts/chain-cost/zcfi/union.py` (seed 7), then the chain with the settings in the README of the results folder | `results/laptop/chain-cost/v3/zcfi-attribution/` |
+| class-2 loops (version 3, Section sec:loops, Table tab:loops) | `scripts/xeon/stress/gen_loop_stress.py --net`; Xeon: `scripts/xeon/loops/run_loops.sh` (README there); laptop: the chain with `SC_ROOT=gen2` or the default rule, settings in the results README | `results/loop_results/` (Xeon), `results/laptop/chain-cost/v3/loops/` (laptop) |
+| census against Moorhouse's tables (version 3, appendix, check (4)) | `python3 -I results/laptop/chain-cost/v3/moorhouse/compare.py` | printed: equal on all 22 planes of order 16 and all 193 of order 25 |
 | class-2 groups on the net incidence graphs (version 2, Table tab:class2tau "net"), Xeon | `scripts/xeon/class2net/run_class2net.sh` (README there; `gen_class2_stress.py --net`) | `results/xeon-2026-11-class2net/` |
 | class 2 and group isomorphism (version 2, Section sec:class2gpi): P_K, survival, extension depth, group 2-WL and 3-WL node tests | Python scripts in `scripts/chain-cost/class2/` (README there) | `results/laptop/chain-cost/class2/` |
 | families (chh, pg, pp, sts, latin-sw) and class-2 groups, Xeon | `scripts/xeon/g2plus/run_g2plus.sh` (README there), then `tau_by_n.py`, `class2_tau.py`; `scripts/xeon/stress/aut_group_gap.py` writes the GAP input for \|Aut P\| | `results/xeon-2026-11-chain-cost/` |

@@ -1,0 +1,190 @@
+rb=1, excluded=145, tests=0) recNodes=85
+PROGRESS      7.7s level=1 start cand=710 (#60 of 240, inOrb=1, excluded=149, tests=0) recNodes=86
+PROGRESS      7.7s level=1 start cand=715 (#62 of 240, inOrb=1, excluded=153, tests=0) recNodes=87
+PROGRESS      8.2s level=1 answer=true cand=715 tests=1 recNodes=95
+PROGRESS      8.2s level=1 start cand=721 (#64 of 240, inOrb=4, excluded=153, tests=1) recNodes=95
+PROGRESS      8.2s level=1 start cand=725 (#67 of 240, inOrb=4, excluded=157, tests=1) recNodes=96
+PROGRESS      8.2s level=1 start cand=748 (#74 of 240, inOrb=4, excluded=161, tests=1) recNodes=97
+PROGRESS      8.2s level=1 start cand=750 (#75 of 240, inOrb=4, excluded=165, tests=1) recNodes=98
+PROGRESS      8.2s level=1 start cand=751 (#76 of 240, inOrb=4, excluded=169, tests=1) recNodes=99
+PROGRESS      8.2s level=1 start cand=753 (#77 of 240, inOrb=4, excluded=173, tests=1) recNodes=100
+PROGRESS      8.2s level=1 start cand=767 (#81 of 240, inOrb=4, excluded=176, tests=1) recNodes=101
+PROGRESS      8.2s level=1 start cand=768 (#82 of 240, inOrb=4, excluded=180, tests=1) recNodes=102
+PROGRESS      8.2s level=1 start cand=776 (#85 of 240, inOrb=4, excluded=184, tests=1) recNodes=103
+PROGRESS      8.2s level=1 start cand=777 (#86 of 240, inOrb=4, excluded=188, tests=1) recNodes=104
+PROGRESS      8.2s level=1 start cand=781 (#88 of 240, inOrb=4, excluded=192, tests=1) recNodes=105
+PROGRESS      8.2s level=1 start cand=783 (#89 of 240, inOrb=4, excluded=196, tests=1) recNodes=106
+PROGRESS      8.2s level=1 start cand=821 (#103 of 240, inOrb=4, excluded=200, tests=1) recNodes=107
+PROGRESS      8.2s level=1 start cand=827 (#105 of 240, inOrb=4, excluded=204, tests=1) recNodes=108
+PROGRESS      8.2s level=1 start cand=847 (#115 of 240, inOrb=4, excluded=208, tests=1) recNodes=109
+PROGRESS      8.2s level=1 start cand=848 (#116 of 240, inOrb=4, excluded=212, tests=1) recNodes=110
+PROGRESS      8.2s level=1 start cand=858 (#120 of 240, inOrb=4, excluded=216, tests=1) recNodes=111
+PROGRESS      8.2s level=1 start cand=879 (#124 of 240, inOrb=4, excluded=220, tests=1) recNodes=112
+PROGRESS      8.2s level=1 start cand=883 (#126 of 240, inOrb=4, excluded=224, tests=1) recNodes=113
+PROGRESS      8.2s level=1 start cand=940 (#153 of 240, inOrb=4, excluded=228, tests=1) recNodes=114
+PROGRESS      8.2s level=1 start cand=957 (#163 of 240, inOrb=4, excluded=232, tests=1) recNodes=115
+PROGRESS      8.2s level=0 start cand=1 (#2 of 480, inOrb=1, excluded=0, tests=0) recNodes=116
+PROGRESS      8.7s level=0 answer=true cand=1 tests=1 recNodes=125
+PROGRESS      8.7s level=0 start cand=4 (#5 of 480, inOrb=4, excluded=0, tests=1) recNodes=125
+PROGRESS      8.7s level=0 start cand=8 (#9 of 480, inOrb=4, excluded=4, tests=1) recNodes=126
+PROGRESS      8.7s level=0 start cand=12 (#13 of 480, inOrb=4, excluded=8, tests=1) recNodes=127
+PROGRESS      8.7s level=0 start cand=16 (#17 of 480, inOrb=4, excluded=12, tests=1) recNodes=128
+PROGRESS      8.7s level=0 start cand=20 (#21 of 480, inOrb=4, excluded=16, tests=1) recNodes=129
+PROGRESS      8.7s level=0 start cand=24 (#25 of 480, inOrb=4, excluded=20, tests=1) recNodes=130
+PROGRESS      8.7s level=0 start cand=28 (#29 of 480, inOrb=4, excluded=24, tests=1) recNodes=131
+PROGRESS      8.7s level=0 start cand=32 (#33 of 480, inOrb=4, excluded=28, tests=1) recNodes=132
+PROGRESS      8.7s level=0 start cand=36 (#37 of 480, inOrb=4, excluded=32, tests=1) recNodes=133
+PROGRESS      8.7s level=0 start cand=40 (#41 of 480, inOrb=4, excluded=36, tests=1) recNodes=134
+PROGRESS      8.7s level=0 start cand=44 (#45 of 480, inOrb=4, excluded=40, tests=1) recNodes=135
+PROGRESS      8.7s level=0 start cand=48 (#49 of 480, inOrb=4, excluded=44, tests=1) recNodes=136
+PROGRESS      8.7s level=0 start cand=52 (#53 of 480, inOrb=4, excluded=48, tests=1) recNodes=137
+PROGRESS      8.7s level=0 start cand=56 (#57 of 480, inOrb=4, excluded=52, tests=1) recNodes=138
+PROGRESS      8.7s level=0 start cand=60 (#61 of 480, inOrb=4, excluded=56, tests=1) recNodes=139
+PROGRESS      8.7s level=0 start cand=64 (#65 of 480, inOrb=4, excluded=60, tests=1) recNodes=140
+PROGRESS      8.7s level=0 start cand=68 (#69 of 480, inOrb=4, excluded=64, tests=1) recNodes=141
+PROGRESS      8.7s level=0 start cand=72 (#73 of 480, inOrb=4, excluded=68, tests=1) recNodes=142
+PROGRESS      8.7s level=0 start cand=76 (#77 of 480, inOrb=4, excluded=72, tests=1) recNodes=143
+PROGRESS      8.7s level=0 start cand=80 (#81 of 480, inOrb=4, excluded=76, tests=1) recNodes=144
+PROGRESS      8.7s level=0 start cand=84 (#85 of 480, inOrb=4, excluded=80, tests=1) recNodes=145
+PROGRESS      8.7s level=0 start cand=88 (#89 of 480, inOrb=4, excluded=84, tests=1) recNodes=146
+PROGRESS      8.7s level=0 start cand=92 (#93 of 480, inOrb=4, excluded=88, tests=1) recNodes=147
+PROGRESS      8.7s level=0 start cand=96 (#97 of 480, inOrb=4, excluded=92, tests=1) recNodes=148
+PROGRESS      8.7s level=0 start cand=100 (#101 of 480, inOrb=4, excluded=96, tests=1) recNodes=149
+PROGRESS      8.7s level=0 start cand=104 (#105 of 480, inOrb=4, excluded=100, tests=1) recNodes=150
+PROGRESS      8.7s level=0 start cand=108 (#109 of 480, inOrb=4, excluded=104, tests=1) recNodes=151
+PROGRESS      8.7s level=0 start cand=112 (#113 of 480, inOrb=4, excluded=108, tests=1) recNodes=152
+PROGRESS      8.7s level=0 start cand=116 (#117 of 480, inOrb=4, excluded=112, tests=1) recNodes=153
+PROGRESS      8.7s level=0 start cand=120 (#121 of 480, inOrb=4, excluded=116, tests=1) recNodes=154
+PROGRESS      8.7s level=0 start cand=124 (#125 of 480, inOrb=4, excluded=120, tests=1) recNodes=155
+PROGRESS      8.7s level=0 start cand=128 (#129 of 480, inOrb=4, excluded=124, tests=1) recNodes=156
+PROGRESS      8.7s level=0 start cand=132 (#133 of 480, inOrb=4, excluded=128, tests=1) recNodes=157
+PROGRESS      8.7s level=0 start cand=136 (#137 of 480, inOrb=4, excluded=132, tests=1) recNodes=158
+PROGRESS      8.7s level=0 start cand=140 (#141 of 480, inOrb=4, excluded=136, tests=1) recNodes=159
+PROGRESS      8.7s level=0 start cand=144 (#145 of 480, inOrb=4, excluded=140, tests=1) recNodes=160
+PROGRESS      8.7s level=0 start cand=148 (#149 of 480, inOrb=4, excluded=144, tests=1) recNodes=161
+PROGRESS      8.7s level=0 start cand=152 (#153 of 480, inOrb=4, excluded=148, tests=1) recNodes=162
+PROGRESS      8.7s level=0 start cand=156 (#157 of 480, inOrb=4, excluded=152, tests=1) recNodes=163
+PROGRESS      8.7s level=0 start cand=160 (#161 of 480, inOrb=4, excluded=156, tests=1) recNodes=164
+PROGRESS      8.7s level=0 start cand=164 (#165 of 480, inOrb=4, excluded=160, tests=1) recNodes=165
+PROGRESS      8.7s level=0 start cand=168 (#169 of 480, inOrb=4, excluded=164, tests=1) recNodes=166
+PROGRESS      8.7s level=0 start cand=172 (#173 of 480, inOrb=4, excluded=168, tests=1) recNodes=167
+PROGRESS      8.7s level=0 start cand=176 (#177 of 480, inOrb=4, excluded=172, tests=1) recNodes=168
+PROGRESS      8.7s level=0 start cand=180 (#181 of 480, inOrb=4, excluded=176, tests=1) recNodes=169
+PROGRESS      8.7s level=0 start cand=184 (#185 of 480, inOrb=4, excluded=180, tests=1) recNodes=170
+PROGRESS      8.7s level=0 start cand=188 (#189 of 480, inOrb=4, excluded=184, tests=1) recNodes=171
+PROGRESS      8.7s level=0 start cand=192 (#193 of 480, inOrb=4, excluded=188, tests=1) recNodes=172
+PROGRESS      8.7s level=0 start cand=196 (#197 of 480, inOrb=4, excluded=192, tests=1) recNodes=173
+PROGRESS      8.7s level=0 start cand=200 (#201 of 480, inOrb=4, excluded=196, tests=1) recNodes=174
+PROGRESS      8.7s level=0 start cand=204 (#205 of 480, inOrb=4, excluded=200, tests=1) recNodes=175
+PROGRESS      8.7s level=0 start cand=208 (#209 of 480, inOrb=4, excluded=204, tests=1) recNodes=176
+PROGRESS      8.7s level=0 start cand=212 (#213 of 480, inOrb=4, excluded=208, tests=1) recNodes=177
+PROGRESS      8.7s level=0 start cand=216 (#217 of 480, inOrb=4, excluded=212, tests=1) recNodes=178
+PROGRESS      8.7s level=0 start cand=220 (#221 of 480, inOrb=4, excluded=216, tests=1) recNodes=179
+PROGRESS      8.7s level=0 start cand=224 (#225 of 480, inOrb=4, excluded=220, tests=1) recNodes=180
+PROGRESS      8.7s level=0 start cand=228 (#229 of 480, inOrb=4, excluded=224, tests=1) recNodes=181
+PROGRESS      8.7s level=0 start cand=232 (#233 of 480, inOrb=4, excluded=228, tests=1) recNodes=182
+PROGRESS      8.7s level=0 start cand=236 (#237 of 480, inOrb=4, excluded=232, tests=1) recNodes=183
+PROGRESS      8.7s level=0 start cand=561 (#241 of 480, inOrb=4, excluded=236, tests=1) recNodes=184
+PROGRESS      8.7s level=0 start cand=563 (#242 of 480, inOrb=4, excluded=240, tests=1) recNodes=185
+PROGRESS      8.7s level=0 start cand=564 (#243 of 480, inOrb=4, excluded=244, tests=1) recNodes=186
+PROGRESS      8.7s level=0 start cand=567 (#244 of 480, inOrb=4, excluded=248, tests=1) recNodes=187
+PROGRESS      8.7s level=0 start cand=568 (#245 of 480, inOrb=4, excluded=252, tests=1) recNodes=188
+PROGRESS      8.7s level=0 start cand=569 (#246 of 480, inOrb=4, excluded=256, tests=1) recNodes=189
+PROGRESS      8.7s level=0 start cand=570 (#247 of 480, inOrb=4, excluded=260, tests=1) recNodes=190
+PROGRESS      8.7s level=0 start cand=572 (#248 of 480, inOrb=4, excluded=264, tests=1) recNodes=191
+PROGRESS      8.7s level=0 start cand=575 (#249 of 480, inOrb=4, excluded=268, tests=1) recNodes=192
+PROGRESS      8.7s level=0 start cand=576 (#250 of 480, inOrb=4, excluded=272, tests=1) recNodes=193
+PROGRESS      8.7s level=0 start cand=577 (#251 of 480, inOrb=4, excluded=276, tests=1) recNodes=194
+PROGRESS      8.7s level=0 start cand=578 (#252 of 480, inOrb=4, excluded=280, tests=1) recNodes=195
+PROGRESS      8.7s level=0 start cand=579 (#253 of 480, inOrb=4, excluded=284, tests=1) recNodes=196
+PROGRESS      8.7s level=0 start cand=581 (#254 of 480, inOrb=4, excluded=288, tests=1) recNodes=197
+PROGRESS      8.7s level=0 start cand=582 (#255 of 480, inOrb=4, excluded=292, tests=1) recNodes=198
+PROGRESS      8.7s level=0 start cand=583 (#256 of 480, inOrb=4, excluded=296, tests=1) recNodes=199
+PROGRESS      8.7s level=0 start cand=584 (#257 of 480, inOrb=4, excluded=300, tests=1) recNodes=200
+PROGRESS      8.7s level=0 start cand=588 (#259 of 480, inOrb=4, excluded=304, tests=1) recNodes=201
+PROGRESS      8.7s level=0 start cand=589 (#260 of 480, inOrb=4, excluded=308, tests=1) recNodes=202
+PROGRESS      8.7s level=0 start cand=592 (#261 of 480, inOrb=4, excluded=312, tests=1) recNodes=203
+PROGRESS      8.7s level=0 start cand=600 (#262 of 480, inOrb=4, excluded=316, tests=1) recNodes=204
+PROGRESS      8.7s level=0 start cand=608 (#264 of 480, inOrb=4, excluded=320, tests=1) recNodes=205
+PROGRESS      8.7s level=0 start cand=615 (#266 of 480, inOrb=4, excluded=324, tests=1) recNodes=206
+PROGRESS      8.7s level=0 start cand=617 (#267 of 480, inOrb=4, excluded=328, tests=1) recNodes=207
+PROGRESS      8.7s level=0 start cand=618 (#268 of 480, inOrb=4, excluded=332, tests=1) recNodes=208
+PROGRESS      8.7s level=0 start cand=627 (#269 of 480, inOrb=4, excluded=336, tests=1) recNodes=209
+PROGRESS      9.2s level=0 answer=false cand=627 tests=2 recNodes=266
+PROGRESS      9.2s level=0 start cand=632 (#272 of 480, inOrb=4, excluded=340, tests=2) recNodes=278
+PROGRESS      9.2s level=0 start cand=639 (#274 of 480, inOrb=4, excluded=344, tests=2) recNodes=279
+PROGRESS      9.2s level=0 start cand=640 (#275 of 480, inOrb=4, excluded=348, tests=2) recNodes=280
+PROGRESS      9.2s level=0 start cand=654 (#276 of 480, inOrb=4, excluded=352, tests=2) recNodes=281
+PROGRESS      9.2s level=0 start cand=658 (#278 of 480, inOrb=4, excluded=356, tests=2) recNodes=282
+PROGRESS      9.2s level=0 start cand=667 (#281 of 480, inOrb=4, excluded=360, tests=2) recNodes=283
+PROGRESS      9.2s level=0 start cand=670 (#284 of 480, inOrb=4, excluded=364, tests=2) recNodes=284
+PROGRESS      9.2s level=0 start cand=683 (#288 of 480, inOrb=4, excluded=368, tests=2) recNodes=285
+PROGRESS      9.2s level=0 start cand=688 (#291 of 480, inOrb=4, excluded=372, tests=2) recNodes=286
+PROGRESS      9.2s level=0 start cand=691 (#293 of 480, inOrb=4, excluded=376, tests=2) recNodes=287
+PROGRESS      9.2s level=0 start cand=697 (#294 of 480, inOrb=4, excluded=380, tests=2) recNodes=288
+PROGRESS      9.2s level=0 start cand=708 (#298 of 480, inOrb=4, excluded=384, tests=2) recNodes=289
+PROGRESS      9.2s level=0 start cand=709 (#299 of 480, inOrb=4, excluded=388, tests=2) recNodes=290
+PROGRESS      9.2s level=0 start cand=710 (#300 of 480, inOrb=4, excluded=392, tests=2) recNodes=291
+PROGRESS      9.2s level=0 start cand=721 (#304 of 480, inOrb=4, excluded=396, tests=2) recNodes=292
+PROGRESS      9.2s level=0 start cand=725 (#307 of 480, inOrb=4, excluded=400, tests=2) recNodes=293
+PROGRESS      9.2s level=0 start cand=748 (#314 of 480, inOrb=4, excluded=404, tests=2) recNodes=294
+PROGRESS      9.2s level=0 start cand=750 (#315 of 480, inOrb=4, excluded=408, tests=2) recNodes=295
+PROGRESS      9.2s level=0 start cand=751 (#316 of 480, inOrb=4, excluded=412, tests=2) recNodes=296
+PROGRESS      9.2s level=0 start cand=767 (#321 of 480, inOrb=4, excluded=416, tests=2) recNodes=297
+PROGRESS      9.2s level=0 start cand=768 (#322 of 480, inOrb=4, excluded=420, tests=2) recNodes=298
+PROGRESS      9.2s level=0 start cand=776 (#325 of 480, inOrb=4, excluded=424, tests=2) recNodes=299
+PROGRESS      9.2s level=0 start cand=777 (#326 of 480, inOrb=4, excluded=428, tests=2) recNodes=300
+PROGRESS      9.2s level=0 start cand=781 (#328 of 480, inOrb=4, excluded=432, tests=2) recNodes=301
+PROGRESS      9.2s level=0 start cand=783 (#329 of 480, inOrb=4, excluded=436, tests=2) recNodes=302
+PROGRESS      9.2s level=0 start cand=821 (#343 of 480, inOrb=4, excluded=440, tests=2) recNodes=303
+PROGRESS      9.2s level=0 start cand=827 (#345 of 480, inOrb=4, excluded=444, tests=2) recNodes=304
+PROGRESS      9.2s level=0 start cand=847 (#355 of 480, inOrb=4, excluded=448, tests=2) recNodes=305
+PROGRESS      9.2s level=0 start cand=848 (#356 of 480, inOrb=4, excluded=452, tests=2) recNodes=306
+PROGRESS      9.2s level=0 start cand=858 (#360 of 480, inOrb=4, excluded=456, tests=2) recNodes=307
+PROGRESS      9.2s level=0 start cand=879 (#364 of 480, inOrb=4, excluded=460, tests=2) recNodes=308
+PROGRESS      9.2s level=0 start cand=883 (#366 of 480, inOrb=4, excluded=464, tests=2) recNodes=309
+PROGRESS      9.2s level=0 start cand=940 (#393 of 480, inOrb=4, excluded=468, tests=2) recNodes=310
+PROGRESS      9.2s level=0 start cand=957 (#403 of 480, inOrb=4, excluded=472, tests=2) recNodes=311
+TRACE    26.3s heap=217M rss=728M depth 10: EXACT |Aut(H)|=2097152.0 maxT=32
+== gcfi-Z4-rc20-1-U-tw n=1120 colour=1-WL
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=640 singletons=0 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=6517120 (0.1s)
+   depth 1: roots=[0] refinedClasses=86 mu=320 singletons=2 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4500087680 (8.3s)
+   depth 2: roots=[0, 561] refinedClasses=168 mu=16 singletons=4 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4503017011 (1.4s)
+   depth 3: roots=[0, 561, 563] refinedClasses=172 mu=16 singletons=6 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4502275225 (0.9s)
+   depth 4: roots=[0, 561, 563, 567] refinedClasses=176 mu=16 singletons=8 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4505580141 (0.8s)
+   depth 5: roots=[0, 561, 563, 567, 569] refinedClasses=180 mu=16 singletons=10 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4510039295 (0.8s)
+   depth 6: roots=[0, 561, 563, 567, 569, 575] refinedClasses=184 mu=16 singletons=12 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4502441129 (1.1s)
+   depth 7: roots=[0, 561, 563, 567, 569, 575, 578] refinedClasses=188 mu=16 singletons=14 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4509528625 (1.2s)
+   depth 8: roots=[0, 561, 563, 567, 569, 575, 578, 630] refinedClasses=226 mu=16 singletons=52 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4509872850 (1.1s)
+   depth 9: roots=[0, 561, 563, 567, 569, 575, 578, 630, 256] refinedClasses=239 mu=16 singletons=59 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4511495984 (1.1s)
+   depth 10: roots=[0, 561, 563, 567, 569, 575, 578, 630, 256, 288] refinedClasses=252 mu=16 singletons=66 ours=EXACT |Aut(H)|=2097152.0 maxT=32 maxBase=3 groupWork=655169532 (9.2s)
+   orbit of r9=288: 16 of 16 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r8=256: 16 of 16 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r7=630: 4 of 12 candidates, 4 two-sided queries, 0 ruled out by fingerprint, 4 nodes pruned by invariant; refuted candidates by cut depth {1=4, 3=2}, 2 needed a leaf query
+   orbit of r6=578: 4 of 4 candidates, 4 two-sided queries, 0 ruled out by fingerprint, 2 nodes pruned by invariant
+   orbit of r5=575: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r4=569: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r3=567: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=563: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=561: 4 of 240 candidates, 1 two-sided queries, 0 ruled out by fingerprint, 60 nodes pruned by invariant; refuted candidates by cut depth {1=60}, 0 needed a leaf query
+   orbit of r0=0: 4 of 480 candidates, 2 two-sided queries, 0 ruled out by fingerprint, 178 nodes pruned by invariant; refuted candidates by cut depth {1=118, 10=1}, 1 needed a leaf query
+   search r9: refutations -; witnesses n=2 nodes sum=2 max=1 beta_max=0.00 perDepth=[2]
+   search r8: refutations -; witnesses n=2 nodes sum=4 max=2 beta_max=1.00 perDepth=[2, 2]
+   search r7: refutations n=6 nodes sum=10 max=3 beta_max=1.00 perDepth=[6, 2, 2]; witnesses n=2 nodes sum=6 max=3 beta_max=1.00 perDepth=[2, 2, 2]
+   search r6: refutations -; witnesses n=2 nodes sum=16 max=8 beta_max=3.00 perDepth=[2, 6, 4, 4]
+   search r5: refutations -; witnesses n=1 nodes sum=5 max=5 beta_max=1.00 perDepth=[1, 1, 1, 1, 1]
+   search r4: refutations -; witnesses n=1 nodes sum=6 max=6 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1]
+   search r3: refutations -; witnesses n=1 nodes sum=7 max=7 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1]
+   search r2: refutations -; witnesses n=1 nodes sum=8 max=8 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1]
+   search r1: refutations n=60 nodes sum=60 max=1 beta_max=0.00 perDepth=[60]; witnesses n=1 nodes sum=9 max=9 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r0: refutations n=119 nodes sum=188 max=70 beta_max=60.00 perDepth=[119, 60, 1, 1, 1, 1, 1, 2, 1, 1]; witnesses n=1 nodes sum=10 max=10 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   stabiliser-orbit pruning (SC_STABPRUNE): 359 image nodes skipped
+   lookahead (SC_LOOKAHEAD): 0 candidates refuted at the candidate node, 63 lookahead refinements
+   generators known at the end: 35; two-sided queries in total: 19
+   DEAD heights {0=249, 1=5, 2=5, 3=1, 4=1, 5=1, 6=1, 7=1, 8=1, 9=1} per level [r9={}, r8={}, r7={0=6, 1=2, 2=2}, r6={0=4, 1=2, 2=2}, r5={}, r4={}, r3={}, r2={}, r1={0=60}, r0={0=179, 1=1, 2=1, 3=1, 4=1, 5=1, 6=1, 7=1, 8=1, 9=1}]
+   REL calls=0 cpuSec=0.0
+   NETCLOSE pruned=0
+   BITS n=1120 deadMax=9 deadNodes=266 groupWorkK=655169532 maxQueryWork=339538814 b2Abandons=0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 peelFree=0 L=10.129 k=10 class=38.40 series=5.00 seriesAll=5.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] refClassBits=38.40 tuple=6.13 total=49.53 perL=4.890 perL2=0.483 nonOrbit=19.96 decided=15.64 orbits=[4, 4, 4, 4, 4, 4, 4, 4, 16, 16] decidedNeg=[119, 60, 0, 0, 0, 0, 0, 6, 0, 0] maxCandNodes=[70, 9, 8, 7, 6, 5, 8, 3, 2, 1] classes=[480, 240, 4, 4, 4, 4, 4, 12, 16, 16]
+   INVOCATIONS 1
+   |Aut| = 3.51844e+13  ours 26.457s

@@ -1,0 +1,415 @@
+TRACE     0.0s heap=6M rss=58M load /home/linux/loops-xeon/loop_instances/lpnet-cml-p3-d3-e2-s2
+TRACE     0.4s heap=167M rss=243M loaded n=59778 m=177147; 1-WL
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.refinement.NativeWL1 in an unnamed module (file:/home/linux/loops-xeon/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+TRACE     0.6s heap=205M rss=293M colouring done: 2 classes
+TRACE     0.7s heap=222M rss=312M depth 0: refine, roots=[]
+TRACE     0.7s heap=234M rss=325M depth 0: OrbitPhase
+TRACE     0.7s heap=237M rss=328M depth 0: solve (2 refined classes)
+Smallest 729, pick:59049: [59049, 59050, 59051, 59052, 59053, 59054, 59055, 59056, 59057, 59058, 59059, 59060, 59061, 59062, 59063, 59064, 59065, 59066, 59067, 59068, 59069, 59070, 59071, 59072, 59073, 59074, 59075, 59076, 59077, 59078, 59079, 59080, 59081, 59082, 59083, 59084, 59085, 59086, 59087, 59088, 59089, 59090, 59091, 59092, 59093, 59094, 59095, 59096, 59097, 59098, 59099, 59100, 59101, 59102, 59103, 59104, 59105, 59106, 59107, 59108, 59109, 59110, 59111, 59112, 59113, 59114, 59115, 59116, 59117, 59118, 59119, 59120, 59121, 59122, 59123, 59124, 59125, 59126, 59127, 59128, 59129, 59130, 59131, 59132, 59133, 59134, 59135, 59136, 59137, 59138, 59139, 59140, 59141, 59142, 59143, 59144, 59145, 59146, 59147, 59148, 59149, 59150, 59151, 59152, 59153, 59154, 59155, 59156, 59157, 59158, 59159, 59160, 59161, 59162, 59163, 59164, 59165, 59166, 59167, 59168, 59169, 59170, 59171, 59172, 59173, 59174, 59175, 59176, 59177, 59178, 59179, 59180, 59181, 59182, 59183, 59184, 59185, 59186, 59187, 59188, 59189, 59190, 59191, 59192, 59193, 59194, 59195, 59196, 59197, 59198, 59199, 59200, 59201, 59202, 59203, 59204, 59205, 59206, 59207, 59208, 59209, 59210, 59211, 59212, 59213, 59214, 59215, 59216, 59217, 59218, 59219, 59220, 59221, 59222, 59223, 59224, 59225, 59226, 59227, 59228, 59229, 59230, 59231, 59232, 59233, 59234, 59235, 59236, 59237, 59238, 59239, 59240, 59241, 59242, 59243, 59244, 59245, 59246, 59247, 59248, 59249, 59250, 59251, 59252, 59253, 59254, 59255, 59256, 59257, 59258, 59259, 59260, 59261, 59262, 59263, 59264, 59265, 59266, 59267, 59268, 59269, 59270, 59271, 59272, 59273, 59274, 59275, 59276, 59277, 59278, 59279, 59280, 59281, 59282, 59283, 59284, 59285, 59286, 59287, 59288, 59289, 59290, 59291, 59292, 59293, 59294, 59295, 59296, 59297, 59298, 59299, 59300, 59301, 59302, 59303, 59304, 59305, 59306, 59307, 59308, 59309, 59310, 59311, 59312, 59313, 59314, 59315, 59316, 59317, 59318, 59319, 59320, 59321, 59322, 59323, 59324, 59325, 59326, 59327, 59328, 59329, 59330, 59331, 59332, 59333, 59334, 59335, 59336, 59337, 59338, 59339, 59340, 59341, 59342, 59343, 59344, 59345, 59346, 59347, 59348, 59349, 59350, 59351, 59352, 59353, 59354, 59355, 59356, 59357, 59358, 59359, 59360, 59361, 59362, 59363, 59364, 59365, 59366, 59367, 59368, 59369, 59370, 59371, 59372, 59373, 59374, 59375, 59376, 59377, 59378, 59379, 59380, 59381, 59382, 59383, 59384, 59385, 59386, 59387, 59388, 59389, 59390, 59391, 59392, 59393, 59394, 59395, 59396, 59397, 59398, 59399, 59400, 59401, 59402, 59403, 59404, 59405, 59406, 59407, 59408, 59409, 59410, 59411, 59412, 59413, 59414, 59415, 59416, 59417, 59418, 59419, 59420, 59421, 59422, 59423, 59424, 59425, 59426, 59427, 59428, 59429, 59430, 59431, 59432, 59433, 59434, 59435, 59436, 59437, 59438, 59439, 59440, 59441, 59442, 59443, 59444, 59445, 59446, 59447, 59448, 59449, 59450, 59451, 59452, 59453, 59454, 59455, 59456, 59457, 59458, 59459, 59460, 59461, 59462, 59463, 59464, 59465, 59466, 59467, 59468, 59469, 59470, 59471, 59472, 59473, 59474, 59475, 59476, 59477, 59478, 59479, 59480, 59481, 59482, 59483, 59484, 59485, 59486, 59487, 59488, 59489, 59490, 59491, 59492, 59493, 59494, 59495, 59496, 59497, 59498, 59499, 59500, 59501, 59502, 59503, 59504, 59505, 59506, 59507, 59508, 59509, 59510, 59511, 59512, 59513, 59514, 59515, 59516, 59517, 59518, 59519, 59520, 59521, 59522, 59523, 59524, 59525, 59526, 59527, 59528, 59529, 59530, 59531, 59532, 59533, 59534, 59535, 59536, 59537, 59538, 59539, 59540, 59541, 59542, 59543, 59544, 59545, 59546, 59547, 59548, 59549, 59550, 59551, 59552, 59553, 59554, 59555, 59556, 59557, 59558, 59559, 59560, 59561, 59562, 59563, 59564, 59565, 59566, 59567, 59568, 59569, 59570, 59571, 59572, 59573, 59574, 59575, 59576, 59577, 59578, 59579, 59580, 59581, 59582, 59583, 59584, 59585, 59586, 59587, 59588, 59589, 59590, 59591, 59592, 59593, 59594, 59595, 59596, 59597, 59598, 59599, 59600, 59601, 59602, 59603, 59604, 59605, 59606, 59607, 59608, 59609, 59610, 59611, 59612, 59613, 59614, 59615, 59616, 59617, 59618, 59619, 59620, 59621, 59622, 59623, 59624, 59625, 59626, 59627, 59628, 59629, 59630, 59631, 59632, 59633, 59634, 59635, 59636, 59637, 59638, 59639, 59640, 59641, 59642, 59643, 59644, 59645, 59646, 59647, 59648, 59649, 59650, 59651, 59652, 59653, 59654, 59655, 59656, 59657, 59658, 59659, 59660, 59661, 59662, 59663, 59664, 59665, 59666, 59667, 59668, 59669, 59670, 59671, 59672, 59673, 59674, 59675, 59676, 59677, 59678, 59679, 59680, 59681, 59682, 59683, 59684, 59685, 59686, 59687, 59688, 59689, 59690, 59691, 59692, 59693, 59694, 59695, 59696, 59697, 59698, 59699, 59700, 59701, 59702, 59703, 59704, 59705, 59706, 59707, 59708, 59709, 59710, 59711, 59712, 59713, 59714, 59715, 59716, 59717, 59718, 59719, 59720, 59721, 59722, 59723, 59724, 59725, 59726, 59727, 59728, 59729, 59730, 59731, 59732, 59733, 59734, 59735, 59736, 59737, 59738, 59739, 59740, 59741, 59742, 59743, 59744, 59745, 59746, 59747, 59748, 59749, 59750, 59751, 59752, 59753, 59754, 59755, 59756, 59757, 59758, 59759, 59760, 59761, 59762, 59763, 59764, 59765, 59766, 59767, 59768, 59769, 59770, 59771, 59772, 59773, 59774, 59775, 59776, 59777]
+TRACE    10.2s heap=1037M rss=2064M depth 0: STOP_TIME |Aut(H)|=null maxT=0
+TRACE    10.2s heap=1037M rss=2064M depth 0: next root
+TRACE    10.3s heap=1045M rss=2065M depth 0: root 59049, decompose part of 59778
+TRACE    10.3s heap=1069M rss=2066M depth 1: refine, roots=[59049]
+TRACE    10.3s heap=1101M rss=2066M depth 1: OrbitPhase
+TRACE    10.3s heap=1109M rss=2066M depth 1: solve (5 refined classes)
+Smallest 1, pick:59049: [59049]
+TRACE    15.8s heap=770M rss=2122M depth 1: STOP_TIME |Aut(H)|=null maxT=0
+TRACE    15.8s heap=770M rss=2122M depth 1: next root
+TRACE    15.8s heap=770M rss=2122M depth 1: root 243, decompose part of 244
+TRACE    15.8s heap=770M rss=2122M depth 2: refine, roots=[59049, 243]
+TRACE    15.9s heap=845M rss=2129M depth 2: OrbitPhase
+TRACE    15.9s heap=845M rss=2129M depth 2: solve (21 refined classes)
+Smallest 1, pick:2: [2]
+TRACE    21.4s heap=546M rss=2140M depth 2: STOP_TIME |Aut(H)|=null maxT=2
+TRACE    21.4s heap=546M rss=2140M depth 2: next root
+TRACE    21.5s heap=546M rss=2140M depth 2: root 246, decompose part of 244
+TRACE    21.5s heap=546M rss=2140M depth 3: refine, roots=[59049, 243, 246]
+TRACE    21.5s heap=638M rss=2140M depth 3: OrbitPhase
+TRACE    21.5s heap=638M rss=2140M depth 3: solve (78 refined classes)
+Smallest 1, pick:2: [2]
+TRACE    26.7s heap=1650M rss=2191M depth 3: STOP_TIME |Aut(H)|=null maxT=2
+TRACE    26.7s heap=1650M rss=2191M depth 3: next root
+TRACE    26.7s heap=1650M rss=2191M depth 3: root 247, decompose part of 244
+TRACE    26.7s heap=1650M rss=2191M depth 4: refine, roots=[59049, 243, 246, 247]
+TRACE    26.8s heap=259M rss=2192M depth 4: OrbitPhase
+TRACE    26.8s heap=259M rss=2192M depth 4: solve (465 refined classes)
+Smallest 1, pick:2: [2]
+TRACE    31.9s heap=1392M rss=2197M depth 4: STOP_TIME |Aut(H)|=null maxT=2
+TRACE    31.9s heap=1392M rss=2197M depth 4: next root
+TRACE    31.9s heap=1392M rss=2197M depth 4: root 248, decompose part of 244
+TRACE    31.9s heap=1392M rss=2197M depth 5: refine, roots=[59049, 243, 246, 247, 248]
+TRACE    32.0s heap=1483M rss=2197M depth 5: OrbitPhase
+TRACE    32.0s heap=1483M rss=2197M depth 5: solve (3570 refined classes)
+Smallest 1, pick:2: [2]
+TRACE    37.9s heap=564M rss=2197M depth 5: STOP_TIME |Aut(H)|=null maxT=81
+TRACE    37.9s heap=564M rss=2197M depth 5: next root
+TRACE    37.9s heap=564M rss=2197M depth 5: root 252, decompose part of 244
+TRACE    37.9s heap=564M rss=2197M depth 6: refine, roots=[59049, 243, 246, 247, 248, 252]
+TRACE    38.0s heap=660M rss=2197M depth 6: OrbitPhase
+TRACE    38.0s heap=660M rss=2197M depth 6: solve (59778 refined classes)
+Smallest 1, pick:0: [0]
+PROGRESS      0.4s level=5 start cand=253 (#2 of 162, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS      0.9s level=5 answer=true cand=253 tests=1 recNodes=0
+PROGRESS      1.0s level=5 start cand=254 (#3 of 162, inOrb=3, excluded=0, tests=1) recNodes=0
+PROGRESS      1.3s level=5 answer=true cand=254 tests=2 recNodes=0
+PROGRESS      1.4s level=5 start cand=255 (#4 of 162, inOrb=9, excluded=0, tests=2) recNodes=0
+PROGRESS      1.8s level=5 answer=true cand=255 tests=3 recNodes=0
+PROGRESS      1.9s level=5 start cand=261 (#10 of 162, inOrb=81, excluded=0, tests=3) recNodes=0
+PROGRESS      2.0s level=4 start cand=250 (#2 of 216, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS      4.9s level=4 start cand=252 (#3 of 216, inOrb=1, excluded=1, tests=0) recNodes=1
+PROGRESS      5.1s level=4 start cand=261 (#12 of 216, inOrb=1, excluded=82, tests=0) recNodes=2
+PROGRESS      5.2s level=4 start cand=275 (#21 of 216, inOrb=1, excluded=163, tests=0) recNodes=3
+PROGRESS      7.1s level=4 start cand=277 (#22 of 216, inOrb=1, excluded=164, tests=0) recNodes=4
+PROGRESS      9.0s level=4 start cand=302 (#41 of 216, inOrb=1, excluded=165, tests=0) recNodes=5
+PROGRESS     10.9s level=4 start cand=304 (#42 of 216, inOrb=1, excluded=166, tests=0) recNodes=6
+PROGRESS     12.8s level=4 start cand=324 (#61 of 216, inOrb=1, excluded=167, tests=0) recNodes=7
+PROGRESS     14.6s level=4 start cand=325 (#62 of 216, inOrb=1, excluded=168, tests=0) recNodes=8
+PROGRESS     16.6s level=4 start cand=326 (#63 of 216, inOrb=1, excluded=169, tests=0) recNodes=9
+PROGRESS     18.4s level=4 start cand=327 (#64 of 216, inOrb=1, excluded=170, tests=0) recNodes=10
+PROGRESS     20.3s level=4 start cand=328 (#65 of 216, inOrb=1, excluded=171, tests=0) recNodes=11
+PROGRESS     22.2s level=4 start cand=329 (#66 of 216, inOrb=1, excluded=172, tests=0) recNodes=12
+PROGRESS     24.1s level=4 start cand=330 (#67 of 216, inOrb=1, excluded=173, tests=0) recNodes=13
+PROGRESS     26.0s level=4 start cand=332 (#68 of 216, inOrb=1, excluded=174, tests=0) recNodes=14
+PROGRESS     27.9s level=4 start cand=351 (#87 of 216, inOrb=1, excluded=175, tests=0) recNodes=15
+PROGRESS     29.7s level=4 start cand=352 (#88 of 216, inOrb=1, excluded=176, tests=0) recNodes=16
+PROGRESS     31.6s level=4 start cand=353 (#89 of 216, inOrb=1, excluded=177, tests=0) recNodes=17
+PROGRESS     33.5s level=4 start cand=354 (#90 of 216, inOrb=1, excluded=178, tests=0) recNodes=18
+PROGRESS     35.4s level=4 start cand=355 (#91 of 216, inOrb=1, excluded=179, tests=0) recNodes=19
+PROGRESS     37.3s level=4 start cand=356 (#92 of 216, inOrb=1, excluded=180, tests=0) recNodes=20
+PROGRESS     37.7s level=4 answer=true cand=356 tests=1 recNodes=21
+PROGRESS     37.8s level=4 start cand=357 (#93 of 216, inOrb=2, excluded=180, tests=1) recNodes=21
+PROGRESS     39.7s level=4 start cand=359 (#94 of 216, inOrb=2, excluded=182, tests=1) recNodes=22
+PROGRESS     41.6s level=4 start cand=378 (#113 of 216, inOrb=2, excluded=184, tests=1) recNodes=23
+PROGRESS     43.4s level=4 start cand=379 (#114 of 216, inOrb=2, excluded=186, tests=1) recNodes=24
+PROGRESS     45.3s level=4 start cand=380 (#115 of 216, inOrb=2, excluded=188, tests=1) recNodes=25
+PROGRESS     47.2s level=4 start cand=381 (#116 of 216, inOrb=2, excluded=190, tests=1) recNodes=26
+PROGRESS     49.1s level=4 start cand=382 (#117 of 216, inOrb=2, excluded=192, tests=1) recNodes=27
+PROGRESS     51.0s level=4 start cand=383 (#118 of 216, inOrb=2, excluded=194, tests=1) recNodes=28
+PROGRESS     52.8s level=4 start cand=384 (#119 of 216, inOrb=2, excluded=195, tests=1) recNodes=29
+PROGRESS     54.7s level=4 start cand=386 (#120 of 216, inOrb=2, excluded=197, tests=1) recNodes=30
+PROGRESS     56.6s level=4 start cand=412 (#145 of 216, inOrb=2, excluded=199, tests=1) recNodes=31
+PROGRESS     58.5s level=4 start cand=432 (#165 of 216, inOrb=2, excluded=200, tests=1) recNodes=32
+PROGRESS     60.3s level=4 start cand=433 (#166 of 216, inOrb=2, excluded=201, tests=1) recNodes=33
+PROGRESS     62.2s level=4 start cand=434 (#167 of 216, inOrb=2, excluded=202, tests=1) recNodes=34
+PROGRESS     64.1s level=4 start cand=435 (#168 of 216, inOrb=2, excluded=203, tests=1) recNodes=35
+PROGRESS     66.0s level=4 start cand=436 (#169 of 216, inOrb=2, excluded=204, tests=1) recNodes=36
+PROGRESS     67.9s level=4 start cand=438 (#170 of 216, inOrb=2, excluded=205, tests=1) recNodes=37
+PROGRESS     69.7s level=4 start cand=439 (#171 of 216, inOrb=2, excluded=206, tests=1) recNodes=38
+PROGRESS     71.6s level=4 start cand=440 (#172 of 216, inOrb=2, excluded=207, tests=1) recNodes=39
+PROGRESS     73.5s level=4 start cand=459 (#191 of 216, inOrb=2, excluded=208, tests=1) recNodes=40
+PROGRESS     75.4s level=4 start cand=460 (#192 of 216, inOrb=2, excluded=209, tests=1) recNodes=41
+PROGRESS     77.3s level=4 start cand=461 (#193 of 216, inOrb=2, excluded=210, tests=1) recNodes=42
+PROGRESS     79.2s level=4 start cand=462 (#194 of 216, inOrb=2, excluded=211, tests=1) recNodes=43
+PROGRESS     81.1s level=4 start cand=463 (#195 of 216, inOrb=2, excluded=212, tests=1) recNodes=44
+PROGRESS     82.9s level=4 start cand=466 (#197 of 216, inOrb=2, excluded=213, tests=1) recNodes=45
+PROGRESS     84.9s level=3 start cand=248 (#2 of 234, inOrb=1, excluded=0, tests=0) recNodes=46
+PROGRESS    115.9s level=3 cand=248 tupleDepth=2 img=[248, 304] recNodes=67
+PROGRESS    122.0s level=3 start cand=250 (#3 of 234, inOrb=1, excluded=2, tests=0) recNodes=68
+PROGRESS    152.5s level=3 cand=250 tupleDepth=2 img=[250, 303] recNodes=88
+PROGRESS    158.5s level=3 start cand=251 (#4 of 234, inOrb=1, excluded=4, tests=0) recNodes=90
+PROGRESS    189.3s level=3 cand=251 tupleDepth=2 img=[251, 354] recNodes=109
+PROGRESS    197.1s level=3 start cand=252 (#5 of 234, inOrb=1, excluded=5, tests=0) recNodes=112
+PROGRESS    197.2s level=3 start cand=270 (#23 of 234, inOrb=1, excluded=167, tests=0) recNodes=113
+PROGRESS    228.0s level=3 cand=270 tupleDepth=2 img=[270, 354] recNodes=132
+PROGRESS    235.8s level=3 start cand=271 (#24 of 234, inOrb=1, excluded=168, tests=0) recNodes=135
+PROGRESS    266.6s level=3 cand=271 tupleDepth=2 img=[271, 354] recNodes=154
+PROGRESS    274.8s level=3 start cand=272 (#25 of 234, inOrb=1, excluded=169, tests=0) recNodes=157
+PROGRESS    306.3s level=3 cand=272 tupleDepth=2 img=[272, 354] recNodes=176
+PROGRESS    314.2s level=3 start cand=273 (#26 of 234, inOrb=1, excluded=170, tests=0) recNodes=179
+PROGRESS    345.7s level=3 cand=273 tupleDepth=2 img=[273, 354] recNodes=198
+PROGRESS    353.6s level=3 start cand=275 (#27 of 234, inOrb=1, excluded=171, tests=0) recNodes=201
+PROGRESS    384.7s level=3 cand=275 tupleDepth=2 img=[275, 302] recNodes=221
+PROGRESS    390.7s level=3 start cand=276 (#28 of 234, inOrb=1, excluded=173, tests=0) recNodes=223
+PROGRESS    422.2s level=3 cand=276 tupleDepth=2 img=[276, 354] recNodes=242
+PROGRESS    430.1s level=3 start cand=277 (#29 of 234, inOrb=1, excluded=174, tests=0) recNodes=245
+PROGRESS    461.2s level=3 cand=277 tupleDepth=2 img=[277, 303] recNodes=265
+PROGRESS    467.4s level=3 start cand=278 (#30 of 234, inOrb=1, excluded=176, tests=0) recNodes=267
+PROGRESS    499.0s level=3 cand=278 tupleDepth=2 img=[278, 354] recNodes=286
+PROGRESS    506.9s level=3 start cand=297 (#49 of 234, inOrb=1, excluded=177, tests=0) recNodes=289
+PROGRESS    538.4s level=3 cand=297 tupleDepth=2 img=[297, 354] recNodes=308
+PROGRESS    546.3s level=3 start cand=298 (#50 of 234, inOrb=1, excluded=178, tests=0) recNodes=311
+PROGRESS    577.8s level=3 cand=298 tupleDepth=2 img=[298, 354] recNodes=330
+PROGRESS    585.7s level=3 start cand=299 (#51 of 234, inOrb=1, excluded=179, tests=0) recNodes=333
+PROGRESS    617.3s level=3 cand=299 tupleDepth=2 img=[299, 354] recNodes=352
+PROGRESS    625.2s level=3 start cand=300 (#52 of 234, inOrb=1, excluded=180, tests=0) recNodes=355
+PROGRESS    656.7s level=3 cand=300 tupleDepth=2 img=[300, 354] recNodes=374
+PROGRESS    664.6s level=3 start cand=301 (#53 of 234, inOrb=1, excluded=181, tests=0) recNodes=377
+PROGRESS    673.0s level=3 answer=true cand=301 tests=1 recNodes=384
+PROGRESS    673.1s level=3 start cand=302 (#54 of 234, inOrb=2, excluded=181, tests=1) recNodes=384
+PROGRESS    704.3s level=3 cand=302 tupleDepth=2 img=[302, 303] recNodes=404
+PROGRESS    710.7s level=3 start cand=303 (#55 of 234, inOrb=2, excluded=183, tests=1) recNodes=406
+PROGRESS    742.1s level=3 cand=303 tupleDepth=2 img=[303, 354] recNodes=425
+PROGRESS    749.9s level=3 start cand=304 (#56 of 234, inOrb=2, excluded=184, tests=1) recNodes=428
+PROGRESS    782.0s level=3 cand=304 tupleDepth=2 img=[304, 358] recNodes=448
+PROGRESS    788.2s level=3 start cand=324 (#75 of 234, inOrb=2, excluded=186, tests=1) recNodes=450
+PROGRESS    819.7s level=3 cand=324 tupleDepth=2 img=[324, 303] recNodes=470
+PROGRESS    825.8s level=3 start cand=325 (#76 of 234, inOrb=2, excluded=190, tests=1) recNodes=472
+PROGRESS    857.0s level=3 cand=325 tupleDepth=2 img=[325, 303] recNodes=492
+PROGRESS    863.2s level=3 start cand=326 (#77 of 234, inOrb=2, excluded=194, tests=1) recNodes=494
+PROGRESS    894.9s level=3 cand=326 tupleDepth=2 img=[326, 303] recNodes=514
+PROGRESS    901.8s level=3 start cand=327 (#78 of 234, inOrb=2, excluded=198, tests=1) recNodes=516
+PROGRESS    933.2s level=3 cand=327 tupleDepth=2 img=[327, 303] recNodes=536
+PROGRESS    939.3s level=3 start cand=328 (#79 of 234, inOrb=2, excluded=202, tests=1) recNodes=538
+PROGRESS    970.2s level=3 cand=328 tupleDepth=2 img=[328, 303] recNodes=558
+PROGRESS    984.1s level=3 answer=true cand=328 tests=2 recNodes=564
+PROGRESS    984.2s level=3 start cand=330 (#81 of 234, inOrb=6, excluded=202, tests=2) recNodes=564
+PROGRESS   1015.1s level=3 cand=330 tupleDepth=2 img=[330, 303] recNodes=583
+PROGRESS   1023.3s level=3 start cand=332 (#82 of 234, inOrb=6, excluded=206, tests=2) recNodes=586
+PROGRESS   1042.9s level=3 start cand=351 (#101 of 234, inOrb=6, excluded=208, tests=2) recNodes=598
+PROGRESS   1062.5s level=3 start cand=352 (#102 of 234, inOrb=6, excluded=210, tests=2) recNodes=610
+PROGRESS   1082.1s level=3 start cand=353 (#103 of 234, inOrb=6, excluded=212, tests=2) recNodes=622
+PROGRESS   1101.7s level=3 start cand=354 (#104 of 234, inOrb=6, excluded=214, tests=2) recNodes=634
+PROGRESS   1121.3s level=3 start cand=357 (#107 of 234, inOrb=6, excluded=216, tests=2) recNodes=646
+PROGRESS   1140.9s level=3 start cand=358 (#108 of 234, inOrb=6, excluded=218, tests=2) recNodes=658
+PROGRESS   1172.3s level=3 cand=358 tupleDepth=2 img=[358, 354] recNodes=677
+PROGRESS   1180.1s level=3 start cand=359 (#109 of 234, inOrb=6, excluded=220, tests=2) recNodes=680
+PROGRESS   1211.0s level=3 cand=359 tupleDepth=2 img=[359, 303] recNodes=699
+PROGRESS   1219.1s level=3 start cand=382 (#132 of 234, inOrb=6, excluded=224, tests=2) recNodes=702
+PROGRESS   1238.7s level=3 start cand=437 (#186 of 234, inOrb=6, excluded=226, tests=2) recNodes=714
+PROGRESS   1270.0s level=3 cand=437 tupleDepth=2 img=[437, 354] recNodes=733
+PROGRESS   1277.8s level=2 start cand=247 (#2 of 240, inOrb=1, excluded=0, tests=0) recNodes=736
+PROGRESS   1309.2s level=2 cand=247 tupleDepth=3 img=[247, 246, 354] recNodes=756
+PROGRESS   1340.8s level=2 cand=247 tupleDepth=3 img=[247, 248, 271] recNodes=773
+PROGRESS   1371.6s level=2 cand=247 tupleDepth=3 img=[247, 248, 325] recNodes=789
+PROGRESS   1402.4s level=2 cand=247 tupleDepth=3 img=[247, 248, 386] recNodes=805
+PROGRESS   1433.3s level=2 cand=247 tupleDepth=3 img=[247, 248, 440] recNodes=821
+PROGRESS   1465.0s level=2 cand=247 tupleDepth=3 img=[247, 249, 351] recNodes=839
+PROGRESS   1496.7s level=2 cand=247 tupleDepth=3 img=[247, 250, 252] recNodes=856
+PROGRESS   1527.8s level=2 cand=247 tupleDepth=3 img=[247, 250, 324] recNodes=874
+PROGRESS   1559.0s level=2 cand=247 tupleDepth=3 img=[247, 250, 385] recNodes=890
+PROGRESS   1590.1s level=2 cand=247 tupleDepth=3 img=[247, 250, 439] recNodes=906
+PROGRESS   1620.1s level=2 cand=247 tupleDepth=3 img=[247, 270, 330] recNodes=924
+PROGRESS   1652.2s level=2 cand=247 tupleDepth=2 img=[247, 271] recNodes=940
+PROGRESS   1683.8s level=2 cand=247 tupleDepth=3 img=[247, 271, 354] recNodes=958
+PROGRESS   1714.3s level=2 cand=247 tupleDepth=3 img=[247, 272, 302] recNodes=975
+PROGRESS   1745.5s level=2 cand=247 tupleDepth=3 img=[247, 272, 378] recNodes=991
+PROGRESS   1776.0s level=2 cand=247 tupleDepth=3 img=[247, 273, 326] recNodes=1008
+PROGRESS   1807.1s level=2 cand=247 tupleDepth=3 img=[247, 273, 382] recNodes=1024
+PROGRESS   1837.6s level=2 cand=247 tupleDepth=3 img=[247, 274, 332] recNodes=1041
+PROGRESS   1867.8s level=2 cand=247 tupleDepth=2 img=[247, 275] recNodes=1056
+PROGRESS   1868.3s level=2 answer=true cand=247 tests=1 recNodes=1057
+PROGRESS   1868.3s level=2 start cand=249 (#4 of 240, inOrb=27, excluded=0, tests=1) recNodes=1057
+PROGRESS   1899.9s level=2 cand=249 tupleDepth=3 img=[249, 247, 354] recNodes=1077
+PROGRESS   1930.0s level=2 cand=249 tupleDepth=3 img=[249, 248, 271] recNodes=1093
+PROGRESS   1961.4s level=2 cand=249 tupleDepth=3 img=[249, 248, 351] recNodes=1109
+PROGRESS   1980.3s level=2 answer=true cand=249 tests=2 recNodes=1119
+PROGRESS   1980.4s level=2 start cand=252 (#7 of 240, inOrb=54, excluded=0, tests=2) recNodes=1119
+PROGRESS   1980.9s level=2 answer=true cand=252 tests=3 recNodes=1124
+PROGRESS   1981.0s level=2 start cand=270 (#25 of 240, inOrb=216, excluded=0, tests=3) recNodes=1124
+PROGRESS   2012.6s level=2 cand=270 tupleDepth=3 img=[270, 246, 354] recNodes=1144
+PROGRESS   2021.9s level=2 start cand=271 (#26 of 240, inOrb=216, excluded=6, tests=3) recNodes=1148
+PROGRESS   2053.5s level=2 cand=271 tupleDepth=3 img=[271, 246, 354] recNodes=1168
+PROGRESS   2062.8s level=2 start cand=272 (#27 of 240, inOrb=216, excluded=12, tests=3) recNodes=1172
+PROGRESS   2093.1s level=2 cand=272 tupleDepth=3 img=[272, 246, 353] recNodes=1191
+PROGRESS   2104.2s level=2 start cand=351 (#106 of 240, inOrb=216, excluded=18, tests=3) recNodes=1196
+PROGRESS   2139.5s level=2 start cand=352 (#107 of 240, inOrb=216, excluded=20, tests=3) recNodes=1215
+PROGRESS   2176.8s level=2 start cand=353 (#108 of 240, inOrb=216, excluded=22, tests=3) recNodes=1234
+PROGRESS   2207.1s level=2 cand=353 tupleDepth=2 img=[353, 272] recNodes=1252
+PROGRESS   2214.7s level=1 start cand=244 (#2 of 58806, inOrb=1, excluded=0, tests=0) recNodes=1253
+PROGRESS   2245.9s level=1 cand=244 tupleDepth=4 img=[244, 246, 247, 353] recNodes=1273
+PROGRESS   2277.6s level=1 cand=244 tupleDepth=4 img=[244, 246, 248, 251] recNodes=1287
+PROGRESS   2308.7s level=1 cand=244 tupleDepth=4 img=[244, 246, 248, 304] recNodes=1304
+PROGRESS   2339.4s level=1 cand=244 tupleDepth=4 img=[244, 246, 250, 273] recNodes=1321
+PROGRESS   2370.7s level=1 cand=244 tupleDepth=4 img=[244, 246, 250, 353] recNodes=1337
+PROGRESS   2401.5s level=1 cand=244 tupleDepth=4 img=[244, 246, 251, 327] recNodes=1354
+PROGRESS   2432.6s level=1 cand=244 tupleDepth=4 img=[244, 246, 251, 384] recNodes=1370
+PROGRESS   2463.5s level=1 cand=244 tupleDepth=4 img=[244, 246, 270, 351] recNodes=1388
+PROGRESS   2493.7s level=1 cand=244 tupleDepth=4 img=[244, 246, 271, 250] recNodes=1404
+PROGRESS   2523.7s level=1 cand=244 tupleDepth=4 img=[244, 246, 271, 354] recNodes=1420
+PROGRESS   2554.1s level=1 cand=244 tupleDepth=4 img=[244, 246, 272, 302] recNodes=1437
+PROGRESS   2585.2s level=1 cand=244 tupleDepth=4 img=[244, 246, 272, 378] recNodes=1453
+PROGRESS   2615.6s level=1 cand=244 tupleDepth=4 img=[244, 246, 273, 326] recNodes=1470
+PROGRESS   2646.5s level=1 cand=244 tupleDepth=4 img=[244, 246, 273, 382] recNodes=1486
+PROGRESS   2676.8s level=1 cand=244 tupleDepth=4 img=[244, 246, 276, 252] recNodes=1504
+PROGRESS   2708.6s level=1 cand=244 tupleDepth=4 img=[244, 246, 276, 357] recNodes=1521
+PROGRESS   2739.8s level=1 cand=244 tupleDepth=4 img=[244, 246, 304, 272] recNodes=1539
+PROGRESS   2770.4s level=1 cand=244 tupleDepth=4 img=[244, 246, 351, 248] recNodes=1556
+PROGRESS   2800.4s level=1 cand=244 tupleDepth=4 img=[244, 246, 352, 272] recNodes=1575
+PROGRESS   2831.8s level=1 cand=244 tupleDepth=4 img=[244, 246, 354, 250] recNodes=1593
+PROGRESS   2863.5s level=1 cand=244 tupleDepth=4 img=[244, 246, 357, 276] recNodes=1613
+PROGRESS   2894.8s level=1 cand=244 tupleDepth=4 img=[244, 270, 246, 277] recNodes=1632
+PROGRESS   2926.4s level=1 cand=244 tupleDepth=4 img=[244, 270, 246, 359] recNodes=1648
+PROGRESS   2957.3s level=1 cand=244 tupleDepth=3 img=[244, 270, 351] recNodes=1662
+PROGRESS   2989.1s level=1 cand=244 tupleDepth=4 img=[244, 271, 246, 252] recNodes=1678
+PROGRESS   3020.6s level=1 cand=244 tupleDepth=4 img=[244, 271, 246, 357] recNodes=1695
+PROGRESS   3053.4s level=1 cand=244 tupleDepth=3 img=[244, 271, 351] recNodes=1710
+PROGRESS   3084.2s level=1 cand=244 tupleDepth=4 img=[244, 272, 246, 250] recNodes=1725
+PROGRESS   3115.7s level=1 cand=244 tupleDepth=4 img=[244, 272, 246, 355] recNodes=1742
+PROGRESS   3147.1s level=1 cand=244 tupleDepth=3 img=[244, 272, 326] recNodes=1756
+PROGRESS   3181.8s level=1 cand=244 tupleDepth=2 img=[244, 351] recNodes=1770
+PROGRESS   3217.8s level=1 cand=244 tupleDepth=2 img=[244, 352] recNodes=1789
+PROGRESS   3253.6s level=1 cand=244 tupleDepth=2 img=[244, 353] recNodes=1808
+PROGRESS   3291.4s level=1 start cand=245 (#3 of 58806, inOrb=1, excluded=1, tests=0) recNodes=1826
+PROGRESS   3322.6s level=1 cand=245 tupleDepth=4 img=[245, 246, 247, 353] recNodes=1846
+PROGRESS   3348.5s level=1 answer=true cand=245 tests=1 recNodes=1859
+PROGRESS   3348.6s level=1 start cand=246 (#4 of 58806, inOrb=2, excluded=1, tests=1) recNodes=1859
+PROGRESS   3380.2s level=1 cand=246 tupleDepth=4 img=[246, 243, 247, 354] recNodes=1880
+PROGRESS   3389.8s level=1 start cand=270 (#28 of 58806, inOrb=2, excluded=217, tests=1) recNodes=1884
+PROGRESS   3419.9s level=1 cand=270 tupleDepth=4 img=[270, 243, 246, 353] recNodes=1904
+PROGRESS   3451.1s level=1 cand=270 tupleDepth=3 img=[270, 243, 325] recNodes=1918
+PROGRESS   3482.7s level=1 cand=270 tupleDepth=3 img=[270, 243, 380] recNodes=1932
+PROGRESS   3514.1s level=1 cand=270 tupleDepth=4 img=[270, 244, 246, 351] recNodes=1950
+PROGRESS   3547.4s level=1 cand=270 tupleDepth=3 img=[270, 244, 325] recNodes=1966
+PROGRESS   3579.3s level=1 cand=270 tupleDepth=3 img=[270, 244, 380] recNodes=1980
+PROGRESS   3610.7s level=1 cand=270 tupleDepth=4 img=[270, 245, 246, 351] recNodes=1998
+PROGRESS   3643.8s level=1 cand=270 tupleDepth=3 img=[270, 245, 325] recNodes=2014
+PROGRESS   3675.0s level=1 cand=270 tupleDepth=3 img=[270, 245, 380] recNodes=2028
+PROGRESS   3706.2s level=1 cand=270 tupleDepth=4 img=[270, 246, 243, 351] recNodes=2046
+PROGRESS   3737.0s level=1 cand=270 tupleDepth=4 img=[270, 246, 244, 250] recNodes=2062
+PROGRESS   3767.0s level=1 cand=270 tupleDepth=4 img=[270, 246, 244, 354] recNodes=2078
+PROGRESS   3798.0s level=1 cand=270 tupleDepth=4 img=[270, 246, 245, 302] recNodes=2095
+PROGRESS   3829.6s level=1 cand=270 tupleDepth=4 img=[270, 246, 245, 378] recNodes=2111
+PROGRESS   3844.3s level=1 answer=true cand=270 tests=2 recNodes=2119
+PROGRESS   3844.3s level=1 start cand=271 (#29 of 58806, inOrb=18, excluded=217, tests=2) recNodes=2119
+PROGRESS   3875.8s level=1 cand=271 tupleDepth=4 img=[271, 243, 246, 354] recNodes=2140
+PROGRESS   3909.6s level=1 cand=271 tupleDepth=3 img=[271, 243, 326] recNodes=2155
+PROGRESS   3942.1s level=1 cand=271 tupleDepth=2 img=[271, 244] recNodes=2169
+PROGRESS   3973.8s level=1 cand=271 tupleDepth=4 img=[271, 244, 246, 381] recNodes=2188
+PROGRESS   4007.9s level=1 cand=271 tupleDepth=2 img=[271, 246] recNodes=2202
+PROGRESS   4039.1s level=1 cand=271 tupleDepth=4 img=[271, 246, 243, 354] recNodes=2221
+PROGRESS   4069.6s level=1 cand=271 tupleDepth=4 img=[271, 246, 244, 302] recNodes=2238
+PROGRESS   4099.9s level=1 cand=271 tupleDepth=4 img=[271, 246, 247, 250] recNodes=2254
+PROGRESS   4131.8s level=1 cand=271 tupleDepth=4 img=[271, 246, 247, 355] recNodes=2271
+PROGRESS   4162.0s level=1 cand=271 tupleDepth=4 img=[271, 246, 249, 304] recNodes=2288
+PROGRESS   4193.0s level=1 cand=271 tupleDepth=4 img=[271, 246, 249, 379] recNodes=2304
+PROGRESS   4223.3s level=1 cand=271 tupleDepth=4 img=[271, 246, 251, 332] recNodes=2321
+PROGRESS   4254.2s level=1 cand=271 tupleDepth=4 img=[271, 246, 273, 324] recNodes=2339
+PROGRESS   4284.3s level=1 cand=271 tupleDepth=4 img=[271, 246, 275, 247] recNodes=2355
+PROGRESS   4319.1s level=1 cand=271 tupleDepth=3 img=[271, 246, 354] recNodes=2375
+PROGRESS   4352.9s level=1 cand=271 tupleDepth=3 img=[271, 246, 379] recNodes=2395
+PROGRESS   4383.3s level=1 cand=271 tupleDepth=2 img=[271, 378] recNodes=2411
+PROGRESS   4418.8s level=1 cand=271 tupleDepth=2 img=[271, 379] recNodes=2430
+PROGRESS   4445.4s level=1 start cand=486 (#244 of 58806, inOrb=18, excluded=225, tests=2) recNodes=2442
+PROGRESS   4476.9s level=1 cand=486 tupleDepth=4 img=[486, 489, 490, 597] recNodes=2463
+PROGRESS   4500.8s level=1 answer=true cand=486 tests=3 recNodes=2475
+PROGRESS   4500.8s level=1 start cand=488 (#246 of 58806, inOrb=36, excluded=225, tests=3) recNodes=2475
+PROGRESS   4532.3s level=1 cand=488 tupleDepth=4 img=[488, 489, 490, 597] recNodes=2496
+PROGRESS   4563.7s level=1 cand=488 tupleDepth=4 img=[488, 489, 493, 516] recNodes=2513
+PROGRESS   4594.6s level=1 cand=488 tupleDepth=3 img=[488, 489, 494] recNodes=2527
+PROGRESS   4624.8s level=1 cand=488 tupleDepth=4 img=[488, 489, 494, 596] recNodes=2544
+PROGRESS   4656.0s level=1 cand=488 tupleDepth=4 img=[488, 489, 513, 520] recNodes=2562
+PROGRESS   4687.1s level=1 cand=488 tupleDepth=4 img=[488, 489, 513, 602] recNodes=2578
+PROGRESS   4717.7s level=1 cand=488 tupleDepth=4 img=[488, 489, 515, 569] recNodes=2595
+PROGRESS   4748.1s level=1 cand=488 tupleDepth=4 img=[488, 489, 516, 545] recNodes=2612
+PROGRESS   4779.4s level=1 cand=488 tupleDepth=4 img=[488, 489, 518, 491] recNodes=2628
+PROGRESS   4811.2s level=1 cand=488 tupleDepth=3 img=[488, 489, 575] recNodes=2646
+PROGRESS   4842.1s level=1 cand=488 tupleDepth=4 img=[488, 489, 594, 514] recNodes=2666
+PROGRESS   4873.8s level=1 cand=488 tupleDepth=4 img=[488, 489, 597, 515] recNodes=2684
+PROGRESS   4905.1s level=1 cand=488 tupleDepth=4 img=[488, 513, 489, 575] recNodes=2701
+PROGRESS   4936.0s level=1 cand=488 tupleDepth=3 img=[488, 513, 567] recNodes=2716
+PROGRESS   4967.4s level=1 cand=488 tupleDepth=3 img=[488, 513, 622] recNodes=2730
+PROGRESS   4999.5s level=1 cand=488 tupleDepth=4 img=[488, 515, 489, 594] recNodes=2748
+PROGRESS   5033.5s level=1 cand=488 tupleDepth=3 img=[488, 515, 621] recNodes=2763
+PROGRESS   5064.5s level=1 cand=488 tupleDepth=3 img=[488, 594, 513] recNodes=2780
+PROGRESS   5098.5s level=1 cand=488 tupleDepth=3 img=[488, 596, 515] recNodes=2797
+PROGRESS   5106.8s level=1 start cand=489 (#247 of 58806, inOrb=36, excluded=234, tests=3) recNodes=2798
+PROGRESS   5137.2s level=1 cand=489 tupleDepth=4 img=[489, 486, 490, 596] recNodes=2818
+PROGRESS   5148.6s level=1 start cand=729 (#487 of 58806, inOrb=36, excluded=450, tests=3) recNodes=2823
+PROGRESS   5154.9s level=1 answer=true cand=729 tests=4 recNodes=2831
+PROGRESS   5154.9s level=1 start cand=730 (#488 of 58806, inOrb=4212, excluded=450, tests=4) recNodes=2831
+PROGRESS   5186.2s level=1 cand=730 tupleDepth=4 img=[730, 729, 733, 840] recNodes=2852
+PROGRESS   5195.7s level=1 start cand=732 (#490 of 58806, inOrb=4212, excluded=50562, tests=4) recNodes=2856
+PROGRESS   5226.1s level=1 cand=732 tupleDepth=4 img=[732, 730, 733, 839] recNodes=2876
+PROGRESS   5257.6s level=1 cand=732 tupleDepth=4 img=[732, 730, 734, 757] recNodes=2893
+PROGRESS   5289.6s level=1 cand=732 tupleDepth=4 img=[732, 730, 734, 837] recNodes=2909
+PROGRESS   5321.5s level=1 cand=732 tupleDepth=4 img=[732, 730, 737, 810] recNodes=2925
+PROGRESS   5351.7s level=1 cand=732 tupleDepth=4 img=[732, 730, 756, 761] recNodes=2942
+PROGRESS   5384.0s level=1 cand=732 tupleDepth=4 img=[732, 730, 756, 843] recNodes=2958
+PROGRESS   5414.7s level=1 cand=732 tupleDepth=4 img=[732, 730, 757, 810] recNodes=2975
+PROGRESS   5444.9s level=1 cand=732 tupleDepth=4 img=[732, 730, 759, 761] recNodes=2991
+PROGRESS   5475.3s level=1 cand=732 tupleDepth=4 img=[732, 730, 759, 872] recNodes=3006
+PROGRESS   5506.2s level=1 cand=732 tupleDepth=4 img=[732, 730, 790, 737] recNodes=3023
+PROGRESS   5537.7s level=1 cand=732 tupleDepth=3 img=[732, 730, 837] recNodes=3039
+PROGRESS   5568.5s level=1 cand=732 tupleDepth=4 img=[732, 730, 838, 759] recNodes=3058
+PROGRESS   5600.4s level=1 cand=732 tupleDepth=4 img=[732, 756, 730, 810] recNodes=3076
+PROGRESS   5630.5s level=1 cand=732 tupleDepth=4 img=[732, 756, 730, 865] recNodes=3091
+PROGRESS   5662.0s level=1 cand=732 tupleDepth=3 img=[732, 756, 840] recNodes=3105
+PROGRESS   5693.8s level=1 cand=732 tupleDepth=4 img=[732, 759, 730, 788] recNodes=3122
+PROGRESS   5727.7s level=1 cand=732 tupleDepth=3 img=[732, 759, 813] recNodes=3138
+PROGRESS   5759.1s level=1 cand=732 tupleDepth=4 img=[732, 837, 730, 737] recNodes=3153
+PROGRESS   5790.8s level=1 cand=732 tupleDepth=4 img=[732, 840, 730, 734] recNodes=3170
+PROGRESS   5815.6s level=1 start cand=6561 (#6319 of 58806, inOrb=4212, excluded=52650, tests=4) recNodes=3179
+PROGRESS   5846.1s level=1 cand=6561 tupleDepth=4 img=[6561, 6562, 6564, 6675] recNodes=3199
+PROGRESS   5877.9s level=1 cand=6561 tupleDepth=3 img=[6561, 6562, 6671] recNodes=3212
+PROGRESS   5901.0s level=1 start cand=6562 (#6320 of 58806, inOrb=4212, excluded=52704, tests=4) recNodes=3219
+PROGRESS   5931.8s level=1 cand=6562 tupleDepth=4 img=[6562, 6561, 6564, 6675] recNodes=3239
+PROGRESS   5963.5s level=1 cand=6562 tupleDepth=3 img=[6562, 6561, 6671] recNodes=3252
+PROGRESS   5994.3s level=1 cand=6562 tupleDepth=4 img=[6562, 6563, 6564, 6670] recNodes=3269
+PROGRESS   6026.5s level=1 cand=6562 tupleDepth=3 img=[6562, 6563, 6670] recNodes=3283
+PROGRESS   6056.7s level=1 cand=6562 tupleDepth=4 img=[6562, 6564, 6561, 6650] recNodes=3300
+PROGRESS   6087.8s level=1 cand=6562 tupleDepth=4 img=[6562, 6564, 6563, 6645] recNodes=3317
+PROGRESS   6118.8s level=1 cand=6562 tupleDepth=4 img=[6562, 6564, 6565, 6642] recNodes=3334
+PROGRESS   6149.2s level=1 cand=6562 tupleDepth=4 img=[6562, 6564, 6566, 6563] recNodes=3350
+PROGRESS   6180.8s level=1 cand=6562 tupleDepth=4 img=[6562, 6564, 6566, 6677] recNodes=3367
+PROGRESS   6211.7s level=1 cand=6562 tupleDepth=4 img=[6562, 6564, 6567, 6672] recNodes=3384
+PROGRESS   6242.6s level=1 cand=6562 tupleDepth=4 img=[6562, 6564, 6568, 6645] recNodes=3401
+PROGRESS   6274.3s level=1 cand=6562 tupleDepth=4 img=[6562, 6564, 6645, 6563] recNodes=3420
+PROGRESS   6304.3s level=1 cand=6562 tupleDepth=4 img=[6562, 6564, 6670, 6565] recNodes=3439
+PROGRESS   6335.0s level=1 cand=6562 tupleDepth=4 img=[6562, 6564, 6677, 6566] recNodes=3458
+PROGRESS   6365.6s level=1 cand=6562 tupleDepth=4 img=[6562, 6643, 6564, 6570] recNodes=3475
+PROGRESS   6397.8s level=1 start cand=26244 (#26002 of 58806, inOrb=4212, excluded=54108, tests=4) recNodes=3490
+PROGRESS   6427.8s level=1 cand=26244 tupleDepth=4 img=[26244, 26245, 26273, 26247] recNodes=3509
+PROGRESS   6444.3s level=1 start cand=26245 (#26003 of 58806, inOrb=4212, excluded=54126, tests=4) recNodes=3512
+PROGRESS   6479.1s level=1 cand=26245 tupleDepth=2 img=[26245, 26246] recNodes=3532
+PROGRESS   6509.3s level=1 cand=26245 tupleDepth=3 img=[26245, 26246, 26273] recNodes=3548
+PROGRESS   6540.9s level=1 cand=26245 tupleDepth=4 img=[26245, 26247, 26246, 26252] recNodes=3566
+PROGRESS   6573.8s level=1 cand=26245 tupleDepth=3 img=[26245, 26247, 26249] recNodes=3584
+PROGRESS   6604.6s level=1 cand=26245 tupleDepth=4 img=[26245, 26247, 26250, 26273] recNodes=3603
+PROGRESS   6635.4s level=1 cand=26245 tupleDepth=4 img=[26245, 26247, 26252, 26248] recNodes=3620
+PROGRESS   6666.8s level=1 cand=26245 tupleDepth=4 img=[26245, 26247, 26274, 26250] recNodes=3639
+PROGRESS   6703.0s level=0 start cand=59050 (#2 of 729, inOrb=1, excluded=0, tests=0) recNodes=3654
+PROGRESS   6703.5s level=0 answer=true cand=59050 tests=1 recNodes=3659
+PROGRESS   6703.5s level=0 start cand=59052 (#4 of 729, inOrb=27, excluded=0, tests=1) recNodes=3659
+PROGRESS   6733.9s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 735, 980, 27195] recNodes=3681
+PROGRESS   6764.1s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 735, 1706, 7102] recNodes=3698
+PROGRESS   6794.1s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 735, 1706, 26705] recNodes=3714
+PROGRESS   6824.3s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 735, 6615, 20580] recNodes=3732
+PROGRESS   6855.6s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 735, 6860, 19845] recNodes=3750
+PROGRESS   6887.1s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 735, 6860, 33729] recNodes=3767
+PROGRESS   6918.2s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 735, 7350, 27195] recNodes=3785
+PROGRESS   6949.2s level=0 cand=59052 tupleDepth=4 img=[59052, 0, 735, 8076] recNodes=3803
+PROGRESS   6980.0s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 735, 8076, 33729] recNodes=3821
+PROGRESS   7010.2s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 735, 26460, 6860] recNodes=3840
+PROGRESS   7040.8s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 735, 27195, 2205] recNodes=3858
+PROGRESS   7071.1s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 6615, 735, 8321] recNodes=3877
+PROGRESS   7101.2s level=0 cand=59052 tupleDepth=4 img=[59052, 0, 6615, 19845] recNodes=3892
+PROGRESS   7132.2s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 6860, 735, 2205] recNodes=3908
+PROGRESS   7162.3s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 6860, 735, 27921] recNodes=3925
+PROGRESS   7193.8s level=0 cand=59052 tupleDepth=4 img=[59052, 0, 6860, 26460] recNodes=3940
+PROGRESS   7225.1s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 26460, 735, 2205] recNodes=3956
+PROGRESS   7256.9s level=0 cand=59052 tupleDepth=5 img=[59052, 0, 26705, 735, 7102] recNodes=3975
+PROGRESS   7281.5s level=0 answer=true cand=59052 tests=2 recNodes=3987
+TRACE  7319.6s heap=1856M rss=2592M depth 6: EXACT |Aut(H)|=1.0 maxT=0
+== lpnet-cml-p3-d3-e2-s2 n=59778 colour=1-WL
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=59049 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4503447072 (9.5s)
+   depth 1: roots=[59049] refinedClasses=5 mu=58806 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4503033000 (5.5s)
+   depth 2: roots=[59049, 243] refinedClasses=21 mu=56880 singletons=6 ours=STOP_TIME |Aut(H)|=null maxT=2 maxBase=1 groupWork=4500134496 (5.5s)
+   depth 3: roots=[59049, 243, 246] refinedClasses=78 mu=52650 singletons=12 ours=STOP_TIME |Aut(H)|=null maxT=2 maxBase=1 groupWork=4500962640 (5.2s)
+   depth 4: roots=[59049, 243, 246, 247] refinedClasses=465 mu=40824 singletons=30 ours=STOP_TIME |Aut(H)|=null maxT=2 maxBase=1 groupWork=4500134496 (5.1s)
+   depth 5: roots=[59049, 243, 246, 247, 248] refinedClasses=3570 mu=13122 singletons=84 ours=STOP_TIME |Aut(H)|=null maxT=81 maxBase=1 groupWork=4501790784 (6.0s)
+   depth 6: roots=[59049, 243, 246, 247, 248, 252] refinedClasses=59778 mu=1 singletons=59778 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (7281.5s)
+   orbit of r5=252: 81 of 162 candidates, 3 two-sided queries, 0 ruled out by fingerprint, 1 nodes pruned by invariant; refuted candidates by cut depth {1=1}, 0 needed a leaf query
+   orbit of r4=248: 2 of 216 candidates, 1 two-sided queries, 0 ruled out by fingerprint, 89 nodes pruned by invariant; refuted candidates by cut depth {1=2, 2=43}, 0 needed a leaf query
+   orbit of r3=247: 6 of 234 candidates, 2 two-sided queries, 0 ruled out by fingerprint, 1226 nodes pruned by invariant; refuted candidates by cut depth {1=1, 3=33}, 0 needed a leaf query
+   orbit of r2=246: 216 of 240 candidates, 3 two-sided queries, 0 ruled out by fingerprint, 926 nodes pruned by invariant; refuted candidates by cut depth {4=6}, 0 needed a leaf query
+   orbit of r1=243: 4212 of 58806 candidates, 4 two-sided queries, 0 ruled out by fingerprint, 3692 nodes pruned by invariant; refuted candidates by cut depth {5=11}, 0 needed a leaf query
+   orbit of r0=59049: 729 of 729 candidates, 2 two-sided queries, 0 ruled out by fingerprint, 489 nodes pruned by invariant
+   search r5: refutations n=1 nodes sum=1 max=1 beta_max=0.00 perDepth=[1]; witnesses n=3 nodes sum=3 max=1 beta_max=0.00 perDepth=[3]
+   search r4: refutations n=45 nodes sum=131 max=3 beta_max=2.00 perDepth=[45, 86]; witnesses n=1 nodes sum=3 max=3 beta_max=2.00 perDepth=[1, 2]
+   search r3: refutations n=34 nodes sum=1751 max=60 beta_max=21.00 perDepth=[34, 623, 1094]; witnesses n=2 nodes sum=87 max=71 beta_max=25.00 perDepth=[2, 31, 54]
+   search r2: refutations n=6 nodes sum=321 max=64 beta_max=22.00 perDepth=[6, 15, 108, 192]; witnesses n=3 nodes sum=1097 max=917 beta_max=28.09 perDepth=[3, 16, 369, 709]
+   search r1: refutations n=11 nodes sum=5137 max=1509 beta_max=22.00 perDepth=[11, 39, 243, 1799, 3045]; witnesses n=4 nodes sum=805 max=614 beta_max=14.50 perDepth=[4, 7, 39, 259, 496]
+   search r0: refutations -; witnesses n=2 nodes sum=803 max=797 beta_max=7.39 perDepth=[2, 3, 7, 39, 282, 470]
+   stabiliser-orbit pruning (SC_STABPRUNE): 601821 image nodes skipped
+   lookahead (SC_LOOKAHEAD): 32 candidates refuted at the candidate node, 11296 lookahead refinements
+   generators known at the end: 15; two-sided queries in total: 15
+   DEAD heights {0=6423, 1=3229, 2=367, 3=53, 4=12} per level [r5={0=1}, r4={0=89, 1=43}, r3={0=1226, 1=573, 2=33}, r2={0=926, 1=448, 2=26, 3=6}, r1={0=3692, 1=1905, 2=272, 3=42, 4=11}, r0={0=489, 1=260, 2=36, 3=5, 4=1}]
+   REL calls=615702 cpuSec=7015.2
+   BITS n=59778 deadMax=4 deadNodes=10084 groupWorkK=0 maxQueryWork=0 b2Abandons=0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 peelFree=0 L=15.867 k=6 class=56.23 series=0.00 seriesAll=6.34 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3, 4, 5] refClassBits=56.23 tuple=10.56 total=66.78 perL=4.209 perL2=0.265 nonOrbit=42.33 decided=18.05 orbits=[729, 4212, 216, 6, 2, 81] decidedNeg=[0, 11, 6, 34, 45, 1] maxCandNodes=[797, 1509, 917, 71, 3, 1] classes=[729, 58806, 240, 234, 216, 162]
+   INVOCATIONS 1
+   |Aut| = 6.44668e+11  ours 7320.033s

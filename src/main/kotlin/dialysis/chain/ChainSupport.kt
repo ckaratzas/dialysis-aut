@@ -192,6 +192,40 @@ internal fun affineCompletion(g: Graph): Pair<Graph, IntArray>? {
     return Graph(n2, Array(n2) { adj[it].sorted().toIntArray() }, Array(n2) { if (it < g.n) g.names[it] else "inf$it" }) to marker
 }
 
+/** SC_ROOT=gen2 (November 2026, third paper Version 3, loops section): two-root lookahead on 1-WL singletons. On cml-243 the slow base took loop-
+ *  DEPENDENT roots (generated sub-loop 1,3,9,27,81,243 instead of 1,3,9,81,243); the two choices look identical one root
+ *  later (78 classes, same sizes) and differ only two roots later, where the singletons = the generated sub-net (6,804 =
+ *  81^2 + 3*81). Score of a candidate a: max over sampled b of (singletons, classes) of refine(roots + a + b); then the
+ *  one-step (singletons, classes). Candidates: SC_GEN_A (24) vertices spread evenly over the non-singleton classes of the
+ *  part (a class is not an orbit, so several per class, never just the lowest), SC_GEN_B (12) second roots likewise in the
+ *  refined colouring. Any root is sound for |Aut|; only the base changes. */
+internal fun genRoot(g: Graph, col: Array<Content>, c: LongArray, part: IntArray, roots: List<Int>, generalPosition: Boolean = false): Int? {
+    fun spread(cl: LongArray, within: IntArray?, m: Int): List<Int> {
+        val sz = HashMap<Long, Int>(); for (x in cl) sz.merge(x, 1, Int::plus)
+        val dom = (within?.toList() ?: (0 until g.n).toList()).filter { sz.getValue(cl[it]) > 1 }
+            .ifEmpty { (0 until g.n).filter { sz.getValue(cl[it]) > 1 } }
+        if (dom.isEmpty()) return emptyList()
+        val byCls = dom.groupBy { cl[it] }.values.sortedWith(compareBy({ it.size }, { it.min() }))
+        val per = maxOf(1, m / byCls.size); val out = ArrayList<Int>()
+        for (k in byCls) { val s = k.sorted(); val t = minOf(per, s.size); for (i in 0 until t) out.add(s[(i.toLong() * s.size / t).toInt()]) }
+        return out.take(m)
+    }
+    fun stats(r: LongArray): Pair<Int, Int> { val sz = HashMap<Long, Int>(); for (x in r) sz.merge(x, 1, Int::plus); return sz.values.count { it == 1 } to sz.size }
+    val ma = System.getenv("SC_GEN_A")?.toIntOrNull() ?: 24; val mb = System.getenv("SC_GEN_B")?.toIntOrNull() ?: 12
+    val cand = spread(c, part, ma)
+    if (cand.isEmpty()) return null
+    val t0 = System.currentTimeMillis()
+    val res = cand.parallelStream().map { a ->
+        val ra = refined(g, col, roots + a); val one = stats(ra)
+        val bs = spread(ra, null, mb)
+        val two = if (bs.isEmpty()) one else bs.map { b -> stats(refined(g, col, roots + a + b)) }.maxWith(compareBy({ it.first }, { it.second }))
+        Triple(a, two, one)
+    }.toList()
+    val best = res.withIndex().maxWith(compareBy({ it.value.second.first }, { it.value.second.second }, { it.value.third.first }, { it.value.third.second }, { -it.index })).value
+    System.err.println("GENROOT depth ${roots.size}: ${res.size} cand -> ${best.first} two=${best.second} one=${best.third}; two-step singletons seen ${res.map { it.second.first }.toSortedSet()} (${System.currentTimeMillis() - t0} ms)")
+    return best.first
+}
+
 /** Clique geometry of [g] (SC_NET, 2026-11-07): [inc] = point-line incidence graph
  *  (points 0..n-1, lines n..n+lines-1), [marker] 0 = point, 1 = line; [classes] = parallel classes of lines if "disjoint or
  *  equal" is an equivalence (the S_k these classes carry is the parity data of the lift), else 0. */

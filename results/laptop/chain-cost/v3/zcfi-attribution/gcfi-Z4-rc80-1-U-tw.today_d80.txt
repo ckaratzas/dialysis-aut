@@ -1,0 +1,150 @@
+== gcfi-Z4-rc80-1-U-tw n=4480 colour=1-WL
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=2560 singletons=0 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=39907840 (0.4s)
+   depth 1: roots=[0] refinedClasses=326 mu=1280 singletons=2 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=32 maxBase=3 groupWork=1577600000 (4.4s)
+   depth 2: roots=[0, 2241] refinedClasses=648 mu=16 singletons=4 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5675863303 (8.2s)
+   depth 3: roots=[0, 2241, 2244] refinedClasses=652 mu=16 singletons=6 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5636926855 (7.8s)
+   depth 4: roots=[0, 2241, 2244, 2254] refinedClasses=656 mu=16 singletons=8 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5583594937 (7.7s)
+   depth 5: roots=[0, 2241, 2244, 2254, 2255] refinedClasses=660 mu=16 singletons=10 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5527486091 (7.8s)
+   depth 6: roots=[0, 2241, 2244, 2254, 2255, 2259] refinedClasses=664 mu=16 singletons=12 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5474850493 (7.8s)
+   depth 7: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260] refinedClasses=668 mu=16 singletons=14 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5420579599 (7.8s)
+   depth 8: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262] refinedClasses=672 mu=16 singletons=16 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5367050305 (7.9s)
+   depth 9: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268] refinedClasses=676 mu=16 singletons=18 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5329125681 (7.9s)
+   depth 10: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276] refinedClasses=680 mu=16 singletons=20 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5273711851 (7.9s)
+   depth 11: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282] refinedClasses=684 mu=16 singletons=22 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5248878923 (7.5s)
+   depth 12: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287] refinedClasses=688 mu=16 singletons=24 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5207411293 (7.3s)
+   depth 13: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293] refinedClasses=692 mu=16 singletons=26 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5156729423 (7.5s)
+   depth 14: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308] refinedClasses=696 mu=16 singletons=28 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5112657889 (8.2s)
+   depth 15: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432] refinedClasses=734 mu=16 singletons=66 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4941887622 (7.8s)
+   depth 16: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257] refinedClasses=764 mu=16 singletons=98 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4833052096 (6.7s)
+   depth 17: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976] refinedClasses=777 mu=16 singletons=105 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4731442236 (7.7s)
+   depth 18: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992] refinedClasses=790 mu=16 singletons=112 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4668714956 (7.4s)
+   depth 19: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008] refinedClasses=803 mu=16 singletons=119 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4591700594 (7.2s)
+   depth 20: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024] refinedClasses=816 mu=16 singletons=126 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4503715330 (8.9s)
+   depth 21: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040] refinedClasses=834 mu=16 singletons=136 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4514598322 (8.3s)
+   depth 22: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072] refinedClasses=847 mu=16 singletons=143 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5450392422 (8.1s)
+   depth 23: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088] refinedClasses=885 mu=16 singletons=165 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4504443414 (7.5s)
+   depth 24: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104] refinedClasses=898 mu=16 singletons=172 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5253057944 (7.9s)
+   depth 25: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136] refinedClasses=921 mu=16 singletons=185 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4710285242 (11.0s)
+   depth 26: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152] refinedClasses=944 mu=16 singletons=198 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4869632702 (9.6s)
+   depth 27: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168] refinedClasses=957 mu=16 singletons=205 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4798611268 (10.7s)
+   depth 28: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184] refinedClasses=975 mu=16 singletons=215 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5024309474 (11.4s)
+   depth 29: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264] refinedClasses=988 mu=16 singletons=222 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4952459094 (12.3s)
+   depth 30: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328] refinedClasses=1016 mu=16 singletons=238 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4500033280 (10.1s)
+   depth 31: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376] refinedClasses=1034 mu=16 singletons=248 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4500142080 (11.5s)
+   depth 32: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408] refinedClasses=1057 mu=16 singletons=261 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4500403200 (11.8s)
+   depth 33: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424] refinedClasses=1090 mu=16 singletons=280 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4500185600 (11.4s)
+   depth 34: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424, 1504] refinedClasses=1108 mu=16 singletons=290 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4500011520 (11.5s)
+   depth 35: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424, 1504, 1600] refinedClasses=1151 mu=16 singletons=315 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4500446720 (11.7s)
+   depth 36: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424, 1504, 1600, 1888] refinedClasses=1205 mu=16 singletons=347 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4536921704 (11.1s)
+   depth 37: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424, 1504, 1600, 1888, 2240] refinedClasses=1218 mu=16 singletons=354 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4545219346 (11.2s)
+   depth 38: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424, 1504, 1600, 1888, 2240, 2242] refinedClasses=1241 mu=16 singletons=367 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4587590792 (11.3s)
+   depth 39: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424, 1504, 1600, 1888, 2240, 2242, 2243] refinedClasses=1269 mu=16 singletons=383 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4502209280 (11.8s)
+   depth 40: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424, 1504, 1600, 1888, 2240, 2242, 2243, 2246] refinedClasses=1282 mu=16 singletons=390 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4500120320 (11.7s)
+   depth 41: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424, 1504, 1600, 1888, 2240, 2242, 2243, 2246, 2251] refinedClasses=1300 mu=16 singletons=400 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4500011520 (10.6s)
+   depth 42: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424, 1504, 1600, 1888, 2240, 2242, 2243, 2246, 2251, 2265] refinedClasses=1323 mu=16 singletons=413 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4500207360 (12.9s)
+   depth 43: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424, 1504, 1600, 1888, 2240, 2242, 2243, 2246, 2251, 2265, 2269] refinedClasses=1689 mu=16 singletons=861 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4575516929 (8.9s)
+   depth 44: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424, 1504, 1600, 1888, 2240, 2242, 2243, 2246, 2251, 2265, 2269, 2271] refinedClasses=1767 mu=16 singletons=949 ours=STOP_TIME |Aut(H)|=1.34217728E8 maxT=32 maxBase=3 groupWork=4522182082 (9.3s)
+   depth 45: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424, 1504, 1600, 1888, 2240, 2242, 2243, 2246, 2251, 2265, 2269, 2271, 2272] refinedClasses=1827 mu=16 singletons=1013 ours=STOP_TIME |Aut(H)|=8388608.0 maxT=32 maxBase=3 groupWork=4539436628 (9.8s)
+   depth 46: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328, 1376, 1408, 1424, 1504, 1600, 1888, 2240, 2242, 2243, 2246, 2251, 2265, 2269, 2271, 2272, 2281] refinedClasses=1957 mu=16 singletons=1161 ours=EXACT |Aut(H)|=524288.0 maxT=32 maxBase=3 groupWork=4387892944 (1063.1s)
+   orbit of r45=2281: 16 of 16 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r44=2272: 16 of 16 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r43=2271: 16 of 16 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r42=2269: 16 of 16 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r41=2265: 16 of 16 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r40=2251: 16 of 16 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r39=2246: 16 of 16 candidates, 4 two-sided queries, 0 ruled out by fingerprint
+   orbit of r38=2243: 16 of 16 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r37=2242: 16 of 16 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r36=2240: 16 of 16 candidates, 3 two-sided queries, 0 ruled out by fingerprint
+   orbit of r35=1888: 4 of 16 candidates, 1 two-sided queries, 0 ruled out by fingerprint, 4 nodes pruned by invariant; refuted candidates by cut depth {1=4}, 0 needed a leaf query
+   orbit of r34=1600: 4 of 16 candidates, 3 two-sided queries, 0 ruled out by fingerprint, 5 nodes pruned by invariant; refuted candidates by cut depth {12=2}, 2 needed a leaf query
+   orbit of r33=1504: 4 of 16 candidates, 16 two-sided queries, 0 ruled out by fingerprint, 41 nodes pruned by invariant; refuted candidates by cut depth {13=4}, 4 needed a leaf query
+   orbit of r32=1424: 16 of 16 candidates, 4 two-sided queries, 0 ruled out by fingerprint, 7 nodes pruned by invariant
+   orbit of r31=1408: 16 of 16 candidates, 5 two-sided queries, 0 ruled out by fingerprint, 15 nodes pruned by invariant
+   orbit of r30=1376: 16 of 16 candidates, 20 two-sided queries, 0 ruled out by fingerprint, 60 nodes pruned by invariant
+   orbit of r29=1328: 16 of 16 candidates, 3 two-sided queries, 0 ruled out by fingerprint, 3 nodes pruned by invariant
+   orbit of r28=1264: 16 of 16 candidates, 3 two-sided queries, 0 ruled out by fingerprint, 3 nodes pruned by invariant
+   orbit of r27=1184: 16 of 16 candidates, 8 two-sided queries, 0 ruled out by fingerprint, 24 nodes pruned by invariant
+   orbit of r26=1168: 16 of 16 candidates, 8 two-sided queries, 0 ruled out by fingerprint, 24 nodes pruned by invariant
+   orbit of r25=1152: 16 of 16 candidates, 5 two-sided queries, 0 ruled out by fingerprint, 9 nodes pruned by invariant
+   orbit of r24=1136: 16 of 16 candidates, 4 two-sided queries, 0 ruled out by fingerprint, 6 nodes pruned by invariant
+   orbit of r23=1104: 16 of 16 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r22=1088: 16 of 16 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r21=1072: 16 of 16 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r20=1040: 16 of 16 candidates, 3 two-sided queries, 0 ruled out by fingerprint, 4 nodes pruned by invariant
+   orbit of r19=1024: 16 of 16 candidates, 5 two-sided queries, 0 ruled out by fingerprint, 9 nodes pruned by invariant
+   orbit of r18=1008: 16 of 16 candidates, 5 two-sided queries, 0 ruled out by fingerprint, 15 nodes pruned by invariant
+   orbit of r17=992: 16 of 16 candidates, 4 two-sided queries, 0 ruled out by fingerprint, 6 nodes pruned by invariant
+   orbit of r16=976: 16 of 16 candidates, 11 two-sided queries, 0 ruled out by fingerprint, 27 nodes pruned by invariant
+   orbit of r15=3257: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r14=2432: 4 of 12 candidates, 41 two-sided queries, 0 ruled out by fingerprint, 108 nodes pruned by invariant; refuted candidates by cut depth {1=4, 32=4}, 4 needed a leaf query
+   orbit of r13=2308: 4 of 4 candidates, 22 two-sided queries, 0 ruled out by fingerprint, 54 nodes pruned by invariant
+   orbit of r12=2293: 4 of 4 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r11=2287: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r10=2282: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r9=2276: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r8=2268: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r7=2262: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r6=2260: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r5=2259: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r4=2255: 4 of 4 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r3=2254: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=2244: 4 of 4 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=2241: 4 of 960 candidates, 1 two-sided queries, 0 ruled out by fingerprint, 239 nodes pruned by invariant; refuted candidates by cut depth {1=239}, 0 needed a leaf query
+   orbit of r0=0: 4 of 1920 candidates, 17 two-sided queries, 0 ruled out by fingerprint, 766 nodes pruned by invariant; refuted candidates by cut depth {1=478, 46=1}, 1 needed a leaf query
+   search r45: refutations -; witnesses n=2 nodes sum=2 max=1 beta_max=0.00 perDepth=[2]
+   search r44: refutations -; witnesses n=2 nodes sum=4 max=2 beta_max=1.00 perDepth=[2, 2]
+   search r43: refutations -; witnesses n=3 nodes sum=9 max=3 beta_max=1.00 perDepth=[3, 3, 3]
+   search r42: refutations -; witnesses n=2 nodes sum=8 max=4 beta_max=1.00 perDepth=[2, 2, 2, 2]
+   search r41: refutations -; witnesses n=2 nodes sum=10 max=5 beta_max=1.00 perDepth=[2, 2, 2, 2, 2]
+   search r40: refutations -; witnesses n=2 nodes sum=12 max=6 beta_max=1.00 perDepth=[2, 2, 2, 2, 2, 2]
+   search r39: refutations -; witnesses n=4 nodes sum=28 max=7 beta_max=1.00 perDepth=[4, 4, 4, 4, 4, 4, 4]
+   search r38: refutations -; witnesses n=3 nodes sum=24 max=8 beta_max=1.00 perDepth=[3, 3, 3, 3, 3, 3, 3, 3]
+   search r37: refutations -; witnesses n=2 nodes sum=18 max=9 beta_max=1.00 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2]
+   search r36: refutations -; witnesses n=3 nodes sum=30 max=10 beta_max=1.00 perDepth=[3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+   search r35: refutations n=4 nodes sum=4 max=1 beta_max=0.00 perDepth=[4]; witnesses n=1 nodes sum=11 max=11 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r34: refutations n=2 nodes sum=29 max=15 beta_max=4.00 perDepth=[2, 7, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]; witnesses n=1 nodes sum=12 max=12 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r33: refutations n=4 nodes sum=210 max=61 beta_max=4.00 perDepth=[4, 14, 52, 14, 14, 14, 14, 14, 14, 14, 14, 14, 14]; witnesses n=1 nodes sum=28 max=28 beta_max=2.50 perDepth=[1, 2, 5, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+   search r32: refutations -; witnesses n=2 nodes sum=59 max=30 beta_max=3.00 perDepth=[2, 2, 4, 11, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+   search r31: refutations -; witnesses n=2 nodes sum=81 max=63 beta_max=4.00 perDepth=[2, 2, 2, 5, 20, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+   search r30: refutations -; witnesses n=2 nodes sum=311 max=247 beta_max=4.00 perDepth=[2, 2, 2, 5, 20, 80, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20]
+   search r29: refutations -; witnesses n=2 nodes sum=49 max=32 beta_max=2.50 perDepth=[2, 2, 2, 2, 2, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+   search r28: refutations -; witnesses n=2 nodes sum=51 max=33 beta_max=2.50 perDepth=[2, 2, 2, 2, 2, 2, 3, 6, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+   search r27: refutations -; witnesses n=2 nodes sum=134 max=67 beta_max=4.00 perDepth=[2, 2, 2, 2, 2, 2, 2, 8, 32, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+   search r26: refutations -; witnesses n=2 nodes sum=136 max=68 beta_max=4.00 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 8, 32, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+   search r25: refutations -; witnesses n=2 nodes sum=87 max=66 beta_max=4.00 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2, 5, 14, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+   search r24: refutations -; witnesses n=2 nodes sum=74 max=37 beta_max=2.50 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 10, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+   search r23: refutations -; witnesses n=2 nodes sum=46 max=23 beta_max=1.00 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+   search r22: refutations -; witnesses n=2 nodes sum=48 max=24 beta_max=1.00 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+   search r21: refutations -; witnesses n=2 nodes sum=50 max=25 beta_max=1.00 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+   search r20: refutations -; witnesses n=2 nodes sum=68 max=42 beta_max=3.00 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 7, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+   search r19: refutations -; witnesses n=2 nodes sum=99 max=72 beta_max=4.00 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 5, 14, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+   search r18: refutations -; witnesses n=2 nodes sum=107 max=76 beta_max=4.00 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 5, 20, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+   search r17: refutations -; witnesses n=2 nodes sum=88 max=44 beta_max=2.50 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 10, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+   search r16: refutations -; witnesses n=2 nodes sum=197 max=106 beta_max=3.50 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 11, 38, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11]
+   search r15: refutations -; witnesses n=1 nodes sum=31 max=31 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r14: refutations n=8 nodes sum=676 max=168 beta_max=3.60 perDepth=[8, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 12, 40, 144, 40, 40, 40, 40, 40, 40, 40, 40, 40, 40]; witnesses n=1 nodes sum=32 max=32 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r13: refutations -; witnesses n=2 nodes sum=404 max=202 beta_max=3.36 perDepth=[2, 6, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 8, 22, 74, 22, 22, 22, 22, 22, 22, 22, 22, 22, 22]
+   search r12: refutations -; witnesses n=2 nodes sum=68 max=34 beta_max=1.00 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+   search r11: refutations -; witnesses n=1 nodes sum=35 max=35 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r10: refutations -; witnesses n=1 nodes sum=36 max=36 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r9: refutations -; witnesses n=1 nodes sum=37 max=37 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r8: refutations -; witnesses n=1 nodes sum=38 max=38 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r7: refutations -; witnesses n=1 nodes sum=39 max=39 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r6: refutations -; witnesses n=1 nodes sum=40 max=40 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r5: refutations -; witnesses n=1 nodes sum=41 max=41 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r4: refutations -; witnesses n=2 nodes sum=84 max=42 beta_max=1.00 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+   search r3: refutations -; witnesses n=1 nodes sum=43 max=43 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r2: refutations -; witnesses n=2 nodes sum=88 max=44 beta_max=1.00 perDepth=[2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+   search r1: refutations n=239 nodes sum=239 max=1 beta_max=0.00 perDepth=[239]; witnesses n=1 nodes sum=45 max=45 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r0: refutations n=479 nodes sum=995 max=517 beta_max=240.00 perDepth=[479, 240, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 4, 16, 64, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16]; witnesses n=1 nodes sum=46 max=46 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   stabiliser-orbit pruning (SC_STABPRUNE): 27988 image nodes skipped
+   lookahead (SC_LOOKAHEAD): 0 candidates refuted at the candidate node, 399 lookahead refinements
+   generators known at the end: 101; two-sided queries in total: 235
+   DEAD heights {0=1582, 1=153, 2=153, 3=153, 4=153, 5=153, 6=153, 7=153, 8=153, 9=153, 10=153, 11=153, 12=31, 13=7, 14=7, 15=7, 16=7, 17=7, 18=7, 19=7, 20=7, 21=7, 22=7, 23=7, 24=7, 25=7, 26=7, 27=7, 28=7, 29=7, 30=7, 31=7, 32=1, 33=1, 34=1, 35=1, 36=1, 37=1, 38=1, 39=1, 40=1, 41=1, 42=1, 43=1, 44=1, 45=1} per level [r45={}, r44={}, r43={}, r42={}, r41={}, r40={}, r39={}, r38={}, r37={}, r36={}, r35={0=4}, r34={0=7, 1=2, 2=2, 3=2, 4=2, 5=2, 6=2, 7=2, 8=2, 9=2, 10=2, 11=2}, r33={0=56, 1=15, 2=15, 3=15, 4=15, 5=15, 6=15, 7=15, 8=15, 9=15, 10=15, 11=15, 12=4}, r32={0=9, 1=2, 2=2, 3=2, 4=2, 5=2, 6=2, 7=2, 8=2, 9=2, 10=2, 11=2}, r31={0=18, 1=3, 2=3, 3=3, 4=3, 5=3, 6=3, 7=3, 8=3, 9=3, 10=3, 11=3}, r30={0=78, 1=18, 2=18, 3=18, 4=18, 5=18, 6=18, 7=18, 8=18, 9=18, 10=18, 11=18, 12=3}, r29={0=4, 1=1, 2=1, 3=1, 4=1, 5=1, 6=1, 7=1, 8=1, 9=1, 10=1, 11=1}, r28={0=4, 1=1, 2=1, 3=1, 4=1, 5=1, 6=1, 7=1, 8=1, 9=1, 10=1, 11=1}, r27={0=30, 1=6, 2=6, 3=6, 4=6, 5=6, 6=6, 7=6, 8=6, 9=6, 10=6, 11=6}, r26={0=30, 1=6, 2=6, 3=6, 4=6, 5=6, 6=6, 7=6, 8=6, 9=6, 10=6, 11=6}, r25={0=12, 1=3, 2=3, 3=3, 4=3, 5=3, 6=3, 7=3, 8=3, 9=3, 10=3, 11=3}, r24={0=8, 1=2, 2=2, 3=2, 4=2, 5=2, 6=2, 7=2, 8=2, 9=2, 10=2, 11=2}, r23={}, r22={}, r21={}, r20={0=5, 1=1, 2=1, 3=1, 4=1, 5=1, 6=1, 7=1, 8=1, 9=1, 10=1, 11=1}, r19={0=12, 1=3, 2=3, 3=3, 4=3, 5=3, 6=3, 7=3, 8=3, 9=3, 10=3, 11=3}, r18={0=18, 1=3, 2=3, 3=3, 4=3, 5=3, 6=3, 7=3, 8=3, 9=3, 10=3, 11=3}, r17={0=8, 1=2, 2=2, 3=2, 4=2, 5=2, 6=2, 7=2, 8=2, 9=2, 10=2, 11=2}, r16={0=36, 1=9, 2=9, 3=9, 4=9, 5=9, 6=9, 7=9, 8=9, 9=9, 10=9, 11=9, 12=2}, r15={}, r14={0=148, 1=40, 2=40, 3=40, 4=40, 5=40, 6=40, 7=40, 8=40, 9=40, 10=40, 11=40, 12=12, 13=4, 14=4, 15=4, 16=4, 17=4, 18=4, 19=4, 20=4, 21=4, 22=4, 23=4, 24=4, 25=4, 26=4, 27=4, 28=4, 29=4, 30=4, 31=4}, r13={0=74, 1=20, 2=20, 3=20, 4=20, 5=20, 6=20, 7=20, 8=20, 9=20, 10=20, 11=20, 12=6, 13=2, 14=2, 15=2, 16=2, 17=2, 18=2, 19=2, 20=2, 21=2, 22=2, 23=2, 24=2, 25=2, 26=2, 27=2, 28=2, 29=2, 30=2, 31=2}, r12={}, r11={}, r10={}, r9={}, r8={}, r7={}, r6={}, r5={}, r4={}, r3={}, r2={}, r1={0=239}, r0={0=782, 1=16, 2=16, 3=16, 4=16, 5=16, 6=16, 7=16, 8=16, 9=16, 10=16, 11=16, 12=4, 13=1, 14=1, 15=1, 16=1, 17=1, 18=1, 19=1, 20=1, 21=1, 22=1, 23=1, 24=1, 25=1, 26=1, 27=1, 28=1, 29=1, 30=1, 31=1, 32=1, 33=1, 34=1, 35=1, 36=1, 37=1, 38=1, 39=1, 40=1, 41=1, 42=1, 43=1, 44=1, 45=1}]
+   REL calls=0 cpuSec=0.0
+   NETCLOSE pruned=0
+   BITS n=4480 deadMax=45 deadNodes=3443 groupWorkK=4387892944 maxQueryWork=4656005011 b2Abandons=0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 peelFree=0 L=12.129 k=46 class=170.40 series=5.00 seriesAll=5.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45] refClassBits=170.40 tuple=9.01 total=184.41 perL=15.204 perL2=1.253 nonOrbit=35.08 decided=26.21 orbits=[4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 4, 4, 4, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16] decidedNeg=[479, 239, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 2, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] maxCandNodes=[517, 45, 44, 43, 42, 41, 40, 39, 38, 37, 36, 35, 34, 202, 168, 31, 106, 44, 76, 72, 42, 25, 24, 23, 37, 66, 68, 67, 33, 32, 247, 63, 30, 61, 15, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1] classes=[1920, 960, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 12, 4, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16]
+   INVOCATIONS 1
+   |Aut| = 4.67681e+49  ours 1482.012s

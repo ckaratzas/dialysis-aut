@@ -1,0 +1,5 @@
+v2cur_prune gcfi-Z4-rc20-1-U-tw rc=0 38s | |Aut| = 3.51844e+13 ours 37.695s tau=67
+v2old_prune gcfi-Z4-rc20-1-U-tw rc=0 35s | |Aut| = 3.51844e+13 ours 35.215s tau=67
+v2cur_prune_bigmem gcfi-Z4-rc20-1-U-tw rc=0 37s | |Aut| = 3.51844e+13 ours 36.689s tau=67
+today_d80 gcfi-Z4-rc80-1-U-tw rc=0 1482s | |Aut| = 4.67681e+49 ours 1482.012s tau=517
+Q15DONE

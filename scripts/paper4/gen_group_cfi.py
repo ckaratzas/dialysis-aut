@@ -11,7 +11,7 @@ Each gadget's constraint is preserved by (g1, g2, g3) -> (a g1 b^-1, b g2 c^-1, 
 from copies of Gamma: for Gamma = A5 non-solvable, the case the series solver (elementary-abelian normal series) cannot
 handle. Gamma = Z2 is the classical CFI construction (control), S3 is non-abelian but solvable.
 
-Not a benchmark family. Usage:  gen_group_cfi.py OUTDIR GROUP:BASE[:tw][:bip] ...   (bip = subdivided wires, bipartite)   (GROUP in Z2 Z3 S3 A4 A5; BASE below, or rcN-S = random cubic, N vertices, seed S)
+Not a benchmark family. Usage:  gen_group_cfi.py OUTDIR GROUP:BASE[:tw][:bip] ...   (bip = subdivided wires, bipartite)   (GROUP in Z2 Z3 Z4 Z8 S3 A4 A5; BASE below, or rcN-S = random cubic, N vertices, seed S)
 """
 import itertools
 import os
@@ -33,7 +33,8 @@ def elem_abelian(p, k):   # F_p^k (2026-10-17, ATTACK_G2_SPEC: the abelian form 
     return els, (lambda a, b: tuple((x + y) % p for x, y in zip(a, b))), tuple([0] * k)
 
 
-GROUPS = {'Z2': lambda: cyclic(2), 'Z3': lambda: cyclic(3), 'S3': lambda: perm_group(3, False),
+GROUPS = {'Z2': lambda: cyclic(2), 'Z3': lambda: cyclic(3), 'Z4': lambda: cyclic(4), 'Z8': lambda: cyclic(8),   # Z4, Z8: CFI over Z_{2^k} (Lichter 2021)
+          'S3': lambda: perm_group(3, False),
           'A4': lambda: perm_group(4, True), 'A5': lambda: perm_group(5, True),
           'F2_3': lambda: elem_abelian(2, 3), 'F3_2': lambda: elem_abelian(3, 2), 'F5_2': lambda: elem_abelian(5, 2)}
 

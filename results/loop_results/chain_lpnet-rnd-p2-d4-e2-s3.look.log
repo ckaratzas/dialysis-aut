@@ -1,0 +1,2401 @@
+TRACE     0.0s heap=6M rss=58M load /home/linux/loops-xeon/loop_instances/lpnet-rnd-p2-d4-e2-s3
+TRACE     0.1s heap=32M rss=99M loaded n=4288 m=12288; 1-WL
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.refinement.NativeWL1 in an unnamed module (file:/home/linux/loops-xeon/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+TRACE     0.2s heap=36M rss=105M colouring done: 2 classes
+TRACE     0.2s heap=38M rss=108M depth 0: refine, roots=[]
+TRACE     0.2s heap=38M rss=108M depth 0: OrbitPhase
+TRACE     0.2s heap=40M rss=109M depth 0: solve (2 refined classes)
+Smallest 192, pick:4096: [4096, 4097, 4098, 4099, 4100, 4101, 4102, 4103, 4104, 4105, 4106, 4107, 4108, 4109, 4110, 4111, 4112, 4113, 4114, 4115, 4116, 4117, 4118, 4119, 4120, 4121, 4122, 4123, 4124, 4125, 4126, 4127, 4128, 4129, 4130, 4131, 4132, 4133, 4134, 4135, 4136, 4137, 4138, 4139, 4140, 4141, 4142, 4143, 4144, 4145, 4146, 4147, 4148, 4149, 4150, 4151, 4152, 4153, 4154, 4155, 4156, 4157, 4158, 4159, 4160, 4161, 4162, 4163, 4164, 4165, 4166, 4167, 4168, 4169, 4170, 4171, 4172, 4173, 4174, 4175, 4176, 4177, 4178, 4179, 4180, 4181, 4182, 4183, 4184, 4185, 4186, 4187, 4188, 4189, 4190, 4191, 4192, 4193, 4194, 4195, 4196, 4197, 4198, 4199, 4200, 4201, 4202, 4203, 4204, 4205, 4206, 4207, 4208, 4209, 4210, 4211, 4212, 4213, 4214, 4215, 4216, 4217, 4218, 4219, 4220, 4221, 4222, 4223, 4224, 4225, 4226, 4227, 4228, 4229, 4230, 4231, 4232, 4233, 4234, 4235, 4236, 4237, 4238, 4239, 4240, 4241, 4242, 4243, 4244, 4245, 4246, 4247, 4248, 4249, 4250, 4251, 4252, 4253, 4254, 4255, 4256, 4257, 4258, 4259, 4260, 4261, 4262, 4263, 4264, 4265, 4266, 4267, 4268, 4269, 4270, 4271, 4272, 4273, 4274, 4275, 4276, 4277, 4278, 4279, 4280, 4281, 4282, 4283, 4284, 4285, 4286, 4287]
+TRACE     5.2s heap=1147M rss=1346M depth 0: STOP_TIME |Aut(H)|=null maxT=0
+TRACE     5.2s heap=1147M rss=1346M depth 0: next root
+TRACE     5.3s heap=1147M rss=1346M depth 0: root 4096, decompose part of 4288
+TRACE     5.3s heap=1147M rss=1347M depth 1: refine, roots=[4096]
+TRACE     5.3s heap=1147M rss=1347M depth 1: OrbitPhase
+TRACE     5.3s heap=1147M rss=1347M depth 1: solve (5 refined classes)
+Smallest 1, pick:4096: [4096]
+TRACE     8.9s heap=556M rss=1360M depth 1: STOP_TIME |Aut(H)|=null maxT=0
+TRACE     8.9s heap=556M rss=1360M depth 1: next root
+TRACE     8.9s heap=556M rss=1360M depth 1: root 64, decompose part of 65
+TRACE     8.9s heap=556M rss=1360M depth 2: refine, roots=[4096, 64]
+TRACE     8.9s heap=564M rss=1360M depth 2: OrbitPhase
+TRACE     8.9s heap=564M rss=1360M depth 2: solve (29 refined classes)
+Smallest 1, pick:64: [64]
+PROGRESS      3.1s level=1 start cand=65 (#2 of 4032, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS      3.1s level=1 answer=false cand=65 tests=1 recNodes=0
+PROGRESS      3.1s level=1 start cand=66 (#3 of 4032, inOrb=1, excluded=1, tests=1) recNodes=0
+PROGRESS      3.1s level=1 start cand=67 (#4 of 4032, inOrb=1, excluded=5, tests=1) recNodes=0
+PROGRESS      3.1s level=1 start cand=68 (#5 of 4032, inOrb=1, excluded=9, tests=1) recNodes=0
+PROGRESS      3.2s level=1 answer=false cand=68 tests=2 recNodes=0
+PROGRESS      3.2s level=1 start cand=69 (#6 of 4032, inOrb=1, excluded=13, tests=2) recNodes=0
+PROGRESS      3.2s level=1 answer=false cand=69 tests=3 recNodes=0
+PROGRESS      3.2s level=1 start cand=70 (#7 of 4032, inOrb=1, excluded=17, tests=3) recNodes=0
+PROGRESS      3.2s level=1 start cand=71 (#8 of 4032, inOrb=1, excluded=21, tests=3) recNodes=0
+PROGRESS      3.2s level=1 start cand=72 (#9 of 4032, inOrb=1, excluded=25, tests=3) recNodes=0
+PROGRESS      3.3s level=1 answer=false cand=72 tests=4 recNodes=0
+PROGRESS      3.3s level=1 start cand=73 (#10 of 4032, inOrb=1, excluded=29, tests=4) recNodes=0
+PROGRESS      3.3s level=1 answer=false cand=73 tests=5 recNodes=0
+PROGRESS      3.3s level=1 start cand=74 (#11 of 4032, inOrb=1, excluded=33, tests=5) recNodes=0
+PROGRESS      3.3s level=1 answer=false cand=74 tests=6 recNodes=0
+PROGRESS      3.3s level=1 start cand=75 (#12 of 4032, inOrb=1, excluded=37, tests=6) recNodes=0
+PROGRESS      3.4s level=1 answer=false cand=75 tests=7 recNodes=0
+PROGRESS      3.4s level=1 start cand=76 (#13 of 4032, inOrb=1, excluded=41, tests=7) recNodes=0
+PROGRESS      3.4s level=1 answer=false cand=76 tests=8 recNodes=0
+PROGRESS      3.4s level=1 start cand=77 (#14 of 4032, inOrb=1, excluded=45, tests=8) recNodes=0
+PROGRESS      3.4s level=1 answer=false cand=77 tests=9 recNodes=0
+PROGRESS      3.4s level=1 start cand=78 (#15 of 4032, inOrb=1, excluded=49, tests=9) recNodes=0
+PROGRESS      3.5s level=1 answer=false cand=78 tests=10 recNodes=0
+PROGRESS      3.5s level=1 start cand=79 (#16 of 4032, inOrb=1, excluded=53, tests=10) recNodes=0
+PROGRESS      3.5s level=1 answer=false cand=79 tests=11 recNodes=0
+PROGRESS      3.5s level=1 start cand=80 (#17 of 4032, inOrb=1, excluded=57, tests=11) recNodes=0
+PROGRESS      6.2s level=1 answer=true cand=80 tests=12 recNodes=0
+PROGRESS      6.2s level=1 start cand=81 (#18 of 4032, inOrb=2, excluded=57, tests=12) recNodes=0
+PROGRESS      6.2s level=1 answer=false cand=81 tests=13 recNodes=0
+PROGRESS      6.2s level=1 start cand=96 (#33 of 4032, inOrb=2, excluded=58, tests=13) recNodes=0
+PROGRESS      8.8s level=1 answer=true cand=96 tests=14 recNodes=0
+PROGRESS      8.8s level=1 start cand=97 (#34 of 4032, inOrb=4, excluded=58, tests=14) recNodes=0
+PROGRESS      8.8s level=1 answer=false cand=97 tests=15 recNodes=0
+PROGRESS      8.8s level=1 start cand=128 (#65 of 4032, inOrb=4, excluded=60, tests=15) recNodes=0
+PROGRESS      8.8s level=1 start cand=129 (#66 of 4032, inOrb=4, excluded=76, tests=15) recNodes=0
+PROGRESS      8.9s level=1 answer=false cand=129 tests=16 recNodes=0
+PROGRESS      8.9s level=1 start cand=130 (#67 of 4032, inOrb=4, excluded=92, tests=16) recNodes=0
+PROGRESS      8.9s level=1 start cand=131 (#68 of 4032, inOrb=4, excluded=108, tests=16) recNodes=0
+PROGRESS      8.9s level=1 answer=false cand=131 tests=17 recNodes=0
+PROGRESS      8.9s level=1 start cand=132 (#69 of 4032, inOrb=4, excluded=124, tests=17) recNodes=0
+PROGRESS      8.9s level=1 answer=false cand=132 tests=18 recNodes=0
+PROGRESS      8.9s level=1 start cand=133 (#70 of 4032, inOrb=4, excluded=140, tests=18) recNodes=0
+PROGRESS      8.9s level=1 answer=false cand=133 tests=19 recNodes=0
+PROGRESS      8.9s level=1 start cand=134 (#71 of 4032, inOrb=4, excluded=156, tests=19) recNodes=0
+PROGRESS      9.0s level=1 answer=false cand=134 tests=20 recNodes=0
+PROGRESS      9.0s level=1 start cand=135 (#72 of 4032, inOrb=4, excluded=172, tests=20) recNodes=0
+PROGRESS      9.0s level=1 answer=false cand=135 tests=21 recNodes=0
+PROGRESS      9.0s level=1 start cand=136 (#73 of 4032, inOrb=4, excluded=188, tests=21) recNodes=0
+PROGRESS      9.0s level=1 answer=false cand=136 tests=22 recNodes=0
+PROGRESS      9.0s level=1 start cand=137 (#74 of 4032, inOrb=4, excluded=204, tests=22) recNodes=0
+PROGRESS      9.1s level=1 answer=false cand=137 tests=23 recNodes=0
+PROGRESS      9.1s level=1 start cand=138 (#75 of 4032, inOrb=4, excluded=220, tests=23) recNodes=0
+PROGRESS      9.1s level=1 answer=false cand=138 tests=24 recNodes=0
+PROGRESS      9.1s level=1 start cand=139 (#76 of 4032, inOrb=4, excluded=236, tests=24) recNodes=0
+PROGRESS      9.1s level=1 answer=false cand=139 tests=25 recNodes=0
+PROGRESS      9.1s level=1 start cand=140 (#77 of 4032, inOrb=4, excluded=252, tests=25) recNodes=0
+PROGRESS      9.1s level=1 answer=false cand=140 tests=26 recNodes=0
+PROGRESS      9.1s level=1 start cand=141 (#78 of 4032, inOrb=4, excluded=268, tests=26) recNodes=0
+PROGRESS      9.2s level=1 answer=false cand=141 tests=27 recNodes=0
+PROGRESS      9.2s level=1 start cand=142 (#79 of 4032, inOrb=4, excluded=284, tests=27) recNodes=0
+PROGRESS      9.2s level=1 answer=false cand=142 tests=28 recNodes=0
+PROGRESS      9.2s level=1 start cand=143 (#80 of 4032, inOrb=4, excluded=300, tests=28) recNodes=0
+PROGRESS      9.2s level=1 answer=false cand=143 tests=29 recNodes=0
+PROGRESS      9.2s level=1 start cand=192 (#129 of 4032, inOrb=4, excluded=316, tests=29) recNodes=0
+PROGRESS      9.2s level=1 start cand=193 (#130 of 4032, inOrb=4, excluded=332, tests=29) recNodes=0
+PROGRESS      9.3s level=1 answer=false cand=193 tests=30 recNodes=0
+PROGRESS      9.3s level=1 start cand=194 (#131 of 4032, inOrb=4, excluded=348, tests=30) recNodes=0
+PROGRESS      9.3s level=1 answer=false cand=194 tests=31 recNodes=0
+PROGRESS      9.3s level=1 start cand=195 (#132 of 4032, inOrb=4, excluded=364, tests=31) recNodes=0
+PROGRESS      9.3s level=1 start cand=196 (#133 of 4032, inOrb=4, excluded=380, tests=31) recNodes=0
+PROGRESS      9.3s level=1 answer=false cand=196 tests=32 recNodes=0
+PROGRESS      9.3s level=1 start cand=197 (#134 of 4032, inOrb=4, excluded=396, tests=32) recNodes=0
+PROGRESS      9.3s level=1 start cand=198 (#135 of 4032, inOrb=4, excluded=412, tests=32) recNodes=0
+PROGRESS      9.4s level=1 start cand=199 (#136 of 4032, inOrb=4, excluded=428, tests=32) recNodes=0
+PROGRESS      9.4s level=1 answer=false cand=199 tests=33 recNodes=0
+PROGRESS      9.4s level=1 start cand=200 (#137 of 4032, inOrb=4, excluded=444, tests=33) recNodes=0
+PROGRESS      9.4s level=1 start cand=201 (#138 of 4032, inOrb=4, excluded=460, tests=33) recNodes=0
+PROGRESS      9.4s level=1 answer=false cand=201 tests=34 recNodes=0
+PROGRESS      9.4s level=1 start cand=202 (#139 of 4032, inOrb=4, excluded=476, tests=34) recNodes=0
+PROGRESS      9.4s level=1 answer=false cand=202 tests=35 recNodes=0
+PROGRESS      9.4s level=1 start cand=203 (#140 of 4032, inOrb=4, excluded=492, tests=35) recNodes=0
+PROGRESS      9.4s level=1 start cand=204 (#141 of 4032, inOrb=4, excluded=508, tests=35) recNodes=0
+PROGRESS      9.5s level=1 answer=false cand=204 tests=36 recNodes=0
+PROGRESS      9.5s level=1 start cand=205 (#142 of 4032, inOrb=4, excluded=524, tests=36) recNodes=0
+PROGRESS      9.5s level=1 answer=false cand=205 tests=37 recNodes=0
+PROGRESS      9.5s level=1 start cand=206 (#143 of 4032, inOrb=4, excluded=540, tests=37) recNodes=0
+PROGRESS      9.5s level=1 answer=false cand=206 tests=38 recNodes=0
+PROGRESS      9.5s level=1 start cand=207 (#144 of 4032, inOrb=4, excluded=556, tests=38) recNodes=0
+PROGRESS      9.5s level=1 answer=false cand=207 tests=39 recNodes=0
+PROGRESS      9.5s level=1 start cand=256 (#193 of 4032, inOrb=4, excluded=572, tests=39) recNodes=0
+PROGRESS      9.5s level=1 start cand=257 (#194 of 4032, inOrb=4, excluded=588, tests=39) recNodes=0
+PROGRESS      9.6s level=1 answer=false cand=257 tests=40 recNodes=0
+PROGRESS      9.6s level=1 start cand=258 (#195 of 4032, inOrb=4, excluded=604, tests=40) recNodes=0
+PROGRESS      9.6s level=1 start cand=259 (#196 of 4032, inOrb=4, excluded=620, tests=40) recNodes=0
+PROGRESS      9.6s level=1 answer=false cand=259 tests=41 recNodes=0
+PROGRESS      9.6s level=1 start cand=260 (#197 of 4032, inOrb=4, excluded=636, tests=41) recNodes=0
+PROGRESS      9.6s level=1 start cand=261 (#198 of 4032, inOrb=4, excluded=652, tests=41) recNodes=0
+PROGRESS      9.6s level=1 answer=false cand=261 tests=42 recNodes=0
+PROGRESS      9.6s level=1 start cand=262 (#199 of 4032, inOrb=4, excluded=668, tests=42) recNodes=0
+PROGRESS      9.6s level=1 start cand=263 (#200 of 4032, inOrb=4, excluded=684, tests=42) recNodes=0
+PROGRESS      9.7s level=1 answer=false cand=263 tests=43 recNodes=0
+PROGRESS      9.7s level=1 start cand=264 (#201 of 4032, inOrb=4, excluded=700, tests=43) recNodes=0
+PROGRESS      9.7s level=1 answer=false cand=264 tests=44 recNodes=0
+PROGRESS      9.7s level=1 start cand=265 (#202 of 4032, inOrb=4, excluded=716, tests=44) recNodes=0
+PROGRESS      9.7s level=1 answer=false cand=265 tests=45 recNodes=0
+PROGRESS      9.7s level=1 start cand=266 (#203 of 4032, inOrb=4, excluded=732, tests=45) recNodes=0
+PROGRESS      9.7s level=1 answer=false cand=266 tests=46 recNodes=0
+PROGRESS      9.7s level=1 start cand=267 (#204 of 4032, inOrb=4, excluded=748, tests=46) recNodes=0
+PROGRESS      9.8s level=1 start cand=268 (#205 of 4032, inOrb=4, excluded=764, tests=46) recNodes=0
+PROGRESS      9.8s level=1 answer=false cand=268 tests=47 recNodes=0
+PROGRESS      9.8s level=1 start cand=269 (#206 of 4032, inOrb=4, excluded=780, tests=47) recNodes=0
+PROGRESS      9.8s level=1 answer=false cand=269 tests=48 recNodes=0
+PROGRESS      9.8s level=1 start cand=270 (#207 of 4032, inOrb=4, excluded=796, tests=48) recNodes=0
+PROGRESS      9.8s level=1 answer=false cand=270 tests=49 recNodes=0
+PROGRESS      9.8s level=1 start cand=271 (#208 of 4032, inOrb=4, excluded=812, tests=49) recNodes=0
+PROGRESS      9.8s level=1 start cand=320 (#257 of 4032, inOrb=4, excluded=828, tests=49) recNodes=0
+PROGRESS      9.9s level=1 answer=false cand=320 tests=50 recNodes=0
+PROGRESS      9.9s level=1 start cand=321 (#258 of 4032, inOrb=4, excluded=844, tests=50) recNodes=0
+PROGRESS      9.9s level=1 answer=false cand=321 tests=51 recNodes=0
+PROGRESS      9.9s level=1 start cand=322 (#259 of 4032, inOrb=4, excluded=860, tests=51) recNodes=0
+PROGRESS      9.9s level=1 answer=false cand=322 tests=52 recNodes=0
+PROGRESS      9.9s level=1 start cand=323 (#260 of 4032, inOrb=4, excluded=876, tests=52) recNodes=0
+PROGRESS      9.9s level=1 start cand=324 (#261 of 4032, inOrb=4, excluded=892, tests=52) recNodes=0
+PROGRESS      9.9s level=1 answer=false cand=324 tests=53 recNodes=0
+PROGRESS      9.9s level=1 start cand=325 (#262 of 4032, inOrb=4, excluded=908, tests=53) recNodes=0
+PROGRESS     10.0s level=1 answer=false cand=325 tests=54 recNodes=0
+PROGRESS     10.0s level=1 start cand=326 (#263 of 4032, inOrb=4, excluded=924, tests=54) recNodes=0
+PROGRESS     10.0s level=1 start cand=327 (#264 of 4032, inOrb=4, excluded=940, tests=54) recNodes=0
+PROGRESS     10.0s level=1 answer=false cand=327 tests=55 recNodes=0
+PROGRESS     10.0s level=1 start cand=328 (#265 of 4032, inOrb=4, excluded=956, tests=55) recNodes=0
+PROGRESS     10.0s level=1 start cand=329 (#266 of 4032, inOrb=4, excluded=972, tests=55) recNodes=0
+PROGRESS     10.0s level=1 answer=false cand=329 tests=56 recNodes=0
+PROGRESS     10.0s level=1 start cand=330 (#267 of 4032, inOrb=4, excluded=988, tests=56) recNodes=0
+PROGRESS     10.1s level=1 answer=false cand=330 tests=57 recNodes=0
+PROGRESS     10.1s level=1 start cand=331 (#268 of 4032, inOrb=4, excluded=1004, tests=57) recNodes=0
+PROGRESS     10.1s level=1 answer=false cand=331 tests=58 recNodes=0
+PROGRESS     10.1s level=1 start cand=332 (#269 of 4032, inOrb=4, excluded=1020, tests=58) recNodes=0
+PROGRESS     10.1s level=1 answer=false cand=332 tests=59 recNodes=0
+PROGRESS     10.1s level=1 start cand=333 (#270 of 4032, inOrb=4, excluded=1036, tests=59) recNodes=0
+PROGRESS     10.1s level=1 start cand=334 (#271 of 4032, inOrb=4, excluded=1052, tests=59) recNodes=0
+PROGRESS     10.1s level=1 answer=false cand=334 tests=60 recNodes=0
+PROGRESS     10.1s level=1 start cand=335 (#272 of 4032, inOrb=4, excluded=1068, tests=60) recNodes=0
+PROGRESS     10.2s level=1 answer=false cand=335 tests=61 recNodes=0
+PROGRESS     10.2s level=1 start cand=384 (#321 of 4032, inOrb=4, excluded=1084, tests=61) recNodes=0
+PROGRESS     10.2s level=1 answer=false cand=384 tests=62 recNodes=0
+PROGRESS     10.2s level=1 start cand=385 (#322 of 4032, inOrb=4, excluded=1100, tests=62) recNodes=0
+PROGRESS     10.2s level=1 start cand=386 (#323 of 4032, inOrb=4, excluded=1116, tests=62) recNodes=0
+PROGRESS     10.2s level=1 start cand=387 (#324 of 4032, inOrb=4, excluded=1132, tests=62) recNodes=0
+PROGRESS     10.2s level=1 answer=false cand=387 tests=63 recNodes=0
+PROGRESS     10.2s level=1 start cand=388 (#325 of 4032, inOrb=4, excluded=1148, tests=63) recNodes=0
+PROGRESS     10.2s level=1 start cand=389 (#326 of 4032, inOrb=4, excluded=1164, tests=63) recNodes=0
+PROGRESS     10.3s level=1 answer=false cand=389 tests=64 recNodes=0
+PROGRESS     10.3s level=1 start cand=390 (#327 of 4032, inOrb=4, excluded=1180, tests=64) recNodes=0
+PROGRESS     10.3s level=1 answer=false cand=390 tests=65 recNodes=0
+PROGRESS     10.3s level=1 start cand=391 (#328 of 4032, inOrb=4, excluded=1196, tests=65) recNodes=0
+PROGRESS     10.3s level=1 start cand=392 (#329 of 4032, inOrb=4, excluded=1212, tests=65) recNodes=0
+PROGRESS     10.3s level=1 answer=false cand=392 tests=66 recNodes=0
+PROGRESS     10.3s level=1 start cand=393 (#330 of 4032, inOrb=4, excluded=1228, tests=66) recNodes=0
+PROGRESS     10.3s level=1 answer=false cand=393 tests=67 recNodes=0
+PROGRESS     10.3s level=1 start cand=394 (#331 of 4032, inOrb=4, excluded=1244, tests=67) recNodes=0
+PROGRESS     10.4s level=1 answer=false cand=394 tests=68 recNodes=0
+PROGRESS     10.4s level=1 start cand=395 (#332 of 4032, inOrb=4, excluded=1260, tests=68) recNodes=0
+PROGRESS     10.4s level=1 answer=false cand=395 tests=69 recNodes=0
+PROGRESS     10.4s level=1 start cand=396 (#333 of 4032, inOrb=4, excluded=1276, tests=69) recNodes=0
+PROGRESS     10.4s level=1 answer=false cand=396 tests=70 recNodes=0
+PROGRESS     10.4s level=1 start cand=397 (#334 of 4032, inOrb=4, excluded=1292, tests=70) recNodes=0
+PROGRESS     10.4s level=1 answer=false cand=397 tests=71 recNodes=0
+PROGRESS     10.4s level=1 start cand=398 (#335 of 4032, inOrb=4, excluded=1308, tests=71) recNodes=0
+PROGRESS     10.5s level=1 answer=false cand=398 tests=72 recNodes=0
+PROGRESS     10.5s level=1 start cand=399 (#336 of 4032, inOrb=4, excluded=1324, tests=72) recNodes=0
+PROGRESS     10.5s level=1 answer=false cand=399 tests=73 recNodes=0
+PROGRESS     10.5s level=1 start cand=448 (#385 of 4032, inOrb=4, excluded=1340, tests=73) recNodes=0
+PROGRESS     10.5s level=1 answer=false cand=448 tests=74 recNodes=0
+PROGRESS     10.5s level=1 start cand=449 (#386 of 4032, inOrb=4, excluded=1356, tests=74) recNodes=0
+PROGRESS     10.5s level=1 answer=false cand=449 tests=75 recNodes=0
+PROGRESS     10.6s level=1 start cand=450 (#387 of 4032, inOrb=4, excluded=1372, tests=75) recNodes=0
+PROGRESS     10.6s level=1 answer=false cand=450 tests=76 recNodes=0
+PROGRESS     10.6s level=1 start cand=451 (#388 of 4032, inOrb=4, excluded=1388, tests=76) recNodes=0
+PROGRESS     10.6s level=1 answer=false cand=451 tests=77 recNodes=0
+PROGRESS     10.6s level=1 start cand=452 (#389 of 4032, inOrb=4, excluded=1404, tests=77) recNodes=0
+PROGRESS     10.6s level=1 answer=false cand=452 tests=78 recNodes=0
+PROGRESS     10.6s level=1 start cand=453 (#390 of 4032, inOrb=4, excluded=1420, tests=78) recNodes=0
+PROGRESS     10.7s level=1 answer=false cand=453 tests=79 recNodes=0
+PROGRESS     10.7s level=1 start cand=454 (#391 of 4032, inOrb=4, excluded=1436, tests=79) recNodes=0
+PROGRESS     10.7s level=1 answer=false cand=454 tests=80 recNodes=0
+PROGRESS     10.7s level=1 start cand=455 (#392 of 4032, inOrb=4, excluded=1452, tests=80) recNodes=0
+PROGRESS     10.7s level=1 answer=false cand=455 tests=81 recNodes=0
+PROGRESS     10.7s level=1 start cand=456 (#393 of 4032, inOrb=4, excluded=1468, tests=81) recNodes=0
+PROGRESS     10.7s level=1 answer=false cand=456 tests=82 recNodes=0
+PROGRESS     10.7s level=1 start cand=457 (#394 of 4032, inOrb=4, excluded=1484, tests=82) recNodes=0
+PROGRESS     10.8s level=1 answer=false cand=457 tests=83 recNodes=0
+PROGRESS     10.8s level=1 start cand=458 (#395 of 4032, inOrb=4, excluded=1500, tests=83) recNodes=0
+PROGRESS     10.8s level=1 start cand=459 (#396 of 4032, inOrb=4, excluded=1516, tests=83) recNodes=0
+PROGRESS     10.8s level=1 answer=false cand=459 tests=84 recNodes=0
+PROGRESS     10.8s level=1 start cand=460 (#397 of 4032, inOrb=4, excluded=1532, tests=84) recNodes=0
+PROGRESS     10.8s level=1 answer=false cand=460 tests=85 recNodes=0
+PROGRESS     10.8s level=1 start cand=461 (#398 of 4032, inOrb=4, excluded=1548, tests=85) recNodes=0
+PROGRESS     10.8s level=1 start cand=462 (#399 of 4032, inOrb=4, excluded=1564, tests=85) recNodes=0
+PROGRESS     10.8s level=1 answer=false cand=462 tests=86 recNodes=0
+PROGRESS     10.8s level=1 start cand=463 (#400 of 4032, inOrb=4, excluded=1580, tests=86) recNodes=0
+PROGRESS     10.9s level=1 answer=false cand=463 tests=87 recNodes=0
+PROGRESS     10.9s level=1 start cand=512 (#449 of 4032, inOrb=4, excluded=1596, tests=87) recNodes=0
+PROGRESS     10.9s level=1 answer=false cand=512 tests=88 recNodes=0
+PROGRESS     10.9s level=1 start cand=513 (#450 of 4032, inOrb=4, excluded=1612, tests=88) recNodes=0
+PROGRESS     10.9s level=1 answer=false cand=513 tests=89 recNodes=0
+PROGRESS     10.9s level=1 start cand=514 (#451 of 4032, inOrb=4, excluded=1628, tests=89) recNodes=0
+PROGRESS     10.9s level=1 answer=false cand=514 tests=90 recNodes=0
+PROGRESS     10.9s level=1 start cand=515 (#452 of 4032, inOrb=4, excluded=1644, tests=90) recNodes=0
+PROGRESS     11.0s level=1 start cand=516 (#453 of 4032, inOrb=4, excluded=1660, tests=90) recNodes=0
+PROGRESS     11.0s level=1 answer=false cand=516 tests=91 recNodes=0
+PROGRESS     11.0s level=1 start cand=517 (#454 of 4032, inOrb=4, excluded=1676, tests=91) recNodes=0
+PROGRESS     11.0s level=1 answer=false cand=517 tests=92 recNodes=0
+PROGRESS     11.0s level=1 start cand=518 (#455 of 4032, inOrb=4, excluded=1692, tests=92) recNodes=0
+PROGRESS     11.0s level=1 answer=false cand=518 tests=93 recNodes=0
+PROGRESS     11.0s level=1 start cand=519 (#456 of 4032, inOrb=4, excluded=1708, tests=93) recNodes=0
+PROGRESS     11.1s level=1 answer=false cand=519 tests=94 recNodes=0
+PROGRESS     11.1s level=1 start cand=520 (#457 of 4032, inOrb=4, excluded=1724, tests=94) recNodes=0
+PROGRESS     11.1s level=1 answer=false cand=520 tests=95 recNodes=0
+PROGRESS     11.1s level=1 start cand=521 (#458 of 4032, inOrb=4, excluded=1740, tests=95) recNodes=0
+PROGRESS     11.1s level=1 answer=false cand=521 tests=96 recNodes=0
+PROGRESS     11.1s level=1 start cand=522 (#459 of 4032, inOrb=4, excluded=1756, tests=96) recNodes=0
+PROGRESS     11.1s level=1 answer=false cand=522 tests=97 recNodes=0
+PROGRESS     11.1s level=1 start cand=523 (#460 of 4032, inOrb=4, excluded=1772, tests=97) recNodes=0
+PROGRESS     11.1s level=1 start cand=524 (#461 of 4032, inOrb=4, excluded=1788, tests=97) recNodes=0
+PROGRESS     11.2s level=1 answer=false cand=524 tests=98 recNodes=0
+PROGRESS     11.2s level=1 start cand=525 (#462 of 4032, inOrb=4, excluded=1804, tests=98) recNodes=0
+PROGRESS     11.2s level=1 answer=false cand=525 tests=99 recNodes=0
+PROGRESS     11.2s level=1 start cand=526 (#463 of 4032, inOrb=4, excluded=1820, tests=99) recNodes=0
+PROGRESS     11.2s level=1 answer=false cand=526 tests=100 recNodes=0
+PROGRESS     11.2s level=1 start cand=527 (#464 of 4032, inOrb=4, excluded=1836, tests=100) recNodes=0
+PROGRESS     11.2s level=1 answer=false cand=527 tests=101 recNodes=0
+PROGRESS     11.2s level=1 start cand=576 (#513 of 4032, inOrb=4, excluded=1852, tests=101) recNodes=0
+PROGRESS     11.3s level=1 answer=false cand=576 tests=102 recNodes=0
+PROGRESS     11.3s level=1 start cand=577 (#514 of 4032, inOrb=4, excluded=1868, tests=102) recNodes=0
+PROGRESS     11.3s level=1 answer=false cand=577 tests=103 recNodes=0
+PROGRESS     11.3s level=1 start cand=578 (#515 of 4032, inOrb=4, excluded=1884, tests=103) recNodes=0
+PROGRESS     11.3s level=1 start cand=579 (#516 of 4032, inOrb=4, excluded=1900, tests=103) recNodes=0
+PROGRESS     11.3s level=1 answer=false cand=579 tests=104 recNodes=0
+PROGRESS     11.3s level=1 start cand=580 (#517 of 4032, inOrb=4, excluded=1916, tests=104) recNodes=0
+PROGRESS     11.3s level=1 start cand=581 (#518 of 4032, inOrb=4, excluded=1932, tests=104) recNodes=0
+PROGRESS     11.4s level=1 answer=false cand=581 tests=105 recNodes=0
+PROGRESS     11.4s level=1 start cand=582 (#519 of 4032, inOrb=4, excluded=1948, tests=105) recNodes=0
+PROGRESS     11.4s level=1 start cand=583 (#520 of 4032, inOrb=4, excluded=1964, tests=105) recNodes=0
+PROGRESS     11.4s level=1 answer=false cand=583 tests=106 recNodes=0
+PROGRESS     11.4s level=1 start cand=584 (#521 of 4032, inOrb=4, excluded=1980, tests=106) recNodes=0
+PROGRESS     11.4s level=1 answer=false cand=584 tests=107 recNodes=0
+PROGRESS     11.4s level=1 start cand=585 (#522 of 4032, inOrb=4, excluded=1996, tests=107) recNodes=0
+PROGRESS     11.4s level=1 answer=false cand=585 tests=108 recNodes=0
+PROGRESS     11.4s level=1 start cand=586 (#523 of 4032, inOrb=4, excluded=2012, tests=108) recNodes=0
+PROGRESS     11.5s level=1 answer=false cand=586 tests=109 recNodes=0
+PROGRESS     11.5s level=1 start cand=587 (#524 of 4032, inOrb=4, excluded=2028, tests=109) recNodes=0
+PROGRESS     11.5s level=1 start cand=588 (#525 of 4032, inOrb=4, excluded=2044, tests=109) recNodes=0
+PROGRESS     11.5s level=1 answer=false cand=588 tests=110 recNodes=0
+PROGRESS     11.5s level=1 start cand=589 (#526 of 4032, inOrb=4, excluded=2060, tests=110) recNodes=0
+PROGRESS     11.5s level=1 start cand=590 (#527 of 4032, inOrb=4, excluded=2076, tests=110) recNodes=0
+PROGRESS     11.5s level=1 answer=false cand=590 tests=111 recNodes=0
+PROGRESS     11.5s level=1 start cand=591 (#528 of 4032, inOrb=4, excluded=2092, tests=111) recNodes=0
+PROGRESS     11.5s level=1 start cand=640 (#577 of 4032, inOrb=4, excluded=2108, tests=111) recNodes=0
+PROGRESS     11.6s level=1 answer=false cand=640 tests=112 recNodes=0
+PROGRESS     11.6s level=1 start cand=641 (#578 of 4032, inOrb=4, excluded=2124, tests=112) recNodes=0
+PROGRESS     11.6s level=1 start cand=642 (#579 of 4032, inOrb=4, excluded=2140, tests=112) recNodes=0
+PROGRESS     11.6s level=1 answer=false cand=642 tests=113 recNodes=0
+PROGRESS     11.6s level=1 start cand=643 (#580 of 4032, inOrb=4, excluded=2156, tests=113) recNodes=0
+PROGRESS     11.6s level=1 answer=false cand=643 tests=114 recNodes=0
+PROGRESS     11.6s level=1 start cand=644 (#581 of 4032, inOrb=4, excluded=2172, tests=114) recNodes=0
+PROGRESS     11.6s level=1 answer=false cand=644 tests=115 recNodes=0
+PROGRESS     11.6s level=1 start cand=645 (#582 of 4032, inOrb=4, excluded=2188, tests=115) recNodes=0
+PROGRESS     11.7s level=1 answer=false cand=645 tests=116 recNodes=0
+PROGRESS     11.7s level=1 start cand=646 (#583 of 4032, inOrb=4, excluded=2204, tests=116) recNodes=0
+PROGRESS     11.7s level=1 answer=false cand=646 tests=117 recNodes=0
+PROGRESS     11.7s level=1 start cand=647 (#584 of 4032, inOrb=4, excluded=2220, tests=117) recNodes=0
+PROGRESS     11.7s level=1 answer=false cand=647 tests=118 recNodes=0
+PROGRESS     11.7s level=1 start cand=648 (#585 of 4032, inOrb=4, excluded=2236, tests=118) recNodes=0
+PROGRESS     11.7s level=1 answer=false cand=648 tests=119 recNodes=0
+PROGRESS     11.7s level=1 start cand=649 (#586 of 4032, inOrb=4, excluded=2252, tests=119) recNodes=0
+PROGRESS     11.8s level=1 answer=false cand=649 tests=120 recNodes=0
+PROGRESS     11.8s level=1 start cand=650 (#587 of 4032, inOrb=4, excluded=2268, tests=120) recNodes=0
+PROGRESS     11.8s level=1 answer=false cand=650 tests=121 recNodes=0
+PROGRESS     11.8s level=1 start cand=651 (#588 of 4032, inOrb=4, excluded=2284, tests=121) recNodes=0
+PROGRESS     11.8s level=1 start cand=652 (#589 of 4032, inOrb=4, excluded=2300, tests=121) recNodes=0
+PROGRESS     11.8s level=1 answer=false cand=652 tests=122 recNodes=0
+PROGRESS     11.8s level=1 start cand=653 (#590 of 4032, inOrb=4, excluded=2316, tests=122) recNodes=0
+PROGRESS     11.9s level=1 answer=false cand=653 tests=123 recNodes=0
+PROGRESS     11.9s level=1 start cand=654 (#591 of 4032, inOrb=4, excluded=2332, tests=123) recNodes=0
+PROGRESS     11.9s level=1 answer=false cand=654 tests=124 recNodes=0
+PROGRESS     11.9s level=1 start cand=655 (#592 of 4032, inOrb=4, excluded=2348, tests=124) recNodes=0
+PROGRESS     11.9s level=1 answer=false cand=655 tests=125 recNodes=0
+PROGRESS     11.9s level=1 start cand=704 (#641 of 4032, inOrb=4, excluded=2364, tests=125) recNodes=0
+PROGRESS     11.9s level=1 answer=false cand=704 tests=126 recNodes=0
+PROGRESS     11.9s level=1 start cand=705 (#642 of 4032, inOrb=4, excluded=2380, tests=126) recNodes=0
+PROGRESS     12.0s level=1 answer=false cand=705 tests=127 recNodes=0
+PROGRESS     12.0s level=1 start cand=706 (#643 of 4032, inOrb=4, excluded=2396, tests=127) recNodes=0
+PROGRESS     12.0s level=1 answer=false cand=706 tests=128 recNodes=0
+PROGRESS     12.0s level=1 start cand=707 (#644 of 4032, inOrb=4, excluded=2412, tests=128) recNodes=0
+PROGRESS     12.0s level=1 answer=false cand=707 tests=129 recNodes=0
+PROGRESS     12.0s level=1 start cand=708 (#645 of 4032, inOrb=4, excluded=2428, tests=129) recNodes=0
+PROGRESS     12.0s level=1 start cand=709 (#646 of 4032, inOrb=4, excluded=2444, tests=129) recNodes=0
+PROGRESS     12.0s level=1 start cand=710 (#647 of 4032, inOrb=4, excluded=2460, tests=129) recNodes=0
+PROGRESS     12.0s level=1 answer=false cand=710 tests=130 recNodes=0
+PROGRESS     12.0s level=1 start cand=711 (#648 of 4032, inOrb=4, excluded=2476, tests=130) recNodes=0
+PROGRESS     12.1s level=1 answer=false cand=711 tests=131 recNodes=0
+PROGRESS     12.1s level=1 start cand=712 (#649 of 4032, inOrb=4, excluded=2492, tests=131) recNodes=0
+PROGRESS     12.1s level=1 answer=false cand=712 tests=132 recNodes=0
+PROGRESS     12.1s level=1 start cand=713 (#650 of 4032, inOrb=4, excluded=2508, tests=132) recNodes=0
+PROGRESS     12.1s level=1 answer=false cand=713 tests=133 recNodes=0
+PROGRESS     12.1s level=1 start cand=714 (#651 of 4032, inOrb=4, excluded=2524, tests=133) recNodes=0
+PROGRESS     12.1s level=1 answer=false cand=714 tests=134 recNodes=0
+PROGRESS     12.1s level=1 start cand=715 (#652 of 4032, inOrb=4, excluded=2540, tests=134) recNodes=0
+PROGRESS     12.2s level=1 answer=false cand=715 tests=135 recNodes=0
+PROGRESS     12.2s level=1 start cand=716 (#653 of 4032, inOrb=4, excluded=2556, tests=135) recNodes=0
+PROGRESS     12.2s level=1 answer=false cand=716 tests=136 recNodes=0
+PROGRESS     12.2s level=1 start cand=717 (#654 of 4032, inOrb=4, excluded=2572, tests=136) recNodes=0
+PROGRESS     12.2s level=1 answer=false cand=717 tests=137 recNodes=0
+PROGRESS     12.2s level=1 start cand=718 (#655 of 4032, inOrb=4, excluded=2588, tests=137) recNodes=0
+PROGRESS     12.2s level=1 start cand=719 (#656 of 4032, inOrb=4, excluded=2604, tests=137) recNodes=0
+PROGRESS     12.2s level=1 start cand=768 (#705 of 4032, inOrb=4, excluded=2620, tests=137) recNodes=0
+PROGRESS     12.2s level=1 start cand=769 (#706 of 4032, inOrb=4, excluded=2636, tests=137) recNodes=0
+PROGRESS     12.3s level=1 answer=false cand=769 tests=138 recNodes=0
+PROGRESS     12.3s level=1 start cand=770 (#707 of 4032, inOrb=4, excluded=2652, tests=138) recNodes=0
+PROGRESS     12.3s level=1 answer=false cand=770 tests=139 recNodes=0
+PROGRESS     12.3s level=1 start cand=771 (#708 of 4032, inOrb=4, excluded=2668, tests=139) recNodes=0
+PROGRESS     12.3s level=1 answer=false cand=771 tests=140 recNodes=0
+PROGRESS     12.3s level=1 start cand=772 (#709 of 4032, inOrb=4, excluded=2684, tests=140) recNodes=0
+PROGRESS     12.3s level=1 answer=false cand=772 tests=141 recNodes=0
+PROGRESS     12.3s level=1 start cand=773 (#710 of 4032, inOrb=4, excluded=2700, tests=141) recNodes=0
+PROGRESS     12.4s level=1 answer=false cand=773 tests=142 recNodes=0
+PROGRESS     12.4s level=1 start cand=774 (#711 of 4032, inOrb=4, excluded=2716, tests=142) recNodes=0
+PROGRESS     12.4s level=1 answer=false cand=774 tests=143 recNodes=0
+PROGRESS     12.4s level=1 start cand=775 (#712 of 4032, inOrb=4, excluded=2732, tests=143) recNodes=0
+PROGRESS     12.4s level=1 answer=false cand=775 tests=144 recNodes=0
+PROGRESS     12.4s level=1 start cand=776 (#713 of 4032, inOrb=4, excluded=2748, tests=144) recNodes=0
+PROGRESS     12.4s level=1 answer=false cand=776 tests=145 recNodes=0
+PROGRESS     12.5s level=1 start cand=777 (#714 of 4032, inOrb=4, excluded=2764, tests=145) recNodes=0
+PROGRESS     12.5s level=1 answer=false cand=777 tests=146 recNodes=0
+PROGRESS     12.5s level=1 start cand=778 (#715 of 4032, inOrb=4, excluded=2780, tests=146) recNodes=0
+PROGRESS     12.5s level=1 answer=false cand=778 tests=147 recNodes=0
+PROGRESS     12.5s level=1 start cand=779 (#716 of 4032, inOrb=4, excluded=2796, tests=147) recNodes=0
+PROGRESS     12.5s level=1 answer=false cand=779 tests=148 recNodes=0
+PROGRESS     12.5s level=1 start cand=780 (#717 of 4032, inOrb=4, excluded=2812, tests=148) recNodes=0
+PROGRESS     12.5s level=1 start cand=781 (#718 of 4032, inOrb=4, excluded=2828, tests=148) recNodes=0
+PROGRESS     12.6s level=1 answer=false cand=781 tests=149 recNodes=0
+PROGRESS     12.6s level=1 start cand=782 (#719 of 4032, inOrb=4, excluded=2844, tests=149) recNodes=0
+PROGRESS     12.6s level=1 answer=false cand=782 tests=150 recNodes=0
+PROGRESS     12.6s level=1 start cand=783 (#720 of 4032, inOrb=4, excluded=2860, tests=150) recNodes=0
+PROGRESS     12.6s level=1 answer=false cand=783 tests=151 recNodes=0
+PROGRESS     12.6s level=1 start cand=832 (#769 of 4032, inOrb=4, excluded=2876, tests=151) recNodes=0
+PROGRESS     12.6s level=1 start cand=833 (#770 of 4032, inOrb=4, excluded=2892, tests=151) recNodes=0
+PROGRESS     12.6s level=1 answer=false cand=833 tests=152 recNodes=0
+PROGRESS     12.6s level=1 start cand=834 (#771 of 4032, inOrb=4, excluded=2908, tests=152) recNodes=0
+PROGRESS     12.7s level=1 answer=false cand=834 tests=153 recNodes=0
+PROGRESS     12.7s level=1 start cand=835 (#772 of 4032, inOrb=4, excluded=2924, tests=153) recNodes=0
+PROGRESS     12.7s level=1 answer=false cand=835 tests=154 recNodes=0
+PROGRESS     12.7s level=1 start cand=836 (#773 of 4032, inOrb=4, excluded=2940, tests=154) recNodes=0
+PROGRESS     12.7s level=1 answer=false cand=836 tests=155 recNodes=0
+PROGRESS     12.7s level=1 start cand=837 (#774 of 4032, inOrb=4, excluded=2956, tests=155) recNodes=0
+PROGRESS     12.7s level=1 start cand=838 (#775 of 4032, inOrb=4, excluded=2972, tests=155) recNodes=0
+PROGRESS     12.7s level=1 start cand=839 (#776 of 4032, inOrb=4, excluded=2988, tests=155) recNodes=0
+PROGRESS     12.7s level=1 answer=false cand=839 tests=156 recNodes=0
+PROGRESS     12.7s level=1 start cand=840 (#777 of 4032, inOrb=4, excluded=3004, tests=156) recNodes=0
+PROGRESS     12.8s level=1 start cand=841 (#778 of 4032, inOrb=4, excluded=3020, tests=156) recNodes=0
+PROGRESS     12.8s level=1 answer=false cand=841 tests=157 recNodes=0
+PROGRESS     12.8s level=1 start cand=842 (#779 of 4032, inOrb=4, excluded=3036, tests=157) recNodes=0
+PROGRESS     12.8s level=1 answer=false cand=842 tests=158 recNodes=0
+PROGRESS     12.8s level=1 start cand=843 (#780 of 4032, inOrb=4, excluded=3052, tests=158) recNodes=0
+PROGRESS     12.8s level=1 start cand=844 (#781 of 4032, inOrb=4, excluded=3068, tests=158) recNodes=0
+PROGRESS     12.8s level=1 answer=false cand=844 tests=159 recNodes=0
+PROGRESS     12.8s level=1 start cand=845 (#782 of 4032, inOrb=4, excluded=3084, tests=159) recNodes=0
+PROGRESS     12.8s level=1 start cand=846 (#783 of 4032, inOrb=4, excluded=3100, tests=159) recNodes=0
+PROGRESS     12.9s level=1 answer=false cand=846 tests=160 recNodes=0
+PROGRESS     12.9s level=1 start cand=847 (#784 of 4032, inOrb=4, excluded=3116, tests=160) recNodes=0
+PROGRESS     12.9s level=1 answer=false cand=847 tests=161 recNodes=0
+PROGRESS     12.9s level=1 start cand=896 (#833 of 4032, inOrb=4, excluded=3132, tests=161) recNodes=0
+PROGRESS     12.9s level=1 start cand=897 (#834 of 4032, inOrb=4, excluded=3148, tests=161) recNodes=0
+PROGRESS     12.9s level=1 answer=false cand=897 tests=162 recNodes=0
+PROGRESS     12.9s level=1 start cand=898 (#835 of 4032, inOrb=4, excluded=3164, tests=162) recNodes=0
+PROGRESS     12.9s level=1 answer=false cand=898 tests=163 recNodes=0
+PROGRESS     12.9s level=1 start cand=899 (#836 of 4032, inOrb=4, excluded=3180, tests=163) recNodes=0
+PROGRESS     13.0s level=1 answer=false cand=899 tests=164 recNodes=0
+PROGRESS     13.0s level=1 start cand=900 (#837 of 4032, inOrb=4, excluded=3196, tests=164) recNodes=0
+PROGRESS     13.0s level=1 answer=false cand=900 tests=165 recNodes=0
+PROGRESS     13.0s level=1 start cand=901 (#838 of 4032, inOrb=4, excluded=3212, tests=165) recNodes=0
+PROGRESS     13.0s level=1 start cand=902 (#839 of 4032, inOrb=4, excluded=3228, tests=165) recNodes=0
+PROGRESS     13.0s level=1 answer=false cand=902 tests=166 recNodes=0
+PROGRESS     13.0s level=1 start cand=903 (#840 of 4032, inOrb=4, excluded=3244, tests=166) recNodes=0
+PROGRESS     13.0s level=1 answer=false cand=903 tests=167 recNodes=0
+PROGRESS     13.1s level=1 start cand=904 (#841 of 4032, inOrb=4, excluded=3260, tests=167) recNodes=0
+PROGRESS     13.1s level=1 answer=false cand=904 tests=168 recNodes=0
+PROGRESS     13.1s level=1 start cand=905 (#842 of 4032, inOrb=4, excluded=3276, tests=168) recNodes=0
+PROGRESS     13.1s level=1 answer=false cand=905 tests=169 recNodes=0
+PROGRESS     13.1s level=1 start cand=906 (#843 of 4032, inOrb=4, excluded=3292, tests=169) recNodes=0
+PROGRESS     13.1s level=1 answer=false cand=906 tests=170 recNodes=0
+PROGRESS     13.1s level=1 start cand=907 (#844 of 4032, inOrb=4, excluded=3308, tests=170) recNodes=0
+PROGRESS     13.1s level=1 start cand=908 (#845 of 4032, inOrb=4, excluded=3324, tests=170) recNodes=0
+PROGRESS     13.2s level=1 answer=false cand=908 tests=171 recNodes=0
+PROGRESS     13.2s level=1 start cand=909 (#846 of 4032, inOrb=4, excluded=3340, tests=171) recNodes=0
+PROGRESS     13.2s level=1 answer=false cand=909 tests=172 recNodes=0
+PROGRESS     13.2s level=1 start cand=910 (#847 of 4032, inOrb=4, excluded=3356, tests=172) recNodes=0
+PROGRESS     13.2s level=1 start cand=911 (#848 of 4032, inOrb=4, excluded=3372, tests=172) recNodes=0
+PROGRESS     13.2s level=1 answer=false cand=911 tests=173 recNodes=0
+PROGRESS     13.2s level=1 start cand=960 (#897 of 4032, inOrb=4, excluded=3388, tests=173) recNodes=0
+PROGRESS     13.2s level=1 answer=false cand=960 tests=174 recNodes=0
+PROGRESS     13.2s level=1 start cand=961 (#898 of 4032, inOrb=4, excluded=3404, tests=174) recNodes=0
+PROGRESS     13.3s level=1 answer=false cand=961 tests=175 recNodes=0
+PROGRESS     13.3s level=1 start cand=962 (#899 of 4032, inOrb=4, excluded=3420, tests=175) recNodes=0
+PROGRESS     13.3s level=1 answer=false cand=962 tests=176 recNodes=0
+PROGRESS     13.3s level=1 start cand=963 (#900 of 4032, inOrb=4, excluded=3436, tests=176) recNodes=0
+PROGRESS     13.3s level=1 answer=false cand=963 tests=177 recNodes=0
+PROGRESS     13.3s level=1 start cand=964 (#901 of 4032, inOrb=4, excluded=3452, tests=177) recNodes=0
+PROGRESS     13.3s level=1 start cand=965 (#902 of 4032, inOrb=4, excluded=3468, tests=177) recNodes=0
+PROGRESS     13.3s level=1 answer=false cand=965 tests=178 recNodes=0
+PROGRESS     13.4s level=1 start cand=966 (#903 of 4032, inOrb=4, excluded=3484, tests=178) recNodes=0
+PROGRESS     13.4s level=1 answer=false cand=966 tests=179 recNodes=0
+PROGRESS     13.4s level=1 start cand=967 (#904 of 4032, inOrb=4, excluded=3500, tests=179) recNodes=0
+PROGRESS     13.4s level=1 start cand=968 (#905 of 4032, inOrb=4, excluded=3516, tests=179) recNodes=0
+PROGRESS     13.4s level=1 start cand=969 (#906 of 4032, inOrb=4, excluded=3532, tests=179) recNodes=0
+PROGRESS     13.4s level=1 answer=false cand=969 tests=180 recNodes=0
+PROGRESS     13.4s level=1 start cand=970 (#907 of 4032, inOrb=4, excluded=3548, tests=180) recNodes=0
+PROGRESS     13.4s level=1 answer=false cand=970 tests=181 recNodes=0
+PROGRESS     13.4s level=1 start cand=971 (#908 of 4032, inOrb=4, excluded=3564, tests=181) recNodes=0
+PROGRESS     13.4s level=1 start cand=972 (#909 of 4032, inOrb=4, excluded=3580, tests=181) recNodes=0
+PROGRESS     13.5s level=1 answer=false cand=972 tests=182 recNodes=0
+PROGRESS     13.5s level=1 start cand=973 (#910 of 4032, inOrb=4, excluded=3596, tests=182) recNodes=0
+PROGRESS     13.5s level=1 answer=false cand=973 tests=183 recNodes=0
+PROGRESS     13.5s level=1 start cand=974 (#911 of 4032, inOrb=4, excluded=3612, tests=183) recNodes=0
+PROGRESS     13.5s level=1 answer=false cand=974 tests=184 recNodes=0
+PROGRESS     13.5s level=1 start cand=975 (#912 of 4032, inOrb=4, excluded=3628, tests=184) recNodes=0
+PROGRESS     13.5s level=1 answer=false cand=975 tests=185 recNodes=0
+PROGRESS     13.5s level=1 start cand=1024 (#961 of 4032, inOrb=4, excluded=3644, tests=185) recNodes=0
+PROGRESS     13.5s level=1 start cand=1025 (#962 of 4032, inOrb=4, excluded=3648, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1026 (#963 of 4032, inOrb=4, excluded=3652, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1027 (#964 of 4032, inOrb=4, excluded=3656, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1028 (#965 of 4032, inOrb=4, excluded=3660, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1029 (#966 of 4032, inOrb=4, excluded=3664, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1030 (#967 of 4032, inOrb=4, excluded=3668, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1031 (#968 of 4032, inOrb=4, excluded=3672, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1032 (#969 of 4032, inOrb=4, excluded=3676, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1033 (#970 of 4032, inOrb=4, excluded=3680, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1034 (#971 of 4032, inOrb=4, excluded=3684, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1035 (#972 of 4032, inOrb=4, excluded=3688, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1036 (#973 of 4032, inOrb=4, excluded=3692, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1037 (#974 of 4032, inOrb=4, excluded=3696, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1038 (#975 of 4032, inOrb=4, excluded=3700, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1039 (#976 of 4032, inOrb=4, excluded=3704, tests=185) recNodes=0
+PROGRESS     13.6s level=1 start cand=1088 (#1025 of 4032, inOrb=4, excluded=3708, tests=185) recNodes=0
+PROGRESS     16.3s level=1 answer=true cand=1088 tests=186 recNodes=0
+PROGRESS     16.3s level=1 start cand=1089 (#1026 of 4032, inOrb=8, excluded=3708, tests=186) recNodes=0
+PROGRESS     16.3s level=1 answer=false cand=1089 tests=187 recNodes=0
+PROGRESS     16.3s level=1 start cand=1090 (#1027 of 4032, inOrb=8, excluded=3712, tests=187) recNodes=0
+PROGRESS     16.3s level=1 start cand=1091 (#1028 of 4032, inOrb=8, excluded=3716, tests=187) recNodes=0
+PROGRESS     16.3s level=1 start cand=1092 (#1029 of 4032, inOrb=8, excluded=3720, tests=187) recNodes=0
+PROGRESS     16.3s level=1 answer=false cand=1092 tests=188 recNodes=0
+PROGRESS     16.3s level=1 start cand=1093 (#1030 of 4032, inOrb=8, excluded=3724, tests=188) recNodes=0
+PROGRESS     16.4s level=1 answer=false cand=1093 tests=189 recNodes=0
+PROGRESS     16.4s level=1 start cand=1094 (#1031 of 4032, inOrb=8, excluded=3728, tests=189) recNodes=0
+PROGRESS     16.4s level=1 start cand=1095 (#1032 of 4032, inOrb=8, excluded=3732, tests=189) recNodes=0
+PROGRESS     16.4s level=1 start cand=1096 (#1033 of 4032, inOrb=8, excluded=3736, tests=189) recNodes=0
+PROGRESS     16.4s level=1 answer=false cand=1096 tests=190 recNodes=0
+PROGRESS     16.4s level=1 start cand=1097 (#1034 of 4032, inOrb=8, excluded=3740, tests=190) recNodes=0
+PROGRESS     16.4s level=1 answer=false cand=1097 tests=191 recNodes=0
+PROGRESS     16.4s level=1 start cand=1098 (#1035 of 4032, inOrb=8, excluded=3744, tests=191) recNodes=0
+PROGRESS     16.4s level=1 answer=false cand=1098 tests=192 recNodes=0
+PROGRESS     16.4s level=1 start cand=1099 (#1036 of 4032, inOrb=8, excluded=3748, tests=192) recNodes=0
+PROGRESS     16.5s level=1 answer=false cand=1099 tests=193 recNodes=0
+PROGRESS     16.5s level=1 start cand=1100 (#1037 of 4032, inOrb=8, excluded=3752, tests=193) recNodes=0
+PROGRESS     16.5s level=1 answer=false cand=1100 tests=194 recNodes=0
+PROGRESS     16.5s level=1 start cand=1101 (#1038 of 4032, inOrb=8, excluded=3756, tests=194) recNodes=0
+PROGRESS     16.5s level=1 answer=false cand=1101 tests=195 recNodes=0
+PROGRESS     16.5s level=1 start cand=1102 (#1039 of 4032, inOrb=8, excluded=3760, tests=195) recNodes=0
+PROGRESS     16.5s level=1 answer=false cand=1102 tests=196 recNodes=0
+PROGRESS     16.6s level=1 start cand=1103 (#1040 of 4032, inOrb=8, excluded=3764, tests=196) recNodes=0
+PROGRESS     16.6s level=1 answer=false cand=1103 tests=197 recNodes=0
+PROGRESS     16.6s level=1 start cand=2048 (#1985 of 4032, inOrb=8, excluded=3768, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2049 (#1986 of 4032, inOrb=8, excluded=3772, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2050 (#1987 of 4032, inOrb=8, excluded=3776, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2051 (#1988 of 4032, inOrb=8, excluded=3780, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2052 (#1989 of 4032, inOrb=8, excluded=3784, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2053 (#1990 of 4032, inOrb=8, excluded=3788, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2054 (#1991 of 4032, inOrb=8, excluded=3792, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2055 (#1992 of 4032, inOrb=8, excluded=3796, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2056 (#1993 of 4032, inOrb=8, excluded=3800, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2057 (#1994 of 4032, inOrb=8, excluded=3804, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2058 (#1995 of 4032, inOrb=8, excluded=3808, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2059 (#1996 of 4032, inOrb=8, excluded=3812, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2060 (#1997 of 4032, inOrb=8, excluded=3816, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2061 (#1998 of 4032, inOrb=8, excluded=3820, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2062 (#1999 of 4032, inOrb=8, excluded=3824, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2063 (#2000 of 4032, inOrb=8, excluded=3828, tests=197) recNodes=0
+PROGRESS     16.6s level=1 start cand=2112 (#2049 of 4032, inOrb=8, excluded=3832, tests=197) recNodes=0
+PROGRESS     19.2s level=1 answer=true cand=2112 tests=198 recNodes=0
+PROGRESS     19.2s level=1 start cand=2113 (#2050 of 4032, inOrb=16, excluded=3832, tests=198) recNodes=0
+PROGRESS     19.2s level=1 answer=false cand=2113 tests=199 recNodes=0
+PROGRESS     19.2s level=1 start cand=2114 (#2051 of 4032, inOrb=16, excluded=3840, tests=199) recNodes=0
+PROGRESS     19.2s level=1 start cand=2115 (#2052 of 4032, inOrb=16, excluded=3848, tests=199) recNodes=0
+PROGRESS     19.2s level=1 start cand=2116 (#2053 of 4032, inOrb=16, excluded=3856, tests=199) recNodes=0
+PROGRESS     19.2s level=1 answer=false cand=2116 tests=200 recNodes=0
+PROGRESS     19.2s level=1 start cand=2117 (#2054 of 4032, inOrb=16, excluded=3864, tests=200) recNodes=0
+PROGRESS     19.3s level=1 answer=false cand=2117 tests=201 recNodes=0
+PROGRESS     19.3s level=1 start cand=2118 (#2055 of 4032, inOrb=16, excluded=3872, tests=201) recNodes=0
+PROGRESS     19.3s level=1 start cand=2119 (#2056 of 4032, inOrb=16, excluded=3880, tests=201) recNodes=0
+PROGRESS     19.3s level=1 start cand=2120 (#2057 of 4032, inOrb=16, excluded=3888, tests=201) recNodes=0
+PROGRESS     19.3s level=1 answer=false cand=2120 tests=202 recNodes=0
+PROGRESS     19.3s level=1 start cand=2121 (#2058 of 4032, inOrb=16, excluded=3896, tests=202) recNodes=0
+PROGRESS     19.3s level=1 answer=false cand=2121 tests=203 recNodes=0
+PROGRESS     19.3s level=1 start cand=2122 (#2059 of 4032, inOrb=16, excluded=3904, tests=203) recNodes=0
+PROGRESS     19.3s level=1 answer=false cand=2122 tests=204 recNodes=0
+PROGRESS     19.4s level=1 start cand=2123 (#2060 of 4032, inOrb=16, excluded=3912, tests=204) recNodes=0
+PROGRESS     19.4s level=1 answer=false cand=2123 tests=205 recNodes=0
+PROGRESS     19.4s level=1 start cand=2124 (#2061 of 4032, inOrb=16, excluded=3920, tests=205) recNodes=0
+PROGRESS     19.4s level=1 answer=false cand=2124 tests=206 recNodes=0
+PROGRESS     19.4s level=1 start cand=2125 (#2062 of 4032, inOrb=16, excluded=3928, tests=206) recNodes=0
+PROGRESS     19.4s level=1 answer=false cand=2125 tests=207 recNodes=0
+PROGRESS     19.4s level=1 start cand=2126 (#2063 of 4032, inOrb=16, excluded=3936, tests=207) recNodes=0
+PROGRESS     19.5s level=1 answer=false cand=2126 tests=208 recNodes=0
+PROGRESS     19.5s level=1 start cand=2127 (#2064 of 4032, inOrb=16, excluded=3944, tests=208) recNodes=0
+PROGRESS     19.5s level=1 answer=false cand=2127 tests=209 recNodes=0
+PROGRESS     19.5s level=1 start cand=3072 (#3009 of 4032, inOrb=16, excluded=3952, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3073 (#3010 of 4032, inOrb=16, excluded=3956, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3074 (#3011 of 4032, inOrb=16, excluded=3960, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3075 (#3012 of 4032, inOrb=16, excluded=3964, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3076 (#3013 of 4032, inOrb=16, excluded=3968, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3077 (#3014 of 4032, inOrb=16, excluded=3972, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3078 (#3015 of 4032, inOrb=16, excluded=3976, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3079 (#3016 of 4032, inOrb=16, excluded=3980, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3080 (#3017 of 4032, inOrb=16, excluded=3984, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3081 (#3018 of 4032, inOrb=16, excluded=3988, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3082 (#3019 of 4032, inOrb=16, excluded=3992, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3083 (#3020 of 4032, inOrb=16, excluded=3996, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3084 (#3021 of 4032, inOrb=16, excluded=4000, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3085 (#3022 of 4032, inOrb=16, excluded=4004, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3086 (#3023 of 4032, inOrb=16, excluded=4008, tests=209) recNodes=0
+PROGRESS     19.5s level=1 start cand=3087 (#3024 of 4032, inOrb=16, excluded=4012, tests=209) recNodes=0
+PROGRESS     19.5s level=0 start cand=4097 (#2 of 192, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS     19.6s level=0 answer=false cand=4097 tests=1 recNodes=1
+PROGRESS     19.6s level=0 answer=false cand=4097 tests=2 recNodes=1
+PROGRESS     19.7s level=0 answer=false cand=4097 tests=3 recNodes=1
+PROGRESS     19.7s level=0 answer=false cand=4097 tests=4 recNodes=1
+PROGRESS     19.8s level=0 answer=false cand=4097 tests=5 recNodes=1
+PROGRESS     19.8s level=0 answer=false cand=4097 tests=6 recNodes=1
+PROGRESS     19.8s level=0 answer=false cand=4097 tests=7 recNodes=1
+PROGRESS     19.8s level=0 answer=false cand=4097 tests=8 recNodes=1
+PROGRESS     21.2s level=0 start cand=4098 (#3 of 192, inOrb=1, excluded=4, tests=8) recNodes=1
+PROGRESS     21.3s level=0 answer=false cand=4098 tests=9 recNodes=2
+PROGRESS     21.3s level=0 answer=false cand=4098 tests=10 recNodes=2
+PROGRESS     21.3s level=0 answer=false cand=4098 tests=11 recNodes=2
+PROGRESS     21.4s level=0 answer=false cand=4098 tests=12 recNodes=2
+PROGRESS     21.4s level=0 answer=false cand=4098 tests=13 recNodes=2
+PROGRESS     21.4s level=0 answer=false cand=4098 tests=14 recNodes=2
+PROGRESS     21.4s level=0 answer=false cand=4098 tests=15 recNodes=2
+PROGRESS     21.5s level=0 answer=false cand=4098 tests=16 recNodes=2
+PROGRESS     22.1s level=0 start cand=4099 (#4 of 192, inOrb=1, excluded=8, tests=16) recNodes=2
+PROGRESS     22.2s level=0 answer=false cand=4099 tests=17 recNodes=3
+PROGRESS     22.2s level=0 answer=false cand=4099 tests=18 recNodes=3
+PROGRESS     22.2s level=0 answer=false cand=4099 tests=19 recNodes=3
+PROGRESS     22.3s level=0 answer=false cand=4099 tests=20 recNodes=3
+PROGRESS     22.3s level=0 answer=false cand=4099 tests=21 recNodes=3
+PROGRESS     22.3s level=0 answer=false cand=4099 tests=22 recNodes=3
+PROGRESS     22.4s level=0 answer=false cand=4099 tests=23 recNodes=3
+PROGRESS     22.4s level=0 answer=false cand=4099 tests=24 recNodes=3
+PROGRESS     23.0s level=0 start cand=4100 (#5 of 192, inOrb=1, excluded=12, tests=24) recNodes=3
+PROGRESS     23.1s level=0 answer=false cand=4100 tests=25 recNodes=4
+PROGRESS     23.1s level=0 answer=false cand=4100 tests=26 recNodes=4
+PROGRESS     23.1s level=0 answer=false cand=4100 tests=27 recNodes=4
+PROGRESS     23.2s level=0 answer=false cand=4100 tests=28 recNodes=4
+PROGRESS     23.2s level=0 answer=false cand=4100 tests=29 recNodes=4
+PROGRESS     23.2s level=0 answer=false cand=4100 tests=30 recNodes=4
+PROGRESS     23.3s level=0 answer=false cand=4100 tests=31 recNodes=4
+PROGRESS     23.3s level=0 answer=false cand=4100 tests=32 recNodes=4
+PROGRESS     23.9s level=0 start cand=4101 (#6 of 192, inOrb=1, excluded=16, tests=32) recNodes=4
+PROGRESS     23.9s level=0 answer=false cand=4101 tests=33 recNodes=5
+PROGRESS     24.0s level=0 answer=false cand=4101 tests=34 recNodes=5
+PROGRESS     24.0s level=0 answer=false cand=4101 tests=35 recNodes=5
+PROGRESS     24.0s level=0 answer=false cand=4101 tests=36 recNodes=5
+PROGRESS     24.1s level=0 answer=false cand=4101 tests=37 recNodes=5
+PROGRESS     24.1s level=0 answer=false cand=4101 tests=38 recNodes=5
+PROGRESS     24.1s level=0 answer=false cand=4101 tests=39 recNodes=5
+PROGRESS     24.2s level=0 answer=false cand=4101 tests=40 recNodes=5
+PROGRESS     24.8s level=0 start cand=4102 (#7 of 192, inOrb=1, excluded=20, tests=40) recNodes=5
+PROGRESS     24.9s level=0 answer=false cand=4102 tests=41 recNodes=6
+PROGRESS     24.9s level=0 answer=false cand=4102 tests=42 recNodes=6
+PROGRESS     25.0s level=0 answer=false cand=4102 tests=43 recNodes=6
+PROGRESS     25.0s level=0 answer=false cand=4102 tests=44 recNodes=6
+PROGRESS     25.0s level=0 answer=false cand=4102 tests=45 recNodes=6
+PROGRESS     25.1s level=0 answer=false cand=4102 tests=46 recNodes=6
+PROGRESS     25.1s level=0 answer=false cand=4102 tests=47 recNodes=6
+PROGRESS     25.1s level=0 answer=false cand=4102 tests=48 recNodes=6
+PROGRESS     25.8s level=0 start cand=4103 (#8 of 192, inOrb=1, excluded=24, tests=48) recNodes=6
+PROGRESS     25.8s level=0 answer=false cand=4103 tests=49 recNodes=7
+PROGRESS     25.9s level=0 answer=false cand=4103 tests=50 recNodes=7
+PROGRESS     25.9s level=0 answer=false cand=4103 tests=51 recNodes=7
+PROGRESS     25.9s level=0 answer=false cand=4103 tests=52 recNodes=7
+PROGRESS     26.0s level=0 answer=false cand=4103 tests=53 recNodes=7
+PROGRESS     26.0s level=0 answer=false cand=4103 tests=54 recNodes=7
+PROGRESS     26.0s level=0 answer=false cand=4103 tests=55 recNodes=7
+PROGRESS     26.1s level=0 answer=false cand=4103 tests=56 recNodes=7
+PROGRESS     26.7s level=0 answer=false cand=4103 tests=57 recNodes=7
+PROGRESS     26.8s level=0 answer=false cand=4103 tests=58 recNodes=7
+PROGRESS     26.8s level=0 answer=false cand=4103 tests=59 recNodes=7
+PROGRESS     26.9s level=0 answer=false cand=4103 tests=60 recNodes=7
+PROGRESS     26.9s level=0 answer=false cand=4103 tests=61 recNodes=7
+PROGRESS     27.0s level=0 answer=false cand=4103 tests=62 recNodes=7
+PROGRESS     27.0s level=0 answer=false cand=4103 tests=63 recNodes=7
+PROGRESS     27.0s level=0 answer=false cand=4103 tests=64 recNodes=7
+PROGRESS     27.1s level=0 answer=false cand=4103 tests=65 recNodes=7
+PROGRESS     27.1s level=0 answer=false cand=4103 tests=66 recNodes=7
+PROGRESS     27.1s level=0 answer=false cand=4103 tests=67 recNodes=7
+PROGRESS     27.2s level=0 answer=false cand=4103 tests=68 recNodes=7
+PROGRESS     27.2s level=0 answer=false cand=4103 tests=69 recNodes=7
+PROGRESS     27.2s level=0 answer=false cand=4103 tests=70 recNodes=7
+PROGRESS     27.3s level=0 answer=false cand=4103 tests=71 recNodes=7
+PROGRESS     27.4s level=0 answer=false cand=4103 tests=72 recNodes=7
+PROGRESS     27.4s level=0 answer=false cand=4103 tests=73 recNodes=7
+PROGRESS     27.4s level=0 answer=false cand=4103 tests=74 recNodes=7
+PROGRESS     27.5s level=0 answer=false cand=4103 tests=75 recNodes=7
+PROGRESS     27.5s level=0 answer=false cand=4103 tests=76 recNodes=7
+PROGRESS     27.5s level=0 answer=false cand=4103 tests=77 recNodes=7
+PROGRESS     27.6s level=0 answer=false cand=4103 tests=78 recNodes=7
+PROGRESS     27.6s level=0 answer=false cand=4103 tests=79 recNodes=7
+PROGRESS     27.6s level=0 answer=false cand=4103 tests=80 recNodes=7
+PROGRESS     27.7s level=0 answer=false cand=4103 tests=81 recNodes=7
+PROGRESS     27.7s level=0 answer=false cand=4103 tests=82 recNodes=7
+PROGRESS     27.7s level=0 answer=false cand=4103 tests=83 recNodes=7
+PROGRESS     27.8s level=0 answer=false cand=4103 tests=84 recNodes=7
+PROGRESS     27.8s level=0 answer=false cand=4103 tests=85 recNodes=7
+PROGRESS     27.9s level=0 answer=false cand=4103 tests=86 recNodes=7
+PROGRESS     27.9s level=0 answer=false cand=4103 tests=87 recNodes=7
+PROGRESS     28.0s level=0 answer=false cand=4103 tests=88 recNodes=7
+PROGRESS     28.0s level=0 answer=false cand=4103 tests=89 recNodes=7
+PROGRESS     28.0s level=0 answer=false cand=4103 tests=90 recNodes=7
+PROGRESS     28.1s level=0 answer=false cand=4103 tests=91 recNodes=7
+PROGRESS     28.1s level=0 answer=false cand=4103 tests=92 recNodes=7
+PROGRESS     28.1s level=0 answer=false cand=4103 tests=93 recNodes=7
+PROGRESS     28.2s level=0 answer=false cand=4103 tests=94 recNodes=7
+PROGRESS     28.2s level=0 answer=false cand=4103 tests=95 recNodes=7
+PROGRESS     28.3s level=0 answer=false cand=4103 tests=96 recNodes=7
+PROGRESS     28.3s level=0 answer=false cand=4103 tests=97 recNodes=7
+PROGRESS     28.4s level=0 answer=false cand=4103 tests=98 recNodes=7
+PROGRESS     28.4s level=0 answer=false cand=4103 tests=99 recNodes=7
+PROGRESS     28.4s level=0 answer=false cand=4103 tests=100 recNodes=7
+PROGRESS     28.4s level=0 answer=false cand=4103 tests=101 recNodes=7
+PROGRESS     28.5s level=0 answer=false cand=4103 tests=102 recNodes=7
+PROGRESS     28.5s level=0 answer=false cand=4103 tests=103 recNodes=7
+PROGRESS     28.6s level=0 answer=false cand=4103 tests=104 recNodes=7
+PROGRESS     28.6s level=0 answer=false cand=4103 tests=105 recNodes=7
+PROGRESS     28.6s level=0 answer=false cand=4103 tests=106 recNodes=7
+PROGRESS     28.7s level=0 answer=false cand=4103 tests=107 recNodes=7
+PROGRESS     28.7s level=0 answer=false cand=4103 tests=108 recNodes=7
+PROGRESS     28.7s level=0 answer=false cand=4103 tests=109 recNodes=7
+PROGRESS     28.8s level=0 answer=false cand=4103 tests=110 recNodes=7
+PROGRESS     28.8s level=0 answer=false cand=4103 tests=111 recNodes=7
+PROGRESS     28.8s level=0 answer=false cand=4103 tests=112 recNodes=7
+PROGRESS     28.9s level=0 answer=false cand=4103 tests=113 recNodes=7
+PROGRESS     28.9s level=0 answer=false cand=4103 tests=114 recNodes=7
+PROGRESS     28.9s level=0 answer=false cand=4103 tests=115 recNodes=7
+PROGRESS     28.9s level=0 answer=false cand=4103 tests=116 recNodes=7
+PROGRESS     28.9s level=0 answer=false cand=4103 tests=117 recNodes=7
+PROGRESS     29.0s level=0 answer=false cand=4103 tests=118 recNodes=7
+PROGRESS     29.0s level=0 answer=false cand=4103 tests=119 recNodes=7
+PROGRESS     29.0s level=0 answer=false cand=4103 tests=120 recNodes=7
+PROGRESS     29.1s level=0 answer=false cand=4103 tests=121 recNodes=7
+PROGRESS     29.1s level=0 answer=false cand=4103 tests=122 recNodes=7
+PROGRESS     29.1s level=0 answer=false cand=4103 tests=123 recNodes=7
+PROGRESS     29.1s level=0 answer=false cand=4103 tests=124 recNodes=7
+PROGRESS     29.2s level=0 answer=false cand=4103 tests=125 recNodes=7
+PROGRESS     29.2s level=0 answer=false cand=4103 tests=126 recNodes=7
+PROGRESS     29.2s level=0 answer=false cand=4103 tests=127 recNodes=7
+PROGRESS     29.2s level=0 answer=false cand=4103 tests=128 recNodes=7
+PROGRESS     29.3s level=0 answer=false cand=4103 tests=129 recNodes=7
+PROGRESS     29.3s level=0 answer=false cand=4103 tests=130 recNodes=7
+PROGRESS     29.3s level=0 answer=false cand=4103 tests=131 recNodes=7
+PROGRESS     29.3s level=0 answer=false cand=4103 tests=132 recNodes=7
+PROGRESS     29.4s level=0 answer=false cand=4103 tests=133 recNodes=7
+PROGRESS     29.4s level=0 answer=false cand=4103 tests=134 recNodes=7
+PROGRESS     29.4s level=0 answer=false cand=4103 tests=135 recNodes=7
+PROGRESS     29.5s level=0 answer=false cand=4103 tests=136 recNodes=7
+PROGRESS     29.5s level=0 answer=false cand=4103 tests=137 recNodes=7
+PROGRESS     29.5s level=0 answer=false cand=4103 tests=138 recNodes=7
+PROGRESS     29.5s level=0 answer=false cand=4103 tests=139 recNodes=7
+PROGRESS     29.6s level=0 answer=false cand=4103 tests=140 recNodes=7
+PROGRESS     29.6s level=0 answer=false cand=4103 tests=141 recNodes=7
+PROGRESS     29.6s level=0 answer=false cand=4103 tests=142 recNodes=7
+PROGRESS     29.6s level=0 answer=false cand=4103 tests=143 recNodes=7
+PROGRESS     29.7s level=0 answer=false cand=4103 tests=144 recNodes=7
+PROGRESS     29.7s level=0 answer=false cand=4103 tests=145 recNodes=7
+PROGRESS     29.7s level=0 answer=false cand=4103 tests=146 recNodes=7
+PROGRESS     29.7s level=0 answer=false cand=4103 tests=147 recNodes=7
+PROGRESS     29.8s level=0 answer=false cand=4103 tests=148 recNodes=7
+PROGRESS     29.8s level=0 answer=false cand=4103 tests=149 recNodes=7
+PROGRESS     29.8s level=0 answer=false cand=4103 tests=150 recNodes=7
+PROGRESS     29.8s level=0 answer=false cand=4103 tests=151 recNodes=7
+PROGRESS     29.9s level=0 answer=false cand=4103 tests=152 recNodes=7
+PROGRESS     29.9s level=0 answer=false cand=4103 tests=153 recNodes=7
+PROGRESS     29.9s level=0 answer=false cand=4103 tests=154 recNodes=7
+PROGRESS     29.9s level=0 answer=false cand=4103 tests=155 recNodes=7
+PROGRESS     30.0s level=0 answer=false cand=4103 tests=156 recNodes=7
+PROGRESS     30.0s level=0 answer=false cand=4103 tests=157 recNodes=7
+PROGRESS     30.0s level=0 answer=false cand=4103 tests=158 recNodes=7
+PROGRESS     30.0s level=0 answer=false cand=4103 tests=159 recNodes=7
+PROGRESS     30.1s level=0 answer=false cand=4103 tests=160 recNodes=7
+PROGRESS     30.1s level=0 answer=false cand=4103 tests=161 recNodes=7
+PROGRESS     30.1s level=0 answer=false cand=4103 tests=162 recNodes=7
+PROGRESS     30.2s level=0 answer=false cand=4103 tests=163 recNodes=7
+PROGRESS     30.2s level=0 answer=false cand=4103 tests=164 recNodes=7
+PROGRESS     30.2s level=0 answer=false cand=4103 tests=165 recNodes=7
+PROGRESS     30.2s level=0 answer=false cand=4103 tests=166 recNodes=7
+PROGRESS     30.3s level=0 answer=false cand=4103 tests=167 recNodes=7
+PROGRESS     30.3s level=0 answer=false cand=4103 tests=168 recNodes=7
+PROGRESS     30.3s level=0 answer=false cand=4103 tests=169 recNodes=7
+PROGRESS     30.3s level=0 answer=false cand=4103 tests=170 recNodes=7
+PROGRESS     30.4s level=0 answer=false cand=4103 tests=171 recNodes=7
+PROGRESS     30.4s level=0 answer=false cand=4103 tests=172 recNodes=7
+PROGRESS     30.4s level=0 answer=false cand=4103 tests=173 recNodes=7
+PROGRESS     30.5s level=0 answer=false cand=4103 tests=174 recNodes=7
+PROGRESS     30.5s level=0 answer=false cand=4103 tests=175 recNodes=7
+PROGRESS     30.5s level=0 answer=false cand=4103 tests=176 recNodes=7
+PROGRESS     30.5s level=0 answer=false cand=4103 tests=177 recNodes=7
+PROGRESS     30.6s level=0 answer=false cand=4103 tests=178 recNodes=7
+PROGRESS     30.6s level=0 answer=false cand=4103 tests=179 recNodes=7
+PROGRESS     30.6s level=0 answer=false cand=4103 tests=180 recNodes=7
+PROGRESS     30.6s level=0 answer=false cand=4103 tests=181 recNodes=7
+PROGRESS     30.6s level=0 answer=false cand=4103 tests=182 recNodes=7
+PROGRESS     30.7s level=0 answer=false cand=4103 tests=183 recNodes=7
+PROGRESS     30.7s level=0 answer=false cand=4103 tests=184 recNodes=7
+PROGRESS     30.7s level=0 answer=false cand=4103 tests=185 recNodes=7
+PROGRESS     30.7s level=0 answer=false cand=4103 tests=186 recNodes=7
+PROGRESS     30.8s level=0 answer=false cand=4103 tests=187 recNodes=7
+PROGRESS     30.8s level=0 answer=false cand=4103 tests=188 recNodes=7
+PROGRESS     30.8s level=0 answer=false cand=4103 tests=189 recNodes=7
+PROGRESS     30.9s level=0 answer=false cand=4103 tests=190 recNodes=7
+PROGRESS     30.9s level=0 answer=false cand=4103 tests=191 recNodes=7
+PROGRESS     30.9s level=0 answer=false cand=4103 tests=192 recNodes=7
+PROGRESS     30.9s level=0 answer=false cand=4103 tests=193 recNodes=7
+PROGRESS     31.0s level=0 answer=false cand=4103 tests=194 recNodes=7
+PROGRESS     31.0s level=0 answer=false cand=4103 tests=195 recNodes=7
+PROGRESS     31.0s level=0 answer=false cand=4103 tests=196 recNodes=7
+PROGRESS     31.0s level=0 answer=false cand=4103 tests=197 recNodes=7
+PROGRESS     31.1s level=0 answer=false cand=4103 tests=198 recNodes=7
+PROGRESS     31.1s level=0 answer=false cand=4103 tests=199 recNodes=7
+PROGRESS     31.1s level=0 answer=false cand=4103 tests=200 recNodes=7
+PROGRESS     31.1s level=0 answer=false cand=4103 tests=201 recNodes=7
+PROGRESS     31.2s level=0 answer=false cand=4103 tests=202 recNodes=7
+PROGRESS     31.2s level=0 answer=false cand=4103 tests=203 recNodes=7
+PROGRESS     31.2s level=0 answer=false cand=4103 tests=204 recNodes=7
+PROGRESS     31.3s level=0 answer=false cand=4103 tests=205 recNodes=7
+PROGRESS     31.3s level=0 answer=false cand=4103 tests=206 recNodes=7
+PROGRESS     31.3s level=0 answer=false cand=4103 tests=207 recNodes=7
+PROGRESS     31.3s level=0 answer=false cand=4103 tests=208 recNodes=7
+PROGRESS     31.3s level=0 answer=false cand=4103 tests=209 recNodes=7
+PROGRESS     31.4s level=0 answer=false cand=4103 tests=210 recNodes=7
+PROGRESS     31.4s level=0 answer=false cand=4103 tests=211 recNodes=7
+PROGRESS     31.4s level=0 answer=false cand=4103 tests=212 recNodes=7
+PROGRESS     31.4s level=0 answer=false cand=4103 tests=213 recNodes=7
+PROGRESS     31.5s level=0 answer=false cand=4103 tests=214 recNodes=7
+PROGRESS     31.5s level=0 answer=false cand=4103 tests=215 recNodes=7
+PROGRESS     31.5s level=0 answer=false cand=4103 tests=216 recNodes=7
+PROGRESS     31.6s level=0 answer=false cand=4103 tests=217 recNodes=7
+PROGRESS     31.6s level=0 answer=false cand=4103 tests=218 recNodes=7
+PROGRESS     31.6s level=0 answer=false cand=4103 tests=219 recNodes=7
+PROGRESS     31.6s level=0 answer=false cand=4103 tests=220 recNodes=7
+PROGRESS     31.7s level=0 answer=false cand=4103 tests=221 recNodes=7
+PROGRESS     31.7s level=0 answer=false cand=4103 tests=222 recNodes=7
+PROGRESS     31.7s level=0 answer=false cand=4103 tests=223 recNodes=7
+PROGRESS     31.7s level=0 answer=false cand=4103 tests=224 recNodes=7
+PROGRESS     31.8s level=0 answer=false cand=4103 tests=225 recNodes=7
+PROGRESS     31.8s level=0 answer=false cand=4103 tests=226 recNodes=7
+PROGRESS     31.8s level=0 answer=false cand=4103 tests=227 recNodes=7
+PROGRESS     31.8s level=0 answer=false cand=4103 tests=228 recNodes=7
+PROGRESS     31.9s level=0 answer=false cand=4103 tests=229 recNodes=7
+PROGRESS     31.9s level=0 answer=false cand=4103 tests=230 recNodes=7
+PROGRESS     31.9s level=0 answer=false cand=4103 tests=231 recNodes=7
+PROGRESS     32.0s level=0 answer=false cand=4103 tests=232 recNodes=7
+PROGRESS     32.0s level=0 answer=false cand=4103 tests=233 recNodes=7
+PROGRESS     32.0s level=0 answer=false cand=4103 tests=234 recNodes=7
+PROGRESS     32.0s level=0 answer=false cand=4103 tests=235 recNodes=7
+PROGRESS     32.0s level=0 answer=false cand=4103 tests=236 recNodes=7
+PROGRESS     32.1s level=0 answer=false cand=4103 tests=237 recNodes=7
+PROGRESS     32.1s level=0 answer=false cand=4103 tests=238 recNodes=7
+PROGRESS     32.1s level=0 answer=false cand=4103 tests=239 recNodes=7
+PROGRESS     32.1s level=0 answer=false cand=4103 tests=240 recNodes=7
+PROGRESS     32.2s level=0 answer=false cand=4103 tests=241 recNodes=7
+PROGRESS     32.2s level=0 answer=false cand=4103 tests=242 recNodes=7
+PROGRESS     32.2s level=0 answer=false cand=4103 tests=243 recNodes=7
+PROGRESS     32.2s level=0 answer=false cand=4103 tests=244 recNodes=7
+PROGRESS     32.3s level=0 answer=false cand=4103 tests=245 recNodes=7
+PROGRESS     32.3s level=0 answer=false cand=4103 tests=246 recNodes=7
+PROGRESS     32.3s level=0 answer=false cand=4103 tests=247 recNodes=7
+PROGRESS     32.4s level=0 answer=false cand=4103 tests=248 recNodes=7
+PROGRESS     32.4s level=0 answer=false cand=4103 tests=249 recNodes=7
+PROGRESS     32.4s level=0 answer=false cand=4103 tests=250 recNodes=7
+PROGRESS     32.4s level=0 answer=false cand=4103 tests=251 recNodes=7
+PROGRESS     32.5s level=0 answer=false cand=4103 tests=252 recNodes=7
+PROGRESS     32.5s level=0 answer=false cand=4103 tests=253 recNodes=7
+PROGRESS     32.5s level=0 answer=false cand=4103 tests=254 recNodes=7
+PROGRESS     32.5s level=0 answer=false cand=4103 tests=255 recNodes=7
+PROGRESS     32.6s level=0 answer=false cand=4103 tests=256 recNodes=7
+PROGRESS     32.6s level=0 answer=false cand=4103 tests=257 recNodes=7
+PROGRESS     32.6s level=0 answer=false cand=4103 tests=258 recNodes=7
+PROGRESS     32.6s level=0 answer=false cand=4103 tests=259 recNodes=7
+PROGRESS     32.6s level=0 answer=false cand=4103 tests=260 recNodes=7
+PROGRESS     32.7s level=0 answer=false cand=4103 tests=261 recNodes=7
+PROGRESS     32.7s level=0 answer=false cand=4103 tests=262 recNodes=7
+PROGRESS     32.7s level=0 answer=false cand=4103 tests=263 recNodes=7
+PROGRESS     32.8s level=0 answer=false cand=4103 tests=264 recNodes=7
+PROGRESS     32.8s level=0 answer=false cand=4103 tests=265 recNodes=7
+PROGRESS     32.8s level=0 answer=false cand=4103 tests=266 recNodes=7
+PROGRESS     32.8s level=0 answer=false cand=4103 tests=267 recNodes=7
+PROGRESS     32.9s level=0 answer=false cand=4103 tests=268 recNodes=7
+PROGRESS     32.9s level=0 answer=false cand=4103 tests=269 recNodes=7
+PROGRESS     32.9s level=0 answer=false cand=4103 tests=270 recNodes=7
+PROGRESS     32.9s level=0 answer=false cand=4103 tests=271 recNodes=7
+PROGRESS     33.0s level=0 answer=false cand=4103 tests=272 recNodes=7
+PROGRESS     33.0s level=0 answer=false cand=4103 tests=273 recNodes=7
+PROGRESS     33.0s level=0 answer=false cand=4103 tests=274 recNodes=7
+PROGRESS     33.6s level=0 answer=false cand=4103 tests=275 recNodes=7
+PROGRESS     33.7s level=0 answer=false cand=4103 tests=276 recNodes=7
+PROGRESS     33.7s level=0 answer=false cand=4103 tests=277 recNodes=7
+PROGRESS     33.7s level=0 answer=false cand=4103 tests=278 recNodes=7
+PROGRESS     33.7s level=0 answer=false cand=4103 tests=279 recNodes=7
+PROGRESS     33.7s level=0 answer=false cand=4103 tests=280 recNodes=7
+PROGRESS     33.8s level=0 answer=false cand=4103 tests=281 recNodes=7
+PROGRESS     33.8s level=0 answer=false cand=4103 tests=282 recNodes=7
+PROGRESS     33.8s level=0 answer=false cand=4103 tests=283 recNodes=7
+PROGRESS     33.8s level=0 answer=false cand=4103 tests=284 recNodes=7
+PROGRESS     33.9s level=0 answer=false cand=4103 tests=285 recNodes=7
+PROGRESS     34.5s level=0 answer=false cand=4103 tests=286 recNodes=7
+PROGRESS     34.5s level=0 answer=false cand=4103 tests=287 recNodes=7
+PROGRESS     34.5s level=0 answer=false cand=4103 tests=288 recNodes=7
+PROGRESS     34.6s level=0 answer=false cand=4103 tests=289 recNodes=7
+PROGRESS     34.6s level=0 answer=false cand=4103 tests=290 recNodes=7
+PROGRESS     34.6s level=0 answer=false cand=4103 tests=291 recNodes=7
+PROGRESS     34.6s level=0 answer=false cand=4103 tests=292 recNodes=7
+PROGRESS     34.7s level=0 answer=false cand=4103 tests=293 recNodes=7
+PROGRESS     34.7s level=0 answer=false cand=4103 tests=294 recNodes=7
+PROGRESS     34.7s level=0 answer=false cand=4103 tests=295 recNodes=7
+PROGRESS     34.7s level=0 answer=false cand=4103 tests=296 recNodes=7
+PROGRESS     35.3s level=0 start cand=4104 (#9 of 192, inOrb=1, excluded=28, tests=296) recNodes=7
+PROGRESS     35.4s level=0 answer=false cand=4104 tests=297 recNodes=8
+PROGRESS     35.4s level=0 answer=false cand=4104 tests=298 recNodes=8
+PROGRESS     35.4s level=0 answer=false cand=4104 tests=299 recNodes=8
+PROGRESS     35.4s level=0 answer=false cand=4104 tests=300 recNodes=8
+PROGRESS     35.5s level=0 answer=false cand=4104 tests=301 recNodes=8
+PROGRESS     35.5s level=0 answer=false cand=4104 tests=302 recNodes=8
+PROGRESS     35.5s level=0 answer=false cand=4104 tests=303 recNodes=8
+PROGRESS     35.6s level=0 answer=false cand=4104 tests=304 recNodes=8
+PROGRESS     36.3s level=0 answer=false cand=4104 tests=305 recNodes=8
+PROGRESS     36.3s level=0 answer=false cand=4104 tests=306 recNodes=8
+PROGRESS     36.3s level=0 answer=false cand=4104 tests=307 recNodes=8
+PROGRESS     36.4s level=0 answer=false cand=4104 tests=308 recNodes=8
+PROGRESS     36.4s level=0 answer=false cand=4104 tests=309 recNodes=8
+PROGRESS     36.4s level=0 answer=false cand=4104 tests=310 recNodes=8
+PROGRESS     36.4s level=0 answer=false cand=4104 tests=311 recNodes=8
+PROGRESS     36.5s level=0 answer=false cand=4104 tests=312 recNodes=8
+PROGRESS     36.5s level=0 answer=false cand=4104 tests=313 recNodes=8
+PROGRESS     36.5s level=0 answer=false cand=4104 tests=314 recNodes=8
+PROGRESS     36.6s level=0 answer=false cand=4104 tests=315 recNodes=8
+PROGRESS     36.6s level=0 answer=false cand=4104 tests=316 recNodes=8
+PROGRESS     36.6s level=0 answer=false cand=4104 tests=317 recNodes=8
+PROGRESS     36.7s level=0 answer=false cand=4104 tests=318 recNodes=8
+PROGRESS     36.7s level=0 answer=false cand=4104 tests=319 recNodes=8
+PROGRESS     36.8s level=0 answer=false cand=4104 tests=320 recNodes=8
+PROGRESS     36.8s level=0 answer=false cand=4104 tests=321 recNodes=8
+PROGRESS     36.8s level=0 answer=false cand=4104 tests=322 recNodes=8
+PROGRESS     36.9s level=0 answer=false cand=4104 tests=323 recNodes=8
+PROGRESS     36.9s level=0 answer=false cand=4104 tests=324 recNodes=8
+PROGRESS     36.9s level=0 answer=false cand=4104 tests=325 recNodes=8
+PROGRESS     36.9s level=0 answer=false cand=4104 tests=326 recNodes=8
+PROGRESS     37.0s level=0 answer=false cand=4104 tests=327 recNodes=8
+PROGRESS     37.0s level=0 answer=false cand=4104 tests=328 recNodes=8
+PROGRESS     37.0s level=0 answer=false cand=4104 tests=329 recNodes=8
+PROGRESS     37.0s level=0 answer=false cand=4104 tests=330 recNodes=8
+PROGRESS     37.1s level=0 answer=false cand=4104 tests=331 recNodes=8
+PROGRESS     37.1s level=0 answer=false cand=4104 tests=332 recNodes=8
+PROGRESS     37.1s level=0 answer=false cand=4104 tests=333 recNodes=8
+PROGRESS     37.1s level=0 answer=false cand=4104 tests=334 recNodes=8
+PROGRESS     37.2s level=0 answer=false cand=4104 tests=335 recNodes=8
+PROGRESS     37.2s level=0 answer=false cand=4104 tests=336 recNodes=8
+PROGRESS     37.2s level=0 answer=false cand=4104 tests=337 recNodes=8
+PROGRESS     37.2s level=0 answer=false cand=4104 tests=338 recNodes=8
+PROGRESS     37.3s level=0 answer=false cand=4104 tests=339 recNodes=8
+PROGRESS     37.3s level=0 answer=false cand=4104 tests=340 recNodes=8
+PROGRESS     37.3s level=0 answer=false cand=4104 tests=341 recNodes=8
+PROGRESS     37.3s level=0 answer=false cand=4104 tests=342 recNodes=8
+PROGRESS     37.4s level=0 answer=false cand=4104 tests=343 recNodes=8
+PROGRESS     37.4s level=0 answer=false cand=4104 tests=344 recNodes=8
+PROGRESS     37.4s level=0 answer=false cand=4104 tests=345 recNodes=8
+PROGRESS     37.5s level=0 answer=false cand=4104 tests=346 recNodes=8
+PROGRESS     37.5s level=0 answer=false cand=4104 tests=347 recNodes=8
+PROGRESS     37.5s level=0 answer=false cand=4104 tests=348 recNodes=8
+PROGRESS     37.5s level=0 answer=false cand=4104 tests=349 recNodes=8
+PROGRESS     37.6s level=0 answer=false cand=4104 tests=350 recNodes=8
+PROGRESS     37.6s level=0 answer=false cand=4104 tests=351 recNodes=8
+PROGRESS     37.6s level=0 answer=false cand=4104 tests=352 recNodes=8
+PROGRESS     37.6s level=0 answer=false cand=4104 tests=353 recNodes=8
+PROGRESS     37.7s level=0 answer=false cand=4104 tests=354 recNodes=8
+PROGRESS     37.7s level=0 answer=false cand=4104 tests=355 recNodes=8
+PROGRESS     37.7s level=0 answer=false cand=4104 tests=356 recNodes=8
+PROGRESS     37.7s level=0 answer=false cand=4104 tests=357 recNodes=8
+PROGRESS     37.8s level=0 answer=false cand=4104 tests=358 recNodes=8
+PROGRESS     37.8s level=0 answer=false cand=4104 tests=359 recNodes=8
+PROGRESS     37.8s level=0 answer=false cand=4104 tests=360 recNodes=8
+PROGRESS     37.9s level=0 answer=false cand=4104 tests=361 recNodes=8
+PROGRESS     37.9s level=0 answer=false cand=4104 tests=362 recNodes=8
+PROGRESS     37.9s level=0 answer=false cand=4104 tests=363 recNodes=8
+PROGRESS     37.9s level=0 answer=false cand=4104 tests=364 recNodes=8
+PROGRESS     38.0s level=0 answer=false cand=4104 tests=365 recNodes=8
+PROGRESS     38.0s level=0 answer=false cand=4104 tests=366 recNodes=8
+PROGRESS     38.0s level=0 answer=false cand=4104 tests=367 recNodes=8
+PROGRESS     38.0s level=0 answer=false cand=4104 tests=368 recNodes=8
+PROGRESS     38.1s level=0 answer=false cand=4104 tests=369 recNodes=8
+PROGRESS     38.1s level=0 answer=false cand=4104 tests=370 recNodes=8
+PROGRESS     38.1s level=0 answer=false cand=4104 tests=371 recNodes=8
+PROGRESS     38.2s level=0 answer=false cand=4104 tests=372 recNodes=8
+PROGRESS     38.2s level=0 answer=false cand=4104 tests=373 recNodes=8
+PROGRESS     38.2s level=0 answer=false cand=4104 tests=374 recNodes=8
+PROGRESS     38.2s level=0 answer=false cand=4104 tests=375 recNodes=8
+PROGRESS     38.2s level=0 answer=false cand=4104 tests=376 recNodes=8
+PROGRESS     38.3s level=0 answer=false cand=4104 tests=377 recNodes=8
+PROGRESS     38.3s level=0 answer=false cand=4104 tests=378 recNodes=8
+PROGRESS     38.3s level=0 answer=false cand=4104 tests=379 recNodes=8
+PROGRESS     38.3s level=0 answer=false cand=4104 tests=380 recNodes=8
+PROGRESS     38.4s level=0 answer=false cand=4104 tests=381 recNodes=8
+PROGRESS     38.4s level=0 answer=false cand=4104 tests=382 recNodes=8
+PROGRESS     38.4s level=0 answer=false cand=4104 tests=383 recNodes=8
+PROGRESS     38.4s level=0 answer=false cand=4104 tests=384 recNodes=8
+PROGRESS     38.5s level=0 answer=false cand=4104 tests=385 recNodes=8
+PROGRESS     38.5s level=0 answer=false cand=4104 tests=386 recNodes=8
+PROGRESS     38.5s level=0 answer=false cand=4104 tests=387 recNodes=8
+PROGRESS     38.6s level=0 answer=false cand=4104 tests=388 recNodes=8
+PROGRESS     38.6s level=0 answer=false cand=4104 tests=389 recNodes=8
+PROGRESS     38.6s level=0 answer=false cand=4104 tests=390 recNodes=8
+PROGRESS     38.6s level=0 answer=false cand=4104 tests=391 recNodes=8
+PROGRESS     38.7s level=0 answer=false cand=4104 tests=392 recNodes=8
+PROGRESS     38.7s level=0 answer=false cand=4104 tests=393 recNodes=8
+PROGRESS     38.7s level=0 answer=false cand=4104 tests=394 recNodes=8
+PROGRESS     38.7s level=0 answer=false cand=4104 tests=395 recNodes=8
+PROGRESS     38.8s level=0 answer=false cand=4104 tests=396 recNodes=8
+PROGRESS     38.8s level=0 answer=false cand=4104 tests=397 recNodes=8
+PROGRESS     38.8s level=0 answer=false cand=4104 tests=398 recNodes=8
+PROGRESS     38.8s level=0 answer=false cand=4104 tests=399 recNodes=8
+PROGRESS     38.9s level=0 answer=false cand=4104 tests=400 recNodes=8
+PROGRESS     38.9s level=0 answer=false cand=4104 tests=401 recNodes=8
+PROGRESS     38.9s level=0 answer=false cand=4104 tests=402 recNodes=8
+PROGRESS     39.0s level=0 answer=false cand=4104 tests=403 recNodes=8
+PROGRESS     39.0s level=0 answer=false cand=4104 tests=404 recNodes=8
+PROGRESS     39.0s level=0 answer=false cand=4104 tests=405 recNodes=8
+PROGRESS     39.0s level=0 answer=false cand=4104 tests=406 recNodes=8
+PROGRESS     39.0s level=0 answer=false cand=4104 tests=407 recNodes=8
+PROGRESS     39.1s level=0 answer=false cand=4104 tests=408 recNodes=8
+PROGRESS     39.1s level=0 answer=false cand=4104 tests=409 recNodes=8
+PROGRESS     39.1s level=0 answer=false cand=4104 tests=410 recNodes=8
+PROGRESS     39.1s level=0 answer=false cand=4104 tests=411 recNodes=8
+PROGRESS     39.2s level=0 answer=false cand=4104 tests=412 recNodes=8
+PROGRESS     39.2s level=0 answer=false cand=4104 tests=413 recNodes=8
+PROGRESS     39.2s level=0 answer=false cand=4104 tests=414 recNodes=8
+PROGRESS     39.3s level=0 answer=false cand=4104 tests=415 recNodes=8
+PROGRESS     39.3s level=0 answer=false cand=4104 tests=416 recNodes=8
+PROGRESS     39.3s level=0 answer=false cand=4104 tests=417 recNodes=8
+PROGRESS     39.3s level=0 answer=false cand=4104 tests=418 recNodes=8
+PROGRESS     39.4s level=0 answer=false cand=4104 tests=419 recNodes=8
+PROGRESS     39.4s level=0 answer=false cand=4104 tests=420 recNodes=8
+PROGRESS     39.4s level=0 answer=false cand=4104 tests=421 recNodes=8
+PROGRESS     39.4s level=0 answer=false cand=4104 tests=422 recNodes=8
+PROGRESS     39.5s level=0 answer=false cand=4104 tests=423 recNodes=8
+PROGRESS     39.5s level=0 answer=false cand=4104 tests=424 recNodes=8
+PROGRESS     39.5s level=0 answer=false cand=4104 tests=425 recNodes=8
+PROGRESS     39.6s level=0 answer=false cand=4104 tests=426 recNodes=8
+PROGRESS     39.6s level=0 answer=false cand=4104 tests=427 recNodes=8
+PROGRESS     39.6s level=0 answer=false cand=4104 tests=428 recNodes=8
+PROGRESS     39.6s level=0 answer=false cand=4104 tests=429 recNodes=8
+PROGRESS     39.7s level=0 answer=false cand=4104 tests=430 recNodes=8
+PROGRESS     39.7s level=0 answer=false cand=4104 tests=431 recNodes=8
+PROGRESS     39.7s level=0 answer=false cand=4104 tests=432 recNodes=8
+PROGRESS     39.7s level=0 answer=false cand=4104 tests=433 recNodes=8
+PROGRESS     39.8s level=0 answer=false cand=4104 tests=434 recNodes=8
+PROGRESS     39.8s level=0 answer=false cand=4104 tests=435 recNodes=8
+PROGRESS     39.8s level=0 answer=false cand=4104 tests=436 recNodes=8
+PROGRESS     39.8s level=0 answer=false cand=4104 tests=437 recNodes=8
+PROGRESS     39.9s level=0 answer=false cand=4104 tests=438 recNodes=8
+PROGRESS     39.9s level=0 answer=false cand=4104 tests=439 recNodes=8
+PROGRESS     39.9s level=0 answer=false cand=4104 tests=440 recNodes=8
+PROGRESS     40.0s level=0 answer=false cand=4104 tests=441 recNodes=8
+PROGRESS     40.0s level=0 answer=false cand=4104 tests=442 recNodes=8
+PROGRESS     40.0s level=0 answer=false cand=4104 tests=443 recNodes=8
+PROGRESS     40.0s level=0 answer=false cand=4104 tests=444 recNodes=8
+PROGRESS     40.1s level=0 answer=false cand=4104 tests=445 recNodes=8
+PROGRESS     40.1s level=0 answer=false cand=4104 tests=446 recNodes=8
+PROGRESS     40.1s level=0 answer=false cand=4104 tests=447 recNodes=8
+PROGRESS     40.1s level=0 answer=false cand=4104 tests=448 recNodes=8
+PROGRESS     40.2s level=0 answer=false cand=4104 tests=449 recNodes=8
+PROGRESS     40.2s level=0 answer=false cand=4104 tests=450 recNodes=8
+PROGRESS     40.2s level=0 answer=false cand=4104 tests=451 recNodes=8
+PROGRESS     40.2s level=0 answer=false cand=4104 tests=452 recNodes=8
+PROGRESS     40.3s level=0 answer=false cand=4104 tests=453 recNodes=8
+PROGRESS     40.3s level=0 answer=false cand=4104 tests=454 recNodes=8
+PROGRESS     40.3s level=0 answer=false cand=4104 tests=455 recNodes=8
+PROGRESS     40.3s level=0 answer=false cand=4104 tests=456 recNodes=8
+PROGRESS     40.4s level=0 answer=false cand=4104 tests=457 recNodes=8
+PROGRESS     40.4s level=0 answer=false cand=4104 tests=458 recNodes=8
+PROGRESS     40.4s level=0 answer=false cand=4104 tests=459 recNodes=8
+PROGRESS     40.4s level=0 answer=false cand=4104 tests=460 recNodes=8
+PROGRESS     40.5s level=0 answer=false cand=4104 tests=461 recNodes=8
+PROGRESS     40.5s level=0 answer=false cand=4104 tests=462 recNodes=8
+PROGRESS     40.5s level=0 answer=false cand=4104 tests=463 recNodes=8
+PROGRESS     40.5s level=0 answer=false cand=4104 tests=464 recNodes=8
+PROGRESS     40.6s level=0 answer=false cand=4104 tests=465 recNodes=8
+PROGRESS     40.6s level=0 answer=false cand=4104 tests=466 recNodes=8
+PROGRESS     40.6s level=0 answer=false cand=4104 tests=467 recNodes=8
+PROGRESS     40.7s level=0 answer=false cand=4104 tests=468 recNodes=8
+PROGRESS     40.7s level=0 answer=false cand=4104 tests=469 recNodes=8
+PROGRESS     40.7s level=0 answer=false cand=4104 tests=470 recNodes=8
+PROGRESS     40.7s level=0 answer=false cand=4104 tests=471 recNodes=8
+PROGRESS     40.8s level=0 answer=false cand=4104 tests=472 recNodes=8
+PROGRESS     40.8s level=0 answer=false cand=4104 tests=473 recNodes=8
+PROGRESS     40.8s level=0 answer=false cand=4104 tests=474 recNodes=8
+PROGRESS     40.8s level=0 answer=false cand=4104 tests=475 recNodes=8
+PROGRESS     40.9s level=0 answer=false cand=4104 tests=476 recNodes=8
+PROGRESS     40.9s level=0 answer=false cand=4104 tests=477 recNodes=8
+PROGRESS     40.9s level=0 answer=false cand=4104 tests=478 recNodes=8
+PROGRESS     40.9s level=0 answer=false cand=4104 tests=479 recNodes=8
+PROGRESS     41.0s level=0 answer=false cand=4104 tests=480 recNodes=8
+PROGRESS     41.0s level=0 answer=false cand=4104 tests=481 recNodes=8
+PROGRESS     41.0s level=0 answer=false cand=4104 tests=482 recNodes=8
+PROGRESS     41.0s level=0 answer=false cand=4104 tests=483 recNodes=8
+PROGRESS     41.1s level=0 answer=false cand=4104 tests=484 recNodes=8
+PROGRESS     41.1s level=0 answer=false cand=4104 tests=485 recNodes=8
+PROGRESS     41.1s level=0 answer=false cand=4104 tests=486 recNodes=8
+PROGRESS     41.2s level=0 answer=false cand=4104 tests=487 recNodes=8
+PROGRESS     41.2s level=0 answer=false cand=4104 tests=488 recNodes=8
+PROGRESS     41.2s level=0 answer=false cand=4104 tests=489 recNodes=8
+PROGRESS     41.2s level=0 answer=false cand=4104 tests=490 recNodes=8
+PROGRESS     41.2s level=0 answer=false cand=4104 tests=491 recNodes=8
+PROGRESS     41.3s level=0 answer=false cand=4104 tests=492 recNodes=8
+PROGRESS     41.3s level=0 answer=false cand=4104 tests=493 recNodes=8
+PROGRESS     41.3s level=0 answer=false cand=4104 tests=494 recNodes=8
+PROGRESS     41.4s level=0 answer=false cand=4104 tests=495 recNodes=8
+PROGRESS     41.4s level=0 answer=false cand=4104 tests=496 recNodes=8
+PROGRESS     41.4s level=0 answer=false cand=4104 tests=497 recNodes=8
+PROGRESS     41.4s level=0 answer=false cand=4104 tests=498 recNodes=8
+PROGRESS     41.5s level=0 answer=false cand=4104 tests=499 recNodes=8
+PROGRESS     41.5s level=0 answer=false cand=4104 tests=500 recNodes=8
+PROGRESS     41.5s level=0 answer=false cand=4104 tests=501 recNodes=8
+PROGRESS     41.5s level=0 answer=false cand=4104 tests=502 recNodes=8
+PROGRESS     41.6s level=0 answer=false cand=4104 tests=503 recNodes=8
+PROGRESS     41.6s level=0 answer=false cand=4104 tests=504 recNodes=8
+PROGRESS     41.6s level=0 answer=false cand=4104 tests=505 recNodes=8
+PROGRESS     41.6s level=0 answer=false cand=4104 tests=506 recNodes=8
+PROGRESS     41.7s level=0 answer=false cand=4104 tests=507 recNodes=8
+PROGRESS     41.7s level=0 answer=false cand=4104 tests=508 recNodes=8
+PROGRESS     41.7s level=0 answer=false cand=4104 tests=509 recNodes=8
+PROGRESS     41.7s level=0 answer=false cand=4104 tests=510 recNodes=8
+PROGRESS     41.8s level=0 answer=false cand=4104 tests=511 recNodes=8
+PROGRESS     41.8s level=0 answer=false cand=4104 tests=512 recNodes=8
+PROGRESS     41.8s level=0 answer=false cand=4104 tests=513 recNodes=8
+PROGRESS     41.9s level=0 answer=false cand=4104 tests=514 recNodes=8
+PROGRESS     41.9s level=0 answer=false cand=4104 tests=515 recNodes=8
+PROGRESS     41.9s level=0 answer=false cand=4104 tests=516 recNodes=8
+PROGRESS     41.9s level=0 answer=false cand=4104 tests=517 recNodes=8
+PROGRESS     42.0s level=0 answer=false cand=4104 tests=518 recNodes=8
+PROGRESS     42.0s level=0 answer=false cand=4104 tests=519 recNodes=8
+PROGRESS     42.0s level=0 answer=false cand=4104 tests=520 recNodes=8
+PROGRESS     42.0s level=0 answer=false cand=4104 tests=521 recNodes=8
+PROGRESS     42.1s level=0 answer=false cand=4104 tests=522 recNodes=8
+PROGRESS     42.7s level=0 answer=false cand=4104 tests=523 recNodes=8
+PROGRESS     42.7s level=0 answer=false cand=4104 tests=524 recNodes=8
+PROGRESS     42.7s level=0 answer=false cand=4104 tests=525 recNodes=8
+PROGRESS     42.8s level=0 answer=false cand=4104 tests=526 recNodes=8
+PROGRESS     42.8s level=0 answer=false cand=4104 tests=527 recNodes=8
+PROGRESS     42.8s level=0 answer=false cand=4104 tests=528 recNodes=8
+PROGRESS     42.8s level=0 answer=false cand=4104 tests=529 recNodes=8
+PROGRESS     42.8s level=0 answer=false cand=4104 tests=530 recNodes=8
+PROGRESS     42.9s level=0 answer=false cand=4104 tests=531 recNodes=8
+PROGRESS     42.9s level=0 answer=false cand=4104 tests=532 recNodes=8
+PROGRESS     42.9s level=0 answer=false cand=4104 tests=533 recNodes=8
+PROGRESS     43.5s level=0 answer=false cand=4104 tests=534 recNodes=8
+PROGRESS     43.6s level=0 answer=false cand=4104 tests=535 recNodes=8
+PROGRESS     43.6s level=0 answer=false cand=4104 tests=536 recNodes=8
+PROGRESS     43.6s level=0 answer=false cand=4104 tests=537 recNodes=8
+PROGRESS     43.6s level=0 answer=false cand=4104 tests=538 recNodes=8
+PROGRESS     43.7s level=0 answer=false cand=4104 tests=539 recNodes=8
+PROGRESS     43.7s level=0 answer=false cand=4104 tests=540 recNodes=8
+PROGRESS     43.7s level=0 answer=false cand=4104 tests=541 recNodes=8
+PROGRESS     43.7s level=0 answer=false cand=4104 tests=542 recNodes=8
+PROGRESS     43.8s level=0 answer=false cand=4104 tests=543 recNodes=8
+PROGRESS     43.8s level=0 answer=false cand=4104 tests=544 recNodes=8
+PROGRESS     44.4s level=0 start cand=4105 (#10 of 192, inOrb=1, excluded=32, tests=544) recNodes=8
+PROGRESS     44.4s level=0 answer=false cand=4105 tests=545 recNodes=9
+PROGRESS     44.4s level=0 answer=false cand=4105 tests=546 recNodes=9
+PROGRESS     44.5s level=0 answer=false cand=4105 tests=547 recNodes=9
+PROGRESS     44.5s level=0 answer=false cand=4105 tests=548 recNodes=9
+PROGRESS     44.5s level=0 answer=false cand=4105 tests=549 recNodes=9
+PROGRESS     44.5s level=0 answer=false cand=4105 tests=550 recNodes=9
+PROGRESS     44.6s level=0 answer=false cand=4105 tests=551 recNodes=9
+PROGRESS     44.6s level=0 answer=false cand=4105 tests=552 recNodes=9
+PROGRESS     45.2s level=0 start cand=4106 (#11 of 192, inOrb=1, excluded=36, tests=552) recNodes=9
+PROGRESS     45.3s level=0 answer=false cand=4106 tests=553 recNodes=10
+PROGRESS     45.3s level=0 answer=false cand=4106 tests=554 recNodes=10
+PROGRESS     45.3s level=0 answer=false cand=4106 tests=555 recNodes=10
+PROGRESS     45.3s level=0 answer=false cand=4106 tests=556 recNodes=10
+PROGRESS     45.4s level=0 answer=false cand=4106 tests=557 recNodes=10
+PROGRESS     45.4s level=0 answer=false cand=4106 tests=558 recNodes=10
+PROGRESS     45.4s level=0 answer=false cand=4106 tests=559 recNodes=10
+PROGRESS     45.4s level=0 answer=false cand=4106 tests=560 recNodes=10
+PROGRESS     46.0s level=0 start cand=4107 (#12 of 192, inOrb=1, excluded=40, tests=560) recNodes=10
+PROGRESS     46.1s level=0 answer=false cand=4107 tests=561 recNodes=11
+PROGRESS     46.1s level=0 answer=false cand=4107 tests=562 recNodes=11
+PROGRESS     46.1s level=0 answer=false cand=4107 tests=563 recNodes=11
+PROGRESS     46.1s level=0 answer=false cand=4107 tests=564 recNodes=11
+PROGRESS     46.2s level=0 answer=false cand=4107 tests=565 recNodes=11
+PROGRESS     46.2s level=0 answer=false cand=4107 tests=566 recNodes=11
+PROGRESS     46.2s level=0 answer=false cand=4107 tests=567 recNodes=11
+PROGRESS     46.2s level=0 answer=false cand=4107 tests=568 recNodes=11
+PROGRESS     46.9s level=0 answer=false cand=4107 tests=569 recNodes=11
+PROGRESS     46.9s level=0 answer=false cand=4107 tests=570 recNodes=11
+PROGRESS     46.9s level=0 answer=false cand=4107 tests=571 recNodes=11
+PROGRESS     47.0s level=0 answer=false cand=4107 tests=572 recNodes=11
+PROGRESS     47.0s level=0 answer=false cand=4107 tests=573 recNodes=11
+PROGRESS     47.0s level=0 answer=false cand=4107 tests=574 recNodes=11
+PROGRESS     47.0s level=0 answer=false cand=4107 tests=575 recNodes=11
+PROGRESS     47.0s level=0 answer=false cand=4107 tests=576 recNodes=11
+PROGRESS     47.1s level=0 answer=false cand=4107 tests=577 recNodes=11
+PROGRESS     47.1s level=0 answer=false cand=4107 tests=578 recNodes=11
+PROGRESS     47.1s level=0 answer=false cand=4107 tests=579 recNodes=11
+PROGRESS     47.1s level=0 answer=false cand=4107 tests=580 recNodes=11
+PROGRESS     47.2s level=0 answer=false cand=4107 tests=581 recNodes=11
+PROGRESS     47.2s level=0 answer=false cand=4107 tests=582 recNodes=11
+PROGRESS     47.2s level=0 answer=false cand=4107 tests=583 recNodes=11
+PROGRESS     47.2s level=0 answer=false cand=4107 tests=584 recNodes=11
+PROGRESS     47.3s level=0 answer=false cand=4107 tests=585 recNodes=11
+PROGRESS     47.3s level=0 answer=false cand=4107 tests=586 recNodes=11
+PROGRESS     47.3s level=0 answer=false cand=4107 tests=587 recNodes=11
+PROGRESS     47.4s level=0 answer=false cand=4107 tests=588 recNodes=11
+PROGRESS     47.4s level=0 answer=false cand=4107 tests=589 recNodes=11
+PROGRESS     47.4s level=0 answer=false cand=4107 tests=590 recNodes=11
+PROGRESS     47.4s level=0 answer=false cand=4107 tests=591 recNodes=11
+PROGRESS     47.5s level=0 answer=false cand=4107 tests=592 recNodes=11
+PROGRESS     47.5s level=0 answer=false cand=4107 tests=593 recNodes=11
+PROGRESS     47.5s level=0 answer=false cand=4107 tests=594 recNodes=11
+PROGRESS     47.5s level=0 answer=false cand=4107 tests=595 recNodes=11
+PROGRESS     47.6s level=0 answer=false cand=4107 tests=596 recNodes=11
+PROGRESS     47.6s level=0 answer=false cand=4107 tests=597 recNodes=11
+PROGRESS     47.6s level=0 answer=false cand=4107 tests=598 recNodes=11
+PROGRESS     47.6s level=0 answer=false cand=4107 tests=599 recNodes=11
+PROGRESS     47.7s level=0 answer=false cand=4107 tests=600 recNodes=11
+PROGRESS     47.7s level=0 answer=false cand=4107 tests=601 recNodes=11
+PROGRESS     47.7s level=0 answer=false cand=4107 tests=602 recNodes=11
+PROGRESS     47.8s level=0 answer=false cand=4107 tests=603 recNodes=11
+PROGRESS     47.8s level=0 answer=false cand=4107 tests=604 recNodes=11
+PROGRESS     47.8s level=0 answer=false cand=4107 tests=605 recNodes=11
+PROGRESS     47.8s level=0 answer=false cand=4107 tests=606 recNodes=11
+PROGRESS     47.8s level=0 answer=false cand=4107 tests=607 recNodes=11
+PROGRESS     47.9s level=0 answer=false cand=4107 tests=608 recNodes=11
+PROGRESS     47.9s level=0 answer=false cand=4107 tests=609 recNodes=11
+PROGRESS     47.9s level=0 answer=false cand=4107 tests=610 recNodes=11
+PROGRESS     47.9s level=0 answer=false cand=4107 tests=611 recNodes=11
+PROGRESS     48.0s level=0 answer=false cand=4107 tests=612 recNodes=11
+PROGRESS     48.0s level=0 answer=false cand=4107 tests=613 recNodes=11
+PROGRESS     48.0s level=0 answer=false cand=4107 tests=614 recNodes=11
+PROGRESS     48.1s level=0 answer=false cand=4107 tests=615 recNodes=11
+PROGRESS     48.1s level=0 answer=false cand=4107 tests=616 recNodes=11
+PROGRESS     48.1s level=0 answer=false cand=4107 tests=617 recNodes=11
+PROGRESS     48.1s level=0 answer=false cand=4107 tests=618 recNodes=11
+PROGRESS     48.2s level=0 answer=false cand=4107 tests=619 recNodes=11
+PROGRESS     48.2s level=0 answer=false cand=4107 tests=620 recNodes=11
+PROGRESS     48.2s level=0 answer=false cand=4107 tests=621 recNodes=11
+PROGRESS     48.2s level=0 answer=false cand=4107 tests=622 recNodes=11
+PROGRESS     48.3s level=0 answer=false cand=4107 tests=623 recNodes=11
+PROGRESS     48.3s level=0 answer=false cand=4107 tests=624 recNodes=11
+PROGRESS     48.3s level=0 answer=false cand=4107 tests=625 recNodes=11
+PROGRESS     48.3s level=0 answer=false cand=4107 tests=626 recNodes=11
+PROGRESS     48.4s level=0 answer=false cand=4107 tests=627 recNodes=11
+PROGRESS     48.4s level=0 answer=false cand=4107 tests=628 recNodes=11
+PROGRESS     48.4s level=0 answer=false cand=4107 tests=629 recNodes=11
+PROGRESS     48.5s level=0 answer=false cand=4107 tests=630 recNodes=11
+PROGRESS     48.5s level=0 answer=false cand=4107 tests=631 recNodes=11
+PROGRESS     48.5s level=0 answer=false cand=4107 tests=632 recNodes=11
+PROGRESS     48.5s level=0 answer=false cand=4107 tests=633 recNodes=11
+PROGRESS     48.6s level=0 answer=false cand=4107 tests=634 recNodes=11
+PROGRESS     48.6s level=0 answer=false cand=4107 tests=635 recNodes=11
+PROGRESS     48.6s level=0 answer=false cand=4107 tests=636 recNodes=11
+PROGRESS     48.6s level=0 answer=false cand=4107 tests=637 recNodes=11
+PROGRESS     48.7s level=0 answer=false cand=4107 tests=638 recNodes=11
+PROGRESS     48.7s level=0 answer=false cand=4107 tests=639 recNodes=11
+PROGRESS     48.7s level=0 answer=false cand=4107 tests=640 recNodes=11
+PROGRESS     48.7s level=0 answer=false cand=4107 tests=641 recNodes=11
+PROGRESS     48.8s level=0 answer=false cand=4107 tests=642 recNodes=11
+PROGRESS     48.8s level=0 answer=false cand=4107 tests=643 recNodes=11
+PROGRESS     48.8s level=0 answer=false cand=4107 tests=644 recNodes=11
+PROGRESS     48.8s level=0 answer=false cand=4107 tests=645 recNodes=11
+PROGRESS     48.9s level=0 answer=false cand=4107 tests=646 recNodes=11
+PROGRESS     48.9s level=0 answer=false cand=4107 tests=647 recNodes=11
+PROGRESS     48.9s level=0 answer=false cand=4107 tests=648 recNodes=11
+PROGRESS     48.9s level=0 answer=false cand=4107 tests=649 recNodes=11
+PROGRESS     49.0s level=0 answer=false cand=4107 tests=650 recNodes=11
+PROGRESS     49.0s level=0 answer=false cand=4107 tests=651 recNodes=11
+PROGRESS     49.0s level=0 answer=false cand=4107 tests=652 recNodes=11
+PROGRESS     49.0s level=0 answer=false cand=4107 tests=653 recNodes=11
+PROGRESS     49.1s level=0 answer=false cand=4107 tests=654 recNodes=11
+PROGRESS     49.1s level=0 answer=false cand=4107 tests=655 recNodes=11
+PROGRESS     49.1s level=0 answer=false cand=4107 tests=656 recNodes=11
+PROGRESS     49.2s level=0 answer=false cand=4107 tests=657 recNodes=11
+PROGRESS     49.2s level=0 answer=false cand=4107 tests=658 recNodes=11
+PROGRESS     49.2s level=0 answer=false cand=4107 tests=659 recNodes=11
+PROGRESS     49.2s level=0 answer=false cand=4107 tests=660 recNodes=11
+PROGRESS     49.3s level=0 answer=false cand=4107 tests=661 recNodes=11
+PROGRESS     49.3s level=0 answer=false cand=4107 tests=662 recNodes=11
+PROGRESS     49.3s level=0 answer=false cand=4107 tests=663 recNodes=11
+PROGRESS     49.3s level=0 answer=false cand=4107 tests=664 recNodes=11
+PROGRESS     49.4s level=0 answer=false cand=4107 tests=665 recNodes=11
+PROGRESS     49.4s level=0 answer=false cand=4107 tests=666 recNodes=11
+PROGRESS     49.4s level=0 answer=false cand=4107 tests=667 recNodes=11
+PROGRESS     49.4s level=0 answer=false cand=4107 tests=668 recNodes=11
+PROGRESS     49.5s level=0 answer=false cand=4107 tests=669 recNodes=11
+PROGRESS     49.5s level=0 answer=false cand=4107 tests=670 recNodes=11
+PROGRESS     49.5s level=0 answer=false cand=4107 tests=671 recNodes=11
+PROGRESS     49.5s level=0 answer=false cand=4107 tests=672 recNodes=11
+PROGRESS     49.6s level=0 answer=false cand=4107 tests=673 recNodes=11
+PROGRESS     49.6s level=0 answer=false cand=4107 tests=674 recNodes=11
+PROGRESS     49.6s level=0 answer=false cand=4107 tests=675 recNodes=11
+PROGRESS     49.6s level=0 answer=false cand=4107 tests=676 recNodes=11
+PROGRESS     49.7s level=0 answer=false cand=4107 tests=677 recNodes=11
+PROGRESS     49.7s level=0 answer=false cand=4107 tests=678 recNodes=11
+PROGRESS     49.7s level=0 answer=false cand=4107 tests=679 recNodes=11
+PROGRESS     49.7s level=0 answer=false cand=4107 tests=680 recNodes=11
+PROGRESS     49.8s level=0 answer=false cand=4107 tests=681 recNodes=11
+PROGRESS     49.8s level=0 answer=false cand=4107 tests=682 recNodes=11
+PROGRESS     49.8s level=0 answer=false cand=4107 tests=683 recNodes=11
+PROGRESS     49.9s level=0 answer=false cand=4107 tests=684 recNodes=11
+PROGRESS     49.9s level=0 answer=false cand=4107 tests=685 recNodes=11
+PROGRESS     49.9s level=0 answer=false cand=4107 tests=686 recNodes=11
+PROGRESS     49.9s level=0 answer=false cand=4107 tests=687 recNodes=11
+PROGRESS     50.0s level=0 answer=false cand=4107 tests=688 recNodes=11
+PROGRESS     50.0s level=0 answer=false cand=4107 tests=689 recNodes=11
+PROGRESS     50.0s level=0 answer=false cand=4107 tests=690 recNodes=11
+PROGRESS     50.0s level=0 answer=false cand=4107 tests=691 recNodes=11
+PROGRESS     50.1s level=0 answer=false cand=4107 tests=692 recNodes=11
+PROGRESS     50.1s level=0 answer=false cand=4107 tests=693 recNodes=11
+PROGRESS     50.1s level=0 answer=false cand=4107 tests=694 recNodes=11
+PROGRESS     50.1s level=0 answer=false cand=4107 tests=695 recNodes=11
+PROGRESS     50.2s level=0 answer=false cand=4107 tests=696 recNodes=11
+PROGRESS     50.2s level=0 answer=false cand=4107 tests=697 recNodes=11
+PROGRESS     50.2s level=0 answer=false cand=4107 tests=698 recNodes=11
+PROGRESS     50.2s level=0 answer=false cand=4107 tests=699 recNodes=11
+PROGRESS     50.3s level=0 answer=false cand=4107 tests=700 recNodes=11
+PROGRESS     50.3s level=0 answer=false cand=4107 tests=701 recNodes=11
+PROGRESS     50.3s level=0 answer=false cand=4107 tests=702 recNodes=11
+PROGRESS     50.3s level=0 answer=false cand=4107 tests=703 recNodes=11
+PROGRESS     50.4s level=0 answer=false cand=4107 tests=704 recNodes=11
+PROGRESS     50.4s level=0 answer=false cand=4107 tests=705 recNodes=11
+PROGRESS     50.4s level=0 answer=false cand=4107 tests=706 recNodes=11
+PROGRESS     50.4s level=0 answer=false cand=4107 tests=707 recNodes=11
+PROGRESS     50.5s level=0 answer=false cand=4107 tests=708 recNodes=11
+PROGRESS     50.5s level=0 answer=false cand=4107 tests=709 recNodes=11
+PROGRESS     50.5s level=0 answer=false cand=4107 tests=710 recNodes=11
+PROGRESS     50.6s level=0 answer=false cand=4107 tests=711 recNodes=11
+PROGRESS     50.6s level=0 answer=false cand=4107 tests=712 recNodes=11
+PROGRESS     50.6s level=0 answer=false cand=4107 tests=713 recNodes=11
+PROGRESS     50.6s level=0 answer=false cand=4107 tests=714 recNodes=11
+PROGRESS     50.7s level=0 answer=false cand=4107 tests=715 recNodes=11
+PROGRESS     50.7s level=0 answer=false cand=4107 tests=716 recNodes=11
+PROGRESS     50.7s level=0 answer=false cand=4107 tests=717 recNodes=11
+PROGRESS     50.7s level=0 answer=false cand=4107 tests=718 recNodes=11
+PROGRESS     50.8s level=0 answer=false cand=4107 tests=719 recNodes=11
+PROGRESS     50.8s level=0 answer=false cand=4107 tests=720 recNodes=11
+PROGRESS     50.8s level=0 answer=false cand=4107 tests=721 recNodes=11
+PROGRESS     50.8s level=0 answer=false cand=4107 tests=722 recNodes=11
+PROGRESS     50.9s level=0 answer=false cand=4107 tests=723 recNodes=11
+PROGRESS     50.9s level=0 answer=false cand=4107 tests=724 recNodes=11
+PROGRESS     50.9s level=0 answer=false cand=4107 tests=725 recNodes=11
+PROGRESS     51.0s level=0 answer=false cand=4107 tests=726 recNodes=11
+PROGRESS     51.0s level=0 answer=false cand=4107 tests=727 recNodes=11
+PROGRESS     51.0s level=0 answer=false cand=4107 tests=728 recNodes=11
+PROGRESS     51.1s level=0 answer=false cand=4107 tests=729 recNodes=11
+PROGRESS     51.1s level=0 answer=false cand=4107 tests=730 recNodes=11
+PROGRESS     51.1s level=0 answer=false cand=4107 tests=731 recNodes=11
+PROGRESS     51.1s level=0 answer=false cand=4107 tests=732 recNodes=11
+PROGRESS     51.2s level=0 answer=false cand=4107 tests=733 recNodes=11
+PROGRESS     51.2s level=0 answer=false cand=4107 tests=734 recNodes=11
+PROGRESS     51.2s level=0 answer=false cand=4107 tests=735 recNodes=11
+PROGRESS     51.3s level=0 answer=false cand=4107 tests=736 recNodes=11
+PROGRESS     51.3s level=0 answer=false cand=4107 tests=737 recNodes=11
+PROGRESS     51.3s level=0 answer=false cand=4107 tests=738 recNodes=11
+PROGRESS     51.3s level=0 answer=false cand=4107 tests=739 recNodes=11
+PROGRESS     51.4s level=0 answer=false cand=4107 tests=740 recNodes=11
+PROGRESS     51.4s level=0 answer=false cand=4107 tests=741 recNodes=11
+PROGRESS     51.4s level=0 answer=false cand=4107 tests=742 recNodes=11
+PROGRESS     51.4s level=0 answer=false cand=4107 tests=743 recNodes=11
+PROGRESS     51.5s level=0 answer=false cand=4107 tests=744 recNodes=11
+PROGRESS     51.5s level=0 answer=false cand=4107 tests=745 recNodes=11
+PROGRESS     51.5s level=0 answer=false cand=4107 tests=746 recNodes=11
+PROGRESS     51.5s level=0 answer=false cand=4107 tests=747 recNodes=11
+PROGRESS     51.6s level=0 answer=false cand=4107 tests=748 recNodes=11
+PROGRESS     51.6s level=0 answer=false cand=4107 tests=749 recNodes=11
+PROGRESS     51.6s level=0 answer=false cand=4107 tests=750 recNodes=11
+PROGRESS     51.7s level=0 answer=false cand=4107 tests=751 recNodes=11
+PROGRESS     51.7s level=0 answer=false cand=4107 tests=752 recNodes=11
+PROGRESS     51.7s level=0 answer=false cand=4107 tests=753 recNodes=11
+PROGRESS     51.7s level=0 answer=false cand=4107 tests=754 recNodes=11
+PROGRESS     51.8s level=0 answer=false cand=4107 tests=755 recNodes=11
+PROGRESS     51.8s level=0 answer=false cand=4107 tests=756 recNodes=11
+PROGRESS     51.8s level=0 answer=false cand=4107 tests=757 recNodes=11
+PROGRESS     51.9s level=0 answer=false cand=4107 tests=758 recNodes=11
+PROGRESS     51.9s level=0 answer=false cand=4107 tests=759 recNodes=11
+PROGRESS     51.9s level=0 answer=false cand=4107 tests=760 recNodes=11
+PROGRESS     52.0s level=0 answer=false cand=4107 tests=761 recNodes=11
+PROGRESS     52.0s level=0 answer=false cand=4107 tests=762 recNodes=11
+PROGRESS     52.0s level=0 answer=false cand=4107 tests=763 recNodes=11
+PROGRESS     52.0s level=0 answer=false cand=4107 tests=764 recNodes=11
+PROGRESS     52.1s level=0 answer=false cand=4107 tests=765 recNodes=11
+PROGRESS     52.1s level=0 answer=false cand=4107 tests=766 recNodes=11
+PROGRESS     52.1s level=0 answer=false cand=4107 tests=767 recNodes=11
+PROGRESS     52.1s level=0 answer=false cand=4107 tests=768 recNodes=11
+PROGRESS     52.2s level=0 answer=false cand=4107 tests=769 recNodes=11
+PROGRESS     52.2s level=0 answer=false cand=4107 tests=770 recNodes=11
+PROGRESS     52.2s level=0 answer=false cand=4107 tests=771 recNodes=11
+PROGRESS     52.2s level=0 answer=false cand=4107 tests=772 recNodes=11
+PROGRESS     52.3s level=0 answer=false cand=4107 tests=773 recNodes=11
+PROGRESS     52.3s level=0 answer=false cand=4107 tests=774 recNodes=11
+PROGRESS     52.3s level=0 answer=false cand=4107 tests=775 recNodes=11
+PROGRESS     52.4s level=0 answer=false cand=4107 tests=776 recNodes=11
+PROGRESS     52.4s level=0 answer=false cand=4107 tests=777 recNodes=11
+PROGRESS     52.4s level=0 answer=false cand=4107 tests=778 recNodes=11
+PROGRESS     52.4s level=0 answer=false cand=4107 tests=779 recNodes=11
+PROGRESS     52.5s level=0 answer=false cand=4107 tests=780 recNodes=11
+PROGRESS     52.5s level=0 answer=false cand=4107 tests=781 recNodes=11
+PROGRESS     52.5s level=0 answer=false cand=4107 tests=782 recNodes=11
+PROGRESS     52.5s level=0 answer=false cand=4107 tests=783 recNodes=11
+PROGRESS     52.6s level=0 answer=false cand=4107 tests=784 recNodes=11
+PROGRESS     52.6s level=0 answer=false cand=4107 tests=785 recNodes=11
+PROGRESS     52.6s level=0 answer=false cand=4107 tests=786 recNodes=11
+PROGRESS     53.2s level=0 answer=false cand=4107 tests=787 recNodes=11
+PROGRESS     53.2s level=0 answer=false cand=4107 tests=788 recNodes=11
+PROGRESS     53.3s level=0 answer=false cand=4107 tests=789 recNodes=11
+PROGRESS     53.3s level=0 answer=false cand=4107 tests=790 recNodes=11
+PROGRESS     53.3s level=0 answer=false cand=4107 tests=791 recNodes=11
+PROGRESS     53.3s level=0 answer=false cand=4107 tests=792 recNodes=11
+PROGRESS     53.4s level=0 answer=false cand=4107 tests=793 recNodes=11
+PROGRESS     53.4s level=0 answer=false cand=4107 tests=794 recNodes=11
+PROGRESS     53.4s level=0 answer=false cand=4107 tests=795 recNodes=11
+PROGRESS     53.4s level=0 answer=false cand=4107 tests=796 recNodes=11
+PROGRESS     53.5s level=0 answer=false cand=4107 tests=797 recNodes=11
+PROGRESS     54.1s level=0 answer=false cand=4107 tests=798 recNodes=11
+PROGRESS     54.1s level=0 answer=false cand=4107 tests=799 recNodes=11
+PROGRESS     54.1s level=0 answer=false cand=4107 tests=800 recNodes=11
+PROGRESS     54.2s level=0 answer=false cand=4107 tests=801 recNodes=11
+PROGRESS     54.2s level=0 answer=false cand=4107 tests=802 recNodes=11
+PROGRESS     54.2s level=0 answer=false cand=4107 tests=803 recNodes=11
+PROGRESS     54.2s level=0 answer=false cand=4107 tests=804 recNodes=11
+PROGRESS     54.3s level=0 answer=false cand=4107 tests=805 recNodes=11
+PROGRESS     54.3s level=0 answer=false cand=4107 tests=806 recNodes=11
+PROGRESS     54.3s level=0 answer=false cand=4107 tests=807 recNodes=11
+PROGRESS     54.3s level=0 answer=false cand=4107 tests=808 recNodes=11
+PROGRESS     54.9s level=0 start cand=4108 (#13 of 192, inOrb=1, excluded=44, tests=808) recNodes=11
+PROGRESS     54.9s level=0 answer=false cand=4108 tests=809 recNodes=12
+PROGRESS     55.0s level=0 answer=false cand=4108 tests=810 recNodes=12
+PROGRESS     55.0s level=0 answer=false cand=4108 tests=811 recNodes=12
+PROGRESS     55.0s level=0 answer=false cand=4108 tests=812 recNodes=12
+PROGRESS     55.0s level=0 answer=false cand=4108 tests=813 recNodes=12
+PROGRESS     55.1s level=0 answer=false cand=4108 tests=814 recNodes=12
+PROGRESS     55.1s level=0 answer=false cand=4108 tests=815 recNodes=12
+PROGRESS     55.1s level=0 answer=false cand=4108 tests=816 recNodes=12
+PROGRESS     55.8s level=0 start cand=4109 (#14 of 192, inOrb=1, excluded=48, tests=816) recNodes=12
+PROGRESS     55.8s level=0 answer=false cand=4109 tests=817 recNodes=13
+PROGRESS     55.8s level=0 answer=false cand=4109 tests=818 recNodes=13
+PROGRESS     55.8s level=0 answer=false cand=4109 tests=819 recNodes=13
+PROGRESS     55.9s level=0 answer=false cand=4109 tests=820 recNodes=13
+PROGRESS     55.9s level=0 answer=false cand=4109 tests=821 recNodes=13
+PROGRESS     55.9s level=0 answer=false cand=4109 tests=822 recNodes=13
+PROGRESS     55.9s level=0 answer=false cand=4109 tests=823 recNodes=13
+PROGRESS     56.0s level=0 answer=false cand=4109 tests=824 recNodes=13
+PROGRESS     56.5s level=0 start cand=4110 (#15 of 192, inOrb=1, excluded=52, tests=824) recNodes=13
+PROGRESS     56.6s level=0 answer=false cand=4110 tests=825 recNodes=14
+PROGRESS     56.6s level=0 answer=false cand=4110 tests=826 recNodes=14
+PROGRESS     56.6s level=0 answer=false cand=4110 tests=827 recNodes=14
+PROGRESS     56.7s level=0 answer=false cand=4110 tests=828 recNodes=14
+PROGRESS     56.7s level=0 answer=false cand=4110 tests=829 recNodes=14
+PROGRESS     56.7s level=0 answer=false cand=4110 tests=830 recNodes=14
+PROGRESS     56.7s level=0 answer=false cand=4110 tests=831 recNodes=14
+PROGRESS     56.7s level=0 answer=false cand=4110 tests=832 recNodes=14
+PROGRESS     57.4s level=0 start cand=4111 (#16 of 192, inOrb=1, excluded=56, tests=832) recNodes=14
+PROGRESS     57.4s level=0 answer=false cand=4111 tests=833 recNodes=15
+PROGRESS     57.4s level=0 answer=false cand=4111 tests=834 recNodes=15
+PROGRESS     57.4s level=0 answer=false cand=4111 tests=835 recNodes=15
+PROGRESS     57.5s level=0 answer=false cand=4111 tests=836 recNodes=15
+PROGRESS     57.5s level=0 answer=false cand=4111 tests=837 recNodes=15
+PROGRESS     57.5s level=0 answer=false cand=4111 tests=838 recNodes=15
+PROGRESS     57.5s level=0 answer=false cand=4111 tests=839 recNodes=15
+PROGRESS     57.6s level=0 answer=false cand=4111 tests=840 recNodes=15
+PROGRESS     58.1s level=0 start cand=4112 (#17 of 192, inOrb=1, excluded=60, tests=840) recNodes=15
+PROGRESS     58.1s level=0 answer=false cand=4112 tests=841 recNodes=16
+PROGRESS     58.2s level=0 answer=false cand=4112 tests=842 recNodes=16
+PROGRESS     58.2s level=0 answer=false cand=4112 tests=843 recNodes=16
+PROGRESS     58.2s level=0 answer=false cand=4112 tests=844 recNodes=16
+PROGRESS     58.2s level=0 answer=false cand=4112 tests=845 recNodes=16
+PROGRESS     58.3s level=0 answer=false cand=4112 tests=846 recNodes=16
+PROGRESS     58.3s level=0 answer=false cand=4112 tests=847 recNodes=16
+PROGRESS     58.3s level=0 answer=false cand=4112 tests=848 recNodes=16
+PROGRESS     58.8s level=0 start cand=4113 (#18 of 192, inOrb=1, excluded=64, tests=848) recNodes=16
+PROGRESS     58.9s level=0 answer=false cand=4113 tests=849 recNodes=17
+PROGRESS     58.9s level=0 answer=false cand=4113 tests=850 recNodes=17
+PROGRESS     58.9s level=0 answer=false cand=4113 tests=851 recNodes=17
+PROGRESS     58.9s level=0 answer=false cand=4113 tests=852 recNodes=17
+PROGRESS     59.0s level=0 answer=false cand=4113 tests=853 recNodes=17
+PROGRESS     59.0s level=0 answer=false cand=4113 tests=854 recNodes=17
+PROGRESS     59.0s level=0 answer=false cand=4113 tests=855 recNodes=17
+PROGRESS     59.0s level=0 answer=false cand=4113 tests=856 recNodes=17
+PROGRESS     59.6s level=0 start cand=4114 (#19 of 192, inOrb=1, excluded=68, tests=856) recNodes=17
+PROGRESS     59.7s level=0 answer=false cand=4114 tests=857 recNodes=18
+PROGRESS     59.7s level=0 answer=false cand=4114 tests=858 recNodes=18
+PROGRESS     59.7s level=0 answer=false cand=4114 tests=859 recNodes=18
+PROGRESS     59.7s level=0 answer=false cand=4114 tests=860 recNodes=18
+PROGRESS     59.8s level=0 answer=false cand=4114 tests=861 recNodes=18
+PROGRESS     59.8s level=0 answer=false cand=4114 tests=862 recNodes=18
+PROGRESS     59.8s level=0 answer=false cand=4114 tests=863 recNodes=18
+PROGRESS     59.8s level=0 answer=false cand=4114 tests=864 recNodes=18
+PROGRESS     60.4s level=0 start cand=4115 (#20 of 192, inOrb=1, excluded=72, tests=864) recNodes=18
+PROGRESS     60.4s level=0 answer=false cand=4115 tests=865 recNodes=19
+PROGRESS     60.5s level=0 answer=false cand=4115 tests=866 recNodes=19
+PROGRESS     60.5s level=0 answer=false cand=4115 tests=867 recNodes=19
+PROGRESS     60.5s level=0 answer=false cand=4115 tests=868 recNodes=19
+PROGRESS     60.5s level=0 answer=false cand=4115 tests=869 recNodes=19
+PROGRESS     60.6s level=0 answer=false cand=4115 tests=870 recNodes=19
+PROGRESS     60.6s level=0 answer=false cand=4115 tests=871 recNodes=19
+PROGRESS     60.6s level=0 answer=false cand=4115 tests=872 recNodes=19
+PROGRESS     61.2s level=0 start cand=4116 (#21 of 192, inOrb=1, excluded=76, tests=872) recNodes=19
+PROGRESS     61.2s level=0 answer=false cand=4116 tests=873 recNodes=20
+PROGRESS     61.3s level=0 answer=false cand=4116 tests=874 recNodes=20
+PROGRESS     61.3s level=0 answer=false cand=4116 tests=875 recNodes=20
+PROGRESS     61.3s level=0 answer=false cand=4116 tests=876 recNodes=20
+PROGRESS     61.3s level=0 answer=false cand=4116 tests=877 recNodes=20
+PROGRESS     61.3s level=0 answer=false cand=4116 tests=878 recNodes=20
+PROGRESS     61.4s level=0 answer=false cand=4116 tests=879 recNodes=20
+PROGRESS     61.4s level=0 answer=false cand=4116 tests=880 recNodes=20
+PROGRESS     62.0s level=0 start cand=4117 (#22 of 192, inOrb=1, excluded=80, tests=880) recNodes=20
+PROGRESS     62.0s level=0 answer=false cand=4117 tests=881 recNodes=21
+PROGRESS     62.0s level=0 answer=false cand=4117 tests=882 recNodes=21
+PROGRESS     62.0s level=0 answer=false cand=4117 tests=883 recNodes=21
+PROGRESS     62.1s level=0 answer=false cand=4117 tests=884 recNodes=21
+PROGRESS     62.1s level=0 answer=false cand=4117 tests=885 recNodes=21
+PROGRESS     62.1s level=0 answer=false cand=4117 tests=886 recNodes=21
+PROGRESS     62.1s level=0 answer=false cand=4117 tests=887 recNodes=21
+PROGRESS     62.1s level=0 answer=false cand=4117 tests=888 recNodes=21
+PROGRESS     62.7s level=0 start cand=4118 (#23 of 192, inOrb=1, excluded=84, tests=888) recNodes=21
+PROGRESS     62.8s level=0 answer=false cand=4118 tests=889 recNodes=22
+PROGRESS     62.8s level=0 answer=false cand=4118 tests=890 recNodes=22
+PROGRESS     62.8s level=0 answer=false cand=4118 tests=891 recNodes=22
+PROGRESS     62.8s level=0 answer=false cand=4118 tests=892 recNodes=22
+PROGRESS     62.9s level=0 answer=false cand=4118 tests=893 recNodes=22
+PROGRESS     62.9s level=0 answer=false cand=4118 tests=894 recNodes=22
+PROGRESS     62.9s level=0 answer=false cand=4118 tests=895 recNodes=22
+PROGRESS     62.9s level=0 answer=false cand=4118 tests=896 recNodes=22
+PROGRESS     63.5s level=0 start cand=4119 (#24 of 192, inOrb=1, excluded=88, tests=896) recNodes=22
+PROGRESS     63.6s level=0 answer=false cand=4119 tests=897 recNodes=23
+PROGRESS     63.6s level=0 answer=false cand=4119 tests=898 recNodes=23
+PROGRESS     63.6s level=0 answer=false cand=4119 tests=899 recNodes=23
+PROGRESS     63.6s level=0 answer=false cand=4119 tests=900 recNodes=23
+PROGRESS     63.7s level=0 answer=false cand=4119 tests=901 recNodes=23
+PROGRESS     63.7s level=0 answer=false cand=4119 tests=902 recNodes=23
+PROGRESS     63.7s level=0 answer=false cand=4119 tests=903 recNodes=23
+PROGRESS     63.8s level=0 answer=false cand=4119 tests=904 recNodes=23
+PROGRESS     64.3s level=0 start cand=4120 (#25 of 192, inOrb=1, excluded=92, tests=904) recNodes=23
+PROGRESS     64.3s level=0 answer=false cand=4120 tests=905 recNodes=24
+PROGRESS     64.4s level=0 answer=false cand=4120 tests=906 recNodes=24
+PROGRESS     64.4s level=0 answer=false cand=4120 tests=907 recNodes=24
+PROGRESS     64.4s level=0 answer=false cand=4120 tests=908 recNodes=24
+PROGRESS     64.4s level=0 answer=false cand=4120 tests=909 recNodes=24
+PROGRESS     64.5s level=0 answer=false cand=4120 tests=910 recNodes=24
+PROGRESS     64.5s level=0 answer=false cand=4120 tests=911 recNodes=24
+PROGRESS     64.5s level=0 answer=false cand=4120 tests=912 recNodes=24
+PROGRESS     65.1s level=0 start cand=4121 (#26 of 192, inOrb=1, excluded=96, tests=912) recNodes=24
+PROGRESS     65.1s level=0 answer=false cand=4121 tests=913 recNodes=25
+PROGRESS     65.2s level=0 answer=false cand=4121 tests=914 recNodes=25
+PROGRESS     65.2s level=0 answer=false cand=4121 tests=915 recNodes=25
+PROGRESS     65.2s level=0 answer=false cand=4121 tests=916 recNodes=25
+PROGRESS     65.2s level=0 answer=false cand=4121 tests=917 recNodes=25
+PROGRESS     65.3s level=0 answer=false cand=4121 tests=918 recNodes=25
+PROGRESS     65.3s level=0 answer=false cand=4121 tests=919 recNodes=25
+PROGRESS     65.3s level=0 answer=false cand=4121 tests=920 recNodes=25
+PROGRESS     65.9s level=0 start cand=4122 (#27 of 192, inOrb=1, excluded=100, tests=920) recNodes=25
+PROGRESS     65.9s level=0 answer=false cand=4122 tests=921 recNodes=26
+PROGRESS     65.9s level=0 answer=false cand=4122 tests=922 recNodes=26
+PROGRESS     66.0s level=0 answer=false cand=4122 tests=923 recNodes=26
+PROGRESS     66.0s level=0 answer=false cand=4122 tests=924 recNodes=26
+PROGRESS     66.0s level=0 answer=false cand=4122 tests=925 recNodes=26
+PROGRESS     66.0s level=0 answer=false cand=4122 tests=926 recNodes=26
+PROGRESS     66.1s level=0 answer=false cand=4122 tests=927 recNodes=26
+PROGRESS     66.1s level=0 answer=false cand=4122 tests=928 recNodes=26
+PROGRESS     66.6s level=0 answer=false cand=4122 tests=929 recNodes=26
+PROGRESS     66.6s level=0 answer=false cand=4122 tests=930 recNodes=26
+PROGRESS     66.6s level=0 answer=false cand=4122 tests=931 recNodes=26
+PROGRESS     66.7s level=0 answer=false cand=4122 tests=932 recNodes=26
+PROGRESS     66.7s level=0 answer=false cand=4122 tests=933 recNodes=26
+PROGRESS     66.7s level=0 answer=false cand=4122 tests=934 recNodes=26
+PROGRESS     66.8s level=0 answer=false cand=4122 tests=935 recNodes=26
+PROGRESS     66.8s level=0 answer=false cand=4122 tests=936 recNodes=26
+PROGRESS     66.8s level=0 answer=false cand=4122 tests=937 recNodes=26
+PROGRESS     66.8s level=0 answer=false cand=4122 tests=938 recNodes=26
+PROGRESS     66.9s level=0 answer=false cand=4122 tests=939 recNodes=26
+PROGRESS     66.9s level=0 answer=false cand=4122 tests=940 recNodes=26
+PROGRESS     66.9s level=0 answer=false cand=4122 tests=941 recNodes=26
+PROGRESS     66.9s level=0 answer=false cand=4122 tests=942 recNodes=26
+PROGRESS     67.0s level=0 answer=false cand=4122 tests=943 recNodes=26
+PROGRESS     67.0s level=0 answer=false cand=4122 tests=944 recNodes=26
+PROGRESS     67.0s level=0 answer=false cand=4122 tests=945 recNodes=26
+PROGRESS     67.0s level=0 answer=false cand=4122 tests=946 recNodes=26
+PROGRESS     67.1s level=0 answer=false cand=4122 tests=947 recNodes=26
+PROGRESS     67.1s level=0 answer=false cand=4122 tests=948 recNodes=26
+PROGRESS     67.1s level=0 answer=false cand=4122 tests=949 recNodes=26
+PROGRESS     67.2s level=0 answer=false cand=4122 tests=950 recNodes=26
+PROGRESS     67.2s level=0 answer=false cand=4122 tests=951 recNodes=26
+PROGRESS     67.2s level=0 answer=false cand=4122 tests=952 recNodes=26
+PROGRESS     67.2s level=0 answer=false cand=4122 tests=953 recNodes=26
+PROGRESS     67.2s level=0 answer=false cand=4122 tests=954 recNodes=26
+PROGRESS     67.3s level=0 answer=false cand=4122 tests=955 recNodes=26
+PROGRESS     67.3s level=0 answer=false cand=4122 tests=956 recNodes=26
+PROGRESS     67.3s level=0 answer=false cand=4122 tests=957 recNodes=26
+PROGRESS     67.3s level=0 answer=false cand=4122 tests=958 recNodes=26
+PROGRESS     67.4s level=0 answer=false cand=4122 tests=959 recNodes=26
+PROGRESS     67.4s level=0 answer=false cand=4122 tests=960 recNodes=26
+PROGRESS     67.4s level=0 answer=false cand=4122 tests=961 recNodes=26
+PROGRESS     67.5s level=0 answer=false cand=4122 tests=962 recNodes=26
+PROGRESS     67.5s level=0 answer=false cand=4122 tests=963 recNodes=26
+PROGRESS     67.5s level=0 answer=false cand=4122 tests=964 recNodes=26
+PROGRESS     67.5s level=0 answer=false cand=4122 tests=965 recNodes=26
+PROGRESS     67.6s level=0 answer=false cand=4122 tests=966 recNodes=26
+PROGRESS     67.6s level=0 answer=false cand=4122 tests=967 recNodes=26
+PROGRESS     67.6s level=0 answer=false cand=4122 tests=968 recNodes=26
+PROGRESS     67.6s level=0 answer=false cand=4122 tests=969 recNodes=26
+PROGRESS     67.7s level=0 answer=false cand=4122 tests=970 recNodes=26
+PROGRESS     67.7s level=0 answer=false cand=4122 tests=971 recNodes=26
+PROGRESS     67.7s level=0 answer=false cand=4122 tests=972 recNodes=26
+PROGRESS     67.7s level=0 answer=false cand=4122 tests=973 recNodes=26
+PROGRESS     67.8s level=0 answer=false cand=4122 tests=974 recNodes=26
+PROGRESS     67.8s level=0 answer=false cand=4122 tests=975 recNodes=26
+PROGRESS     67.8s level=0 answer=false cand=4122 tests=976 recNodes=26
+PROGRESS     67.9s level=0 answer=false cand=4122 tests=977 recNodes=26
+PROGRESS     67.9s level=0 answer=false cand=4122 tests=978 recNodes=26
+PROGRESS     67.9s level=0 answer=false cand=4122 tests=979 recNodes=26
+PROGRESS     67.9s level=0 answer=false cand=4122 tests=980 recNodes=26
+PROGRESS     68.0s level=0 answer=false cand=4122 tests=981 recNodes=26
+PROGRESS     68.0s level=0 answer=false cand=4122 tests=982 recNodes=26
+PROGRESS     68.0s level=0 answer=false cand=4122 tests=983 recNodes=26
+PROGRESS     68.0s level=0 answer=false cand=4122 tests=984 recNodes=26
+PROGRESS     68.1s level=0 answer=false cand=4122 tests=985 recNodes=26
+PROGRESS     68.1s level=0 answer=false cand=4122 tests=986 recNodes=26
+PROGRESS     68.1s level=0 answer=false cand=4122 tests=987 recNodes=26
+PROGRESS     68.1s level=0 answer=false cand=4122 tests=988 recNodes=26
+PROGRESS     68.2s level=0 answer=false cand=4122 tests=989 recNodes=26
+PROGRESS     68.2s level=0 answer=false cand=4122 tests=990 recNodes=26
+PROGRESS     68.2s level=0 answer=false cand=4122 tests=991 recNodes=26
+PROGRESS     68.2s level=0 answer=false cand=4122 tests=992 recNodes=26
+PROGRESS     68.3s level=0 answer=false cand=4122 tests=993 recNodes=26
+PROGRESS     68.3s level=0 answer=false cand=4122 tests=994 recNodes=26
+PROGRESS     68.3s level=0 answer=false cand=4122 tests=995 recNodes=26
+PROGRESS     68.3s level=0 answer=false cand=4122 tests=996 recNodes=26
+PROGRESS     68.4s level=0 answer=false cand=4122 tests=997 recNodes=26
+PROGRESS     68.4s level=0 answer=false cand=4122 tests=998 recNodes=26
+PROGRESS     68.4s level=0 answer=false cand=4122 tests=999 recNodes=26
+PROGRESS     68.4s level=0 answer=false cand=4122 tests=1000 recNodes=26
+PROGRESS     68.5s level=0 answer=false cand=4122 tests=1001 recNodes=26
+PROGRESS     68.5s level=0 answer=false cand=4122 tests=1002 recNodes=26
+PROGRESS     68.5s level=0 answer=false cand=4122 tests=1003 recNodes=26
+PROGRESS     68.6s level=0 answer=false cand=4122 tests=1004 recNodes=26
+PROGRESS     68.6s level=0 answer=false cand=4122 tests=1005 recNodes=26
+PROGRESS     68.6s level=0 answer=false cand=4122 tests=1006 recNodes=26
+PROGRESS     68.6s level=0 answer=false cand=4122 tests=1007 recNodes=26
+PROGRESS     68.7s level=0 answer=false cand=4122 tests=1008 recNodes=26
+PROGRESS     68.7s level=0 answer=false cand=4122 tests=1009 recNodes=26
+PROGRESS     68.7s level=0 answer=false cand=4122 tests=1010 recNodes=26
+PROGRESS     68.7s level=0 answer=false cand=4122 tests=1011 recNodes=26
+PROGRESS     68.8s level=0 answer=false cand=4122 tests=1012 recNodes=26
+PROGRESS     68.8s level=0 answer=false cand=4122 tests=1013 recNodes=26
+PROGRESS     68.8s level=0 answer=false cand=4122 tests=1014 recNodes=26
+PROGRESS     68.8s level=0 answer=false cand=4122 tests=1015 recNodes=26
+PROGRESS     68.9s level=0 answer=false cand=4122 tests=1016 recNodes=26
+PROGRESS     68.9s level=0 answer=false cand=4122 tests=1017 recNodes=26
+PROGRESS     68.9s level=0 answer=false cand=4122 tests=1018 recNodes=26
+PROGRESS     68.9s level=0 answer=false cand=4122 tests=1019 recNodes=26
+PROGRESS     69.0s level=0 answer=false cand=4122 tests=1020 recNodes=26
+PROGRESS     69.0s level=0 answer=false cand=4122 tests=1021 recNodes=26
+PROGRESS     69.0s level=0 answer=false cand=4122 tests=1022 recNodes=26
+PROGRESS     69.1s level=0 answer=false cand=4122 tests=1023 recNodes=26
+PROGRESS     69.1s level=0 answer=false cand=4122 tests=1024 recNodes=26
+PROGRESS     69.1s level=0 answer=false cand=4122 tests=1025 recNodes=26
+PROGRESS     69.1s level=0 answer=false cand=4122 tests=1026 recNodes=26
+PROGRESS     69.2s level=0 answer=false cand=4122 tests=1027 recNodes=26
+PROGRESS     69.2s level=0 answer=false cand=4122 tests=1028 recNodes=26
+PROGRESS     69.2s level=0 answer=false cand=4122 tests=1029 recNodes=26
+PROGRESS     69.2s level=0 answer=false cand=4122 tests=1030 recNodes=26
+PROGRESS     69.3s level=0 answer=false cand=4122 tests=1031 recNodes=26
+PROGRESS     69.3s level=0 answer=false cand=4122 tests=1032 recNodes=26
+PROGRESS     69.3s level=0 answer=false cand=4122 tests=1033 recNodes=26
+PROGRESS     69.3s level=0 answer=false cand=4122 tests=1034 recNodes=26
+PROGRESS     69.4s level=0 answer=false cand=4122 tests=1035 recNodes=26
+PROGRESS     69.4s level=0 answer=false cand=4122 tests=1036 recNodes=26
+PROGRESS     69.4s level=0 answer=false cand=4122 tests=1037 recNodes=26
+PROGRESS     69.4s level=0 answer=false cand=4122 tests=1038 recNodes=26
+PROGRESS     69.5s level=0 answer=false cand=4122 tests=1039 recNodes=26
+PROGRESS     69.5s level=0 answer=false cand=4122 tests=1040 recNodes=26
+PROGRESS     69.5s level=0 answer=false cand=4122 tests=1041 recNodes=26
+PROGRESS     69.5s level=0 answer=false cand=4122 tests=1042 recNodes=26
+PROGRESS     69.6s level=0 answer=false cand=4122 tests=1043 recNodes=26
+PROGRESS     69.6s level=0 answer=false cand=4122 tests=1044 recNodes=26
+PROGRESS     69.6s level=0 answer=false cand=4122 tests=1045 recNodes=26
+PROGRESS     69.6s level=0 answer=false cand=4122 tests=1046 recNodes=26
+PROGRESS     69.7s level=0 answer=false cand=4122 tests=1047 recNodes=26
+PROGRESS     69.7s level=0 answer=false cand=4122 tests=1048 recNodes=26
+PROGRESS     69.7s level=0 answer=false cand=4122 tests=1049 recNodes=26
+PROGRESS     69.8s level=0 answer=false cand=4122 tests=1050 recNodes=26
+PROGRESS     69.8s level=0 answer=false cand=4122 tests=1051 recNodes=26
+PROGRESS     69.8s level=0 answer=false cand=4122 tests=1052 recNodes=26
+PROGRESS     69.8s level=0 answer=false cand=4122 tests=1053 recNodes=26
+PROGRESS     69.9s level=0 answer=false cand=4122 tests=1054 recNodes=26
+PROGRESS     69.9s level=0 answer=false cand=4122 tests=1055 recNodes=26
+PROGRESS     69.9s level=0 answer=false cand=4122 tests=1056 recNodes=26
+PROGRESS     69.9s level=0 answer=false cand=4122 tests=1057 recNodes=26
+PROGRESS     70.0s level=0 answer=false cand=4122 tests=1058 recNodes=26
+PROGRESS     70.0s level=0 answer=false cand=4122 tests=1059 recNodes=26
+PROGRESS     70.0s level=0 answer=false cand=4122 tests=1060 recNodes=26
+PROGRESS     70.0s level=0 answer=false cand=4122 tests=1061 recNodes=26
+PROGRESS     70.0s level=0 answer=false cand=4122 tests=1062 recNodes=26
+PROGRESS     70.1s level=0 answer=false cand=4122 tests=1063 recNodes=26
+PROGRESS     70.1s level=0 answer=false cand=4122 tests=1064 recNodes=26
+PROGRESS     70.1s level=0 answer=false cand=4122 tests=1065 recNodes=26
+PROGRESS     70.2s level=0 answer=false cand=4122 tests=1066 recNodes=26
+PROGRESS     70.2s level=0 answer=false cand=4122 tests=1067 recNodes=26
+PROGRESS     70.2s level=0 answer=false cand=4122 tests=1068 recNodes=26
+PROGRESS     70.2s level=0 answer=false cand=4122 tests=1069 recNodes=26
+PROGRESS     70.3s level=0 answer=false cand=4122 tests=1070 recNodes=26
+PROGRESS     70.3s level=0 answer=false cand=4122 tests=1071 recNodes=26
+PROGRESS     70.3s level=0 answer=false cand=4122 tests=1072 recNodes=26
+PROGRESS     70.3s level=0 answer=false cand=4122 tests=1073 recNodes=26
+PROGRESS     70.4s level=0 answer=false cand=4122 tests=1074 recNodes=26
+PROGRESS     70.4s level=0 answer=false cand=4122 tests=1075 recNodes=26
+PROGRESS     70.4s level=0 answer=false cand=4122 tests=1076 recNodes=26
+PROGRESS     70.5s level=0 answer=false cand=4122 tests=1077 recNodes=26
+PROGRESS     70.5s level=0 answer=false cand=4122 tests=1078 recNodes=26
+PROGRESS     70.5s level=0 answer=false cand=4122 tests=1079 recNodes=26
+PROGRESS     70.5s level=0 answer=false cand=4122 tests=1080 recNodes=26
+PROGRESS     70.6s level=0 answer=false cand=4122 tests=1081 recNodes=26
+PROGRESS     70.6s level=0 answer=false cand=4122 tests=1082 recNodes=26
+PROGRESS     70.6s level=0 answer=false cand=4122 tests=1083 recNodes=26
+PROGRESS     70.6s level=0 answer=false cand=4122 tests=1084 recNodes=26
+PROGRESS     70.7s level=0 answer=false cand=4122 tests=1085 recNodes=26
+PROGRESS     70.7s level=0 answer=false cand=4122 tests=1086 recNodes=26
+PROGRESS     70.7s level=0 answer=false cand=4122 tests=1087 recNodes=26
+PROGRESS     70.7s level=0 answer=false cand=4122 tests=1088 recNodes=26
+PROGRESS     70.8s level=0 answer=false cand=4122 tests=1089 recNodes=26
+PROGRESS     70.8s level=0 answer=false cand=4122 tests=1090 recNodes=26
+PROGRESS     70.8s level=0 answer=false cand=4122 tests=1091 recNodes=26
+PROGRESS     70.9s level=0 answer=false cand=4122 tests=1092 recNodes=26
+PROGRESS     70.9s level=0 answer=false cand=4122 tests=1093 recNodes=26
+PROGRESS     70.9s level=0 answer=false cand=4122 tests=1094 recNodes=26
+PROGRESS     70.9s level=0 answer=false cand=4122 tests=1095 recNodes=26
+PROGRESS     71.0s level=0 answer=false cand=4122 tests=1096 recNodes=26
+PROGRESS     71.0s level=0 answer=false cand=4122 tests=1097 recNodes=26
+PROGRESS     71.0s level=0 answer=false cand=4122 tests=1098 recNodes=26
+PROGRESS     71.1s level=0 answer=false cand=4122 tests=1099 recNodes=26
+PROGRESS     71.1s level=0 answer=false cand=4122 tests=1100 recNodes=26
+PROGRESS     71.1s level=0 answer=false cand=4122 tests=1101 recNodes=26
+PROGRESS     71.1s level=0 answer=false cand=4122 tests=1102 recNodes=26
+PROGRESS     71.2s level=0 answer=false cand=4122 tests=1103 recNodes=26
+PROGRESS     71.2s level=0 answer=false cand=4122 tests=1104 recNodes=26
+PROGRESS     71.2s level=0 answer=false cand=4122 tests=1105 recNodes=26
+PROGRESS     71.2s level=0 answer=false cand=4122 tests=1106 recNodes=26
+PROGRESS     71.2s level=0 answer=false cand=4122 tests=1107 recNodes=26
+PROGRESS     71.3s level=0 answer=false cand=4122 tests=1108 recNodes=26
+PROGRESS     71.3s level=0 answer=false cand=4122 tests=1109 recNodes=26
+PROGRESS     71.3s level=0 answer=false cand=4122 tests=1110 recNodes=26
+PROGRESS     71.4s level=0 answer=false cand=4122 tests=1111 recNodes=26
+PROGRESS     71.4s level=0 answer=false cand=4122 tests=1112 recNodes=26
+PROGRESS     71.4s level=0 answer=false cand=4122 tests=1113 recNodes=26
+PROGRESS     71.4s level=0 answer=false cand=4122 tests=1114 recNodes=26
+PROGRESS     71.5s level=0 answer=false cand=4122 tests=1115 recNodes=26
+PROGRESS     71.5s level=0 answer=false cand=4122 tests=1116 recNodes=26
+PROGRESS     71.5s level=0 answer=false cand=4122 tests=1117 recNodes=26
+PROGRESS     71.5s level=0 answer=false cand=4122 tests=1118 recNodes=26
+PROGRESS     71.6s level=0 answer=false cand=4122 tests=1119 recNodes=26
+PROGRESS     71.6s level=0 answer=false cand=4122 tests=1120 recNodes=26
+PROGRESS     71.6s level=0 answer=false cand=4122 tests=1121 recNodes=26
+PROGRESS     71.6s level=0 answer=false cand=4122 tests=1122 recNodes=26
+PROGRESS     71.7s level=0 answer=false cand=4122 tests=1123 recNodes=26
+PROGRESS     71.7s level=0 answer=false cand=4122 tests=1124 recNodes=26
+PROGRESS     71.7s level=0 answer=false cand=4122 tests=1125 recNodes=26
+PROGRESS     71.7s level=0 answer=false cand=4122 tests=1126 recNodes=26
+PROGRESS     71.8s level=0 answer=false cand=4122 tests=1127 recNodes=26
+PROGRESS     71.8s level=0 answer=false cand=4122 tests=1128 recNodes=26
+PROGRESS     71.8s level=0 answer=false cand=4122 tests=1129 recNodes=26
+PROGRESS     71.9s level=0 answer=false cand=4122 tests=1130 recNodes=26
+PROGRESS     71.9s level=0 answer=false cand=4122 tests=1131 recNodes=26
+PROGRESS     71.9s level=0 answer=false cand=4122 tests=1132 recNodes=26
+PROGRESS     71.9s level=0 answer=false cand=4122 tests=1133 recNodes=26
+PROGRESS     72.0s level=0 answer=false cand=4122 tests=1134 recNodes=26
+PROGRESS     72.0s level=0 answer=false cand=4122 tests=1135 recNodes=26
+PROGRESS     72.0s level=0 answer=false cand=4122 tests=1136 recNodes=26
+PROGRESS     72.0s level=0 answer=false cand=4122 tests=1137 recNodes=26
+PROGRESS     72.0s level=0 answer=false cand=4122 tests=1138 recNodes=26
+PROGRESS     72.1s level=0 answer=false cand=4122 tests=1139 recNodes=26
+PROGRESS     72.1s level=0 answer=false cand=4122 tests=1140 recNodes=26
+PROGRESS     72.1s level=0 answer=false cand=4122 tests=1141 recNodes=26
+PROGRESS     72.2s level=0 answer=false cand=4122 tests=1142 recNodes=26
+PROGRESS     72.2s level=0 answer=false cand=4122 tests=1143 recNodes=26
+PROGRESS     72.2s level=0 answer=false cand=4122 tests=1144 recNodes=26
+PROGRESS     72.2s level=0 answer=false cand=4122 tests=1145 recNodes=26
+PROGRESS     72.3s level=0 answer=false cand=4122 tests=1146 recNodes=26
+PROGRESS     72.3s level=0 answer=false cand=4122 tests=1147 recNodes=26
+PROGRESS     72.3s level=0 answer=false cand=4122 tests=1148 recNodes=26
+PROGRESS     72.3s level=0 answer=false cand=4122 tests=1149 recNodes=26
+PROGRESS     72.4s level=0 answer=false cand=4122 tests=1150 recNodes=26
+PROGRESS     72.4s level=0 answer=false cand=4122 tests=1151 recNodes=26
+PROGRESS     72.4s level=0 answer=false cand=4122 tests=1152 recNodes=26
+PROGRESS     72.4s level=0 answer=false cand=4122 tests=1153 recNodes=26
+PROGRESS     72.5s level=0 answer=false cand=4122 tests=1154 recNodes=26
+PROGRESS     72.5s level=0 answer=false cand=4122 tests=1155 recNodes=26
+PROGRESS     72.5s level=0 answer=false cand=4122 tests=1156 recNodes=26
+PROGRESS     72.5s level=0 answer=false cand=4122 tests=1157 recNodes=26
+PROGRESS     72.6s level=0 answer=false cand=4122 tests=1158 recNodes=26
+PROGRESS     73.2s level=0 answer=false cand=4122 tests=1159 recNodes=26
+PROGRESS     73.2s level=0 answer=false cand=4122 tests=1160 recNodes=26
+PROGRESS     73.2s level=0 answer=false cand=4122 tests=1161 recNodes=26
+PROGRESS     73.2s level=0 answer=false cand=4122 tests=1162 recNodes=26
+PROGRESS     73.3s level=0 answer=false cand=4122 tests=1163 recNodes=26
+PROGRESS     73.3s level=0 answer=false cand=4122 tests=1164 recNodes=26
+PROGRESS     73.3s level=0 answer=false cand=4122 tests=1165 recNodes=26
+PROGRESS     73.3s level=0 answer=false cand=4122 tests=1166 recNodes=26
+PROGRESS     73.4s level=0 answer=false cand=4122 tests=1167 recNodes=26
+PROGRESS     73.4s level=0 answer=false cand=4122 tests=1168 recNodes=26
+PROGRESS     73.4s level=0 answer=false cand=4122 tests=1169 recNodes=26
+PROGRESS     73.4s level=0 answer=false cand=4122 tests=1170 recNodes=26
+PROGRESS     73.5s level=0 answer=false cand=4122 tests=1171 recNodes=26
+PROGRESS     73.5s level=0 answer=false cand=4122 tests=1172 recNodes=26
+PROGRESS     74.1s level=0 answer=false cand=4122 tests=1173 recNodes=26
+PROGRESS     74.1s level=0 answer=false cand=4122 tests=1174 recNodes=26
+PROGRESS     74.2s level=0 answer=false cand=4122 tests=1175 recNodes=26
+PROGRESS     74.2s level=0 answer=false cand=4122 tests=1176 recNodes=26
+PROGRESS     74.2s level=0 answer=false cand=4122 tests=1177 recNodes=26
+PROGRESS     74.2s level=0 answer=false cand=4122 tests=1178 recNodes=26
+PROGRESS     74.3s level=0 answer=false cand=4122 tests=1179 recNodes=26
+PROGRESS     74.3s level=0 answer=false cand=4122 tests=1180 recNodes=26
+PROGRESS     74.3s level=0 answer=false cand=4122 tests=1181 recNodes=26
+PROGRESS     74.3s level=0 answer=false cand=4122 tests=1182 recNodes=26
+PROGRESS     74.3s level=0 answer=false cand=4122 tests=1183 recNodes=26
+PROGRESS     74.4s level=0 answer=false cand=4122 tests=1184 recNodes=26
+PROGRESS     74.4s level=0 answer=false cand=4122 tests=1185 recNodes=26
+PROGRESS     74.4s level=0 answer=false cand=4122 tests=1186 recNodes=26
+PROGRESS     75.0s level=0 start cand=4123 (#28 of 192, inOrb=1, excluded=104, tests=1186) recNodes=26
+PROGRESS     75.0s level=0 answer=false cand=4123 tests=1187 recNodes=27
+PROGRESS     75.1s level=0 answer=false cand=4123 tests=1188 recNodes=27
+PROGRESS     75.1s level=0 answer=false cand=4123 tests=1189 recNodes=27
+PROGRESS     75.1s level=0 answer=false cand=4123 tests=1190 recNodes=27
+PROGRESS     75.1s level=0 answer=false cand=4123 tests=1191 recNodes=27
+PROGRESS     75.2s level=0 answer=false cand=4123 tests=1192 recNodes=27
+PROGRESS     75.2s level=0 answer=false cand=4123 tests=1193 recNodes=27
+PROGRESS     75.2s level=0 answer=false cand=4123 tests=1194 recNodes=27
+PROGRESS     75.8s level=0 start cand=4124 (#29 of 192, inOrb=1, excluded=108, tests=1194) recNodes=27
+PROGRESS     75.8s level=0 answer=false cand=4124 tests=1195 recNodes=28
+PROGRESS     75.9s level=0 answer=false cand=4124 tests=1196 recNodes=28
+PROGRESS     75.9s level=0 answer=false cand=4124 tests=1197 recNodes=28
+PROGRESS     75.9s level=0 answer=false cand=4124 tests=1198 recNodes=28
+PROGRESS     75.9s level=0 answer=false cand=4124 tests=1199 recNodes=28
+PROGRESS     75.9s level=0 answer=false cand=4124 tests=1200 recNodes=28
+PROGRESS     76.0s level=0 answer=false cand=4124 tests=1201 recNodes=28
+PROGRESS     76.0s level=0 answer=false cand=4124 tests=1202 recNodes=28
+PROGRESS     76.5s level=0 start cand=4125 (#30 of 192, inOrb=1, excluded=112, tests=1202) recNodes=28
+PROGRESS     76.6s level=0 answer=false cand=4125 tests=1203 recNodes=29
+PROGRESS     76.6s level=0 answer=false cand=4125 tests=1204 recNodes=29
+PROGRESS     76.6s level=0 answer=false cand=4125 tests=1205 recNodes=29
+PROGRESS     76.6s level=0 answer=false cand=4125 tests=1206 recNodes=29
+PROGRESS     76.7s level=0 answer=false cand=4125 tests=1207 recNodes=29
+PROGRESS     76.7s level=0 answer=false cand=4125 tests=1208 recNodes=29
+PROGRESS     76.7s level=0 answer=false cand=4125 tests=1209 recNodes=29
+PROGRESS     76.7s level=0 answer=false cand=4125 tests=1210 recNodes=29
+PROGRESS     77.3s level=0 start cand=4126 (#31 of 192, inOrb=1, excluded=116, tests=1210) recNodes=29
+PROGRESS     77.4s level=0 answer=false cand=4126 tests=1211 recNodes=30
+PROGRESS     77.4s level=0 answer=false cand=4126 tests=1212 recNodes=30
+PROGRESS     77.4s level=0 answer=false cand=4126 tests=1213 recNodes=30
+PROGRESS     77.4s level=0 answer=false cand=4126 tests=1214 recNodes=30
+PROGRESS     77.5s level=0 answer=false cand=4126 tests=1215 recNodes=30
+PROGRESS     77.5s level=0 answer=false cand=4126 tests=1216 recNodes=30
+PROGRESS     77.5s level=0 answer=false cand=4126 tests=1217 recNodes=30
+PROGRESS     77.5s level=0 answer=false cand=4126 tests=1218 recNodes=30
+PROGRESS     78.1s level=0 start cand=4127 (#32 of 192, inOrb=1, excluded=120, tests=1218) recNodes=30
+PROGRESS     78.1s level=0 answer=false cand=4127 tests=1219 recNodes=31
+PROGRESS     78.1s level=0 answer=false cand=4127 tests=1220 recNodes=31
+PROGRESS     78.2s level=0 answer=false cand=4127 tests=1221 recNodes=31
+PROGRESS     78.2s level=0 answer=false cand=4127 tests=1222 recNodes=31
+PROGRESS     78.2s level=0 answer=false cand=4127 tests=1223 recNodes=31
+PROGRESS     78.2s level=0 answer=false cand=4127 tests=1224 recNodes=31
+PROGRESS     78.3s level=0 answer=false cand=4127 tests=1225 recNodes=31
+PROGRESS     78.3s level=0 answer=false cand=4127 tests=1226 recNodes=31
+PROGRESS     78.9s level=0 start cand=4128 (#33 of 192, inOrb=1, excluded=124, tests=1226) recNodes=31
+PROGRESS     78.9s level=0 answer=false cand=4128 tests=1227 recNodes=32
+PROGRESS     79.0s level=0 answer=false cand=4128 tests=1228 recNodes=32
+PROGRESS     79.0s level=0 answer=false cand=4128 tests=1229 recNodes=32
+PROGRESS     79.0s level=0 answer=false cand=4128 tests=1230 recNodes=32
+PROGRESS     79.1s level=0 answer=false cand=4128 tests=1231 recNodes=32
+PROGRESS     79.1s level=0 answer=false cand=4128 tests=1232 recNodes=32
+PROGRESS     79.1s level=0 answer=false cand=4128 tests=1233 recNodes=32
+PROGRESS     79.2s level=0 answer=false cand=4128 tests=1234 recNodes=32
+PROGRESS     79.7s level=0 start cand=4225 (#130 of 192, inOrb=1, excluded=128, tests=1234) recNodes=32
+PROGRESS     79.7s level=0 answer=false cand=4225 tests=1235 recNodes=33
+PROGRESS     79.7s level=0 answer=false cand=4225 tests=1236 recNodes=33
+PROGRESS     79.8s level=0 answer=false cand=4225 tests=1237 recNodes=33
+PROGRESS     79.8s level=0 answer=false cand=4225 tests=1238 recNodes=33
+PROGRESS     79.8s level=0 answer=false cand=4225 tests=1239 recNodes=33
+PROGRESS     79.8s level=0 answer=false cand=4225 tests=1240 recNodes=33
+PROGRESS     79.9s level=0 answer=false cand=4225 tests=1241 recNodes=33
+PROGRESS     79.9s level=0 answer=false cand=4225 tests=1242 recNodes=33
+PROGRESS     80.5s level=0 start cand=4226 (#131 of 192, inOrb=1, excluded=132, tests=1242) recNodes=33
+PROGRESS     80.5s level=0 answer=false cand=4226 tests=1243 recNodes=34
+PROGRESS     80.5s level=0 answer=false cand=4226 tests=1244 recNodes=34
+PROGRESS     80.6s level=0 answer=false cand=4226 tests=1245 recNodes=34
+PROGRESS     80.6s level=0 answer=false cand=4226 tests=1246 recNodes=34
+PROGRESS     80.6s level=0 answer=false cand=4226 tests=1247 recNodes=34
+PROGRESS     80.6s level=0 answer=false cand=4226 tests=1248 recNodes=34
+PROGRESS     80.7s level=0 answer=false cand=4226 tests=1249 recNodes=34
+PROGRESS     80.7s level=0 answer=false cand=4226 tests=1250 recNodes=34
+PROGRESS     81.3s level=0 answer=false cand=4226 tests=1251 recNodes=34
+PROGRESS     81.4s level=0 answer=false cand=4226 tests=1252 recNodes=34
+PROGRESS     81.4s level=0 answer=false cand=4226 tests=1253 recNodes=34
+PROGRESS     81.4s level=0 answer=false cand=4226 tests=1254 recNodes=34
+PROGRESS     81.4s level=0 answer=false cand=4226 tests=1255 recNodes=34
+PROGRESS     81.5s level=0 answer=false cand=4226 tests=1256 recNodes=34
+PROGRESS     81.5s level=0 answer=false cand=4226 tests=1257 recNodes=34
+PROGRESS     81.5s level=0 answer=false cand=4226 tests=1258 recNodes=34
+PROGRESS     81.6s level=0 answer=false cand=4226 tests=1259 recNodes=34
+PROGRESS     81.6s level=0 answer=false cand=4226 tests=1260 recNodes=34
+PROGRESS     81.6s level=0 answer=false cand=4226 tests=1261 recNodes=34
+PROGRESS     81.6s level=0 answer=false cand=4226 tests=1262 recNodes=34
+PROGRESS     81.6s level=0 answer=false cand=4226 tests=1263 recNodes=34
+PROGRESS     81.7s level=0 answer=false cand=4226 tests=1264 recNodes=34
+PROGRESS     81.7s level=0 answer=false cand=4226 tests=1265 recNodes=34
+PROGRESS     81.7s level=0 answer=false cand=4226 tests=1266 recNodes=34
+PROGRESS     81.7s level=0 answer=false cand=4226 tests=1267 recNodes=34
+PROGRESS     81.8s level=0 answer=false cand=4226 tests=1268 recNodes=34
+PROGRESS     81.8s level=0 answer=false cand=4226 tests=1269 recNodes=34
+PROGRESS     81.8s level=0 answer=false cand=4226 tests=1270 recNodes=34
+PROGRESS     81.8s level=0 answer=false cand=4226 tests=1271 recNodes=34
+PROGRESS     81.9s level=0 answer=false cand=4226 tests=1272 recNodes=34
+PROGRESS     81.9s level=0 answer=false cand=4226 tests=1273 recNodes=34
+PROGRESS     81.9s level=0 answer=false cand=4226 tests=1274 recNodes=34
+PROGRESS     82.0s level=0 answer=false cand=4226 tests=1275 recNodes=34
+PROGRESS     82.0s level=0 answer=false cand=4226 tests=1276 recNodes=34
+PROGRESS     82.0s level=0 answer=false cand=4226 tests=1277 recNodes=34
+PROGRESS     82.0s level=0 answer=false cand=4226 tests=1278 recNodes=34
+PROGRESS     82.1s level=0 answer=false cand=4226 tests=1279 recNodes=34
+PROGRESS     82.1s level=0 answer=false cand=4226 tests=1280 recNodes=34
+PROGRESS     82.1s level=0 answer=false cand=4226 tests=1281 recNodes=34
+PROGRESS     82.1s level=0 answer=false cand=4226 tests=1282 recNodes=34
+PROGRESS     82.2s level=0 answer=false cand=4226 tests=1283 recNodes=34
+PROGRESS     82.2s level=0 answer=false cand=4226 tests=1284 recNodes=34
+PROGRESS     82.2s level=0 answer=false cand=4226 tests=1285 recNodes=34
+PROGRESS     82.2s level=0 answer=false cand=4226 tests=1286 recNodes=34
+PROGRESS     82.3s level=0 answer=false cand=4226 tests=1287 recNodes=34
+PROGRESS     82.3s level=0 answer=false cand=4226 tests=1288 recNodes=34
+PROGRESS     82.3s level=0 answer=false cand=4226 tests=1289 recNodes=34
+PROGRESS     82.3s level=0 answer=false cand=4226 tests=1290 recNodes=34
+PROGRESS     82.4s level=0 answer=false cand=4226 tests=1291 recNodes=34
+PROGRESS     82.4s level=0 answer=false cand=4226 tests=1292 recNodes=34
+PROGRESS     82.4s level=0 answer=false cand=4226 tests=1293 recNodes=34
+PROGRESS     82.4s level=0 answer=false cand=4226 tests=1294 recNodes=34
+PROGRESS     82.5s level=0 answer=false cand=4226 tests=1295 recNodes=34
+PROGRESS     82.5s level=0 answer=false cand=4226 tests=1296 recNodes=34
+PROGRESS     82.5s level=0 answer=false cand=4226 tests=1297 recNodes=34
+PROGRESS     82.5s level=0 answer=false cand=4226 tests=1298 recNodes=34
+PROGRESS     82.6s level=0 answer=false cand=4226 tests=1299 recNodes=34
+PROGRESS     82.6s level=0 answer=false cand=4226 tests=1300 recNodes=34
+PROGRESS     82.6s level=0 answer=false cand=4226 tests=1301 recNodes=34
+PROGRESS     82.7s level=0 answer=false cand=4226 tests=1302 recNodes=34
+PROGRESS     82.7s level=0 answer=false cand=4226 tests=1303 recNodes=34
+PROGRESS     82.7s level=0 answer=false cand=4226 tests=1304 recNodes=34
+PROGRESS     82.7s level=0 answer=false cand=4226 tests=1305 recNodes=34
+PROGRESS     82.8s level=0 answer=false cand=4226 tests=1306 recNodes=34
+PROGRESS     82.8s level=0 answer=false cand=4226 tests=1307 recNodes=34
+PROGRESS     82.8s level=0 answer=false cand=4226 tests=1308 recNodes=34
+PROGRESS     82.9s level=0 answer=false cand=4226 tests=1309 recNodes=34
+PROGRESS     82.9s level=0 answer=false cand=4226 tests=1310 recNodes=34
+PROGRESS     82.9s level=0 answer=false cand=4226 tests=1311 recNodes=34
+PROGRESS     82.9s level=0 answer=false cand=4226 tests=1312 recNodes=34
+PROGRESS     83.0s level=0 answer=false cand=4226 tests=1313 recNodes=34
+PROGRESS     83.0s level=0 answer=false cand=4226 tests=1314 recNodes=34
+PROGRESS     83.0s level=0 answer=false cand=4226 tests=1315 recNodes=34
+PROGRESS     83.0s level=0 answer=false cand=4226 tests=1316 recNodes=34
+PROGRESS     83.1s level=0 answer=false cand=4226 tests=1317 recNodes=34
+PROGRESS     83.1s level=0 answer=false cand=4226 tests=1318 recNodes=34
+PROGRESS     83.1s level=0 answer=false cand=4226 tests=1319 recNodes=34
+PROGRESS     83.2s level=0 answer=false cand=4226 tests=1320 recNodes=34
+PROGRESS     83.2s level=0 answer=false cand=4226 tests=1321 recNodes=34
+PROGRESS     83.2s level=0 answer=false cand=4226 tests=1322 recNodes=34
+PROGRESS     83.2s level=0 answer=false cand=4226 tests=1323 recNodes=34
+PROGRESS     83.3s level=0 answer=false cand=4226 tests=1324 recNodes=34
+PROGRESS     83.3s level=0 answer=false cand=4226 tests=1325 recNodes=34
+PROGRESS     83.3s level=0 answer=false cand=4226 tests=1326 recNodes=34
+PROGRESS     83.4s level=0 answer=false cand=4226 tests=1327 recNodes=34
+PROGRESS     83.4s level=0 answer=false cand=4226 tests=1328 recNodes=34
+PROGRESS     83.4s level=0 answer=false cand=4226 tests=1329 recNodes=34
+PROGRESS     83.4s level=0 answer=false cand=4226 tests=1330 recNodes=34
+PROGRESS     83.5s level=0 answer=false cand=4226 tests=1331 recNodes=34
+PROGRESS     83.5s level=0 answer=false cand=4226 tests=1332 recNodes=34
+PROGRESS     83.5s level=0 answer=false cand=4226 tests=1333 recNodes=34
+PROGRESS     83.5s level=0 answer=false cand=4226 tests=1334 recNodes=34
+PROGRESS     83.5s level=0 answer=false cand=4226 tests=1335 recNodes=34
+PROGRESS     83.6s level=0 answer=false cand=4226 tests=1336 recNodes=34
+PROGRESS     83.6s level=0 answer=false cand=4226 tests=1337 recNodes=34
+PROGRESS     83.6s level=0 answer=false cand=4226 tests=1338 recNodes=34
+PROGRESS     83.6s level=0 answer=false cand=4226 tests=1339 recNodes=34
+PROGRESS     83.7s level=0 answer=false cand=4226 tests=1340 recNodes=34
+PROGRESS     83.7s level=0 answer=false cand=4226 tests=1341 recNodes=34
+PROGRESS     83.7s level=0 answer=false cand=4226 tests=1342 recNodes=34
+PROGRESS     83.8s level=0 answer=false cand=4226 tests=1343 recNodes=34
+PROGRESS     83.8s level=0 answer=false cand=4226 tests=1344 recNodes=34
+PROGRESS     83.8s level=0 answer=false cand=4226 tests=1345 recNodes=34
+PROGRESS     83.8s level=0 answer=false cand=4226 tests=1346 recNodes=34
+PROGRESS     83.9s level=0 answer=false cand=4226 tests=1347 recNodes=34
+PROGRESS     83.9s level=0 answer=false cand=4226 tests=1348 recNodes=34
+PROGRESS     83.9s level=0 answer=false cand=4226 tests=1349 recNodes=34
+PROGRESS     83.9s level=0 answer=false cand=4226 tests=1350 recNodes=34
+PROGRESS     84.0s level=0 answer=false cand=4226 tests=1351 recNodes=34
+PROGRESS     84.0s level=0 answer=false cand=4226 tests=1352 recNodes=34
+PROGRESS     84.0s level=0 answer=false cand=4226 tests=1353 recNodes=34
+PROGRESS     84.1s level=0 answer=false cand=4226 tests=1354 recNodes=34
+PROGRESS     84.1s level=0 answer=false cand=4226 tests=1355 recNodes=34
+PROGRESS     84.1s level=0 answer=false cand=4226 tests=1356 recNodes=34
+PROGRESS     84.1s level=0 answer=false cand=4226 tests=1357 recNodes=34
+PROGRESS     84.2s level=0 answer=false cand=4226 tests=1358 recNodes=34
+PROGRESS     84.2s level=0 answer=false cand=4226 tests=1359 recNodes=34
+PROGRESS     84.2s level=0 answer=false cand=4226 tests=1360 recNodes=34
+PROGRESS     84.2s level=0 answer=false cand=4226 tests=1361 recNodes=34
+PROGRESS     84.3s level=0 answer=false cand=4226 tests=1362 recNodes=34
+PROGRESS     84.3s level=0 answer=false cand=4226 tests=1363 recNodes=34
+PROGRESS     84.3s level=0 answer=false cand=4226 tests=1364 recNodes=34
+PROGRESS     84.4s level=0 answer=false cand=4226 tests=1365 recNodes=34
+PROGRESS     84.4s level=0 answer=false cand=4226 tests=1366 recNodes=34
+PROGRESS     84.4s level=0 answer=false cand=4226 tests=1367 recNodes=34
+PROGRESS     84.4s level=0 answer=false cand=4226 tests=1368 recNodes=34
+PROGRESS     84.5s level=0 answer=false cand=4226 tests=1369 recNodes=34
+PROGRESS     84.5s level=0 answer=false cand=4226 tests=1370 recNodes=34
+PROGRESS     84.5s level=0 answer=false cand=4226 tests=1371 recNodes=34
+PROGRESS     84.5s level=0 answer=false cand=4226 tests=1372 recNodes=34
+PROGRESS     84.6s level=0 answer=false cand=4226 tests=1373 recNodes=34
+PROGRESS     84.6s level=0 answer=false cand=4226 tests=1374 recNodes=34
+PROGRESS     84.6s level=0 answer=false cand=4226 tests=1375 recNodes=34
+PROGRESS     84.7s level=0 answer=false cand=4226 tests=1376 recNodes=34
+PROGRESS     84.7s level=0 answer=false cand=4226 tests=1377 recNodes=34
+PROGRESS     84.7s level=0 answer=false cand=4226 tests=1378 recNodes=34
+PROGRESS     84.7s level=0 answer=false cand=4226 tests=1379 recNodes=34
+PROGRESS     84.8s level=0 answer=false cand=4226 tests=1380 recNodes=34
+PROGRESS     84.8s level=0 answer=false cand=4226 tests=1381 recNodes=34
+PROGRESS     84.8s level=0 answer=false cand=4226 tests=1382 recNodes=34
+PROGRESS     84.8s level=0 answer=false cand=4226 tests=1383 recNodes=34
+PROGRESS     84.8s level=0 answer=false cand=4226 tests=1384 recNodes=34
+PROGRESS     84.9s level=0 answer=false cand=4226 tests=1385 recNodes=34
+PROGRESS     84.9s level=0 answer=false cand=4226 tests=1386 recNodes=34
+PROGRESS     84.9s level=0 answer=false cand=4226 tests=1387 recNodes=34
+PROGRESS     84.9s level=0 answer=false cand=4226 tests=1388 recNodes=34
+PROGRESS     85.0s level=0 answer=false cand=4226 tests=1389 recNodes=34
+PROGRESS     85.0s level=0 answer=false cand=4226 tests=1390 recNodes=34
+PROGRESS     85.0s level=0 answer=false cand=4226 tests=1391 recNodes=34
+PROGRESS     85.1s level=0 answer=false cand=4226 tests=1392 recNodes=34
+PROGRESS     85.1s level=0 answer=false cand=4226 tests=1393 recNodes=34
+PROGRESS     85.1s level=0 answer=false cand=4226 tests=1394 recNodes=34
+PROGRESS     85.1s level=0 answer=false cand=4226 tests=1395 recNodes=34
+PROGRESS     85.2s level=0 answer=false cand=4226 tests=1396 recNodes=34
+PROGRESS     85.2s level=0 answer=false cand=4226 tests=1397 recNodes=34
+PROGRESS     85.2s level=0 answer=false cand=4226 tests=1398 recNodes=34
+PROGRESS     85.2s level=0 answer=false cand=4226 tests=1399 recNodes=34
+PROGRESS     85.3s level=0 answer=false cand=4226 tests=1400 recNodes=34
+PROGRESS     85.3s level=0 answer=false cand=4226 tests=1401 recNodes=34
+PROGRESS     85.3s level=0 answer=false cand=4226 tests=1402 recNodes=34
+PROGRESS     85.3s level=0 answer=false cand=4226 tests=1403 recNodes=34
+PROGRESS     85.4s level=0 answer=false cand=4226 tests=1404 recNodes=34
+PROGRESS     85.4s level=0 answer=false cand=4226 tests=1405 recNodes=34
+PROGRESS     85.4s level=0 answer=false cand=4226 tests=1406 recNodes=34
+PROGRESS     85.5s level=0 answer=false cand=4226 tests=1407 recNodes=34
+PROGRESS     85.5s level=0 answer=false cand=4226 tests=1408 recNodes=34
+PROGRESS     85.5s level=0 answer=false cand=4226 tests=1409 recNodes=34
+PROGRESS     85.5s level=0 answer=false cand=4226 tests=1410 recNodes=34
+PROGRESS     85.5s level=0 answer=false cand=4226 tests=1411 recNodes=34
+PROGRESS     85.6s level=0 answer=false cand=4226 tests=1412 recNodes=34
+PROGRESS     85.6s level=0 answer=false cand=4226 tests=1413 recNodes=34
+PROGRESS     85.6s level=0 answer=false cand=4226 tests=1414 recNodes=34
+PROGRESS     85.6s level=0 answer=false cand=4226 tests=1415 recNodes=34
+PROGRESS     85.7s level=0 answer=false cand=4226 tests=1416 recNodes=34
+PROGRESS     85.7s level=0 answer=false cand=4226 tests=1417 recNodes=34
+PROGRESS     85.7s level=0 answer=false cand=4226 tests=1418 recNodes=34
+PROGRESS     85.8s level=0 answer=false cand=4226 tests=1419 recNodes=34
+PROGRESS     85.8s level=0 answer=false cand=4226 tests=1420 recNodes=34
+PROGRESS     85.8s level=0 answer=false cand=4226 tests=1421 recNodes=34
+PROGRESS     85.8s level=0 answer=false cand=4226 tests=1422 recNodes=34
+PROGRESS     85.9s level=0 answer=false cand=4226 tests=1423 recNodes=34
+PROGRESS     85.9s level=0 answer=false cand=4226 tests=1424 recNodes=34
+PROGRESS     85.9s level=0 answer=false cand=4226 tests=1425 recNodes=34
+PROGRESS     86.0s level=0 answer=false cand=4226 tests=1426 recNodes=34
+PROGRESS     86.0s level=0 answer=false cand=4226 tests=1427 recNodes=34
+PROGRESS     86.0s level=0 answer=false cand=4226 tests=1428 recNodes=34
+PROGRESS     86.0s level=0 answer=false cand=4226 tests=1429 recNodes=34
+PROGRESS     86.1s level=0 answer=false cand=4226 tests=1430 recNodes=34
+PROGRESS     86.1s level=0 answer=false cand=4226 tests=1431 recNodes=34
+PROGRESS     86.1s level=0 answer=false cand=4226 tests=1432 recNodes=34
+PROGRESS     86.1s level=0 answer=false cand=4226 tests=1433 recNodes=34
+PROGRESS     86.2s level=0 answer=false cand=4226 tests=1434 recNodes=34
+PROGRESS     86.2s level=0 answer=false cand=4226 tests=1435 recNodes=34
+PROGRESS     86.2s level=0 answer=false cand=4226 tests=1436 recNodes=34
+PROGRESS     86.2s level=0 answer=false cand=4226 tests=1437 recNodes=34
+PROGRESS     86.3s level=0 answer=false cand=4226 tests=1438 recNodes=34
+PROGRESS     86.9s level=0 answer=false cand=4226 tests=1439 recNodes=34
+PROGRESS     86.9s level=0 answer=false cand=4226 tests=1440 recNodes=34
+PROGRESS     86.9s level=0 answer=false cand=4226 tests=1441 recNodes=34
+PROGRESS     87.0s level=0 answer=false cand=4226 tests=1442 recNodes=34
+PROGRESS     87.0s level=0 answer=false cand=4226 tests=1443 recNodes=34
+PROGRESS     87.0s level=0 answer=false cand=4226 tests=1444 recNodes=34
+PROGRESS     87.0s level=0 answer=false cand=4226 tests=1445 recNodes=34
+PROGRESS     87.1s level=0 answer=false cand=4226 tests=1446 recNodes=34
+PROGRESS     87.1s level=0 answer=false cand=4226 tests=1447 recNodes=34
+PROGRESS     87.1s level=0 answer=false cand=4226 tests=1448 recNodes=34
+PROGRESS     87.1s level=0 answer=false cand=4226 tests=1449 recNodes=34
+PROGRESS     87.2s level=0 answer=false cand=4226 tests=1450 recNodes=34
+PROGRESS     87.2s level=0 answer=false cand=4226 tests=1451 recNodes=34
+PROGRESS     87.2s level=0 answer=false cand=4226 tests=1452 recNodes=34
+PROGRESS     87.8s level=0 answer=false cand=4226 tests=1453 recNodes=34
+PROGRESS     87.9s level=0 answer=false cand=4226 tests=1454 recNodes=34
+PROGRESS     87.9s level=0 answer=false cand=4226 tests=1455 recNodes=34
+PROGRESS     87.9s level=0 answer=false cand=4226 tests=1456 recNodes=34
+PROGRESS     87.9s level=0 answer=false cand=4226 tests=1457 recNodes=34
+PROGRESS     88.0s level=0 answer=false cand=4226 tests=1458 recNodes=34
+PROGRESS     88.0s level=0 answer=false cand=4226 tests=1459 recNodes=34
+PROGRESS     88.0s level=0 answer=false cand=4226 tests=1460 recNodes=34
+PROGRESS     88.0s level=0 answer=false cand=4226 tests=1461 recNodes=34
+PROGRESS     88.0s level=0 answer=false cand=4226 tests=1462 recNodes=34
+PROGRESS     88.1s level=0 answer=false cand=4226 tests=1463 recNodes=34
+PROGRESS     88.1s level=0 answer=false cand=4226 tests=1464 recNodes=34
+PROGRESS     88.1s level=0 answer=false cand=4226 tests=1465 recNodes=34
+PROGRESS     88.1s level=0 answer=false cand=4226 tests=1466 recNodes=34
+PROGRESS     88.8s level=0 start cand=4227 (#132 of 192, inOrb=1, excluded=136, tests=1466) recNodes=34
+PROGRESS     88.8s level=0 answer=false cand=4227 tests=1467 recNodes=35
+PROGRESS     88.8s level=0 answer=false cand=4227 tests=1468 recNodes=35
+PROGRESS     88.8s level=0 answer=false cand=4227 tests=1469 recNodes=35
+PROGRESS     88.9s level=0 answer=false cand=4227 tests=1470 recNodes=35
+PROGRESS     88.9s level=0 answer=false cand=4227 tests=1471 recNodes=35
+PROGRESS     88.9s level=0 answer=false cand=4227 tests=1472 recNodes=35
+PROGRESS     88.9s level=0 answer=false cand=4227 tests=1473 recNodes=35
+PROGRESS     88.9s level=0 answer=false cand=4227 tests=1474 recNodes=35
+PROGRESS     89.6s level=0 answer=false cand=4227 tests=1475 recNodes=35
+PROGRESS     89.6s level=0 answer=false cand=4227 tests=1476 recNodes=35
+PROGRESS     89.7s level=0 answer=false cand=4227 tests=1477 recNodes=35
+PROGRESS     89.7s level=0 answer=false cand=4227 tests=1478 recNodes=35
+PROGRESS     89.7s level=0 answer=false cand=4227 tests=1479 recNodes=35
+PROGRESS     89.7s level=0 answer=false cand=4227 tests=1480 recNodes=35
+PROGRESS     89.8s level=0 answer=false cand=4227 tests=1481 recNodes=35
+PROGRESS     89.8s level=0 answer=false cand=4227 tests=1482 recNodes=35
+PROGRESS     89.8s level=0 answer=false cand=4227 tests=1483 recNodes=35
+PROGRESS     89.8s level=0 answer=false cand=4227 tests=1484 recNodes=35
+PROGRESS     89.9s level=0 answer=false cand=4227 tests=1485 recNodes=35
+PROGRESS     89.9s level=0 answer=false cand=4227 tests=1486 recNodes=35
+PROGRESS     89.9s level=0 answer=false cand=4227 tests=1487 recNodes=35
+PROGRESS     89.9s level=0 answer=false cand=4227 tests=1488 recNodes=35
+PROGRESS     90.0s level=0 answer=false cand=4227 tests=1489 recNodes=35
+PROGRESS     90.0s level=0 answer=false cand=4227 tests=1490 recNodes=35
+PROGRESS     90.0s level=0 answer=false cand=4227 tests=1491 recNodes=35
+PROGRESS     90.0s level=0 answer=false cand=4227 tests=1492 recNodes=35
+PROGRESS     90.1s level=0 answer=false cand=4227 tests=1493 recNodes=35
+PROGRESS     90.1s level=0 answer=false cand=4227 tests=1494 recNodes=35
+PROGRESS     90.1s level=0 answer=false cand=4227 tests=1495 recNodes=35
+PROGRESS     90.2s level=0 answer=false cand=4227 tests=1496 recNodes=35
+PROGRESS     90.2s level=0 answer=false cand=4227 tests=1497 recNodes=35
+PROGRESS     90.2s level=0 answer=false cand=4227 tests=1498 recNodes=35
+PROGRESS     90.2s level=0 answer=false cand=4227 tests=1499 recNodes=35
+PROGRESS     90.2s level=0 answer=false cand=4227 tests=1500 recNodes=35
+PROGRESS     90.3s level=0 answer=false cand=4227 tests=1501 recNodes=35
+PROGRESS     90.3s level=0 answer=false cand=4227 tests=1502 recNodes=35
+PROGRESS     90.3s level=0 answer=false cand=4227 tests=1503 recNodes=35
+PROGRESS     90.3s level=0 answer=false cand=4227 tests=1504 recNodes=35
+PROGRESS     90.4s level=0 answer=false cand=4227 tests=1505 recNodes=35
+PROGRESS     90.4s level=0 answer=false cand=4227 tests=1506 recNodes=35
+PROGRESS     90.4s level=0 answer=false cand=4227 tests=1507 recNodes=35
+PROGRESS     90.5s level=0 answer=false cand=4227 tests=1508 recNodes=35
+PROGRESS     90.5s level=0 answer=false cand=4227 tests=1509 recNodes=35
+PROGRESS     90.5s level=0 answer=false cand=4227 tests=1510 recNodes=35
+PROGRESS     90.5s level=0 answer=false cand=4227 tests=1511 recNodes=35
+PROGRESS     90.6s level=0 answer=false cand=4227 tests=1512 recNodes=35
+PROGRESS     90.6s level=0 answer=false cand=4227 tests=1513 recNodes=35
+PROGRESS     90.6s level=0 answer=false cand=4227 tests=1514 recNodes=35
+PROGRESS     90.6s level=0 answer=false cand=4227 tests=1515 recNodes=35
+PROGRESS     90.7s level=0 answer=false cand=4227 tests=1516 recNodes=35
+PROGRESS     90.7s level=0 answer=false cand=4227 tests=1517 recNodes=35
+PROGRESS     90.7s level=0 answer=false cand=4227 tests=1518 recNodes=35
+PROGRESS     90.7s level=0 answer=false cand=4227 tests=1519 recNodes=35
+PROGRESS     90.7s level=0 answer=false cand=4227 tests=1520 recNodes=35
+PROGRESS     90.8s level=0 answer=false cand=4227 tests=1521 recNodes=35
+PROGRESS     90.8s level=0 answer=false cand=4227 tests=1522 recNodes=35
+PROGRESS     90.9s level=0 answer=false cand=4227 tests=1523 recNodes=35
+PROGRESS     90.9s level=0 answer=false cand=4227 tests=1524 recNodes=35
+PROGRESS     90.9s level=0 answer=false cand=4227 tests=1525 recNodes=35
+PROGRESS     90.9s level=0 answer=false cand=4227 tests=1526 recNodes=35
+PROGRESS     91.0s level=0 answer=false cand=4227 tests=1527 recNodes=35
+PROGRESS     91.0s level=0 answer=false cand=4227 tests=1528 recNodes=35
+PROGRESS     91.0s level=0 answer=false cand=4227 tests=1529 recNodes=35
+PROGRESS     91.1s level=0 answer=false cand=4227 tests=1530 recNodes=35
+PROGRESS     91.1s level=0 answer=false cand=4227 tests=1531 recNodes=35
+PROGRESS     91.1s level=0 answer=false cand=4227 tests=1532 recNodes=35
+PROGRESS     91.1s level=0 answer=false cand=4227 tests=1533 recNodes=35
+PROGRESS     91.1s level=0 answer=false cand=4227 tests=1534 recNodes=35
+PROGRESS     91.2s level=0 answer=false cand=4227 tests=1535 recNodes=35
+PROGRESS     91.2s level=0 answer=false cand=4227 tests=1536 recNodes=35
+PROGRESS     91.2s level=0 answer=false cand=4227 tests=1537 recNodes=35
+PROGRESS     91.2s level=0 answer=false cand=4227 tests=1538 recNodes=35
+PROGRESS     91.3s level=0 answer=false cand=4227 tests=1539 recNodes=35
+PROGRESS     91.3s level=0 answer=false cand=4227 tests=1540 recNodes=35
+PROGRESS     91.3s level=0 answer=false cand=4227 tests=1541 recNodes=35
+PROGRESS     91.3s level=0 answer=false cand=4227 tests=1542 recNodes=35
+PROGRESS     91.4s level=0 answer=false cand=4227 tests=1543 recNodes=35
+PROGRESS     91.4s level=0 answer=false cand=4227 tests=1544 recNodes=35
+PROGRESS     91.4s level=0 answer=false cand=4227 tests=1545 recNodes=35
+PROGRESS     91.5s level=0 answer=false cand=4227 tests=1546 recNodes=35
+PROGRESS     91.5s level=0 answer=false cand=4227 tests=1547 recNodes=35
+PROGRESS     91.5s level=0 answer=false cand=4227 tests=1548 recNodes=35
+PROGRESS     91.5s level=0 answer=false cand=4227 tests=1549 recNodes=35
+PROGRESS     91.6s level=0 answer=false cand=4227 tests=1550 recNodes=35
+PROGRESS     91.6s level=0 answer=false cand=4227 tests=1551 recNodes=35
+PROGRESS     91.6s level=0 answer=false cand=4227 tests=1552 recNodes=35
+PROGRESS     91.6s level=0 answer=false cand=4227 tests=1553 recNodes=35
+PROGRESS     91.7s level=0 answer=false cand=4227 tests=1554 recNodes=35
+PROGRESS     91.7s level=0 answer=false cand=4227 tests=1555 recNodes=35
+PROGRESS     91.7s level=0 answer=false cand=4227 tests=1556 recNodes=35
+PROGRESS     91.7s level=0 answer=false cand=4227 tests=1557 recNodes=35
+PROGRESS     91.7s level=0 answer=false cand=4227 tests=1558 recNodes=35
+PROGRESS     91.8s level=0 answer=false cand=4227 tests=1559 recNodes=35
+PROGRESS     91.8s level=0 answer=false cand=4227 tests=1560 recNodes=35
+PROGRESS     91.8s level=0 answer=false cand=4227 tests=1561 recNodes=35
+PROGRESS     91.9s level=0 answer=false cand=4227 tests=1562 recNodes=35
+PROGRESS     91.9s level=0 answer=false cand=4227 tests=1563 recNodes=35
+PROGRESS     91.9s level=0 answer=false cand=4227 tests=1564 recNodes=35
+PROGRESS     91.9s level=0 answer=false cand=4227 tests=1565 recNodes=35
+PROGRESS     92.0s level=0 answer=false cand=4227 tests=1566 recNodes=35
+PROGRESS     92.0s level=0 answer=false cand=4227 tests=1567 recNodes=35
+PROGRESS     92.0s level=0 answer=false cand=4227 tests=1568 recNodes=35
+PROGRESS     92.0s level=0 answer=false cand=4227 tests=1569 recNodes=35
+PROGRESS     92.1s level=0 answer=false cand=4227 tests=1570 recNodes=35
+PROGRESS     92.1s level=0 answer=false cand=4227 tests=1571 recNodes=35
+PROGRESS     92.1s level=0 answer=false cand=4227 tests=1572 recNodes=35
+PROGRESS     92.2s level=0 answer=false cand=4227 tests=1573 recNodes=35
+PROGRESS     92.2s level=0 answer=false cand=4227 tests=1574 recNodes=35
+PROGRESS     92.2s level=0 answer=false cand=4227 tests=1575 recNodes=35
+PROGRESS     92.2s level=0 answer=false cand=4227 tests=1576 recNodes=35
+PROGRESS     92.3s level=0 answer=false cand=4227 tests=1577 recNodes=35
+PROGRESS     92.3s level=0 answer=false cand=4227 tests=1578 recNodes=35
+PROGRESS     92.3s level=0 answer=false cand=4227 tests=1579 recNodes=35
+PROGRESS     92.3s level=0 answer=false cand=4227 tests=1580 recNodes=35
+PROGRESS     92.3s level=0 answer=false cand=4227 tests=1581 recNodes=35
+PROGRESS     92.4s level=0 answer=false cand=4227 tests=1582 recNodes=35
+PROGRESS     92.4s level=0 answer=false cand=4227 tests=1583 recNodes=35
+PROGRESS     92.4s level=0 answer=false cand=4227 tests=1584 recNodes=35
+PROGRESS     92.5s level=0 answer=false cand=4227 tests=1585 recNodes=35
+PROGRESS     92.5s level=0 answer=false cand=4227 tests=1586 recNodes=35
+PROGRESS     92.5s level=0 answer=false cand=4227 tests=1587 recNodes=35
+PROGRESS     92.5s level=0 answer=false cand=4227 tests=1588 recNodes=35
+PROGRESS     92.6s level=0 answer=false cand=4227 tests=1589 recNodes=35
+PROGRESS     92.6s level=0 answer=false cand=4227 tests=1590 recNodes=35
+PROGRESS     92.6s level=0 answer=false cand=4227 tests=1591 recNodes=35
+PROGRESS     92.6s level=0 answer=false cand=4227 tests=1592 recNodes=35
+PROGRESS     92.7s level=0 answer=false cand=4227 tests=1593 recNodes=35
+PROGRESS     92.7s level=0 answer=false cand=4227 tests=1594 recNodes=35
+PROGRESS     92.7s level=0 answer=false cand=4227 tests=1595 recNodes=35
+PROGRESS     92.7s level=0 answer=false cand=4227 tests=1596 recNodes=35
+PROGRESS     92.8s level=0 answer=false cand=4227 tests=1597 recNodes=35
+PROGRESS     92.8s level=0 answer=false cand=4227 tests=1598 recNodes=35
+PROGRESS     92.8s level=0 answer=false cand=4227 tests=1599 recNodes=35
+PROGRESS     92.9s level=0 answer=false cand=4227 tests=1600 recNodes=35
+PROGRESS     92.9s level=0 answer=false cand=4227 tests=1601 recNodes=35
+PROGRESS     92.9s level=0 answer=false cand=4227 tests=1602 recNodes=35
+PROGRESS     92.9s level=0 answer=false cand=4227 tests=1603 recNodes=35
+PROGRESS     93.0s level=0 answer=false cand=4227 tests=1604 recNodes=35
+PROGRESS     93.0s level=0 answer=false cand=4227 tests=1605 recNodes=35
+PROGRESS     93.0s level=0 answer=false cand=4227 tests=1606 recNodes=35
+PROGRESS     93.1s level=0 answer=false cand=4227 tests=1607 recNodes=35
+PROGRESS     93.1s level=0 answer=false cand=4227 tests=1608 recNodes=35
+PROGRESS     93.1s level=0 answer=false cand=4227 tests=1609 recNodes=35
+PROGRESS     93.1s level=0 answer=false cand=4227 tests=1610 recNodes=35
+PROGRESS     93.2s level=0 answer=false cand=4227 tests=1611 recNodes=35
+PROGRESS     93.2s level=0 answer=false cand=4227 tests=1612 recNodes=35
+PROGRESS     93.2s level=0 answer=false cand=4227 tests=1613 recNodes=35
+PROGRESS     93.2s level=0 answer=false cand=4227 tests=1614 recNodes=35
+PROGRESS     93.3s level=0 answer=false cand=4227 tests=1615 recNodes=35
+PROGRESS     93.3s level=0 answer=false cand=4227 tests=1616 recNodes=35
+PROGRESS     93.3s level=0 answer=false cand=4227 tests=1617 recNodes=35
+PROGRESS     93.3s level=0 answer=false cand=4227 tests=1618 recNodes=35
+PROGRESS     93.4s level=0 answer=false cand=4227 tests=1619 recNodes=35
+PROGRESS     93.4s level=0 answer=false cand=4227 tests=1620 recNodes=35
+PROGRESS     93.4s level=0 answer=false cand=4227 tests=1621 recNodes=35
+PROGRESS     93.5s level=0 answer=false cand=4227 tests=1622 recNodes=35
+PROGRESS     93.5s level=0 answer=false cand=4227 tests=1623 recNodes=35
+PROGRESS     93.5s level=0 answer=false cand=4227 tests=1624 recNodes=35
+PROGRESS     93.5s level=0 answer=false cand=4227 tests=1625 recNodes=35
+PROGRESS     93.6s level=0 answer=false cand=4227 tests=1626 recNodes=35
+PROGRESS     93.6s level=0 answer=false cand=4227 tests=1627 recNodes=35
+PROGRESS     93.6s level=0 answer=false cand=4227 tests=1628 recNodes=35
+PROGRESS     93.7s level=0 answer=false cand=4227 tests=1629 recNodes=35
+PROGRESS     93.7s level=0 answer=false cand=4227 tests=1630 recNodes=35
+PROGRESS     93.7s level=0 answer=false cand=4227 tests=1631 recNodes=35
+PROGRESS     93.7s level=0 answer=false cand=4227 tests=1632 recNodes=35
+PROGRESS     93.7s level=0 answer=false cand=4227 tests=1633 recNodes=35
+PROGRESS     93.8s level=0 answer=false cand=4227 tests=1634 recNodes=35
+PROGRESS     93.8s level=0 answer=false cand=4227 tests=1635 recNodes=35
+PROGRESS     93.8s level=0 answer=false cand=4227 tests=1636 recNodes=35
+PROGRESS     93.8s level=0 answer=false cand=4227 tests=1637 recNodes=35
+PROGRESS     93.9s level=0 answer=false cand=4227 tests=1638 recNodes=35
+PROGRESS     93.9s level=0 answer=false cand=4227 tests=1639 recNodes=35
+PROGRESS     93.9s level=0 answer=false cand=4227 tests=1640 recNodes=35
+PROGRESS     94.0s level=0 answer=false cand=4227 tests=1641 recNodes=35
+PROGRESS     94.0s level=0 answer=false cand=4227 tests=1642 recNodes=35
+PROGRESS     94.0s level=0 answer=false cand=4227 tests=1643 recNodes=35
+PROGRESS     94.0s level=0 answer=false cand=4227 tests=1644 recNodes=35
+PROGRESS     94.1s level=0 answer=false cand=4227 tests=1645 recNodes=35
+PROGRESS     94.1s level=0 answer=false cand=4227 tests=1646 recNodes=35
+PROGRESS     94.1s level=0 answer=false cand=4227 tests=1647 recNodes=35
+PROGRESS     94.1s level=0 answer=false cand=4227 tests=1648 recNodes=35
+PROGRESS     94.2s level=0 answer=false cand=4227 tests=1649 recNodes=35
+PROGRESS     94.2s level=0 answer=false cand=4227 tests=1650 recNodes=35
+PROGRESS     94.3s level=0 answer=false cand=4227 tests=1651 recNodes=35
+PROGRESS     94.3s level=0 answer=false cand=4227 tests=1652 recNodes=35
+PROGRESS     94.3s level=0 answer=false cand=4227 tests=1653 recNodes=35
+PROGRESS     94.3s level=0 answer=false cand=4227 tests=1654 recNodes=35
+PROGRESS     94.3s level=0 answer=false cand=4227 tests=1655 recNodes=35
+PROGRESS     94.4s level=0 answer=false cand=4227 tests=1656 recNodes=35
+PROGRESS     94.4s level=0 answer=false cand=4227 tests=1657 recNodes=35
+PROGRESS     94.4s level=0 answer=false cand=4227 tests=1658 recNodes=35
+PROGRESS     95.1s level=0 answer=false cand=4227 tests=1659 recNodes=35
+PROGRESS     95.1s level=0 answer=false cand=4227 tests=1660 recNodes=35
+PROGRESS     95.1s level=0 answer=false cand=4227 tests=1661 recNodes=35
+PROGRESS     95.1s level=0 answer=false cand=4227 tests=1662 recNodes=35
+PROGRESS     95.2s level=0 answer=false cand=4227 tests=1663 recNodes=35
+PROGRESS     95.2s level=0 answer=false cand=4227 tests=1664 recNodes=35
+PROGRESS     95.2s level=0 answer=false cand=4227 tests=1665 recNodes=35
+PROGRESS     95.2s level=0 answer=false cand=4227 tests=1666 recNodes=35
+PROGRESS     95.2s level=0 answer=false cand=4227 tests=1667 recNodes=35
+PROGRESS     95.3s level=0 answer=false cand=4227 tests=1668 recNodes=35
+PROGRESS     95.9s level=0 answer=false cand=4227 tests=1669 recNodes=35
+PROGRESS     95.9s level=0 answer=false cand=4227 tests=1670 recNodes=35
+PROGRESS     96.0s level=0 answer=false cand=4227 tests=1671 recNodes=35
+PROGRESS     96.0s level=0 answer=false cand=4227 tests=1672 recNodes=35
+PROGRESS     96.0s level=0 answer=false cand=4227 tests=1673 recNodes=35
+PROGRESS     96.0s level=0 answer=false cand=4227 tests=1674 recNodes=35
+PROGRESS     96.0s level=0 answer=false cand=4227 tests=1675 recNodes=35
+PROGRESS     96.1s level=0 answer=false cand=4227 tests=1676 recNodes=35
+PROGRESS     96.1s level=0 answer=false cand=4227 tests=1677 recNodes=35
+PROGRESS     96.1s level=0 answer=false cand=4227 tests=1678 recNodes=35
+PROGRESS     96.7s level=0 start cand=4228 (#133 of 192, inOrb=1, excluded=140, tests=1678) recNodes=35
+PROGRESS     96.8s level=0 answer=false cand=4228 tests=1679 recNodes=36
+PROGRESS     96.8s level=0 answer=false cand=4228 tests=1680 recNodes=36
+PROGRESS     96.8s level=0 answer=false cand=4228 tests=1681 recNodes=36
+PROGRESS     96.8s level=0 answer=false cand=4228 tests=1682 recNodes=36
+PROGRESS     96.9s level=0 answer=false cand=4228 tests=1683 recNodes=36
+PROGRESS     96.9s level=0 answer=false cand=4228 tests=1684 recNodes=36
+PROGRESS     96.9s level=0 answer=false cand=4228 tests=1685 recNodes=36
+PROGRESS     96.9s level=0 answer=false cand=4228 tests=1686 recNodes=36
+PROGRESS     97.5s level=0 start cand=4229 (#134 of 192, inOrb=1, excluded=144, tests=1686) recNodes=36
+PROGRESS     97.6s level=0 answer=false cand=4229 tests=1687 recNodes=37
+PROGRESS     97.6s level=0 answer=false cand=4229 tests=1688 recNodes=37
+PROGRESS     97.6s level=0 answer=false cand=4229 tests=1689 recNodes=37
+PROGRESS     97.6s level=0 answer=false cand=4229 tests=1690 recNodes=37
+PROGRESS     97.6s level=0 answer=false cand=4229 tests=1691 recNodes=37
+PROGRESS     97.7s level=0 answer=false cand=4229 tests=1692 recNodes=37
+PROGRESS     97.7s level=0 answer=false cand=4229 tests=1693 recNodes=37
+PROGRESS     97.7s level=0 answer=false cand=4229 tests=1694 recNodes=37
+PROGRESS     98.3s level=0 start cand=4230 (#135 of 192, inOrb=1, excluded=148, tests=1694) recNodes=37
+PROGRESS     98.4s level=0 answer=false cand=4230 tests=1695 recNodes=38
+PROGRESS     98.4s level=0 answer=false cand=4230 tests=1696 recNodes=38
+PROGRESS     98.4s level=0 answer=false cand=4230 tests=1697 recNodes=38
+PROGRESS     98.4s level=0 answer=false cand=4230 tests=1698 recNodes=38
+PROGRESS     98.5s level=0 answer=false cand=4230 tests=1699 recNodes=38
+PROGRESS     98.5s level=0 answer=false cand=4230 tests=1700 recNodes=38
+PROGRESS     98.5s level=0 answer=false cand=4230 tests=1701 recNodes=38
+PROGRESS     98.5s level=0 answer=false cand=4230 tests=1702 recNodes=38
+PROGRESS     99.2s level=0 start cand=4231 (#136 of 192, inOrb=1, excluded=152, tests=1702) recNodes=38
+PROGRESS     99.2s level=0 answer=false cand=4231 tests=1703 recNodes=39
+PROGRESS     99.2s level=0 answer=false cand=4231 tests=1704 recNodes=39
+PROGRESS     99.2s level=0 answer=false cand=4231 tests=1705 recNodes=39
+PROGRESS     99.3s level=0 answer=false cand=4231 tests=1706 recNodes=39
+PROGRESS     99.3s level=0 answer=false cand=4231 tests=1707 recNodes=39
+PROGRESS     99.3s level=0 answer=false cand=4231 tests=1708 recNodes=39
+PROGRESS     99.3s level=0 answer=false cand=4231 tests=1709 recNodes=39
+PROGRESS     99.4s level=0 answer=false cand=4231 tests=1710 recNodes=39
+PROGRESS    100.0s level=0 start cand=4232 (#137 of 192, inOrb=1, excluded=156, tests=1710) recNodes=39
+PROGRESS    100.0s level=0 answer=false cand=4232 tests=1711 recNodes=40
+PROGRESS    100.0s level=0 answer=false cand=4232 tests=1712 recNodes=40
+PROGRESS    100.0s level=0 answer=false cand=4232 tests=1713 recNodes=40
+PROGRESS    100.1s level=0 answer=false cand=4232 tests=1714 recNodes=40
+PROGRESS    100.1s level=0 answer=false cand=4232 tests=1715 recNodes=40
+PROGRESS    100.1s level=0 answer=false cand=4232 tests=1716 recNodes=40
+PROGRESS    100.1s level=0 answer=false cand=4232 tests=1717 recNodes=40
+PROGRESS    100.2s level=0 answer=false cand=4232 tests=1718 recNodes=40
+PROGRESS    100.8s level=0 start cand=4233 (#138 of 192, inOrb=1, excluded=160, tests=1718) recNodes=40
+PROGRESS    100.9s level=0 answer=false cand=4233 tests=1719 recNodes=41
+PROGRESS    100.9s level=0 answer=false cand=4233 tests=1720 recNodes=41
+PROGRESS    100.9s level=0 answer=false cand=4233 tests=1721 recNodes=41
+PROGRESS    101.0s level=0 answer=false cand=4233 tests=1722 recNodes=41
+PROGRESS    101.0s level=0 answer=false cand=4233 tests=1723 recNodes=41
+PROGRESS    101.0s level=0 answer=false cand=4233 tests=1724 recNodes=41
+PROGRESS    101.0s level=0 answer=false cand=4233 tests=1725 recNodes=41
+PROGRESS    101.0s level=0 answer=false cand=4233 tests=1726 recNodes=41
+PROGRESS    101.7s level=0 start cand=4234 (#139 of 192, inOrb=1, excluded=164, tests=1726) recNodes=41
+PROGRESS    101.7s level=0 answer=false cand=4234 tests=1727 recNodes=42
+PROGRESS    101.7s level=0 answer=false cand=4234 tests=1728 recNodes=42
+PROGRESS    101.7s level=0 answer=false cand=4234 tests=1729 recNodes=42
+PROGRESS    101.8s level=0 answer=false cand=4234 tests=1730 recNodes=42
+PROGRESS    101.8s level=0 answer=false cand=4234 tests=1731 recNodes=42
+PROGRESS    101.8s level=0 answer=false cand=4234 tests=1732 recNodes=42
+PROGRESS    101.8s level=0 answer=false cand=4234 tests=1733 recNodes=42
+PROGRESS    101.9s level=0 answer=false cand=4234 tests=1734 recNodes=42
+PROGRESS    102.5s level=0 start cand=4235 (#140 of 192, inOrb=1, excluded=168, tests=1734) recNodes=42
+PROGRESS    102.5s level=0 answer=false cand=4235 tests=1735 recNodes=43
+PROGRESS    102.6s level=0 answer=false cand=4235 tests=1736 recNodes=43
+PROGRESS    102.6s level=0 answer=false cand=4235 tests=1737 recNodes=43
+PROGRESS    102.6s level=0 answer=false cand=4235 tests=1738 recNodes=43
+PROGRESS    102.6s level=0 answer=false cand=4235 tests=1739 recNodes=43
+PROGRESS    102.7s level=0 answer=false cand=4235 tests=1740 recNodes=43
+PROGRESS    102.7s level=0 answer=false cand=4235 tests=1741 recNodes=43
+PROGRESS    102.7s level=0 answer=false cand=4235 tests=1742 recNodes=43
+PROGRESS    103.3s level=0 start cand=4236 (#141 of 192, inOrb=1, excluded=172, tests=1742) recNodes=43
+PROGRESS    103.4s level=0 answer=false cand=4236 tests=1743 recNodes=44
+PROGRESS    103.4s level=0 answer=false cand=4236 tests=1744 recNodes=44
+PROGRESS    103.4s level=0 answer=false cand=4236 tests=1745 recNodes=44
+PROGRESS    103.4s level=0 answer=false cand=4236 tests=1746 recNodes=44
+PROGRESS    103.5s level=0 answer=false cand=4236 tests=1747 recNodes=44
+PROGRESS    103.5s level=0 answer=false cand=4236 tests=1748 recNodes=44
+PROGRESS    103.5s level=0 answer=false cand=4236 tests=1749 recNodes=44
+PROGRESS    103.5s level=0 answer=false cand=4236 tests=1750 recNodes=44
+PROGRESS    104.2s level=0 start cand=4237 (#142 of 192, inOrb=1, excluded=176, tests=1750) recNodes=44
+PROGRESS    104.2s level=0 answer=false cand=4237 tests=1751 recNodes=45
+PROGRESS    104.2s level=0 answer=false cand=4237 tests=1752 recNodes=45
+PROGRESS    104.2s level=0 answer=false cand=4237 tests=1753 recNodes=45
+PROGRESS    104.3s level=0 answer=false cand=4237 tests=1754 recNodes=45
+PROGRESS    104.3s level=0 answer=false cand=4237 tests=1755 recNodes=45
+PROGRESS    104.3s level=0 answer=false cand=4237 tests=1756 recNodes=45
+PROGRESS    104.3s level=0 answer=false cand=4237 tests=1757 recNodes=45
+PROGRESS    104.4s level=0 answer=false cand=4237 tests=1758 recNodes=45
+PROGRESS    105.0s level=0 start cand=4238 (#143 of 192, inOrb=1, excluded=180, tests=1758) recNodes=45
+PROGRESS    105.0s level=0 answer=false cand=4238 tests=1759 recNodes=46
+PROGRESS    105.0s level=0 answer=false cand=4238 tests=1760 recNodes=46
+PROGRESS    105.0s level=0 answer=false cand=4238 tests=1761 recNodes=46
+PROGRESS    105.1s level=0 answer=false cand=4238 tests=1762 recNodes=46
+PROGRESS    105.1s level=0 answer=false cand=4238 tests=1763 recNodes=46
+PROGRESS    105.1s level=0 answer=false cand=4238 tests=1764 recNodes=46
+PROGRESS    105.1s level=0 answer=false cand=4238 tests=1765 recNodes=46
+PROGRESS    105.1s level=0 answer=false cand=4238 tests=1766 recNodes=46
+PROGRESS    105.8s level=0 start cand=4239 (#144 of 192, inOrb=1, excluded=184, tests=1766) recNodes=46
+PROGRESS    105.8s level=0 answer=false cand=4239 tests=1767 recNodes=47
+PROGRESS    105.9s level=0 answer=false cand=4239 tests=1768 recNodes=47
+PROGRESS    105.9s level=0 answer=false cand=4239 tests=1769 recNodes=47
+PROGRESS    105.9s level=0 answer=false cand=4239 tests=1770 recNodes=47
+PROGRESS    105.9s level=0 answer=false cand=4239 tests=1771 recNodes=47
+PROGRESS    105.9s level=0 answer=false cand=4239 tests=1772 recNodes=47
+PROGRESS    106.0s level=0 answer=false cand=4239 tests=1773 recNodes=47
+PROGRESS    106.0s level=0 answer=false cand=4239 tests=1774 recNodes=47
+PROGRESS    106.6s level=0 start cand=4240 (#145 of 192, inOrb=1, excluded=188, tests=1774) recNodes=47
+PROGRESS    109.3s level=0 answer=true cand=4240 tests=1775 recNodes=48
+PROGRESS    109.3s level=0 start cand=4256 (#161 of 192, inOrb=2, excluded=188, tests=1775) recNodes=48
+PROGRESS    111.9s level=0 answer=true cand=4256 tests=1776 recNodes=49
+TRACE   120.8s heap=601M rss=1926M depth 2: EXACT |Aut(H)|=64.0 maxT=64
+== lpnet-rnd-p2-d4-e2-s3 n=4288 colour=1-WL
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=4096 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500272832 (5.0s)
+   depth 1: roots=[4096] refinedClasses=5 mu=4032 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500272832 (3.6s)
+   depth 2: roots=[4096, 64] refinedClasses=29 mu=3360 singletons=8 ours=EXACT |Aut(H)|=64.0 maxT=64 maxBase=3 groupWork=2895174876 (111.9s)
+   orbit of r1=64: 16 of 4032 candidates, 209 two-sided queries, 0 ruled out by fingerprint, 114 nodes pruned by invariant; refuted candidates by cut depth {1=319}, 205 needed a leaf query
+   orbit of r0=4096: 4 of 192 candidates, 1776 two-sided queries, 41 ruled out by fingerprint, 923 nodes pruned by invariant; refuted candidates by cut depth {2=47}, 47 needed a leaf query
+   search r1: refutations n=319 nodes sum=319 max=1 beta_max=0.00 perDepth=[319]; witnesses n=4 nodes sum=4 max=1 beta_max=0.00 perDepth=[4]
+   search r0: refutations n=47 nodes sum=2712 max=388 beta_max=387.00 perDepth=[47, 2665]; witnesses n=2 nodes sum=36 max=18 beta_max=17.00 perDepth=[2, 34]
+   stabiliser-orbit pruning (SC_STABPRUNE): 22158 image nodes skipped
+   lookahead (SC_LOOKAHEAD): 0 candidates refuted at the candidate node, 0 lookahead refinements
+   generators known at the end: 12; two-sided queries in total: 1985
+   DEAD heights {0=2975, 1=47} per level [r1={0=319}, r0={0=2656, 1=47}]
+   REL calls=25278 cpuSec=15.3
+   BITS n=4288 deadMax=1 deadNodes=3022 groupWorkK=2895174876 maxQueryWork=2914521485 b2Abandons=0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 peelFree=0 L=12.066 k=2 class=19.56 series=6.00 seriesAll=6.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1] refClassBits=19.56 tuple=8.60 total=34.16 perL=2.831 perL2=0.235 nonOrbit=19.53 decided=13.91 orbits=[4, 16] decidedNeg=[47, 319] maxCandNodes=[388, 1] classes=[192, 4032]
+   INVOCATIONS 1
+   |Aut| = 4096.00  ours 120.807s

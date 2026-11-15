@@ -1,0 +1,21 @@
+v2old gcfi-Z4-rc20-1-U-tw rc=124 1800s | no result  tau=-
+v2cur gcfi-Z4-rc20-1-U-tw rc=124 1800s | no result  tau=-
+today gcfi-Z4-rc20-1-U-tw rc=0 27s | |Aut| = 3.51844e+13 ours 26.494s tau=70
+v2old gcfi-Z8-rc10-1-U-tw rc=124 1800s | no result  tau=-
+v2cur gcfi-Z8-rc10-1-U-tw rc=124 1800s | no result  tau=-
+today gcfi-Z8-rc10-1-U-tw rc=0 37s | |Aut| = 1.75922e+13 ours 37.447s tau=399
+no_SC_TRACEREF gcfi-Z4-rc20-1-U-tw rc=0 28s | |Aut| = 3.51844e+13 ours 27.245s tau=70
+no_SC_RELREC gcfi-Z4-rc20-1-U-tw rc=0 26s | |Aut| = 3.51844e+13 ours 26.457s tau=70
+no_SC_FASTNODE gcfi-Z4-rc20-1-U-tw rc=0 30s | |Aut| = 3.51844e+13 ours 29.473s tau=70
+no_SC_STABPRUNE gcfi-Z4-rc20-1-U-tw rc=0 31s | |Aut| = 3.51844e+13 ours 30.922s tau=126
+no_SC_LOOKAHEAD gcfi-Z4-rc20-1-U-tw rc=0 26s | |Aut| = 3.51844e+13 ours 25.283s tau=70
+no_SC_NODE_INV gcfi-Z4-rc20-1-U-tw rc=0 25s | |Aut| = 3.51844e+13 ours 24.949s tau=70
+no_SC_PRUNE gcfi-Z4-rc20-1-U-tw rc=124 1800s | no result  tau=-
+no_SC_FP_AFTER gcfi-Z4-rc20-1-U-tw rc=0 24s | |Aut| = 3.51844e+13 ours 24.352s tau=70
+no_SC_COLOUR gcfi-Z4-rc20-1-U-tw rc=0 29s | |Aut| = 3.51844e+13 ours 28.417s tau=11
+ATTRDONE
+today gcfi-Z4-rc40-1-U-tw rc=0 111s | |Aut| = 3.86856e+25 ours 111.376s tau=139
+today gcfi-Z8-rc20-1-U-tw rc=0 110s | |Aut| = 2.95148e+20 ours 109.089s tau=90
+today gcfi-Z4-rc80-1-U-tw rc=0 487s | no result  tau=-
+today gcfi-Z8-rc40-1-U-tw rc=0 486s | |Aut| = 3.40282e+38 ours 486.146s tau=142
+Q13DONE

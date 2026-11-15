@@ -1,0 +1,144 @@
+2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024]
+TRACE   379.4s heap=159M rss=522M depth 20: OrbitPhase
+TRACE   379.4s heap=159M rss=522M depth 20: solve (816 refined classes)
+Smallest 1, pick:0: [0]
+TRACE   386.5s heap=47M rss=404M depth 20: STOP_TIME |Aut(H)|=null maxT=32
+TRACE   386.5s heap=47M rss=404M depth 20: next root
+TRACE   386.5s heap=48M rss=404M depth 20: root 1040, decompose part of 10
+TRACE   386.5s heap=48M rss=404M depth 21: refine, roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040]
+TRACE   386.5s heap=59M rss=415M depth 21: OrbitPhase
+TRACE   386.5s heap=60M rss=416M depth 21: solve (834 refined classes)
+Smallest 1, pick:0: [0]
+TRACE   395.0s heap=329M rss=697M depth 21: STOP_TIME |Aut(H)|=null maxT=32
+TRACE   395.0s heap=329M rss=697M depth 21: next root
+TRACE   395.0s heap=329M rss=697M depth 21: root 1072, decompose part of 10
+TRACE   395.0s heap=329M rss=697M depth 22: refine, roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072]
+TRACE   395.0s heap=340M rss=697M depth 22: OrbitPhase
+TRACE   395.0s heap=48M rss=697M depth 22: solve (847 refined classes)
+Smallest 1, pick:0: [0]
+TRACE   404.6s heap=172M rss=697M depth 22: STOP_TIME |Aut(H)|=null maxT=32
+TRACE   404.6s heap=172M rss=697M depth 22: next root
+TRACE   404.6s heap=173M rss=697M depth 22: root 1088, decompose part of 10
+TRACE   404.6s heap=173M rss=697M depth 23: refine, roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088]
+TRACE   404.6s heap=185M rss=697M depth 23: OrbitPhase
+TRACE   404.6s heap=185M rss=697M depth 23: solve (885 refined classes)
+Smallest 1, pick:0: [0]
+TRACE   413.5s heap=114M rss=697M depth 23: STOP_TIME |Aut(H)|=null maxT=32
+TRACE   413.5s heap=114M rss=697M depth 23: next root
+TRACE   413.5s heap=114M rss=697M depth 23: root 1104, decompose part of 10
+TRACE   413.5s heap=114M rss=697M depth 24: refine, roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104]
+TRACE   413.5s heap=126M rss=697M depth 24: OrbitPhase
+TRACE   413.5s heap=127M rss=697M depth 24: solve (898 refined classes)
+Smallest 1, pick:0: [0]
+TRACE   422.4s heap=310M rss=698M depth 24: STOP_TIME |Aut(H)|=null maxT=32
+TRACE   422.4s heap=310M rss=698M depth 24: next root
+TRACE   422.4s heap=311M rss=698M depth 24: root 1136, decompose part of 10
+TRACE   422.4s heap=311M rss=698M depth 25: refine, roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136]
+TRACE   422.4s heap=323M rss=698M depth 25: OrbitPhase
+TRACE   422.4s heap=323M rss=698M depth 25: solve (921 refined classes)
+Smallest 1, pick:0: [0]
+TRACE   432.0s heap=330M rss=698M depth 25: STOP_TIME |Aut(H)|=null maxT=32
+TRACE   432.0s heap=330M rss=698M depth 25: next root
+TRACE   432.0s heap=330M rss=698M depth 25: root 1152, decompose part of 10
+TRACE   432.0s heap=330M rss=698M depth 26: refine, roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152]
+TRACE   432.0s heap=343M rss=698M depth 26: OrbitPhase
+TRACE   432.0s heap=343M rss=698M depth 26: solve (944 refined classes)
+Smallest 1, pick:0: [0]
+TRACE   442.3s heap=310M rss=698M depth 26: STOP_TIME |Aut(H)|=null maxT=32
+TRACE   442.3s heap=310M rss=698M depth 26: next root
+TRACE   442.3s heap=310M rss=698M depth 26: root 1168, decompose part of 10
+TRACE   442.3s heap=310M rss=698M depth 27: refine, roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168]
+TRACE   442.3s heap=323M rss=698M depth 27: OrbitPhase
+TRACE   442.3s heap=323M rss=698M depth 27: solve (957 refined classes)
+Smallest 1, pick:0: [0]
+TRACE   453.1s heap=267M rss=698M depth 27: STOP_TIME |Aut(H)|=null maxT=32
+TRACE   453.1s heap=267M rss=698M depth 27: next root
+TRACE   453.1s heap=267M rss=698M depth 27: root 1184, decompose part of 10
+TRACE   453.1s heap=267M rss=698M depth 28: refine, roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184]
+TRACE   453.2s heap=280M rss=698M depth 28: OrbitPhase
+TRACE   453.2s heap=280M rss=698M depth 28: solve (975 refined classes)
+Smallest 1, pick:0: [0]
+TRACE   463.7s heap=215M rss=698M depth 28: STOP_TIME |Aut(H)|=null maxT=32
+TRACE   463.7s heap=215M rss=698M depth 28: next root
+TRACE   463.7s heap=215M rss=698M depth 28: root 1264, decompose part of 10
+TRACE   463.7s heap=216M rss=698M depth 29: refine, roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264]
+TRACE   463.7s heap=228M rss=698M depth 29: OrbitPhase
+TRACE   463.7s heap=228M rss=698M depth 29: solve (988 refined classes)
+Smallest 1, pick:0: [0]
+TRACE   473.8s heap=187M rss=698M depth 29: STOP_TIME |Aut(H)|=null maxT=32
+TRACE   473.8s heap=187M rss=698M depth 29: next root
+TRACE   473.8s heap=188M rss=698M depth 29: root 1328, decompose part of 10
+TRACE   473.8s heap=188M rss=698M depth 30: refine, roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328]
+TRACE   473.8s heap=200M rss=698M depth 30: OrbitPhase
+TRACE   473.8s heap=201M rss=698M depth 30: solve (1016 refined classes)
+Smallest 1, pick:0: [0]
+TRACE   487.0s heap=373M rss=698M depth 30: STOP_TIME |Aut(H)|=null maxT=32
+TRACE   487.0s heap=373M rss=698M depth 30: next root
+TRACE   487.0s heap=374M rss=698M depth 30: root 1376, decompose part of 10
+== gcfi-Z4-rc80-1-U-tw n=4480 colour=1-WL
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=2560 singletons=0 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=39907840 (0.4s)
+   depth 1: roots=[0] refinedClasses=326 mu=1280 singletons=2 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=32 maxBase=3 groupWork=1577600000 (4.1s)
+   depth 2: roots=[0, 2241] refinedClasses=648 mu=16 singletons=4 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5675863303 (6.9s)
+   depth 3: roots=[0, 2241, 2244] refinedClasses=652 mu=16 singletons=6 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5636926855 (6.7s)
+   depth 4: roots=[0, 2241, 2244, 2254] refinedClasses=656 mu=16 singletons=8 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5583594937 (7.8s)
+   depth 5: roots=[0, 2241, 2244, 2254, 2255] refinedClasses=660 mu=16 singletons=10 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5527486091 (7.8s)
+   depth 6: roots=[0, 2241, 2244, 2254, 2255, 2259] refinedClasses=664 mu=16 singletons=12 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5474850493 (7.9s)
+   depth 7: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260] refinedClasses=668 mu=16 singletons=14 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5420579599 (8.0s)
+   depth 8: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262] refinedClasses=672 mu=16 singletons=16 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5367050305 (8.0s)
+   depth 9: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268] refinedClasses=676 mu=16 singletons=18 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5329125681 (7.6s)
+   depth 10: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276] refinedClasses=680 mu=16 singletons=20 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5273711851 (6.8s)
+   depth 11: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282] refinedClasses=684 mu=16 singletons=22 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5248878923 (6.9s)
+   depth 12: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287] refinedClasses=688 mu=16 singletons=24 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5207411293 (6.9s)
+   depth 13: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293] refinedClasses=692 mu=16 singletons=26 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5156729423 (6.9s)
+   depth 14: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308] refinedClasses=696 mu=16 singletons=28 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5112657889 (6.9s)
+   depth 15: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432] refinedClasses=734 mu=16 singletons=66 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4941887622 (6.7s)
+   depth 16: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257] refinedClasses=764 mu=16 singletons=98 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4833052096 (7.7s)
+   depth 17: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976] refinedClasses=777 mu=16 singletons=105 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4731442236 (6.6s)
+   depth 18: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992] refinedClasses=790 mu=16 singletons=112 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4668714956 (6.6s)
+   depth 19: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008] refinedClasses=803 mu=16 singletons=119 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4591700594 (7.6s)
+   depth 20: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024] refinedClasses=816 mu=16 singletons=126 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4503715330 (7.9s)
+   depth 21: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040] refinedClasses=834 mu=16 singletons=136 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4514598322 (8.0s)
+   depth 22: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072] refinedClasses=847 mu=16 singletons=143 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5450392422 (8.1s)
+   depth 23: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088] refinedClasses=885 mu=16 singletons=165 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4504443414 (7.6s)
+   depth 24: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104] refinedClasses=898 mu=16 singletons=172 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5253057944 (8.1s)
+   depth 25: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136] refinedClasses=921 mu=16 singletons=185 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4710285242 (8.8s)
+   depth 26: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152] refinedClasses=944 mu=16 singletons=198 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4869632702 (8.8s)
+   depth 27: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168] refinedClasses=957 mu=16 singletons=205 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4798611268 (9.4s)
+   depth 28: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184] refinedClasses=975 mu=16 singletons=215 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=5024309474 (8.9s)
+   depth 29: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264] refinedClasses=988 mu=16 singletons=222 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4952459094 (8.9s)
+   depth 30: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328] refinedClasses=1016 mu=16 singletons=238 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4500033280 (10.0s)
+   group budget 27000000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=2560 singletons=0 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=0 maxBase=0 groupWork=39907840 (0.2s)
+   depth 1: roots=[0] refinedClasses=326 mu=1280 singletons=2 ours=STOP_BASE_TOO_LONG(>12) |Aut(H)|=null maxT=32 maxBase=3 groupWork=1577600000 (4.1s)
+   depth 2: roots=[0, 2241] refinedClasses=648 mu=16 singletons=4 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27129693889 (8.1s)
+   depth 3: roots=[0, 2241, 2244] refinedClasses=652 mu=16 singletons=6 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=28892464495 (8.1s)
+   depth 4: roots=[0, 2241, 2244, 2254] refinedClasses=656 mu=16 singletons=8 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=28134127257 (8.2s)
+   depth 5: roots=[0, 2241, 2244, 2254, 2255] refinedClasses=660 mu=16 singletons=10 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27387893411 (7.0s)
+   depth 6: roots=[0, 2241, 2244, 2254, 2255, 2259] refinedClasses=664 mu=16 singletons=12 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=28778345653 (7.7s)
+   depth 7: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260] refinedClasses=668 mu=16 singletons=14 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27997122731 (8.5s)
+   depth 8: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262] refinedClasses=672 mu=16 singletons=16 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27232458529 (8.6s)
+   depth 9: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268] refinedClasses=676 mu=16 singletons=18 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=28565958057 (8.7s)
+   depth 10: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276] refinedClasses=680 mu=16 singletons=20 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27765414739 (8.6s)
+   depth 11: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282] refinedClasses=684 mu=16 singletons=22 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27148692971 (7.6s)
+   depth 12: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287] refinedClasses=688 mu=16 singletons=24 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=28157491953 (7.3s)
+   depth 13: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293] refinedClasses=692 mu=16 singletons=26 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27349786751 (8.1s)
+   depth 14: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308] refinedClasses=696 mu=16 singletons=28 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=28216439401 (7.5s)
+   depth 15: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432] refinedClasses=734 mu=16 singletons=66 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27722177098 (9.2s)
+   depth 16: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257] refinedClasses=764 mu=16 singletons=98 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27020985976 (7.0s)
+   depth 17: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976] refinedClasses=777 mu=16 singletons=105 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=28245167196 (8.3s)
+   depth 18: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992] refinedClasses=790 mu=16 singletons=112 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=28110106144 (8.3s)
+   depth 19: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008] refinedClasses=803 mu=16 singletons=119 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27690809066 (7.6s)
+   depth 20: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024] refinedClasses=816 mu=16 singletons=126 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27040171722 (7.1s)
+   depth 21: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040] refinedClasses=834 mu=16 singletons=136 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27294143992 (8.5s)
+   depth 22: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072] refinedClasses=847 mu=16 singletons=143 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27538133394 (9.6s)
+   depth 23: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088] refinedClasses=885 mu=16 singletons=165 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27422350894 (8.9s)
+   depth 24: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104] refinedClasses=898 mu=16 singletons=172 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27164119976 (8.9s)
+   depth 25: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136] refinedClasses=921 mu=16 singletons=185 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27549611130 (9.5s)
+   depth 26: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152] refinedClasses=944 mu=16 singletons=198 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27350390338 (10.3s)
+   depth 27: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168] refinedClasses=957 mu=16 singletons=205 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27146334582 (10.8s)
+   depth 28: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184] refinedClasses=975 mu=16 singletons=215 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27281557154 (10.6s)
+   depth 29: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264] refinedClasses=988 mu=16 singletons=222 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27299013424 (10.0s)
+   depth 30: roots=[0, 2241, 2244, 2254, 2255, 2259, 2260, 2262, 2268, 2276, 2282, 2287, 2293, 2308, 2432, 3257, 976, 992, 1008, 1024, 1040, 1072, 1088, 1104, 1136, 1152, 1168, 1184, 1264, 1328] refinedClasses=1016 mu=16 singletons=238 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=27438252348 (13.2s)
+   INVOCATIONS 1
+   no exact depth within 30

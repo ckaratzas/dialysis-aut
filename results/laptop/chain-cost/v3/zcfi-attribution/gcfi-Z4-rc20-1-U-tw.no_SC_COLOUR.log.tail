@@ -1,0 +1,160 @@
+TRACE     0.0s heap=5M rss=48M load $WORK/zcfi/inst/gcfi-Z4-rc20-1-U-tw
+TRACE     0.1s heap=13M rss=61M loaded n=1120 m=2160; PI
+TRACE     4.4s heap=136M rss=581M colouring done: 80 classes
+TRACE     4.4s heap=136M rss=581M depth 0: refine, roots=[]
+TRACE     4.4s heap=137M rss=581M depth 0: OrbitPhase
+TRACE     4.5s heap=137M rss=582M depth 0: solve (80 refined classes)
+Smallest 8, pick:0: [0, 1, 2, 3, 627, 722, 903, 942]
+TRACE    12.0s heap=136M rss=575M depth 0: STOP_TIME |Aut(H)|=null maxT=1152
+TRACE    12.0s heap=136M rss=575M depth 0: next root
+TRACE    12.0s heap=136M rss=576M depth 0: root 0, decompose part of 1120
+TRACE    12.0s heap=137M rss=576M depth 1: refine, roots=[0]
+TRACE    12.0s heap=140M rss=577M depth 1: OrbitPhase
+TRACE    12.0s heap=140M rss=577M depth 1: solve (164 refined classes)
+Smallest 1, pick:0: [0]
+TRACE    13.6s heap=74M rss=618M depth 1: STOP_TIME |Aut(H)|=null maxT=32
+TRACE    13.6s heap=74M rss=618M depth 1: next root
+TRACE    13.6s heap=74M rss=618M depth 1: root 561, decompose part of 560
+TRACE    13.6s heap=74M rss=618M depth 2: refine, roots=[0, 561]
+TRACE    13.6s heap=76M rss=618M depth 2: OrbitPhase
+TRACE    13.6s heap=76M rss=618M depth 2: solve (168 refined classes)
+Smallest 1, pick:0: [0]
+TRACE    14.8s heap=212M rss=624M depth 2: STOP_TIME |Aut(H)|=null maxT=32
+TRACE    14.8s heap=212M rss=624M depth 2: next root
+TRACE    14.8s heap=212M rss=624M depth 2: root 563, decompose part of 408
+TRACE    14.8s heap=213M rss=625M depth 3: refine, roots=[0, 561, 563]
+TRACE    14.8s heap=215M rss=619M depth 3: OrbitPhase
+TRACE    14.8s heap=215M rss=619M depth 3: solve (172 refined classes)
+Smallest 1, pick:0: [0]
+TRACE    15.6s heap=132M rss=633M depth 3: STOP_TIME |Aut(H)|=null maxT=32
+TRACE    15.6s heap=132M rss=633M depth 3: next root
+TRACE    15.6s heap=132M rss=633M depth 3: root 567, decompose part of 264
+TRACE    15.6s heap=132M rss=633M depth 4: refine, roots=[0, 561, 563, 567]
+TRACE    15.6s heap=134M rss=633M depth 4: OrbitPhase
+TRACE    15.6s heap=134M rss=633M depth 4: solve (176 refined classes)
+Smallest 1, pick:0: [0]
+TRACE    16.4s heap=73M rss=642M depth 4: STOP_TIME |Aut(H)|=null maxT=32
+TRACE    16.4s heap=73M rss=642M depth 4: next root
+TRACE    16.4s heap=73M rss=642M depth 4: root 569, decompose part of 192
+TRACE    16.4s heap=73M rss=642M depth 5: refine, roots=[0, 561, 563, 567, 569]
+TRACE    16.4s heap=75M rss=642M depth 5: OrbitPhase
+TRACE    16.4s heap=75M rss=642M depth 5: solve (180 refined classes)
+Smallest 1, pick:0: [0]
+TRACE    17.2s heap=21M rss=644M depth 5: STOP_TIME |Aut(H)|=null maxT=32
+TRACE    17.2s heap=21M rss=644M depth 5: next root
+TRACE    17.2s heap=21M rss=644M depth 5: root 575, decompose part of 104
+TRACE    17.2s heap=21M rss=644M depth 6: refine, roots=[0, 561, 563, 567, 569, 575]
+TRACE    17.2s heap=23M rss=644M depth 6: OrbitPhase
+TRACE    17.2s heap=23M rss=644M depth 6: solve (184 refined classes)
+Smallest 1, pick:0: [0]
+TRACE    18.0s heap=200M rss=645M depth 6: STOP_TIME |Aut(H)|=null maxT=32
+TRACE    18.0s heap=200M rss=645M depth 6: next root
+TRACE    18.0s heap=200M rss=645M depth 6: root 578, decompose part of 40
+TRACE    18.0s heap=200M rss=645M depth 7: refine, roots=[0, 561, 563, 567, 569, 575, 578]
+TRACE    18.0s heap=201M rss=645M depth 7: OrbitPhase
+TRACE    18.0s heap=201M rss=645M depth 7: solve (188 refined classes)
+Smallest 1, pick:0: [0]
+TRACE    18.8s heap=187M rss=645M depth 7: STOP_TIME |Aut(H)|=null maxT=32
+TRACE    18.8s heap=187M rss=645M depth 7: next root
+TRACE    18.8s heap=187M rss=645M depth 7: root 630, decompose part of 6
+TRACE    18.8s heap=187M rss=645M depth 8: refine, roots=[0, 561, 563, 567, 569, 575, 578, 630]
+TRACE    18.8s heap=189M rss=645M depth 8: OrbitPhase
+TRACE    18.8s heap=189M rss=645M depth 8: solve (226 refined classes)
+Smallest 1, pick:0: [0]
+TRACE    19.6s heap=107M rss=645M depth 8: STOP_TIME |Aut(H)|=null maxT=32
+TRACE    19.6s heap=107M rss=645M depth 8: next root
+TRACE    19.6s heap=107M rss=645M depth 8: root 256, decompose part of 6
+TRACE    19.6s heap=107M rss=645M depth 9: refine, roots=[0, 561, 563, 567, 569, 575, 578, 630, 256]
+TRACE    19.6s heap=109M rss=645M depth 9: OrbitPhase
+TRACE    19.6s heap=109M rss=645M depth 9: solve (239 refined classes)
+Smallest 1, pick:0: [0]
+TRACE    20.4s heap=73M rss=646M depth 9: STOP_TIME |Aut(H)|=null maxT=32
+TRACE    20.4s heap=73M rss=646M depth 9: next root
+TRACE    20.4s heap=73M rss=646M depth 9: root 288, decompose part of 6
+TRACE    20.4s heap=73M rss=646M depth 10: refine, roots=[0, 561, 563, 567, 569, 575, 578, 630, 256, 288]
+TRACE    20.4s heap=74M rss=646M depth 10: OrbitPhase
+TRACE    20.4s heap=74M rss=646M depth 10: solve (252 refined classes)
+Smallest 1, pick:0: [0]
+PROGRESS      0.5s level=9 start cand=289 (#2 of 16, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS      0.9s level=9 answer=true cand=289 tests=1 recNodes=0
+PROGRESS      0.9s level=9 start cand=292 (#5 of 16, inOrb=4, excluded=0, tests=1) recNodes=0
+PROGRESS      1.2s level=9 answer=true cand=292 tests=2 recNodes=0
+PROGRESS      1.2s level=8 start cand=257 (#2 of 16, inOrb=1, excluded=0, tests=0) recNodes=0
+PROGRESS      1.6s level=8 answer=true cand=257 tests=1 recNodes=1
+PROGRESS      1.6s level=8 start cand=260 (#5 of 16, inOrb=4, excluded=0, tests=1) recNodes=1
+PROGRESS      1.9s level=8 answer=true cand=260 tests=2 recNodes=2
+PROGRESS      1.9s level=7 start cand=645 (#2 of 12, inOrb=1, excluded=0, tests=0) recNodes=2
+PROGRESS      1.9s level=7 start cand=702 (#3 of 12, inOrb=1, excluded=1, tests=0) recNodes=3
+PROGRESS      1.9s level=7 start cand=760 (#4 of 12, inOrb=1, excluded=2, tests=0) recNodes=4
+PROGRESS      2.3s level=7 answer=true cand=760 tests=1 recNodes=6
+PROGRESS      2.3s level=7 start cand=763 (#5 of 12, inOrb=2, excluded=2, tests=1) recNodes=6
+PROGRESS      2.3s level=7 start cand=780 (#6 of 12, inOrb=2, excluded=3, tests=1) recNodes=7
+PROGRESS      2.6s level=7 answer=false cand=780 tests=2 recNodes=9
+PROGRESS      2.7s level=7 start cand=841 (#7 of 12, inOrb=2, excluded=5, tests=2) recNodes=9
+PROGRESS      3.1s level=7 answer=false cand=841 tests=3 recNodes=11
+PROGRESS      3.1s level=7 start cand=981 (#8 of 12, inOrb=2, excluded=7, tests=3) recNodes=11
+PROGRESS      3.4s level=7 answer=true cand=981 tests=4 recNodes=13
+PROGRESS      3.4s level=7 start cand=982 (#9 of 12, inOrb=4, excluded=7, tests=4) recNodes=13
+PROGRESS      3.4s level=6 start cand=669 (#2 of 4, inOrb=1, excluded=0, tests=0) recNodes=14
+PROGRESS      3.8s level=6 answer=false cand=669 tests=1 recNodes=17
+PROGRESS      4.2s level=6 answer=true cand=669 tests=2 recNodes=20
+PROGRESS      4.2s level=6 start cand=1035 (#3 of 4, inOrb=2, excluded=0, tests=2) recNodes=20
+PROGRESS      4.5s level=6 answer=false cand=1035 tests=3 recNodes=24
+PROGRESS      4.8s level=6 answer=true cand=1035 tests=4 recNodes=26
+PROGRESS      4.9s level=5 start cand=677 (#2 of 4, inOrb=1, excluded=0, tests=0) recNodes=26
+PROGRESS      5.2s level=5 answer=true cand=677 tests=1 recNodes=30
+PROGRESS      5.2s level=4 start cand=638 (#2 of 4, inOrb=1, excluded=0, tests=0) recNodes=30
+PROGRESS      5.5s level=4 answer=true cand=638 tests=1 recNodes=35
+PROGRESS      5.5s level=3 start cand=614 (#2 of 4, inOrb=1, excluded=0, tests=0) recNodes=35
+PROGRESS      5.9s level=3 answer=true cand=614 tests=1 recNodes=41
+PROGRESS      6.0s level=2 start cand=726 (#2 of 4, inOrb=1, excluded=0, tests=0) recNodes=41
+PROGRESS      6.4s level=2 answer=true cand=726 tests=1 recNodes=48
+PROGRESS      6.4s level=1 start cand=715 (#2 of 4, inOrb=1, excluded=0, tests=0) recNodes=48
+PROGRESS      6.9s level=1 answer=true cand=715 tests=1 recNodes=56
+PROGRESS      6.9s level=0 start cand=1 (#2 of 8, inOrb=1, excluded=0, tests=0) recNodes=56
+PROGRESS      7.4s level=0 answer=true cand=1 tests=1 recNodes=65
+PROGRESS      7.4s level=0 start cand=627 (#5 of 8, inOrb=4, excluded=0, tests=1) recNodes=65
+PROGRESS      7.9s level=0 answer=false cand=627 tests=2 recNodes=74
+TRACE    28.3s heap=184M rss=650M depth 10: EXACT |Aut(H)|=2097152.0 maxT=32
+== gcfi-Z4-rc20-1-U-tw n=1120
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=80 mu=32 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=1152 maxBase=6 groupWork=4500076800 (7.5s)
+   depth 1: roots=[0] refinedClasses=164 mu=16 singletons=2 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4510518783 (1.6s)
+   depth 2: roots=[0, 561] refinedClasses=168 mu=16 singletons=4 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4503017011 (1.2s)
+   depth 3: roots=[0, 561, 563] refinedClasses=172 mu=16 singletons=6 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4502275225 (0.8s)
+   depth 4: roots=[0, 561, 563, 567] refinedClasses=176 mu=16 singletons=8 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4505580141 (0.8s)
+   depth 5: roots=[0, 561, 563, 567, 569] refinedClasses=180 mu=16 singletons=10 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4510039295 (0.8s)
+   depth 6: roots=[0, 561, 563, 567, 569, 575] refinedClasses=184 mu=16 singletons=12 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4502441129 (0.8s)
+   depth 7: roots=[0, 561, 563, 567, 569, 575, 578] refinedClasses=188 mu=16 singletons=14 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4509528625 (0.8s)
+   depth 8: roots=[0, 561, 563, 567, 569, 575, 578, 630] refinedClasses=226 mu=16 singletons=52 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4509872850 (0.8s)
+   depth 9: roots=[0, 561, 563, 567, 569, 575, 578, 630, 256] refinedClasses=239 mu=16 singletons=59 ours=STOP_TIME |Aut(H)|=null maxT=32 maxBase=3 groupWork=4511495984 (0.8s)
+   depth 10: roots=[0, 561, 563, 567, 569, 575, 578, 630, 256, 288] refinedClasses=252 mu=16 singletons=66 ours=EXACT |Aut(H)|=2097152.0 maxT=32 maxBase=3 groupWork=655169532 (7.9s)
+   orbit of r9=288: 16 of 16 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r8=256: 16 of 16 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   orbit of r7=630: 4 of 12 candidates, 4 two-sided queries, 0 ruled out by fingerprint, 4 nodes pruned by invariant; refuted candidates by cut depth {1=4, 3=2}, 2 needed a leaf query
+   orbit of r6=578: 4 of 4 candidates, 4 two-sided queries, 0 ruled out by fingerprint, 2 nodes pruned by invariant
+   orbit of r5=575: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r4=569: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r3=567: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r2=563: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r1=561: 4 of 4 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r0=0: 4 of 8 candidates, 2 two-sided queries, 0 ruled out by fingerprint, 1 nodes pruned by invariant; refuted candidates by cut depth {10=1}, 1 needed a leaf query
+   search r9: refutations -; witnesses n=2 nodes sum=2 max=1 beta_max=0.00 perDepth=[2]
+   search r8: refutations -; witnesses n=2 nodes sum=4 max=2 beta_max=1.00 perDepth=[2, 2]
+   search r7: refutations n=6 nodes sum=10 max=3 beta_max=1.00 perDepth=[6, 2, 2]; witnesses n=2 nodes sum=6 max=3 beta_max=1.00 perDepth=[2, 2, 2]
+   search r6: refutations -; witnesses n=2 nodes sum=16 max=8 beta_max=3.00 perDepth=[2, 6, 4, 4]
+   search r5: refutations -; witnesses n=1 nodes sum=5 max=5 beta_max=1.00 perDepth=[1, 1, 1, 1, 1]
+   search r4: refutations -; witnesses n=1 nodes sum=6 max=6 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1]
+   search r3: refutations -; witnesses n=1 nodes sum=7 max=7 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1]
+   search r2: refutations -; witnesses n=1 nodes sum=8 max=8 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1]
+   search r1: refutations -; witnesses n=1 nodes sum=9 max=9 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1]
+   search r0: refutations n=1 nodes sum=11 max=11 beta_max=2.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 2, 1, 1]; witnesses n=1 nodes sum=10 max=10 beta_max=1.00 perDepth=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   stabiliser-orbit pruning (SC_STABPRUNE): 182 image nodes skipped
+   lookahead (SC_LOOKAHEAD): 0 candidates refuted at the candidate node, 63 lookahead refinements
+   generators known at the end: 35; two-sided queries in total: 19
+   DEAD heights {0=12, 1=5, 2=5, 3=1, 4=1, 5=1, 6=1, 7=1, 8=1, 9=1} per level [r9={}, r8={}, r7={0=6, 1=2, 2=2}, r6={0=4, 1=2, 2=2}, r5={}, r4={}, r3={}, r2={}, r1={}, r0={0=2, 1=1, 2=1, 3=1, 4=1, 5=1, 6=1, 7=1, 8=1, 9=1}]
+   REL calls=0 cpuSec=0.0
+   NETCLOSE pruned=0
+   BITS n=1120 deadMax=9 deadNodes=29 groupWorkK=655169532 maxQueryWork=339538814 b2Abandons=0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 peelFree=0 L=10.129 k=10 class=26.58 series=5.00 seriesAll=10.17 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9] refClassBits=26.58 tuple=3.46 total=35.04 perL=3.460 perL2=0.342 nonOrbit=5.49 decided=3.81 orbits=[4, 4, 4, 4, 4, 4, 4, 4, 16, 16] decidedNeg=[1, 0, 0, 0, 0, 0, 0, 6, 0, 0] maxCandNodes=[11, 9, 8, 7, 6, 5, 8, 3, 2, 1] classes=[8, 4, 4, 4, 4, 4, 4, 12, 16, 16]
+   INVOCATIONS 1
+   |Aut| = 3.51844e+13  ours 28.417s

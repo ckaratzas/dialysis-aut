@@ -1,0 +1,8 @@
+family,instance,n,m,colour,colour_classes,colour_ms,traces_order,traces_orbits,traces_ms,outcome
+loop_instances,lpnet-cml-p3-d4-e1-s1,59778,177147,none,1,2,6.44667693696E11,3,2316,OK
+loop_instances,lpnet-grp-p2-d5-e3-s1,66304,196608,none,1,1,1.2884901888E10,2,125566,OK
+loop_instances,lpnet-grp-p2-d5-e3-s2,66304,196608,none,1,1,1.2884901888E10,2,96791,OK
+loop_instances,lpnet-grp-p2-d5-e3-s3,66304,196608,none,1,1,1.2884901888E10,2,159547,OK
+loops,lpnet-grp-p2-d6-e3-s1,,,none,,,,,3600000,FAIL_137
+loops,lpnet-grp-p2-d6-e3-s2,,,none,,,,,3600000,FAIL_137
+loops,lpnet-grp-p2-d6-e3-s3,,,none,,,,,3600000,FAIL_137

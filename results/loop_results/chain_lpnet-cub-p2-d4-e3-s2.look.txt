@@ -1,0 +1,29 @@
+== lpnet-cub-p2-d4-e3-s2 n=16768 colour=1-WL
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=2 mu=16384 singletons=0 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500811136 (6.2s)
+   depth 1: roots=[16384] refinedClasses=5 mu=16256 singletons=1 ours=STOP_TIME |Aut(H)|=null maxT=0 maxBase=0 groupWork=4500811136 (4.1s)
+   depth 2: roots=[16384, 128] refinedClasses=29 mu=14880 singletons=8 ours=STOP_TIME |Aut(H)|=null maxT=2 maxBase=1 groupWork=4500120704 (4.1s)
+   depth 3: roots=[16384, 128, 130] refinedClasses=203 mu=10752 singletons=32 ours=STOP_TIME |Aut(H)|=null maxT=128 maxBase=3 groupWork=4500580992 (4.1s)
+   depth 4: roots=[16384, 128, 130, 132] refinedClasses=2306 mu=128 singletons=96 ours=STOP_TIME |Aut(H)|=null maxT=16 maxBase=2 groupWork=4500120704 (4.9s)
+   depth 5: roots=[16384, 128, 130, 132, 136] refinedClasses=8468 mu=2 singletons=168 ours=STOP_TIME |Aut(H)|=null maxT=2 maxBase=1 groupWork=4500465920 (8.1s)
+   depth 6: roots=[16384, 128, 130, 132, 136, 129] refinedClasses=16768 mu=1 singletons=16768 ours=EXACT |Aut(H)|=1.0 maxT=0 maxBase=0 groupWork=0 (940.8s)
+   orbit of r5=129: 2 of 2 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   orbit of r4=136: 8 of 64 candidates, 3 two-sided queries, 0 ruled out by fingerprint, 24 nodes pruned by invariant; refuted candidates by cut depth {1=24}, 0 needed a leaf query
+   orbit of r3=132: 8 of 112 candidates, 3 two-sided queries, 0 ruled out by fingerprint, 30 nodes pruned by invariant; refuted candidates by cut depth {1=30}, 0 needed a leaf query
+   orbit of r2=130: 8 of 124 candidates, 3 two-sided queries, 0 ruled out by fingerprint, 28 nodes pruned by invariant; refuted candidates by cut depth {1=24}, 0 needed a leaf query
+   orbit of r1=128: 1024 of 16256 candidates, 7 two-sided queries, 0 ruled out by fingerprint, 205 nodes pruned by invariant; refuted candidates by cut depth {1=9, 2=12}, 0 needed a leaf query
+   orbit of r0=16384: 8 of 384 candidates, 3 two-sided queries, 0 ruled out by fingerprint, 20802 nodes pruned by invariant; refuted candidates by cut depth {3=8, 4=8}, 0 needed a leaf query
+   search r5: refutations -; witnesses n=1 nodes sum=1 max=1 beta_max=0.00 perDepth=[1]
+   search r4: refutations n=24 nodes sum=24 max=1 beta_max=0.00 perDepth=[24]; witnesses n=3 nodes sum=6 max=2 beta_max=1.00 perDepth=[3, 3]
+   search r3: refutations n=30 nodes sum=30 max=1 beta_max=0.00 perDepth=[30]; witnesses n=3 nodes sum=9 max=3 beta_max=1.00 perDepth=[3, 3, 3]
+   search r2: refutations n=24 nodes sum=24 max=1 beta_max=0.00 perDepth=[24]; witnesses n=3 nodes sum=16 max=6 beta_max=3.00 perDepth=[3, 7, 3, 3]
+   search r1: refutations n=21 nodes sum=165 max=13 beta_max=12.00 perDepth=[21, 144]; witnesses n=7 nodes sum=75 max=22 beta_max=10.00 perDepth=[7, 25, 22, 14, 7]
+   search r0: refutations n=16 nodes sum=21482 max=12900 beta_max=611.00 perDepth=[16, 1046, 19836, 584]; witnesses n=3 nodes sum=28 max=10 beta_max=2.00 perDepth=[3, 6, 6, 7, 3, 3]
+   stabiliser-orbit pruning (SC_STABPRUNE): 322371 image nodes skipped
+   lookahead (SC_LOOKAHEAD): 12 candidates refuted at the candidate node, 4019 lookahead refinements
+   generators known at the end: 20; two-sided queries in total: 20
+   DEAD heights {0=21077, 1=675, 2=19, 3=8} per level [r5={}, r4={0=24}, r3={0=30}, r2={0=28}, r1={0=193, 1=12}, r0={0=20802, 1=663, 2=19, 3=8}]
+   REL calls=345006 cpuSec=884.4
+   BITS n=16768 deadMax=3 deadNodes=21779 groupWorkK=0 maxQueryWork=0 b2Abandons=0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 peelFree=0 L=14.033 k=6 class=43.34 series=0.00 seriesAll=7.00 invocations=1 unresolved=0 chiFail=0 refLevels=[0, 1, 2, 3, 4] refClassBits=42.34 tuple=13.66 total=56.99 perL=4.061 perL2=0.289 nonOrbit=41.87 decided=22.79 orbits=[8, 1024, 8, 8, 8, 2] decidedNeg=[16, 21, 24, 30, 24, 0] maxCandNodes=[12900, 22, 6, 3, 2, 1] classes=[384, 16256, 124, 112, 64, 2]
+   INVOCATIONS 1
+   |Aut| = 8.38861e+06  ours 972.947s

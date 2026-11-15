@@ -1,0 +1,49 @@
+lpnet-cml-p3-d3-e1-s1 order 81 k* 4 tau 17 (level 0) logN 0.322 dead 2 r0 orbit 243/243 77s |Aut| 4.42159e+08 Traces - agree 
+lpnet-cml-p3-d3-e1-s2 order 81 k* 4 tau 17 (level 0) logN 0.322 dead 2 r0 orbit 243/243 80s |Aut| 4.42159e+08 Traces - agree 
+lpnet-cml-p3-d3-e1-s3 order 81 k* 4 tau 17 (level 0) logN 0.322 dead 2 r0 orbit 243/243 73s |Aut| 4.42159e+08 Traces - agree 
+lpnet-cml-p3-d3-e2-s2 order 243 k* 6 tau 1509 (level 1) logN 0.666 dead 4 r0 orbit 729/729 7320s |Aut| 6.44668e+11 Traces - agree 
+lpnet-cml-p3-d3-e2-s3 order 243 k* 5 tau 573 (level 1) logN 0.578 dead 3 r0 orbit 729/729 1388s |Aut| 6.44668e+11 Traces - agree 
+lpnet-cml-p3-d4-e1-s1 order 243 k* 6 tau 43760 (level 1) logN 0.973 dead 4 r0 orbit 729/729 22199s |Aut| 6.44668e+11 Traces 644667693696.0 agree True
+lpnet-cml-p3-d4-e1-s2 order 243 k* 5 tau 69 (level 1) logN 0.385 dead 2 r0 orbit 729/729 222s |Aut| 6.44668e+11 Traces - agree 
+lpnet-cml-p3-d4-e1-s3 order 243 k* 6 tau 1702 (level 2) logN 0.677 dead 4 r0 orbit 729/729 7865s |Aut| 6.44668e+11 Traces - agree 
+lpnet-cub-p2-d4-e2-s1 order 64 k* 2 tau 25 (level 0) logN 0.387 dead 1 r0 orbit 4/192 90s |Aut| 131072 Traces - agree 
+lpnet-cub-p2-d4-e2-s2 order 64 k* 3 tau 6436 (level 0) logN 1.054 dead 2 r0 orbit 4/192 104s |Aut| 131072 Traces - agree 
+lpnet-cub-p2-d4-e2-s3 order 64 k* 3 tau 5668 (level 0) logN 1.039 dead 2 r0 orbit 4/192 109s |Aut| 131072 Traces - agree 
+lpnet-cub-p2-d4-e3-s1 order 128 k* 6 tau 13876 (level 0) logN 0.983 dead 3 r0 orbit 8/384 1066s |Aut| 8.38861e+06 Traces - agree 
+lpnet-cub-p2-d4-e3-s2 order 128 k* 6 tau 12900 (level 0) logN 0.975 dead 3 r0 orbit 8/384 973s |Aut| 8.38861e+06 Traces - agree 
+lpnet-cub-p2-d4-e3-s3 order 128 k* 6 tau 12724 (level 0) logN 0.974 dead 3 r0 orbit 8/384 980s |Aut| 8.38861e+06 Traces - agree 
+lpnet-cub-p3-d3-e2-s1 order 243 k* 4 tau 1641 (level 0) logN 0.674 dead 3 r0 orbit 9/729 19462s |Aut| 3.18865e+06 Traces - agree 
+lpnet-cub-p3-d3-e2-s2 order 243 k* 4 tau 1641 (level 0) logN 0.674 dead 3 r0 orbit 9/729 20253s |Aut| 3.18865e+06 Traces - agree 
+lpnet-cub-p3-d3-e2-s3 TIMEOUT
+lpnet-grp-p2-d4-e2-s1 order 64 k* 3 tau 22 (level 1) logN 0.372 dead 1 r0 orbit 192/192 49s |Aut| 2.51658e+07 Traces - agree 
+lpnet-grp-p2-d4-e2-s2 order 64 k* 3 tau 18 (level 1) logN 0.347 dead 1 r0 orbit 192/192 40s |Aut| 1.25829e+07 Traces - agree 
+lpnet-grp-p2-d4-e2-s3 order 64 k* 3 tau 18 (level 1) logN 0.347 dead 1 r0 orbit 192/192 40s |Aut| 2.51658e+07 Traces - agree 
+lpnet-grp-p2-d4-e3-s1 order 128 k* 6 tau 262 (level 1) logN 0.574 dead 3 r0 orbit 384/384 50s |Aut| 4.02653e+08 Traces - agree 
+lpnet-grp-p2-d4-e3-s2 order 128 k* 6 tau 69 (level 1) logN 0.436 dead 3 r0 orbit 384/384 47s |Aut| 4.02653e+08 Traces - agree 
+lpnet-grp-p2-d4-e3-s3 order 128 k* 6 tau 140 (level 1) logN 0.509 dead 2 r0 orbit 384/384 49s |Aut| 2.41592e+09 Traces - agree 
+lpnet-grp-p2-d5-e3-s1 order 256 k* 7 tau 602 (level 1) logN 0.577 dead 5 r0 orbit 768/768 316s |Aut| 1.28849e+10 Traces 12884901888.0 agree True
+lpnet-grp-p2-d5-e3-s2 order 256 k* 7 tau 890 (level 1) logN 0.612 dead 5 r0 orbit 768/768 307s |Aut| 1.28849e+10 Traces 12884901888.0 agree True
+lpnet-grp-p2-d5-e3-s3 order 256 k* 7 tau 1122 (level 1) logN 0.633 dead 4 r0 orbit 768/768 361s |Aut| 1.28849e+10 Traces 12884901888.0 agree True
+lpnet-grp-p2-d6-e3-s1 TIMEOUT
+lpnet-grp-p2-d6-e3-s2 TIMEOUT
+lpnet-grp-p2-d6-e3-s3 TIMEOUT
+lpnet-grp-p3-d3-e2-s1 order 243 k* 6 tau 238 (level 1) logN 0.498 dead 4 r0 orbit 729/729 121s |Aut| 2.23154e+11 Traces - agree 
+lpnet-grp-p3-d3-e2-s2 order 243 k* 5 tau 163 (level 3) logN 0.464 dead 2 r0 orbit 729/729 87s |Aut| 2.23154e+11 Traces - agree 
+lpnet-grp-p3-d3-e2-s3 order 243 k* 5 tau 59 (level 1) logN 0.371 dead 3 r0 orbit 729/729 93s |Aut| 2.23154e+11 Traces - agree 
+lpnet-rnd-p2-d4-e2-s1 order 64 k* 2 tau 388 (level 0) logN 0.717 dead 1 r0 orbit 4/192 99s |Aut| 4096 Traces - agree 
+lpnet-rnd-p2-d4-e2-s2 order 64 k* 2 tau 388 (level 0) logN 0.717 dead 1 r0 orbit 4/192 103s |Aut| 4096 Traces - agree 
+lpnet-rnd-p2-d4-e2-s3 order 64 k* 2 tau 388 (level 0) logN 0.717 dead 1 r0 orbit 4/192 121s |Aut| 4096 Traces - agree 
+lpnet-rnd-p2-d4-e3-s1 order 128 k* 5 tau 14612 (level 0) logN 0.988 dead 3 r0 orbit 8/384 9098s |Aut| 262144 Traces - agree 
+lpnet-rnd-p2-d4-e3-s2 order 128 k* 5 tau 14612 (level 0) logN 0.988 dead 3 r0 orbit 8/384 9012s |Aut| 262144 Traces - agree 
+lpnet-rnd-p2-d4-e3-s3 order 128 k* 5 tau 8816 (level 0) logN 0.936 dead 3 r0 orbit 8/384 6136s |Aut| 262144 Traces - agree 
+# cml p=3 worst seed per order: N=6561: 17, N=59049: 43760
+#   N 6561 -> 59049: local slope 3.57
+# cub p=2 worst seed per order: N=4096: 6436, N=16384: 13876
+#   N 4096 -> 16384: local slope 0.55
+# cub p=3 worst seed per order: N=59049: 1641
+# grp p=2 worst seed per order: N=4096: 22, N=16384: 262, N=65536: 1122, N=262144: timeout
+#   N 4096 -> 16384: local slope 1.79
+#   N 16384 -> 65536: local slope 1.05
+# grp p=3 worst seed per order: N=59049: 238
+# rnd p=2 worst seed per order: N=4096: 388, N=16384: 14612
+#   N 4096 -> 16384: local slope 2.62

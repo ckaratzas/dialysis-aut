@@ -348,9 +348,18 @@ open class ChainEngine {
                 val k2 = distinct(nx); c = nx; if (k2 == k) return c; k = k2
             }
         }
-        private fun extendCol(c: LongArray, v: Int, pos: Int): LongArray { val c0 = c.copyOf(); c0[v] = h64("node-mark$pos"); return fastRefine(c0) }
+        // SC_TRACEREF=1 (with SC_FASTNODE; November 2026, third paper Version 3, loops section): ordered-partition refinement
+        // with trace (OrdRefiner). A node is refined from its parent's partition and compared event by event with the domain
+        // side; it is pruned at the first differing event. Colours = cell positions, never vertex names.
+        private val traceRef = System.getenv("SC_TRACEREF") == "1" && fastNode
+        private val ord by lazy { OrdRefiner(g) }
+        private val domTrace = HashMap<Int, LongArray>()
+        private fun extendCol(c: LongArray, v: Int, pos: Int): LongArray { if (traceRef) return ord.extend(c, v, null)!!
+            val c0 = c.copyOf(); c0[v] = h64("node-mark$pos"); return fastRefine(c0) }
         /** Fast colouring of (G, col) with roots[0 until l] individualised, l <= kStar (cached; independent of the level j). */
-        private fun domAt(l: Int): LongArray = domCache[l] ?: (if (l == 0) fastRefine(LongArray(g.n) { h64(col[it].serialize()) })
+        private fun domAt(l: Int): LongArray = domCache[l] ?: (if (traceRef) { val tb = LongArrayBuilder()
+                (if (l == 0) ord.initial(LongArray(g.n) { h64(col[it].serialize()) }, tb) else ord.extend(domAt(l - 1), roots[l - 1], null, tb)!!).also { domTrace[l] = tb.toArray() } }
+            else if (l == 0) fastRefine(LongArray(g.n) { h64(col[it].serialize()) })
             else extendCol(domAt(l - 1), roots[l - 1], l - 1)).also { domCache[l] = it }
         // SC_FREESEARCH=1 (2026-10-06, stress test): decide each candidate s at level j by an individualisation-refinement search
         // of our own instead of image tuples of the chain's roots + solver queries. Domain path: r_j, then always the lowest vertex
@@ -425,13 +434,15 @@ open class ChainEngine {
                     if (level - jj > curMaxD) curMaxD = level - jj
                     if (level - jj < curNodesAt.size) curNodesAt[level - jj]++
                     if (level == kStar) {
-                        if (nodeInv && !sameMultiset(if (fastNode) domAt(kStar) else refined(g, col, pre + rj + roots.subList(jj + 1, kStar)),
+                        if (traceRef) { domAt(kStar); if (ord.extend(par!!, img.last(), domTrace.getValue(kStar)) == null) { nodePruned[jj]++; return 0 } }
+                        else if (nodeInv && !sameMultiset(if (fastNode) domAt(kStar) else refined(g, col, pre + rj + roots.subList(jj + 1, kStar)),
                                                      if (fastNode) extendCol(par!!, img.last(), kStar - 1) else refined(g, col, img))) { nodePruned[jj]++; return 0 }
                         curLeaves++; yield(img.drop(pre.size + 1)); return 0 }
                     recNodes++; prog("cand=$s tupleDepth=${level - jj} img=${img.drop(pre.size)}")
                     val cd = if (fastNode) domAt(level) else refined(g, col, pre + rj + roots.subList(jj + 1, level))
-                    val ci = if (fastNode) extendCol(par!!, img.last(), level - 1) else refined(g, col, img)
-                    if (nodeInv && !sameMultiset(cd, ci)) { nodePruned[jj]++; return 0 }
+                    val ci = if (traceRef) (ord.extend(par!!, img.last(), domTrace.getValue(level)) ?: run { nodePruned[jj]++; return 0 })
+                             else if (fastNode) extendCol(par!!, img.last(), level - 1) else refined(g, col, img)
+                    if (!traceRef && nodeInv && !sameMultiset(cd, ci)) { nodePruned[jj]++; return 0 }
                     // ski-rental: the lookahead (|C| refinements) runs only once this candidate's subtree has used |C| search nodes,
                     // so witnesses and quick refutations never pay for it and the overhead is at most 2x the better choice
                     if (lookahead && level - jj == 1) {
@@ -691,6 +702,9 @@ open class ChainEngine {
         ChainStats.invocations++   // every call of runChain is one invocation (top, reset passes, components, two-sided unions)
         val seedStab: ((List<Int>) -> List<IntArray>)? = if (seeds.isEmpty()) null else { pre -> stabiliserSample(seeds, pre) }
         val solveFromEnv = System.getenv("SC_SOLVE_FROM")?.toIntOrNull() ?: 0
+        // SC_SAT_DESCENT=1 (November 2026, third paper Version 3, loops section; the name is historical, no SAT solver is
+        // involved): no level solve before the discrete depth. The orbit phase decides every candidate. Sound: any exact depth.
+        val satDescent = System.getenv("SC_SAT_DESCENT") == "1"
         val sb = StringBuilder()
         // Plane slice invariant (rootInvariant: cycle types of the net's Latin-square permutations, Aut(G)-
         // invariant, exact orbit partition on 47/47 planes) as an extra fingerprint -- bipartite graphs only, cached per
@@ -737,7 +751,7 @@ open class ChainEngine {
             // budget); roots are still chosen at every depth. Sound: any exact depth gives |Aut|.
             // SC_SOLVE_FROM=k (2026-10-06): attempt level solves only from depth k on (roots are still chosen at every depth);
             // sound: any exact depth gives |Aut|. Used to test "break the base symmetry with roots, then algebra".
-            val r = if (k < maxOf(solveFrom, solveFromEnv)) ParityResult().also { it.status = "SKIPPED" }
+            val r = if (k < maxOf(solveFrom, solveFromEnv) || (satDescent && c.toSet().size < g.n)) ParityResult().also { it.status = "SKIPPED" }
                     else if (k < minDepth) solver.parityAutFull(g, asContent(c))
                     else if (timeBudget) solver.parityIsoBatch(g, asContent(c), ph::next, deadlineMs = budgetMs, onGroup = { ph.start(it) })
                     else solver.parityIsoBatch(g, asContent(c), { a, p -> ph.tick(solver.work); ph.next(a, p) }, deadlineMs = Long.MAX_VALUE, onGroup = { ph.start(it) }, workBudget = workBudget)
@@ -801,7 +815,7 @@ open class ChainEngine {
                     peelFree++
                 }
             }
-            val nr0 = (when (System.getenv("SC_ROOT")) { "lineframe" -> lineFrameRoot(g, c, roots); "pointframe" -> pointFrameRoot(g, c, roots); "random" -> randomRoot(c); "peel", "peelc" -> peelPick.also { peelPick = null }
+            val nr0 = (when (System.getenv("SC_ROOT")) { "lineframe" -> lineFrameRoot(g, c, roots); "pointframe" -> pointFrameRoot(g, c, roots); "random" -> randomRoot(c); "gen2" -> genRoot(g, col, c, part, roots, generalPos); "peel", "peelc" -> peelPick.also { peelPick = null }
                 // SC_ROOT=largest (2026-11-07, experimental): lowest vertex of the largest non-singleton class of c
                 "largest" -> { val sz = HashMap<Long, Int>(); for (x in c) sz.merge(x, 1, Int::plus); val mu = sz.values.max()
                     if (mu <= 1) null else (0 until g.n).first { sz.getValue(c[it]) == mu } }

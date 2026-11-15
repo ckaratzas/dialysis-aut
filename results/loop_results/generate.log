@@ -1,0 +1,160 @@
+lpnet-grp-p2-d4-e2-s1: order 64, non-assoc 0.000, non-comm 0.701, non-Moufang 0.000
+   wrote lpnet-grp-p2-d4-e2-s1: N = 4288, m = 12288
+lpnet-grp-p2-d4-e2-s2: order 64, non-assoc 0.000, non-comm 0.651, non-Moufang 0.000
+   wrote lpnet-grp-p2-d4-e2-s2: N = 4288, m = 12288
+lpnet-grp-p2-d4-e2-s3: order 64, non-assoc 0.000, non-comm 0.698, non-Moufang 0.000
+   wrote lpnet-grp-p2-d4-e2-s3: N = 4288, m = 12288
+lpnet-cub-p2-d4-e2-s1: order 64, non-assoc 0.572, non-comm 0.621, non-Moufang 0.561
+   wrote lpnet-cub-p2-d4-e2-s1: N = 4288, m = 12288
+lpnet-cub-p2-d4-e2-s2: order 64, non-assoc 0.576, non-comm 0.607, non-Moufang 0.561
+   wrote lpnet-cub-p2-d4-e2-s2: N = 4288, m = 12288
+lpnet-cub-p2-d4-e2-s3: order 64, non-assoc 0.567, non-comm 0.636, non-Moufang 0.537
+   wrote lpnet-cub-p2-d4-e2-s3: N = 4288, m = 12288
+lpnet-rnd-p2-d4-e2-s1: order 64, non-assoc 0.619, non-comm 0.597, non-Moufang 0.654
+   wrote lpnet-rnd-p2-d4-e2-s1: N = 4288, m = 12288
+lpnet-rnd-p2-d4-e2-s2: order 64, non-assoc 0.605, non-comm 0.660, non-Moufang 0.639
+   wrote lpnet-rnd-p2-d4-e2-s2: N = 4288, m = 12288
+lpnet-rnd-p2-d4-e2-s3: order 64, non-assoc 0.613, non-comm 0.615, non-Moufang 0.641
+   wrote lpnet-rnd-p2-d4-e2-s3: N = 4288, m = 12288
+lpnet-grp-p2-d4-e3-s1: order 128, non-assoc 0.000, non-comm 0.749, non-Moufang 0.000
+   wrote lpnet-grp-p2-d4-e3-s1: N = 16768, m = 49152
+lpnet-grp-p2-d4-e3-s2: order 128, non-assoc 0.000, non-comm 0.700, non-Moufang 0.000
+   wrote lpnet-grp-p2-d4-e3-s2: N = 16768, m = 49152
+lpnet-grp-p2-d4-e3-s3: order 128, non-assoc 0.000, non-comm 0.749, non-Moufang 0.000
+   wrote lpnet-grp-p2-d4-e3-s3: N = 16768, m = 49152
+lpnet-cub-p2-d4-e3-s1: order 128, non-assoc 0.674, non-comm 0.725, non-Moufang 0.658
+   wrote lpnet-cub-p2-d4-e3-s1: N = 16768, m = 49152
+lpnet-cub-p2-d4-e3-s2: order 128, non-assoc 0.669, non-comm 0.762, non-Moufang 0.653
+   wrote lpnet-cub-p2-d4-e3-s2: N = 16768, m = 49152
+lpnet-cub-p2-d4-e3-s3: order 128, non-assoc 0.678, non-comm 0.711, non-Moufang 0.665
+   wrote lpnet-cub-p2-d4-e3-s3: N = 16768, m = 49152
+lpnet-rnd-p2-d4-e3-s1: order 128, non-assoc 0.711, non-comm 0.762, non-Moufang 0.756
+   wrote lpnet-rnd-p2-d4-e3-s1: N = 16768, m = 49152
+lpnet-rnd-p2-d4-e3-s2: order 128, non-assoc 0.708, non-comm 0.697, non-Moufang 0.765
+   wrote lpnet-rnd-p2-d4-e3-s2: N = 16768, m = 49152
+lpnet-rnd-p2-d4-e3-s3: order 128, non-assoc 0.723, non-comm 0.664, non-Moufang 0.763
+   wrote lpnet-rnd-p2-d4-e3-s3: N = 16768, m = 49152
+lpnet-grp-p2-d5-e3-s1: order 256, non-assoc 0.000, non-comm 0.796, non-Moufang 0.000
+   wrote lpnet-grp-p2-d5-e3-s1: N = 66304, m = 196608
+lpnet-grp-p2-d5-e3-s2: order 256, non-assoc 0.000, non-comm 0.774, non-Moufang 0.000
+   wrote lpnet-grp-p2-d5-e3-s2: N = 66304, m = 196608
+lpnet-grp-p2-d5-e3-s3: order 256, non-assoc 0.000, non-comm 0.822, non-Moufang 0.000
+   wrote lpnet-grp-p2-d5-e3-s3: N = 66304, m = 196608
+lpnet-cub-p2-d5-e3-s1: order 256, non-assoc 0.755, non-comm 0.790, non-Moufang 0.759
+   wrote lpnet-cub-p2-d5-e3-s1: N = 66304, m = 196608
+lpnet-cub-p2-d5-e3-s2: order 256, non-assoc 0.764, non-comm 0.801, non-Moufang 0.767
+   wrote lpnet-cub-p2-d5-e3-s2: N = 66304, m = 196608
+lpnet-cub-p2-d5-e3-s3: order 256, non-assoc 0.767, non-comm 0.789, non-Moufang 0.771
+   wrote lpnet-cub-p2-d5-e3-s3: N = 66304, m = 196608
+lpnet-rnd-p2-d5-e3-s1: order 256, non-assoc 0.791, non-comm 0.785, non-Moufang 0.817
+   wrote lpnet-rnd-p2-d5-e3-s1: N = 66304, m = 196608
+lpnet-rnd-p2-d5-e3-s2: order 256, non-assoc 0.790, non-comm 0.787, non-Moufang 0.815
+   wrote lpnet-rnd-p2-d5-e3-s2: N = 66304, m = 196608
+lpnet-rnd-p2-d5-e3-s3: order 256, non-assoc 0.796, non-comm 0.790, non-Moufang 0.818
+   wrote lpnet-rnd-p2-d5-e3-s3: N = 66304, m = 196608
+lpnet-cml-p3-d3-e1-s1: order 81, non-assoc 0.566, non-comm 0.000, non-Moufang 0.000
+   wrote lpnet-cml-p3-d3-e1-s1: N = 6804, m = 19683
+lpnet-cml-p3-d3-e1-s2: order 81, non-assoc 0.566, non-comm 0.000, non-Moufang 0.000
+   wrote lpnet-cml-p3-d3-e1-s2: N = 6804, m = 19683
+lpnet-cml-p3-d3-e1-s3: order 81, non-assoc 0.566, non-comm 0.000, non-Moufang 0.000
+   wrote lpnet-cml-p3-d3-e1-s3: N = 6804, m = 19683
+lpnet-grp-p3-d3-e2-s1: order 243, non-assoc 0.000, non-comm 0.782, non-Moufang 0.000
+   wrote lpnet-grp-p3-d3-e2-s1: N = 59778, m = 177147
+lpnet-grp-p3-d3-e2-s2: order 243, non-assoc 0.000, non-comm 0.784, non-Moufang 0.000
+   wrote lpnet-grp-p3-d3-e2-s2: N = 59778, m = 177147
+lpnet-grp-p3-d3-e2-s3: order 243, non-assoc 0.000, non-comm 0.784, non-Moufang 0.000
+   wrote lpnet-grp-p3-d3-e2-s3: N = 59778, m = 177147
+lpnet-cub-p3-d3-e2-s1: order 243, non-assoc 0.806, non-comm 0.811, non-Moufang 0.825
+   wrote lpnet-cub-p3-d3-e2-s1: N = 59778, m = 177147
+lpnet-cub-p3-d3-e2-s2: order 243, non-assoc 0.799, non-comm 0.789, non-Moufang 0.823
+   wrote lpnet-cub-p3-d3-e2-s2: N = 59778, m = 177147
+lpnet-cub-p3-d3-e2-s3: order 243, non-assoc 0.798, non-comm 0.777, non-Moufang 0.822
+   wrote lpnet-cub-p3-d3-e2-s3: N = 59778, m = 177147
+lpnet-cml-p3-d4-e1-s1: order 243, non-assoc 0.572, non-comm 0.000, non-Moufang 0.000
+   wrote lpnet-cml-p3-d4-e1-s1: N = 59778, m = 177147
+lpnet-cml-p3-d4-e1-s2: order 243, non-assoc 0.575, non-comm 0.000, non-Moufang 0.000
+   wrote lpnet-cml-p3-d4-e1-s2: N = 59778, m = 177147
+lpnet-cml-p3-d4-e1-s3: order 243, non-assoc 0.574, non-comm 0.000, non-Moufang 0.000
+   wrote lpnet-cml-p3-d4-e1-s3: N = 59778, m = 177147
+lpnet-cml-p3-d3-e2-s1: order 243, non-assoc 0.565, non-comm 0.000, non-Moufang 0.000
+   wrote lpnet-cml-p3-d3-e2-s1: N = 59778, m = 177147
+lpnet-cml-p3-d3-e2-s2: order 243, non-assoc 0.565, non-comm 0.000, non-Moufang 0.000
+   wrote lpnet-cml-p3-d3-e2-s2: N = 59778, m = 177147
+lpnet-cml-p3-d3-e2-s3: order 243, non-assoc 0.565, non-comm 0.000, non-Moufang 0.000
+   wrote lpnet-cml-p3-d3-e2-s3: N = 59778, m = 177147
+lpnet-grp-p2-d6-e3-s1: order 512, non-assoc 0.000, non-comm 0.839, non-Moufang 0.000
+   wrote lpnet-grp-p2-d6-e3-s1: N = 263680, m = 786432
+lpnet-grp-p2-d6-e3-s2: order 512, non-assoc 0.000, non-comm 0.840, non-Moufang 0.000
+   wrote lpnet-grp-p2-d6-e3-s2: N = 263680, m = 786432
+lpnet-grp-p2-d6-e3-s3: order 512, non-assoc 0.000, non-comm 0.844, non-Moufang 0.000
+   wrote lpnet-grp-p2-d6-e3-s3: N = 263680, m = 786432
+lpnet-cub-p2-d6-e3-s1: order 512, non-assoc 0.826, non-comm 0.838, non-Moufang 0.823
+   wrote lpnet-cub-p2-d6-e3-s1: N = 263680, m = 786432
+lpnet-cub-p2-d6-e3-s2: order 512, non-assoc 0.822, non-comm 0.846, non-Moufang 0.820
+   wrote lpnet-cub-p2-d6-e3-s2: N = 263680, m = 786432
+lpnet-cub-p2-d6-e3-s3: order 512, non-assoc 0.822, non-comm 0.833, non-Moufang 0.819
+   wrote lpnet-cub-p2-d6-e3-s3: N = 263680, m = 786432
+lpnet-rnd-p2-d6-e3-s1: order 512, non-assoc 0.836, non-comm 0.846, non-Moufang 0.850
+   wrote lpnet-rnd-p2-d6-e3-s1: N = 263680, m = 786432
+lpnet-rnd-p2-d6-e3-s2: order 512, non-assoc 0.833, non-comm 0.840, non-Moufang 0.848
+   wrote lpnet-rnd-p2-d6-e3-s2: N = 263680, m = 786432
+lpnet-rnd-p2-d6-e3-s3: order 512, non-assoc 0.833, non-comm 0.829, non-Moufang 0.848
+   wrote lpnet-rnd-p2-d6-e3-s3: N = 263680, m = 786432
+lpnet-grp-p2-d4-e2-s1: exists, skipped
+lpnet-grp-p2-d4-e2-s2: exists, skipped
+lpnet-grp-p2-d4-e2-s3: exists, skipped
+lpnet-cub-p2-d4-e2-s1: exists, skipped
+lpnet-cub-p2-d4-e2-s2: exists, skipped
+lpnet-cub-p2-d4-e2-s3: exists, skipped
+lpnet-rnd-p2-d4-e2-s1: exists, skipped
+lpnet-rnd-p2-d4-e2-s2: exists, skipped
+lpnet-rnd-p2-d4-e2-s3: exists, skipped
+lpnet-grp-p2-d4-e3-s1: exists, skipped
+lpnet-grp-p2-d4-e3-s2: exists, skipped
+lpnet-grp-p2-d4-e3-s3: exists, skipped
+lpnet-cub-p2-d4-e3-s1: exists, skipped
+lpnet-cub-p2-d4-e3-s2: exists, skipped
+lpnet-cub-p2-d4-e3-s3: exists, skipped
+lpnet-rnd-p2-d4-e3-s1: exists, skipped
+lpnet-rnd-p2-d4-e3-s2: exists, skipped
+lpnet-rnd-p2-d4-e3-s3: exists, skipped
+lpnet-grp-p2-d5-e3-s1: exists, skipped
+lpnet-grp-p2-d5-e3-s2: exists, skipped
+lpnet-grp-p2-d5-e3-s3: exists, skipped
+lpnet-cub-p2-d5-e3-s1: exists, skipped
+lpnet-cub-p2-d5-e3-s2: exists, skipped
+lpnet-cub-p2-d5-e3-s3: exists, skipped
+lpnet-rnd-p2-d5-e3-s1: exists, skipped
+lpnet-rnd-p2-d5-e3-s2: exists, skipped
+lpnet-rnd-p2-d5-e3-s3: exists, skipped
+lpnet-cml-p3-d3-e1-s1: exists, skipped
+lpnet-cml-p3-d3-e1-s2: exists, skipped
+lpnet-cml-p3-d3-e1-s3: exists, skipped
+lpnet-grp-p3-d3-e2-s1: exists, skipped
+lpnet-grp-p3-d3-e2-s2: exists, skipped
+lpnet-grp-p3-d3-e2-s3: exists, skipped
+lpnet-cub-p3-d3-e2-s1: exists, skipped
+lpnet-cub-p3-d3-e2-s2: exists, skipped
+lpnet-cub-p3-d3-e2-s3: exists, skipped
+lpnet-cml-p3-d4-e1-s1: exists, skipped
+lpnet-cml-p3-d4-e1-s2: exists, skipped
+lpnet-cml-p3-d4-e1-s3: exists, skipped
+lpnet-cml-p3-d3-e2-s1: exists, skipped
+lpnet-cml-p3-d3-e2-s2: exists, skipped
+lpnet-cml-p3-d3-e2-s3: exists, skipped
+lpnet-grp-p2-d6-e3-s1: exists, skipped
+lpnet-grp-p2-d6-e3-s2: exists, skipped
+lpnet-grp-p2-d6-e3-s3: exists, skipped
+lpnet-cub-p2-d6-e3-s1: exists, skipped
+lpnet-cub-p2-d6-e3-s2: exists, skipped
+lpnet-cub-p2-d6-e3-s3: exists, skipped
+lpnet-rnd-p2-d6-e3-s1: exists, skipped
+lpnet-rnd-p2-d6-e3-s2: exists, skipped
+lpnet-rnd-p2-d6-e3-s3: exists, skipped
+lpnet-grp-p2-d5-e3-s1: exists, skipped
+lpnet-grp-p2-d5-e3-s2: exists, skipped
+lpnet-grp-p2-d5-e3-s3: exists, skipped
+lpnet-grp-p2-d6-e3-s1: exists, skipped
+lpnet-grp-p2-d6-e3-s2: exists, skipped
+lpnet-grp-p2-d6-e3-s3: exists, skipped
+lpnet-cml-p3-d4-e1-s1: exists, skipped
