@@ -1,0 +1,9 @@
+== grid-3-2 n=8
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=8 singletons=0 ours=EXACT |Aut(H)|=48.0 maxT=48 maxBase=3 groupWork=58768 (0.1s)
+   generators known at the end: 5; two-sided queries in total: 0
+   DEAD heights {} per level []
+   REL calls=0 cpuSec=0.0
+   BITS n=8 deadMax=0 deadNodes=0 groupWorkK=58768 maxQueryWork=0 b2Abandons=0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 peelFree=0 L=3.000 k=0 class=0.00 series=5.58 seriesAll=5.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=5.58 perL=1.862 perL2=0.621 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 48.0000  ours 0.398s

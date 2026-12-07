@@ -1,0 +1,490 @@
+STARAUT gcfi-S3-rc12-1 FAILED: majority class (432 of 648): (M) step, not D_d | Traces 36.0000 agree=false (0.023s)
+STARAUT gcfi-S3-rc12-1-tw FAILED: majority class (432 of 648): (M) step, not D_d | Traces 12.0000 agree=false (0.001s)
+STARAUT gcfi-S3-rc16-1 FAILED: majority class (576 of 864): (M) step, not D_d | Traces 1296.00 agree=false (0.002s)
+STARAUT gcfi-S3-rc16-1-tw FAILED: majority class (576 of 864): (M) step, not D_d | Traces 432.000 agree=false (0.001s)
+STARAUT cfi-rigid-r2-0068-03-1 n=68: 23 classes, largest 4 0.001s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=0 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=0 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=0 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=1 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0068-03-1   class 0: |C| = 4, 6 traces, |S(C)| = 4 0.076s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=1 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=1 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=1 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=2 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0068-03-1   class 1: |C| = 4, 6 traces, |S(C)| = 4 0.082s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0068-03-1   class 2: |C| = 2, 8 traces, |S(C)| = 2 0.089s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0068-03-1   class 3: |C| = 2, 4 traces, |S(C)| = 2 0.09s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0068-03-1   class 4: |C| = 2, 8 traces, |S(C)| = 2 0.091s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0068-03-1   class 5: |C| = 2, 6 traces, |S(C)| = 2 0.092s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=3 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0068-03-1   class 6: |C| = 4, 6 traces, |S(C)| = 4 0.095s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0068-03-1   class 7: |C| = 2, 4 traces, |S(C)| = 2 0.096s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0068-03-1   class 8: |C| = 2, 6 traces, |S(C)| = 2 0.097s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0068-03-1   class 9: |C| = 2, 4 traces, |S(C)| = 2 0.098s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=3 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=3 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=3 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=4 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0068-03-1   class 10: |C| = 4, 6 traces, |S(C)| = 4 0.101s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=4 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=4 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=4 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=5 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0068-03-1   class 11: |C| = 4, 6 traces, |S(C)| = 4 0.105s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=5 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=5 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=5 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=6 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0068-03-1   class 12: |C| = 4, 6 traces, |S(C)| = 4 0.108s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0068-03-1   class 13: |C| = 2, 4 traces, |S(C)| = 2 0.108s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0068-03-1   class 14: |C| = 2, 6 traces, |S(C)| = 2 0.109s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=6 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=6 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=6 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=7 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0068-03-1   class 15: |C| = 4, 6 traces, |S(C)| = 4 0.111s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=7 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=7 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=7 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=8 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0068-03-1   class 16: |C| = 4, 6 traces, |S(C)| = 4 0.113s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0068-03-1   class 17: |C| = 2, 6 traces, |S(C)| = 2 0.114s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0068-03-1   class 18: |C| = 2, 6 traces, |S(C)| = 2 0.115s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=8 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=8 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=8 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=9 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0068-03-1   class 19: |C| = 4, 6 traces, |S(C)| = 4 0.118s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=9 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=9 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=9 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=10 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0068-03-1   class 20: |C| = 4, 6 traces, |S(C)| = 4 0.12s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=10 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=10 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=10 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=11 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0068-03-1   class 21: |C| = 4, 6 traces, |S(C)| = 4 0.122s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0068-03-1   class 22: |C| = 2, 4 traces, |S(C)| = 2 0.123s
+STARAUT cfi-rigid-r2-0068-03-1   |P| = prod |S(C)| = 17179869184 0.124s
+STARAUT cfi-rigid-r2-0068-03-1     [0.139s] U = 68 points, |P^U| = 17179869184
+STARAUT cfi-rigid-r2-0068-03-1     [0.153s] orbit of 8 pairs (4 in E1): |K| = 8589934592
+STARAUT cfi-rigid-r2-0068-03-1     [0.158s] orbit of 8 pairs (4 in E1): |K| = 4294967296
+STARAUT cfi-rigid-r2-0068-03-1     [0.161s] orbit of 8 pairs (4 in E1): |K| = 2147483648
+STARAUT cfi-rigid-r2-0068-03-1     [0.165s] orbit of 8 pairs (4 in E1): |K| = 1073741824
+STARAUT cfi-rigid-r2-0068-03-1     [0.168s] orbit of 8 pairs (4 in E1): |K| = 536870912
+STARAUT cfi-rigid-r2-0068-03-1     [0.171s] orbit of 8 pairs (4 in E1): |K| = 268435456
+STARAUT cfi-rigid-r2-0068-03-1     [0.173s] orbit of 8 pairs (4 in E1): |K| = 134217728
+STARAUT cfi-rigid-r2-0068-03-1     [0.175s] orbit of 8 pairs (4 in E1): |K| = 67108864
+STARAUT cfi-rigid-r2-0068-03-1     [0.177s] orbit of 8 pairs (4 in E1): |K| = 33554432
+STARAUT cfi-rigid-r2-0068-03-1     [0.179s] orbit of 8 pairs (4 in E1): |K| = 16777216
+STARAUT cfi-rigid-r2-0068-03-1     [0.181s] orbit of 8 pairs (4 in E1): |K| = 8388608
+STARAUT cfi-rigid-r2-0068-03-1     [0.183s] orbit of 8 pairs (4 in E1): |K| = 4194304
+STARAUT cfi-rigid-r2-0068-03-1     [0.185s] orbit of 8 pairs (4 in E1): |K| = 2097152
+STARAUT cfi-rigid-r2-0068-03-1     [0.186s] orbit of 8 pairs (4 in E1): |K| = 1048576
+STARAUT cfi-rigid-r2-0068-03-1     [0.188s] orbit of 8 pairs (4 in E1): |K| = 524288
+STARAUT cfi-rigid-r2-0068-03-1     [0.19s] orbit of 8 pairs (4 in E1): |K| = 262144
+STARAUT cfi-rigid-r2-0068-03-1     [0.191s] orbit of 8 pairs (4 in E1): |K| = 131072
+STARAUT cfi-rigid-r2-0068-03-1     [0.193s] orbit of 8 pairs (4 in E1): |K| = 65536
+STARAUT cfi-rigid-r2-0068-03-1     [0.194s] orbit of 8 pairs (4 in E1): |K| = 32768
+STARAUT cfi-rigid-r2-0068-03-1     [0.196s] orbit of 8 pairs (4 in E1): |K| = 16384
+STARAUT cfi-rigid-r2-0068-03-1     [0.197s] orbit of 4 pairs (2 in E1): |K| = 8192
+STARAUT cfi-rigid-r2-0068-03-1     [0.198s] refine: 24 -> 25 colours, |K| = 4096
+STARAUT cfi-rigid-r2-0068-03-1     [0.199s] orbit of 4 pairs (2 in E1): |K| = 2048
+STARAUT cfi-rigid-r2-0068-03-1     [0.201s] orbit of 8 pairs (4 in E1): |K| = 1024
+STARAUT cfi-rigid-r2-0068-03-1     [0.202s] orbit of 8 pairs (4 in E1): |K| = 512
+STARAUT cfi-rigid-r2-0068-03-1     [0.203s] orbit of 8 pairs (4 in E1): |K| = 256
+STARAUT cfi-rigid-r2-0068-03-1     [0.204s] orbit of 8 pairs (4 in E1): |K| = 128
+STARAUT cfi-rigid-r2-0068-03-1     [0.205s] orbit of 8 pairs (4 in E1): |K| = 64
+STARAUT cfi-rigid-r2-0068-03-1     [0.207s] orbit of 8 pairs (4 in E1): |K| = 32
+STARAUT cfi-rigid-r2-0068-03-1     [0.208s] orbit of 8 pairs (4 in E1): |K| = 16
+STARAUT cfi-rigid-r2-0068-03-1     [0.209s] orbit of 8 pairs (4 in E1): |K| = 8
+STARAUT cfi-rigid-r2-0068-03-1     [0.21s] orbit of 8 pairs (4 in E1): |K| = 4
+STARAUT cfi-rigid-r2-0068-03-1     [0.211s] orbit of 4 pairs (2 in E1): |K| = 2
+STARAUT cfi-rigid-r2-0068-03-1     [0.212s] |K| = 2 on U; lifting
+STARAUT cfi-rigid-r2-0068-03-1 GIANTS giants=0 maxGiantDeg=0 maxQuotDeg=2
+STARAUT cfi-rigid-r2-0068-03-1 |Aut(G, chi)| = 2 (|P| = 17179869184, 132 cross edges) calls=1226 maxBranch=2 (0.214s)
+STARAUT cfi-rigid-r2-0068-03-1 |Aut| = 2 | star (D_d): 23 classes, |P| = 17179869184, Luks calls 1226, maxBranch 2, 0.219s | Traces 2.00000 agree=true (0.222s)
+STARAUT cfi-rigid-r2-0072-04-1 n=72: 24 classes, largest 4 0.001s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=11 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=11 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=11 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=12 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0072-04-1   class 0: |C| = 4, 6 traces, |S(C)| = 4 0.008s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=12 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=12 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=12 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=13 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0072-04-1   class 1: |C| = 4, 6 traces, |S(C)| = 4 0.009s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0072-04-1   class 2: |C| = 2, 8 traces, |S(C)| = 2 0.01s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0072-04-1   class 3: |C| = 2, 6 traces, |S(C)| = 2 0.011s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=13 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=13 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=13 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=14 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0072-04-1   class 4: |C| = 4, 6 traces, |S(C)| = 4 0.012s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=14 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=14 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=14 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=15 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0072-04-1   class 5: |C| = 4, 6 traces, |S(C)| = 4 0.013s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0072-04-1   class 6: |C| = 2, 8 traces, |S(C)| = 2 0.014s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0072-04-1   class 7: |C| = 2, 6 traces, |S(C)| = 2 0.014s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0072-04-1   class 8: |C| = 2, 6 traces, |S(C)| = 2 0.014s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=15 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=15 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=15 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=16 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0072-04-1   class 9: |C| = 4, 6 traces, |S(C)| = 4 0.016s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0072-04-1   class 10: |C| = 2, 4 traces, |S(C)| = 2 0.016s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0072-04-1   class 11: |C| = 2, 2 traces, |S(C)| = 2 0.017s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0072-04-1   class 12: |C| = 2, 6 traces, |S(C)| = 2 0.018s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=16 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=16 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=16 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=17 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0072-04-1   class 13: |C| = 4, 6 traces, |S(C)| = 4 0.019s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=17 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=17 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=17 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=18 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0072-04-1   class 14: |C| = 4, 6 traces, |S(C)| = 4 0.02s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0072-04-1   class 15: |C| = 2, 8 traces, |S(C)| = 2 0.02s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0072-04-1   class 16: |C| = 2, 8 traces, |S(C)| = 2 0.021s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=18 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=18 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=18 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=19 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0072-04-1   class 17: |C| = 4, 6 traces, |S(C)| = 4 0.022s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0072-04-1   class 18: |C| = 2, 6 traces, |S(C)| = 2 0.022s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=19 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=19 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=19 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=20 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0072-04-1   class 19: |C| = 4, 6 traces, |S(C)| = 4 0.024s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=20 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=20 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=20 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=21 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0072-04-1   class 20: |C| = 4, 6 traces, |S(C)| = 4 0.025s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=21 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=21 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=21 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=22 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0072-04-1   class 21: |C| = 4, 6 traces, |S(C)| = 4 0.026s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=22 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=22 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=22 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=23 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT cfi-rigid-r2-0072-04-1   class 22: |C| = 4, 6 traces, |S(C)| = 4 0.027s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT cfi-rigid-r2-0072-04-1   class 23: |C| = 2, 4 traces, |S(C)| = 2 0.027s
+STARAUT cfi-rigid-r2-0072-04-1   |P| = prod |S(C)| = 68719476736 0.027s
+STARAUT cfi-rigid-r2-0072-04-1     [0.032s] U = 72 points, |P^U| = 68719476736
+STARAUT cfi-rigid-r2-0072-04-1     [0.037s] orbit of 8 pairs (4 in E1): |K| = 34359738368
+STARAUT cfi-rigid-r2-0072-04-1     [0.039s] orbit of 8 pairs (4 in E1): |K| = 17179869184
+STARAUT cfi-rigid-r2-0072-04-1     [0.042s] orbit of 8 pairs (4 in E1): |K| = 8589934592
+STARAUT cfi-rigid-r2-0072-04-1     [0.045s] orbit of 8 pairs (4 in E1): |K| = 4294967296
+STARAUT cfi-rigid-r2-0072-04-1     [0.05s] orbit of 8 pairs (4 in E1): |K| = 2147483648
+STARAUT cfi-rigid-r2-0072-04-1     [0.055s] orbit of 8 pairs (4 in E1): |K| = 1073741824
+STARAUT cfi-rigid-r2-0072-04-1     [0.057s] orbit of 8 pairs (4 in E1): |K| = 536870912
+STARAUT cfi-rigid-r2-0072-04-1     [0.058s] orbit of 8 pairs (4 in E1): |K| = 268435456
+STARAUT cfi-rigid-r2-0072-04-1     [0.06s] orbit of 8 pairs (4 in E1): |K| = 134217728
+STARAUT cfi-rigid-r2-0072-04-1     [0.061s] orbit of 8 pairs (4 in E1): |K| = 67108864
+STARAUT cfi-rigid-r2-0072-04-1     [0.062s] orbit of 8 pairs (4 in E1): |K| = 33554432
+STARAUT cfi-rigid-r2-0072-04-1     [0.064s] orbit of 8 pairs (4 in E1): |K| = 16777216
+STARAUT cfi-rigid-r2-0072-04-1     [0.067s] orbit of 8 pairs (4 in E1): |K| = 8388608
+STARAUT cfi-rigid-r2-0072-04-1     [0.07s] orbit of 8 pairs (4 in E1): |K| = 4194304
+STARAUT cfi-rigid-r2-0072-04-1     [0.071s] orbit of 8 pairs (4 in E1): |K| = 2097152
+STARAUT cfi-rigid-r2-0072-04-1     [0.073s] orbit of 8 pairs (4 in E1): |K| = 1048576
+STARAUT cfi-rigid-r2-0072-04-1     [0.074s] orbit of 8 pairs (4 in E1): |K| = 524288
+STARAUT cfi-rigid-r2-0072-04-1     [0.077s] orbit of 8 pairs (4 in E1): |K| = 262144
+STARAUT cfi-rigid-r2-0072-04-1     [0.079s] orbit of 8 pairs (4 in E1): |K| = 131072
+STARAUT cfi-rigid-r2-0072-04-1     [0.08s] orbit of 8 pairs (4 in E1): |K| = 65536
+STARAUT cfi-rigid-r2-0072-04-1     [0.081s] orbit of 8 pairs (4 in E1): |K| = 32768
+STARAUT cfi-rigid-r2-0072-04-1     [0.082s] orbit of 8 pairs (4 in E1): |K| = 16384
+STARAUT cfi-rigid-r2-0072-04-1     [0.083s] orbit of 8 pairs (4 in E1): |K| = 8192
+STARAUT cfi-rigid-r2-0072-04-1     [0.086s] orbit of 8 pairs (4 in E1): |K| = 4096
+STARAUT cfi-rigid-r2-0072-04-1     [0.087s] orbit of 8 pairs (4 in E1): |K| = 2048
+STARAUT cfi-rigid-r2-0072-04-1     [0.088s] orbit of 8 pairs (4 in E1): |K| = 1024
+STARAUT cfi-rigid-r2-0072-04-1     [0.088s] orbit of 8 pairs (4 in E1): |K| = 512
+STARAUT cfi-rigid-r2-0072-04-1     [0.09s] orbit of 8 pairs (4 in E1): |K| = 256
+STARAUT cfi-rigid-r2-0072-04-1     [0.09s] orbit of 8 pairs (4 in E1): |K| = 128
+STARAUT cfi-rigid-r2-0072-04-1     [0.092s] orbit of 8 pairs (4 in E1): |K| = 64
+STARAUT cfi-rigid-r2-0072-04-1     [0.093s] orbit of 8 pairs (4 in E1): |K| = 32
+STARAUT cfi-rigid-r2-0072-04-1     [0.093s] orbit of 8 pairs (4 in E1): |K| = 16
+STARAUT cfi-rigid-r2-0072-04-1     [0.094s] orbit of 4 pairs (2 in E1): |K| = 8
+STARAUT cfi-rigid-r2-0072-04-1     [0.095s] orbit of 8 pairs (4 in E1): |K| = 4
+STARAUT cfi-rigid-r2-0072-04-1     [0.096s] orbit of 4 pairs (2 in E1): |K| = 2
+STARAUT cfi-rigid-r2-0072-04-1     [0.096s] refine: 46 -> 48 colours, |K| = 1
+STARAUT cfi-rigid-r2-0072-04-1     [0.097s] |K| = 1 on U; lifting
+STARAUT cfi-rigid-r2-0072-04-1 GIANTS giants=0 maxGiantDeg=0 maxQuotDeg=2
+STARAUT cfi-rigid-r2-0072-04-1 |Aut(G, chi)| = 1 (|P| = 68719476736, 144 cross edges) calls=1370 maxBranch=2 (0.097s)
+STARAUT cfi-rigid-r2-0072-04-1 |Aut| = 1 | star (D_d): 24 classes, |P| = 68719476736, Luks calls 1370, maxBranch 2, 0.097s | Traces 1.00000 agree=true (0.097s)
+STARAUT CHH_cc(1-1)_22-1 FAILED: one colour class: star = G | Traces 12.0000 agree=false (0.0s)
+STARAUT CHH_cc(1-1)_22-2 FAILED: one colour class: star = G | Traces 12.0000 agree=false (0.0s)
+STARAUT grid-2-5 n=25: 6 classes, largest 8 0.001s
+AUTPRUNE class=4 base=2 nodes=6 dead=0 leaves=3 gens=2 skipped=26 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[2, 3] dead=[0, 0]
+GENAUT class=4 base=2 explored leaves=3 generators=2
+GENAUT |Aut| = 8.00000 from 2 generators
+STARAUT grid-2-5   class 0: |C| = 8, 12 traces, |S(C)| = 8 0.002s
+AUTPRUNE class=4 base=2 nodes=6 dead=0 leaves=3 gens=2 skipped=29 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[2, 3] dead=[0, 0]
+GENAUT class=4 base=2 explored leaves=3 generators=2
+GENAUT |Aut| = 8.00000 from 2 generators
+STARAUT grid-2-5   class 1: |C| = 4, 8 traces, |S(C)| = 8 0.004s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT grid-2-5   class 2: |C| = 4, 4 traces, |S(C)| = 24 0.004s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT grid-2-5   class 4: |C| = 4, 8 traces, |S(C)| = 24 0.005s
+AUTPRUNE class=4 base=2 nodes=6 dead=0 leaves=3 gens=2 skipped=32 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[2, 3] dead=[0, 0]
+GENAUT class=4 base=2 explored leaves=3 generators=2
+GENAUT |Aut| = 8.00000 from 2 generators
+STARAUT grid-2-5   class 5: |C| = 4, 8 traces, |S(C)| = 8 0.005s
+STARAUT grid-2-5   |P| = prod |S(C)| = 294912 0.006s
+STARAUT grid-2-5     [0.008s] U = 25 points, |P^U| = 294912
+STARAUT grid-2-5     [0.022s] orbit of 16 pairs (4 in E1): |K| = 12288
+STARAUT grid-2-5     [0.024s] orbit of 16 pairs (8 in E1): |K| = 1536
+STARAUT grid-2-5     [0.029s] orbit of 32 pairs (8 in E1): |K| = 64
+STARAUT grid-2-5     [0.032s] orbit of 32 pairs (8 in E1): |K| = 8
+STARAUT grid-2-5     [0.032s] |K| = 8 on U; lifting
+STARAUT grid-2-5 GIANTS giants=0 maxGiantDeg=0 maxQuotDeg=4
+STARAUT grid-2-5 |Aut(G, chi)| = 8 (|P| = 294912, 40 cross edges) calls=1966 maxBranch=24 (0.032s)
+STARAUT grid-2-5 |Aut| = 8 | star (D_d): 6 classes, |P| = 294912, Luks calls 1966, maxBranch 24, 0.032s | Traces 8.00000 agree=true (0.032s)
+STARAUT grid-3-2 FAILED: one colour class: star = G | Traces 48.0000 agree=false (0.0s)

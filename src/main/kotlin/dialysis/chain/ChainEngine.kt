@@ -5,6 +5,7 @@ import dialysis.content.serialize
 import dialysis.decomposition.defaultRootRule
 import dialysis.decomposition.dialysisPerSpec
 import dialysis.graph.Graph
+import dialysis.luks.luksAutOf
 import dialysis.refinement.colorRefine1WL
 import dialysis.solver.*
 import dialysis.util.GraphIO
@@ -51,7 +52,9 @@ open class ChainEngine {
 
     internal fun randomRoot(c: LongArray): Int? {
         val size = HashMap<Long, Int>(); for (x in c) size.merge(x, 1, Int::plus)
-        val ns = c.indices.filter { size.getValue(c[it]) > 1 }
+        // (2026-11-26) with ChainStats.rootAllowed (typed nets: cells only) the random root is drawn among allowed vertices
+        val allow = ChainStats.rootAllowed
+        val ns = c.indices.filter { size.getValue(c[it]) > 1 && (allow == null || allow[it]) }
         return if (ns.isEmpty()) null else ns[rootRnd.nextInt(ns.size)]
     }
 
@@ -165,7 +168,7 @@ open class ChainEngine {
             seedFor?.invoke(prefix())?.forEach { h -> if (known.none { it.contentEquals(h) } && chiOk(h)) known.add(h) }
             val cj = refined(g, col, prefix()); val rj = roots[j]
             cands = (0 until g.n).filter { cj[it] == cj[rj] }; candIt = cands.iterator(); candCount[j] = cands.size; fpR = null; relCache.clear(); relTarget.clear()
-            inOrb = closure(rj); excluded = BooleanArray(g.n); curS = -1; curExt = null; curAnyNull = false
+            inOrb = closure(rj); excluded = BooleanArray(g.n); curS = -1; curExt = null; curAnyNull = false; satCd = null; pendingWit = null
         }
         private fun finishLevel() { orbitSize[j] = cands.count { inOrb[it] } }
         /** Invariant of (G, r0..r_{j-1}, s) under automorphisms fixing the prefix: the sorted multiset, over all t, of the
@@ -274,13 +277,15 @@ open class ChainEngine {
             val k = pts.size
             var o = java.math.BigInteger.ONE; for (l in grp.levels.drop(k)) o = o.multiply(java.math.BigInteger.valueOf(l.orbit.size.toLong()))
             if (o == java.math.BigInteger.ONE) return null
-            return SG(grp.levels[k].gens.toList(), o)
+            return SG(grp.stabiliserGens(k), o)
         }
         // SC_NODE_INV=1 (2026-10-05, CLOSURE_BOUND_SPEC Phase 1(b)): node-invariant pruning at EVERY depth of the tuple search.
         // At a node the domain refinement cd and the image refinement ci are canonical (E), so an automorphism mapping the
         // domain prefix onto the image prefix gives equal colour multisets; different multisets prune the whole subtree with
         // no query. Default off: bit-identical.
         private val nodeInv = System.getenv("SC_NODE_INV") == "1"
+        private val netClose = if (System.getenv("SC_NETCLOSE") == "1") NetClosure.of(g) else null
+        private val netDom = HashMap<Int, Int>()
         // SC_FP_AFTER=k (2026-10-05): the lazy fingerprint runs only after k "no" answers for the same candidate (default 1 =
         // previous behaviour). On group Latin square graphs a non-orbit candidate is refuted after ~1 query, and the
         // fingerprint (n refinements) then costs ~50 s per candidate and excludes nothing more.
@@ -333,7 +338,7 @@ open class ChainEngine {
         private fun sameMultiset(a: LongArray, b: LongArray): Boolean { val x = a.copyOf(); val y = b.copyOf(); x.sort(); y.sort(); return x.contentEquals(y) }
         private val t0p = System.currentTimeMillis(); private var lastP = 0L; private var recNodes = 0L
         private fun prog(msg: String, force: Boolean = false) { if (!progress) return; val now = System.currentTimeMillis()
-            if (force || now - lastP > 30000) { lastP = now; println("PROGRESS %8.1fs level=%d %s recNodes=%d".format((now - t0p) / 1000.0, j, msg, recNodes)); System.out.flush() } }
+            if (force || now - lastP > 30000) { lastP = now; println("PROGRESS %8.1fs level=%d %s recNodes=%d%s".format((now - t0p) / 1000.0, j, msg, recNodes, if (netClose != null) " netPruned=${NetClosure.pruned.get()}" else "")); System.out.flush() } }
         // SC_FASTNODE=1 (2026-10-06, stress test: ~0.3-0.6 s per search node = two string-hashed refinements from scratch).
         // Node checks only (not the colourings handed to the solver): the domain colouring of roots[0 until l] is cached per
         // l, and each image node refines its parent's stable colouring plus one mark (numeric hashing). Same partitions; the
@@ -369,6 +374,9 @@ open class ChainEngine {
         // "none found" refutes s: any automorphism fixing the prefix with r_j -> s carries the domain path onto an image branch
         // with equal canonical colours at every node. Needs SC_FASTNODE (canonical incremental colourings). Default off.
         private val freeSearch = System.getenv("SC_FREESEARCH") == "1" && System.getenv("SC_FASTNODE") == "1"
+        private var satCd: LongArray? = null
+        private var pendingWit: IntArray? = null
+        private val histFirst = System.getenv("SC_HIST_FIRST") == "1"; var histRef = 0
         private var freeDomLevel = -1; private val freeDom = ArrayList<LongArray>(); private val freeDomV = ArrayList<Int>()
         private val sortedAdj by lazy { Array(g.n) { g.adj[it].copyOf().also { a -> a.sort() } } }
         private fun isAutomorphism(phi: IntArray): Boolean {
@@ -443,6 +451,9 @@ open class ChainEngine {
                     val ci = if (traceRef) (ord.extend(par!!, img.last(), domTrace.getValue(level)) ?: run { nodePruned[jj]++; return 0 })
                              else if (fastNode) extendCol(par!!, img.last(), level - 1) else refined(g, col, img)
                     if (!traceRef && nodeInv && !sameMultiset(cd, ci)) { nodePruned[jj]++; return 0 }
+                    // SC_NETCLOSE=1 (2026-11-10): sub-net closure size, domain tuple vs image tuple (NetClosure)
+                    if (netClose != null && netDom.getOrPut(jj * 4096 + level) { netClose.size(pre + rj + roots.subList(jj + 1, level)) } != netClose.size(img)) {
+                        nodePruned[jj]++; NetClosure.pruned.incrementAndGet(); return 0 }
                     // ski-rental: the lookahead (|C| refinements) runs only once this candidate's subtree has used |C| search nodes,
                     // so witnesses and quick refutations never pay for it and the overhead is at most 2x the better choice
                     if (lookahead && level - jj == 1) {
@@ -451,7 +462,7 @@ open class ChainEngine {
                         // SC_LOOK_FRAC (default 1): trigger after FRAC * |C| subtree nodes (1 = classic ski-rental, overhead <= 2x)
                         lookCostN = if (lc == null) Long.MAX_VALUE else maxOf(1L, (ci.count { it == lc } * lookFrac).toLong())
                     }
-                    fun lookFails(): Boolean = lookahead && lookCheck()
+                    fun lookFails(): Boolean = pendingWit != null || (lookahead && lookCheck()) || (curS < 0) || (luksDue() && luksLevel())
                     var hgt = 0
                     // a child that returns yielded no witness (a witness ends the sequence): a dead node of the given height
                     suspend fun SequenceScope<List<Int>>.recChild(x: Int, cs: Lazy<SG?>?, np: LongArray?) { val h = rec(img + x, level + 1, np, cs); deadHist[jj].merge(h, 1, Int::plus); hgt = maxOf(hgt, h + 1) }
@@ -499,6 +510,69 @@ open class ChainEngine {
                 rec(pre + s, jj + 1, if (fastNode) domAt(jj) else null, if (stabPrune) lazy { stabSG(knownSG(), pre + s) } else null)
             }
         }
+        // SC_LUKS_DECIDE=T (2026-11-12, Christos: "the non-abelian step inside the chain"): ski rental per level. When one
+        // candidate of level j has asked T two-sided queries, compute H_j = Aut(G, chi)_(r_0..r_{j-1}) ONCE by the (D) route
+        // (luksAutOf: invariant cut, piece groups, Luks over the quotient), seeded with the refined colouring of the prefix.
+        // An automorphism fixing the prefix and preserving chi preserves that colouring, and luksAutOf's automorphisms preserve
+        // the seed, which refines chi; so H_j is the whole level stabiliser and the orbit of r_j under H_j is exact. The level
+        // is then finished: every candidate outside that orbit is refuted. If (D) does not apply (no invariant cut, a piece
+        // not solved) or a generator fails the checks, nothing is changed and the tuple search continues (sound either way).
+        // Bound: if (D) is polynomial on G (Cut_d), it is on every coloured G_(prefix) (the cut stays invariant, piece groups
+        // are subgroups), so the chain costs at most k* (D) calls on top of the capped tuple search. SC_LUKS_S: (D) deadline
+        // per piece in seconds (default 600). A fresh SeriesSolver, so the running batch's solver state is untouched.
+        private val luksDecide = System.getenv("SC_LUKS_DECIDE")?.toIntOrNull() ?: 0
+        private val luksTried = BooleanArray(kStar); val luksLevels = IntArray(kStar); var luksFail = 0; var luksMs = 0L
+        private var candTests0 = 0; private var candNodes0 = 0L
+        /** this candidate's work so far (queries asked + tuple-search nodes) has reached T, and level j has not tried (D) */
+        private fun luksDue(): Boolean = luksDecide > 0 && !luksTried[j] && curS >= 0 && (testsAt[j] - candTests0) + (recNodes - candNodes0) >= luksDecide
+        // SC_LUKS_MODE (2026-11-12): level (default) = (D) on G coloured by the prefix, once per level; global = (D) ONCE on
+        // (G, chi) (cached), then H_j = its pointwise stabiliser of the prefix by randomised Schreier-Sims with the known
+        // order (exact on return); fallback = level first, global if the level call fails. SC_LUKS_LOG=1: (D)'s own log lines.
+        private val luksMode = System.getenv("SC_LUKS_MODE") ?: "level"
+        private val luksLog = System.getenv("SC_LUKS_LOG") == "1"
+        private var globalAut: dialysis.group.PermGroup? = null; private var globalTried = false
+        private fun luksCall(seed: LongArray): Pair<dialysis.group.PermGroup?, String> = try {
+            dialysis.solver.SeriesSolver().luksAutOf(g, seed, (System.getenv("SC_LUKS_S")?.toLongOrNull() ?: 600) * 1000,
+                rec = if (System.getenv("LUKS_RECURSE") == "1") 0 else -1, cutSeed = refined(g, col, emptyList()),
+                log = { if (luksLog) prog("  (D) $it", force = true) })
+        } catch (e: Throwable) { null to "${e.javaClass.simpleName} ${e.message ?: ""}" }
+        /** generators of H_j = Aut(G, chi)_(prefix), or null (then nothing is changed) */
+        private fun levelGroup(pre: List<Int>): Pair<List<IntArray>, java.math.BigInteger>? {
+            if (luksMode != "global") {
+                val (grp, why) = luksCall(refined(g, col, pre))
+                if (grp != null) return grp.generators to grp.order
+                prog("luks level solve failed: ${why.take(160)}", force = true)
+                if (luksMode != "fallback") return null
+            }
+            if (!globalTried) { globalTried = true; val t = System.currentTimeMillis()
+                val (ga, why) = luksCall(refined(g, col, emptyList()))
+                if (ga == null) prog("luks global solve failed: ${why.take(160)}", force = true)
+                else { globalAut = ga; prog("luks global solve done: |Aut| = ${ga.order} (${(System.currentTimeMillis() - t) / 1000.0}s)", force = true) } }
+            val ga = globalAut ?: return null
+            if (pre.isEmpty()) return ga.generators to ga.order
+            val st = try { dialysis.group.PermGroup.ofOrder(g.n, ga.generators, ga.order, pre.toIntArray()) } catch (e: Throwable) { prog("luks stabiliser failed: ${e.message}", force = true); return null }
+            val k = pre.size
+            check((0 until k).all { st.levels[it].point == pre[it] }) { "stabiliser base does not start with the prefix" }
+            if (k >= st.levels.size) return emptyList<IntArray>() to java.math.BigInteger.ONE
+            var o = java.math.BigInteger.ONE; for (l in st.levels.drop(k)) o = o.multiply(java.math.BigInteger.valueOf(l.orbit.size.toLong()))
+            return st.stabiliserGens(k) to o
+        }
+        private fun luksLevel(): Boolean {
+            luksTried[j] = true
+            val t = System.currentTimeMillis(); val pre = prefix(); val rj = roots[j]
+            prog("luks level solve ($luksMode): prefix=${pre.size} cand=$curS after ${testsAt[j] - candTests0} queries, ${recNodes - candNodes0} nodes", force = true)
+            val res = levelGroup(pre)
+            luksMs += System.currentTimeMillis() - t
+            if (res == null) { luksFail++; return false }
+            val (gens, order) = res
+            if (gens.any { h -> pre.any { h[it] != it } || !chiOk(h) }) { luksFail++; prog("luks level solve: a generator fails the prefix/chi check", force = true); return false }
+            for (h in gens) if (known.none { it.contentEquals(h) }) known.add(h)
+            inOrb = closure(rj)
+            for (c in cands) if (!inOrb[c]) excluded[c] = true
+            luksLevels[j] = 1; curS = -1; curExt = null; curAnyNull = false; pendingWit = null
+            prog("luks level solve done: orbit=${inOrb.count { it }} of ${cands.size} candidates, |H| = $order (${(System.currentTimeMillis() - t) / 1000.0}s)", force = true)
+            return true
+        }
         fun start(h: ParityResult) {
             stabK = h.autOrder ?: Double.NaN; for (x in h.generators ?: emptyList()) if (chiOk(x)) known.add(x)   // a failure makes the run non-exact
             if (j >= 0) initLevel()
@@ -526,9 +600,12 @@ open class ChainEngine {
             if (enforceB2 && (curAnyNull || unknownAt[j] > 0)) { abandoned = true; return null }
             while (true) {
                 val e = curExt
+                if (curS >= 0 && e != null && luksDue() && luksLevel()) continue
                 if (curS >= 0 && e != null && e.hasNext()) { testsAt[j]++; return asContent(refined(g, col, prefix() + curS + e.next())) }
                 if (curS >= 0) {   // all tuples of curS answered "no" (or stopped)
-                    if (curAnyNull) unknownAt[j]++ else { recordRefuted(); val o = closure(curS); for (v in 0 until g.n) if (o[v]) excluded[v] = true }
+                    val pw = pendingWit
+                    if (pw != null) { pendingWit = null; noteCand(); known.add(pw); inOrb = closure(roots[j]); if (nodeInv) witStats[j].add() }
+                    else if (curAnyNull) unknownAt[j]++ else { recordRefuted(); val o = closure(curS); for (v in 0 until g.n) if (o[v]) excluded[v] = true }
                     curS = -1; curExt = null; curAnyNull = false
                 }
                 var s0 = -1
@@ -536,6 +613,12 @@ open class ChainEngine {
                 if (s0 >= 0) {
                     // cheap invariant first: a different fingerprint proves "not in the orbit" without any query
                     // cheapest first: the global net invariant is cached per vertex, the relative one costs a full evaluation
+                    // SC_HIST_FIRST=1 (2026-11-08, SAT experiment by-product): the 1-WL histogram test of (prefix + r_j) against
+                    // (prefix + s0) before the plane invariants; a different histogram proves s0 not in the orbit (E)
+                    if (histFirst) {
+                        val cdS = satCd ?: refined(g, col, prefix() + roots[j]).also { satCd = it }
+                        if (!sameMultiset(cdS, refined(g, col, prefix() + s0))) { histRef++; fpExcluded[j]++; decidedNeg[j]++; noteDead(0); val o = closure(s0); for (v in 0 until g.n) if (o[v]) excluded[v] = true; continue }
+                    }
                     val gi = globalInv; val giR = gi?.invoke(roots[j])
                     if (gi != null && giR != null) { val gs = gi(s0); if (gs != null && gs != giR) { fpExcluded[j]++; decidedNeg[j]++; noteDead(0); val o = closure(s0); for (v in 0 until g.n) if (o[v]) excluded[v] = true; continue } }
                     if (relCand) {
@@ -559,7 +642,7 @@ open class ChainEngine {
                         else { recordRefuted(); val o = closure(s0); for (v in 0 until g.n) if (o[v]) excluded[v] = true; prog("answer=false cand=$s0 (free search)", force = true) }
                         continue
                     }
-                    curS = s0; curExt = extTuples(s0).iterator(); curAnyNull = false; curFpPending = true; curNo = 0; curMaxD = 0; curLeaves = 0; curNodesAt.fill(0); continue
+                    curS = s0; curExt = extTuples(s0).iterator(); curAnyNull = false; curFpPending = true; curNo = 0; curMaxD = 0; curLeaves = 0; curNodesAt.fill(0); candTests0 = testsAt[j]; candNodes0 = recNodes; continue
                 }
                 finishLevel(); j--
                 if (j < 0) return null
@@ -696,14 +779,16 @@ open class ChainEngine {
         return ChainOutcome(total, ok, sb.toString(), gens)
     }
 
+    /** Playbook S2c (2026-11-23): replaces the series level solve (group + queries) at the depths where level solves run
+     *  (k >= solveFrom); same protocol as SeriesSolver.parityIsoBatch. null = the series solver (unchanged behaviour). */
+    internal var levelHook: ((Graph, Array<Content>, (Boolean?, IntArray?) -> Array<Content>?, (dialysis.solver.ParityResult) -> Unit) -> dialysis.solver.ParityResult)? = null
+
     internal fun runChain(g: Graph, col: Array<Content>, maxDepth: Int = 20, minDepth: Int = 0, naive: Boolean = false,
                          planeRemove: Boolean = false, tr: (String) -> Unit = {}, seeds: List<IntArray> = emptyList(), resetAt: Int = -1,
                          adaptiveR: Double = 0.0, solveFrom: Int = 0): ChainOutcome {
         ChainStats.invocations++   // every call of runChain is one invocation (top, reset passes, components, two-sided unions)
         val seedStab: ((List<Int>) -> List<IntArray>)? = if (seeds.isEmpty()) null else { pre -> stabiliserSample(seeds, pre) }
         val solveFromEnv = System.getenv("SC_SOLVE_FROM")?.toIntOrNull() ?: 0
-        // SC_SAT_DESCENT=1 (November 2026, third paper Version 3, loops section; the name is historical, no SAT solver is
-        // involved): no level solve before the discrete depth. The orbit phase decides every candidate. Sound: any exact depth.
         val satDescent = System.getenv("SC_SAT_DESCENT") == "1"
         val sb = StringBuilder()
         // Plane slice invariant (rootInvariant: cycle types of the net's Latin-square permutations, Aut(G)-
@@ -732,6 +817,7 @@ open class ChainEngine {
         // SC_GROUP_ONLY=1 (2026-10-11, diagnostics): stop at the first depth whose group phase is exact (|Aut(H)| known), with
         // no orbit phase -- measures the exact depth k alone (use with SC_QUERY_MS=1)
         val groupOnly = System.getenv("SC_GROUP_ONLY") == "1"; var groupDone = false
+        val chainDeadline = System.getenv("SC_DEADLINE_MS")?.toLongOrNull()?.let { System.currentTimeMillis() + it } ?: 0L
         for ((budgetMs, workBudget) in listOf(10_000L to work1, 60_000L to work2)) {
         if (phase != null || groupDone) break
         roots.clear(); var part = IntArray(g.n) { it }; var generalPos = false
@@ -741,6 +827,9 @@ open class ChainEngine {
         var siblings = ArrayDeque<IntArray>()
         sb.appendLine(if (timeBudget) "   group budget ${budgetMs / 1000}s per depth:" else "   group budget ${workBudget} work units per depth:")
         for (k in 0..maxDepth) {
+            // SC_DEADLINE_MS (2026-11-23, playbook S1): wall-clock end of the chain phase, checked before each depth; the
+            // run then ends as "no exact depth" and the caller hands over (absent: unchanged behaviour)
+            if (chainDeadline > 0 && System.currentTimeMillis() > chainDeadline) { sb.appendLine("   chain deadline reached before depth $k"); break }
             tr("depth $k: refine, roots=$roots")
             val c = refined(g, col, roots)
             tr("depth $k: OrbitPhase")
@@ -751,7 +840,10 @@ open class ChainEngine {
             // budget); roots are still chosen at every depth. Sound: any exact depth gives |Aut|.
             // SC_SOLVE_FROM=k (2026-10-06): attempt level solves only from depth k on (roots are still chosen at every depth);
             // sound: any exact depth gives |Aut|. Used to test "break the base symmetry with roots, then algebra".
+            // SC_SAT_DESCENT=1 (2026-11-08 SAT experiment): no level solve before the discrete depth (H trivial there); the
+            // orbit phase then decides every candidate (with SC_SAT=cand: by one SAT query each). Sound: any exact depth.
             val r = if (k < maxOf(solveFrom, solveFromEnv) || (satDescent && c.toSet().size < g.n)) ParityResult().also { it.status = "SKIPPED" }
+                    else if (levelHook != null) levelHook!!(g, asContent(c), { a, p -> ph.next(a, p) }, { ph.start(it) })
                     else if (k < minDepth) solver.parityAutFull(g, asContent(c))
                     else if (timeBudget) solver.parityIsoBatch(g, asContent(c), ph::next, deadlineMs = budgetMs, onGroup = { ph.start(it) })
                     else solver.parityIsoBatch(g, asContent(c), { a, p -> ph.tick(solver.work); ph.next(a, p) }, deadlineMs = Long.MAX_VALUE, onGroup = { ph.start(it) }, workBudget = workBudget)
@@ -768,6 +860,7 @@ open class ChainEngine {
                     for (jj in k - 1 downTo 0) sb.appendLine("   search r$jj: refutations ${ph.refStats[jj]}; witnesses ${ph.witStats[jj]}")
                     if (System.getenv("SC_STABPRUNE") == "1") sb.appendLine("   stabiliser-orbit pruning (SC_STABPRUNE): ${ph.stabPruned} image nodes skipped")
                     if (System.getenv("SC_LOOKAHEAD") == "1") sb.appendLine("   lookahead (SC_LOOKAHEAD): ${ph.lookPruned} candidates refuted at the candidate node, ${ph.lookRefinements} lookahead refinements")
+                if (System.getenv("SC_HIST_FIRST") == "1") sb.appendLine("   histogram-first (SC_HIST_FIRST): ${ph.histRef} candidates refuted")
                 ph.notes.take(3).forEach { sb.appendLine("      note: $it") }
                 sb.appendLine("   generators known at the end: ${ph.known.size}; two-sided queries in total: ${ph.testsAt.sum()}")
                 // 2026-10-29: refutation bits of paper 4 (Hand-over paragraph) on the chain's branch: log2 of the class of each
@@ -791,7 +884,8 @@ open class ChainEngine {
                 val deadAll = sortedMapOf<Int, Int>().also { m -> for (h in ph.deadHist) for ((a, b) in h) m.merge(a, b, Int::plus) }
                 sb.appendLine("   DEAD heights ${deadAll} per level ${(k - 1 downTo 0).map { "r$it=${ph.deadHist[it]}" }}")
                 sb.appendLine("   REL calls=${relCalls.get()} cpuSec=${"%.1f".format(relNanos.get() / 1e9)}")
-                sb.appendLine("   BITS n=${g.n} deadMax=${deadAll.keys.maxOrNull() ?: 0} deadNodes=${deadAll.values.sum()} groupWorkK=${solver.groupWork} maxQueryWork=${ph.maxQueryWork} b2Abandons=$b2Abandons genFrameSwaps=$genFrameSwaps genFrameCapHits=$genFrameCapHits genFrameMaxUsed=$genFrameMaxUsed peelFree=$peelFree L=${"%.3f".format(bL)} k=$k class=${"%.2f".format(classBits)} series=${"%.2f".format(seriesBits)} seriesAll=${"%.2f".format(lg(maxTAll.toDouble()))} invocations=${ChainStats.invocations} unresolved=${ph.unknownAt.sum()} chiFail=${ph.chiFail} refLevels=${refLevels ?: "na"} refClassBits=${refBits?.let { "%.2f".format(it) } ?: "na"} tuple=${"%.2f".format(tupleBits)} total=${"%.2f".format(bits)} perL=${"%.3f".format(bits / bL)} perL2=${"%.3f".format(bits / (bL * bL))} nonOrbit=${"%.2f".format((0 until k).sumOf { lg(1.0 + ph.candCount[it] - ph.orbitSize[it]) })} decided=${"%.2f".format((0 until k).sumOf { lg(1.0 + ph.decidedNeg[it]) })} orbits=${ph.orbitSize.toList()} decidedNeg=${ph.decidedNeg.toList()} maxCandNodes=${ph.maxCandNodes.toList()} classes=${ph.candCount.toList()}")
+                if (System.getenv("SC_NETCLOSE") == "1") sb.appendLine("   NETCLOSE pruned=${NetClosure.pruned.get()}")
+                sb.appendLine("   BITS n=${g.n} deadMax=${deadAll.keys.maxOrNull() ?: 0} deadNodes=${deadAll.values.sum()} groupWorkK=${solver.groupWork} maxQueryWork=${ph.maxQueryWork} b2Abandons=$b2Abandons genFrameSwaps=$genFrameSwaps genFrameCapHits=$genFrameCapHits genFrameMaxUsed=$genFrameMaxUsed peelFree=$peelFree L=${"%.3f".format(bL)} k=$k class=${"%.2f".format(classBits)} series=${"%.2f".format(seriesBits)} seriesAll=${"%.2f".format(lg(maxTAll.toDouble()))} invocations=${ChainStats.invocations} unresolved=${ph.unknownAt.sum()} chiFail=${ph.chiFail} refLevels=${refLevels ?: "na"} refClassBits=${refBits?.let { "%.2f".format(it) } ?: "na"} tuple=${"%.2f".format(tupleBits)} total=${"%.2f".format(bits)} perL=${"%.3f".format(bits / bL)} perL2=${"%.3f".format(bits / (bL * bL))} nonOrbit=${"%.2f".format((0 until k).sumOf { lg(1.0 + ph.candCount[it] - ph.orbitSize[it]) })} decided=${"%.2f".format((0 until k).sumOf { lg(1.0 + ph.decidedNeg[it]) })} orbits=${ph.orbitSize.toList()} decidedNeg=${ph.decidedNeg.toList()} maxCandNodes=${ph.maxCandNodes.toList()} classes=${ph.candCount.toList()}" + (if (System.getenv("SC_LUKS_DECIDE") != null) " luksLevels=${ph.luksLevels.toList()} luksFail=${ph.luksFail} luksMs=${ph.luksMs}" else ""))
                 break
             }
             if (planeRemove) { while (siblings.isNotEmpty() && siblings.first().any { it in roots }) siblings.removeFirst()
@@ -815,7 +909,7 @@ open class ChainEngine {
                     peelFree++
                 }
             }
-            val nr0 = (when (System.getenv("SC_ROOT")) { "lineframe" -> lineFrameRoot(g, c, roots); "pointframe" -> pointFrameRoot(g, c, roots); "random" -> randomRoot(c); "gen2" -> genRoot(g, col, c, part, roots, generalPos); "peel", "peelc" -> peelPick.also { peelPick = null }
+            val nr0 = (when (System.getenv("SC_ROOT")) { "lineframe" -> lineFrameRoot(g, c, roots); "pointframe" -> pointFrameRoot(g, c, roots); "random" -> randomRoot(c); "split" -> splitRoot(g, col, c, part, roots); "gen2" -> genRoot(g, col, c, part, roots, generalPos); "seq" -> System.getenv("SC_ROOT_SEQ")!!.split(",").map { it.trim().toInt() }.getOrNull(roots.size); "peel", "peelc" -> peelPick.also { peelPick = null }
                 // SC_ROOT=largest (2026-11-07, experimental): lowest vertex of the largest non-singleton class of c
                 "largest" -> { val sz = HashMap<Long, Int>(); for (x in c) sz.merge(x, 1, Int::plus); val mu = sz.values.max()
                     if (mu <= 1) null else (0 until g.n).first { sz.getValue(c[it]) == mu } }
@@ -823,7 +917,13 @@ open class ChainEngine {
                 ?: (if (planeMode && generalPos && roots.isNotEmpty()) frameRoot(g, c, roots) else null)
                 ?: (if (seedStab != null) knownGroupRoot(g, c, seedStab(roots)) else null)
                 ?: nextRoot(g, c, part, generalPos)
-            val nr = (if (planeMode && System.getenv("SC_GENFRAME") == "1") genFrameRoot(g, c, roots, nr0) else nr0) ?: break
+            val nr1 = (if (planeMode && System.getenv("SC_GENFRAME") == "1") genFrameRoot(g, c, roots, nr0) else nr0)
+            val allow = ChainStats.rootAllowed
+            val nr = (if (nr1 != null && allow != null && !allow[nr1]) {
+                ChainStats.rootReplaced++
+                val sz = HashMap<Long, Int>(); for (x in c) sz.merge(x, 1, Int::plus)
+                (0 until g.n).filter { allow[it] && sz.getValue(c[it]) > 1 }.minWithOrNull(compareBy({ sz.getValue(c[it]) }, { it }))
+            } else nr1) ?: break
             tr("depth $k: root $nr, decompose part of ${part.size}")
             // decomposition from the new root inside the current part: continue in its largest remainder component
             val (sub, _) = g.induced(part); val local = part.indexOf(nr)
@@ -852,4 +952,9 @@ open class ChainEngine {
 }
 
 /** Run-wide counters for the BITS line (paper 5, Definition of an invocation). */
-object ChainStats { @JvmField var invocations = 0 }
+object ChainStats { @JvmField var invocations = 0
+    /** (2026-11-26, class-2 coloured nets) roots only among these vertices (null = any): set by ChainCampaign from
+     *  SC_VCOL + SC_ROOT_VCOL. A root outside is replaced by the lowest allowed vertex of the smallest non-singleton class
+     *  that contains an allowed vertex. Root choice affects speed only, not soundness. */
+    @JvmField var rootAllowed: BooleanArray? = null
+    @JvmField var rootReplaced = 0 }

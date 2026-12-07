@@ -1,0 +1,4 @@
+inst/pcon-K4-m200: kept 5031 vertices, 11024 edges
+k=3: 16/20 test sets non-full
+k=4: 17/20 test sets non-full
+t* = 3; control (symmetric data, k=6): full = True

@@ -1,0 +1,9 @@
+== lattice-4 n=16
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=16 singletons=0 ours=EXACT |Aut(H)|=1152.0 maxT=1152 maxBase=5 groupWork=3444856 (0.5s)
+   generators known at the end: 9; two-sided queries in total: 0
+   DEAD heights {} per level []
+   REL calls=0 cpuSec=0.0
+   BITS n=16 deadMax=0 deadNodes=0 groupWorkK=3444856 maxQueryWork=0 b2Abandons=0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 peelFree=0 L=4.000 k=0 class=0.00 series=10.17 seriesAll=10.17 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=10.17 perL=2.542 perL2=0.636 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1152.00  ours 0.808s

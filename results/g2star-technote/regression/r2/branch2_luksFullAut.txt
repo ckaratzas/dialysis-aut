@@ -1,0 +1,430 @@
+LUKSAUT gcfi-S3-rc12-1 n=648: cut 108 edges, 12 pieces, 1 isomorphism types 0.06s
+AUTPRUNE class=18 base=6 nodes=189 dead=82 leaves=8 gens=7 skipped=504 domDiscrete=true
+AUTPRUNE   per depth (1..6): nodes=[3, 7, 15, 29, 44, 90] dead=[0, 0, 0, 0, 0, 82]
+GENAUT class=18 base=6 explored leaves=8 generators=7
+GENAUT deterministic Schreier-Sims: 7 generators reduced to 7, |K| = 1296
+GENAUT |Aut| = 1296.00 from 7 generators
+LUKSAUT gcfi-S3-rc12-1   |Aut(rep)| per type = [1296]; |P| = 22452257707354557240087211123792674816 0.195s
+AUTPRUNE class=12 base=2 nodes=9 dead=3 leaves=3 gens=2 skipped=512 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[5, 3] dead=[3, 0]
+GENAUT class=12 base=2 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+LUKSAUT gcfi-S3-rc12-1   |Q| = 4; |A| = |Q| |P| 0.23s
+LUKSAUT gcfi-S3-rc12-1     [0.251s] U = 216 points, |P^U| = 22452257707354557240087211123792674816
+LUKSAUT gcfi-S3-rc12-1     [0.289s] refine: 12 -> 36 colours, |K| = 10314424798490535546171949056
+LUKSAUT gcfi-S3-rc12-1     [0.315s] orbit of 36 pairs (6 in E1): |K| = 286511799958070431838109696
+LUKSAUT gcfi-S3-rc12-1     [0.342s] orbit of 36 pairs (6 in E1): |K| = 7958661109946400884391936
+LUKSAUT gcfi-S3-rc12-1     [0.357s] orbit of 36 pairs (6 in E1): |K| = 221073919720733357899776
+LUKSAUT gcfi-S3-rc12-1     [0.369s] orbit of 36 pairs (6 in E1): |K| = 6140942214464815497216
+LUKSAUT gcfi-S3-rc12-1     [0.38s] orbit of 36 pairs (6 in E1): |K| = 170581728179578208256
+LUKSAUT gcfi-S3-rc12-1     [0.387s] orbit of 36 pairs (6 in E1): |K| = 4738381338321616896
+LUKSAUT gcfi-S3-rc12-1     [0.393s] orbit of 36 pairs (6 in E1): |K| = 131621703842267136
+LUKSAUT gcfi-S3-rc12-1     [0.399s] orbit of 36 pairs (6 in E1): |K| = 3656158440062976
+LUKSAUT gcfi-S3-rc12-1     [0.405s] orbit of 36 pairs (6 in E1): |K| = 101559956668416
+LUKSAUT gcfi-S3-rc12-1     [0.416s] orbit of 36 pairs (6 in E1): |K| = 2821109907456
+LUKSAUT gcfi-S3-rc12-1     [0.421s] orbit of 36 pairs (6 in E1): |K| = 78364164096
+LUKSAUT gcfi-S3-rc12-1     [0.426s] orbit of 36 pairs (6 in E1): |K| = 2176782336
+LUKSAUT gcfi-S3-rc12-1     [0.432s] orbit of 36 pairs (6 in E1): |K| = 60466176
+LUKSAUT gcfi-S3-rc12-1     [0.433s] refine: 42 -> 44 colours, |K| = 10077696
+LUKSAUT gcfi-S3-rc12-1     [0.437s] orbit of 4 pairs (2 in E1): |K| = 5038848
+LUKSAUT gcfi-S3-rc12-1     [0.439s] orbit of 9 pairs (3 in E1): |K| = 1679616
+LUKSAUT gcfi-S3-rc12-1     [0.444s] orbit of 36 pairs (6 in E1): |K| = 46656
+LUKSAUT gcfi-S3-rc12-1     [0.448s] orbit of 36 pairs (6 in E1): |K| = 1296
+LUKSAUT gcfi-S3-rc12-1     [0.448s] refine: 62 -> 64 colours, |K| = 216
+LUKSAUT gcfi-S3-rc12-1     [0.45s] orbit of 4 pairs (2 in E1): |K| = 108
+LUKSAUT gcfi-S3-rc12-1     [0.451s] orbit of 9 pairs (3 in E1): |K| = 36
+LUKSAUT gcfi-S3-rc12-1     [0.453s] |K| = 36 on U; lifting
+LUKSAUT gcfi-S3-rc12-1 a generator of Q does not lift -> coset enumeration
+LUKSAUT gcfi-S3-rc12-1     [0.497s] U = 216 points, |P^U| = 22452257707354557240087211123792674816
+LUKSAUT gcfi-S3-rc12-1     [0.506s] refine: 12 -> 36 colours, |K| = 10314424798490535546171949056
+LUKSAUT gcfi-S3-rc12-1     [0.513s] orbit of 36 pairs (6 in E1): |K| = 286511799958070431838109696
+LUKSAUT gcfi-S3-rc12-1     [0.52s] orbit of 36 pairs (6 in E1): |K| = 7958661109946400884391936
+LUKSAUT gcfi-S3-rc12-1     [0.528s] orbit of 36 pairs (6 in E1): |K| = 221073919720733357899776
+LUKSAUT gcfi-S3-rc12-1     [0.544s] orbit of 36 pairs (6 in E1): |K| = 6140942214464815497216
+LUKSAUT gcfi-S3-rc12-1     [0.551s] orbit of 36 pairs (6 in E1): |K| = 170581728179578208256
+LUKSAUT gcfi-S3-rc12-1     [0.558s] orbit of 36 pairs (6 in E1): |K| = 4738381338321616896
+LUKSAUT gcfi-S3-rc12-1     [0.563s] orbit of 36 pairs (6 in E1): |K| = 131621703842267136
+LUKSAUT gcfi-S3-rc12-1     [0.569s] orbit of 36 pairs (6 in E1): |K| = 3656158440062976
+LUKSAUT gcfi-S3-rc12-1     [0.576s] orbit of 36 pairs (6 in E1): |K| = 101559956668416
+LUKSAUT gcfi-S3-rc12-1     [0.582s] orbit of 36 pairs (6 in E1): |K| = 2821109907456
+LUKSAUT gcfi-S3-rc12-1     [0.586s] orbit of 36 pairs (6 in E1): |K| = 78364164096
+LUKSAUT gcfi-S3-rc12-1     [0.591s] orbit of 36 pairs (6 in E1): |K| = 2176782336
+LUKSAUT gcfi-S3-rc12-1     [0.597s] orbit of 36 pairs (6 in E1): |K| = 60466176
+LUKSAUT gcfi-S3-rc12-1     [0.598s] refine: 42 -> 44 colours, |K| = 10077696
+LUKSAUT gcfi-S3-rc12-1     [0.599s] orbit of 4 pairs (2 in E1): |K| = 5038848
+LUKSAUT gcfi-S3-rc12-1     [0.601s] orbit of 9 pairs (3 in E1): |K| = 1679616
+LUKSAUT gcfi-S3-rc12-1     [0.604s] orbit of 36 pairs (6 in E1): |K| = 46656
+LUKSAUT gcfi-S3-rc12-1     [0.607s] orbit of 36 pairs (6 in E1): |K| = 1296
+LUKSAUT gcfi-S3-rc12-1     [0.608s] refine: 62 -> 64 colours, |K| = 216
+LUKSAUT gcfi-S3-rc12-1     [0.609s] orbit of 4 pairs (2 in E1): |K| = 108
+LUKSAUT gcfi-S3-rc12-1     [0.61s] orbit of 9 pairs (3 in E1): |K| = 36
+LUKSAUT gcfi-S3-rc12-1     [0.61s] |K| = 36 on U; lifting
+LUKSAUT gcfi-S3-rc12-1 GIANTS giants=0 maxGiantDeg=0 maxQuotDeg=3
+LUKSAUT gcfi-S3-rc12-1 |Aut(G)| = 36 (|Stab_P(E)| = 36, image in Q of order 1 of 4; 4 iso tests) calls=9724 maxBranch=6 (0.672s)
+LUKSAUT gcfi-S3-rc12-1 |Aut(G)| = 36 (generators verified) | luks: 12 pieces, 1 types, |Q| = 4, |image| = 1, 4 iso tests, 0.679s
+LUKSAUT gcfi-S3-rc12-1-tw n=648: cut 108 edges, 12 pieces, 1 isomorphism types 0.014s
+AUTPRUNE class=18 base=6 nodes=189 dead=82 leaves=8 gens=7 skipped=1016 domDiscrete=true
+AUTPRUNE   per depth (1..6): nodes=[3, 7, 15, 29, 44, 90] dead=[0, 0, 0, 0, 0, 82]
+GENAUT class=18 base=6 explored leaves=8 generators=7
+GENAUT deterministic Schreier-Sims: 7 generators reduced to 7, |K| = 1296
+GENAUT |Aut| = 1296.00 from 7 generators
+LUKSAUT gcfi-S3-rc12-1-tw   |Aut(rep)| per type = [1296]; |P| = 22452257707354557240087211123792674816 0.04s
+AUTPRUNE class=12 base=2 nodes=9 dead=3 leaves=3 gens=2 skipped=1024 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[5, 3] dead=[3, 0]
+GENAUT class=12 base=2 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+LUKSAUT gcfi-S3-rc12-1-tw   |Q| = 4; |A| = |Q| |P| 0.059s
+LUKSAUT gcfi-S3-rc12-1-tw     [0.067s] U = 216 points, |P^U| = 22452257707354557240087211123792674816
+LUKSAUT gcfi-S3-rc12-1-tw     [0.076s] refine: 12 -> 36 colours, |K| = 10314424798490535546171949056
+LUKSAUT gcfi-S3-rc12-1-tw     [0.082s] orbit of 36 pairs (6 in E1): |K| = 286511799958070431838109696
+LUKSAUT gcfi-S3-rc12-1-tw     [0.088s] orbit of 36 pairs (6 in E1): |K| = 7958661109946400884391936
+LUKSAUT gcfi-S3-rc12-1-tw     [0.095s] orbit of 36 pairs (6 in E1): |K| = 221073919720733357899776
+LUKSAUT gcfi-S3-rc12-1-tw     [0.101s] orbit of 36 pairs (6 in E1): |K| = 6140942214464815497216
+LUKSAUT gcfi-S3-rc12-1-tw     [0.107s] orbit of 36 pairs (6 in E1): |K| = 170581728179578208256
+LUKSAUT gcfi-S3-rc12-1-tw     [0.112s] orbit of 36 pairs (6 in E1): |K| = 4738381338321616896
+LUKSAUT gcfi-S3-rc12-1-tw     [0.117s] orbit of 36 pairs (6 in E1): |K| = 131621703842267136
+LUKSAUT gcfi-S3-rc12-1-tw     [0.123s] orbit of 36 pairs (6 in E1): |K| = 3656158440062976
+LUKSAUT gcfi-S3-rc12-1-tw     [0.129s] orbit of 36 pairs (6 in E1): |K| = 101559956668416
+LUKSAUT gcfi-S3-rc12-1-tw     [0.133s] orbit of 36 pairs (6 in E1): |K| = 2821109907456
+LUKSAUT gcfi-S3-rc12-1-tw     [0.144s] orbit of 36 pairs (6 in E1): |K| = 78364164096
+LUKSAUT gcfi-S3-rc12-1-tw     [0.148s] orbit of 36 pairs (6 in E1): |K| = 2176782336
+LUKSAUT gcfi-S3-rc12-1-tw     [0.153s] orbit of 36 pairs (6 in E1): |K| = 60466176
+LUKSAUT gcfi-S3-rc12-1-tw     [0.153s] refine: 42 -> 44 colours, |K| = 10077696
+LUKSAUT gcfi-S3-rc12-1-tw     [0.155s] orbit of 4 pairs (2 in E1): |K| = 5038848
+LUKSAUT gcfi-S3-rc12-1-tw     [0.157s] orbit of 9 pairs (3 in E1): |K| = 1679616
+LUKSAUT gcfi-S3-rc12-1-tw     [0.16s] orbit of 36 pairs (6 in E1): |K| = 46656
+LUKSAUT gcfi-S3-rc12-1-tw     [0.163s] orbit of 36 pairs (6 in E1): |K| = 1296
+LUKSAUT gcfi-S3-rc12-1-tw     [0.164s] refine: 62 -> 64 colours, |K| = 216
+LUKSAUT gcfi-S3-rc12-1-tw     [0.164s] orbit of 4 pairs (2 in E1): |K| = 108
+LUKSAUT gcfi-S3-rc12-1-tw     [0.165s] orbit of 9 pairs (3 in E1): |K| = 36
+LUKSAUT gcfi-S3-rc12-1-tw     [0.166s] orbit of 18 pairs (6 in E1): |K| = 12
+LUKSAUT gcfi-S3-rc12-1-tw     [0.167s] |K| = 12 on U; lifting
+LUKSAUT gcfi-S3-rc12-1-tw a generator of Q does not lift -> coset enumeration
+LUKSAUT gcfi-S3-rc12-1-tw     [0.195s] U = 216 points, |P^U| = 22452257707354557240087211123792674816
+LUKSAUT gcfi-S3-rc12-1-tw     [0.202s] refine: 12 -> 36 colours, |K| = 10314424798490535546171949056
+LUKSAUT gcfi-S3-rc12-1-tw     [0.208s] orbit of 36 pairs (6 in E1): |K| = 286511799958070431838109696
+LUKSAUT gcfi-S3-rc12-1-tw     [0.219s] orbit of 36 pairs (6 in E1): |K| = 7958661109946400884391936
+LUKSAUT gcfi-S3-rc12-1-tw     [0.227s] orbit of 36 pairs (6 in E1): |K| = 221073919720733357899776
+LUKSAUT gcfi-S3-rc12-1-tw     [0.234s] orbit of 36 pairs (6 in E1): |K| = 6140942214464815497216
+LUKSAUT gcfi-S3-rc12-1-tw     [0.24s] orbit of 36 pairs (6 in E1): |K| = 170581728179578208256
+LUKSAUT gcfi-S3-rc12-1-tw     [0.246s] orbit of 36 pairs (6 in E1): |K| = 4738381338321616896
+LUKSAUT gcfi-S3-rc12-1-tw     [0.251s] orbit of 36 pairs (6 in E1): |K| = 131621703842267136
+LUKSAUT gcfi-S3-rc12-1-tw     [0.257s] orbit of 36 pairs (6 in E1): |K| = 3656158440062976
+LUKSAUT gcfi-S3-rc12-1-tw     [0.264s] orbit of 36 pairs (6 in E1): |K| = 101559956668416
+LUKSAUT gcfi-S3-rc12-1-tw     [0.268s] orbit of 36 pairs (6 in E1): |K| = 2821109907456
+LUKSAUT gcfi-S3-rc12-1-tw     [0.273s] orbit of 36 pairs (6 in E1): |K| = 78364164096
+LUKSAUT gcfi-S3-rc12-1-tw     [0.277s] orbit of 36 pairs (6 in E1): |K| = 2176782336
+LUKSAUT gcfi-S3-rc12-1-tw     [0.282s] orbit of 36 pairs (6 in E1): |K| = 60466176
+LUKSAUT gcfi-S3-rc12-1-tw     [0.283s] refine: 42 -> 44 colours, |K| = 10077696
+LUKSAUT gcfi-S3-rc12-1-tw     [0.284s] orbit of 4 pairs (2 in E1): |K| = 5038848
+LUKSAUT gcfi-S3-rc12-1-tw     [0.286s] orbit of 9 pairs (3 in E1): |K| = 1679616
+LUKSAUT gcfi-S3-rc12-1-tw     [0.29s] orbit of 36 pairs (6 in E1): |K| = 46656
+LUKSAUT gcfi-S3-rc12-1-tw     [0.293s] orbit of 36 pairs (6 in E1): |K| = 1296
+LUKSAUT gcfi-S3-rc12-1-tw     [0.293s] refine: 62 -> 64 colours, |K| = 216
+LUKSAUT gcfi-S3-rc12-1-tw     [0.294s] orbit of 4 pairs (2 in E1): |K| = 108
+LUKSAUT gcfi-S3-rc12-1-tw     [0.295s] orbit of 9 pairs (3 in E1): |K| = 36
+LUKSAUT gcfi-S3-rc12-1-tw     [0.296s] orbit of 18 pairs (6 in E1): |K| = 12
+LUKSAUT gcfi-S3-rc12-1-tw     [0.296s] |K| = 12 on U; lifting
+LUKSAUT gcfi-S3-rc12-1-tw GIANTS giants=0 maxGiantDeg=0 maxQuotDeg=3
+LUKSAUT gcfi-S3-rc12-1-tw |Aut(G)| = 12 (|Stab_P(E)| = 12, image in Q of order 1 of 4; 4 iso tests) calls=9915 maxBranch=6 (0.358s)
+LUKSAUT gcfi-S3-rc12-1-tw |Aut(G)| = 12 (generators verified) | luks: 12 pieces, 1 types, |Q| = 4, |image| = 1, 4 iso tests, 0.358s
+LUKSAUT gcfi-S3-rc16-1 n=864: cut 144 edges, 16 pieces, 1 isomorphism types 0.009s
+AUTPRUNE class=18 base=6 nodes=189 dead=82 leaves=8 gens=7 skipped=1528 domDiscrete=true
+AUTPRUNE   per depth (1..6): nodes=[3, 7, 15, 29, 44, 90] dead=[0, 0, 0, 0, 0, 82]
+GENAUT class=18 base=6 explored leaves=8 generators=7
+GENAUT deterministic Schreier-Sims: 7 generators reduced to 7, |K| = 1296
+GENAUT |Aut| = 1296.00 from 7 generators
+LUKSAUT gcfi-S3-rc16-1   |Aut(rep)| per type = [1296]; |P| = 63340286662973277706162286946811886609896461828096 0.017s
+AUTPRUNE class=16 base=2 nodes=16 dead=10 leaves=3 gens=2 skipped=1533 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[12, 3] dead=[10, 0]
+GENAUT class=16 base=2 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+LUKSAUT gcfi-S3-rc16-1   |Q| = 4; |A| = |Q| |P| 0.038s
+LUKSAUT gcfi-S3-rc16-1     [0.043s] U = 288 points, |P^U| = 63340286662973277706162286946811886609896461828096
+LUKSAUT gcfi-S3-rc16-1     [0.066s] refine: 16 -> 48 colours, |K| = 22452257707354557240087211123792674816
+LUKSAUT gcfi-S3-rc16-1     [0.077s] orbit of 36 pairs (6 in E1): |K| = 623673825204293256669089197883129856
+LUKSAUT gcfi-S3-rc16-1     [0.086s] orbit of 36 pairs (6 in E1): |K| = 17324272922341479351919144385642496
+LUKSAUT gcfi-S3-rc16-1     [0.095s] orbit of 36 pairs (6 in E1): |K| = 481229803398374426442198455156736
+LUKSAUT gcfi-S3-rc16-1     [0.103s] orbit of 36 pairs (6 in E1): |K| = 13367494538843734067838845976576
+LUKSAUT gcfi-S3-rc16-1     [0.111s] orbit of 36 pairs (6 in E1): |K| = 371319292745659279662190166016
+LUKSAUT gcfi-S3-rc16-1     [0.119s] orbit of 36 pairs (6 in E1): |K| = 10314424798490535546171949056
+LUKSAUT gcfi-S3-rc16-1     [0.128s] orbit of 36 pairs (6 in E1): |K| = 286511799958070431838109696
+LUKSAUT gcfi-S3-rc16-1     [0.138s] orbit of 36 pairs (6 in E1): |K| = 7958661109946400884391936
+LUKSAUT gcfi-S3-rc16-1     [0.145s] orbit of 36 pairs (6 in E1): |K| = 221073919720733357899776
+LUKSAUT gcfi-S3-rc16-1     [0.154s] orbit of 36 pairs (6 in E1): |K| = 6140942214464815497216
+LUKSAUT gcfi-S3-rc16-1     [0.161s] orbit of 36 pairs (6 in E1): |K| = 170581728179578208256
+LUKSAUT gcfi-S3-rc16-1     [0.168s] orbit of 36 pairs (6 in E1): |K| = 4738381338321616896
+LUKSAUT gcfi-S3-rc16-1     [0.174s] orbit of 36 pairs (6 in E1): |K| = 131621703842267136
+LUKSAUT gcfi-S3-rc16-1     [0.18s] orbit of 36 pairs (6 in E1): |K| = 3656158440062976
+LUKSAUT gcfi-S3-rc16-1     [0.186s] orbit of 36 pairs (6 in E1): |K| = 101559956668416
+LUKSAUT gcfi-S3-rc16-1     [0.191s] orbit of 36 pairs (6 in E1): |K| = 2821109907456
+LUKSAUT gcfi-S3-rc16-1     [0.192s] refine: 50 -> 52 colours, |K| = 470184984576
+LUKSAUT gcfi-S3-rc16-1     [0.195s] orbit of 4 pairs (2 in E1): |K| = 235092492288
+LUKSAUT gcfi-S3-rc16-1     [0.197s] orbit of 9 pairs (3 in E1): |K| = 78364164096
+LUKSAUT gcfi-S3-rc16-1     [0.202s] orbit of 36 pairs (6 in E1): |K| = 2176782336
+LUKSAUT gcfi-S3-rc16-1     [0.206s] orbit of 36 pairs (6 in E1): |K| = 60466176
+LUKSAUT gcfi-S3-rc16-1     [0.21s] orbit of 36 pairs (6 in E1): |K| = 1679616
+LUKSAUT gcfi-S3-rc16-1     [0.213s] orbit of 36 pairs (6 in E1): |K| = 46656
+LUKSAUT gcfi-S3-rc16-1     [0.215s] orbit of 36 pairs (6 in E1): |K| = 7776
+LUKSAUT gcfi-S3-rc16-1     [0.217s] orbit of 36 pairs (6 in E1): |K| = 1296
+LUKSAUT gcfi-S3-rc16-1     [0.218s] |K| = 1296 on U; lifting
+LUKSAUT gcfi-S3-rc16-1 a generator of Q does not lift -> coset enumeration
+LUKSAUT gcfi-S3-rc16-1     [0.267s] U = 288 points, |P^U| = 63340286662973277706162286946811886609896461828096
+LUKSAUT gcfi-S3-rc16-1     [0.289s] refine: 16 -> 48 colours, |K| = 22452257707354557240087211123792674816
+LUKSAUT gcfi-S3-rc16-1     [0.302s] orbit of 36 pairs (6 in E1): |K| = 623673825204293256669089197883129856
+LUKSAUT gcfi-S3-rc16-1     [0.311s] orbit of 36 pairs (6 in E1): |K| = 17324272922341479351919144385642496
+LUKSAUT gcfi-S3-rc16-1     [0.319s] orbit of 36 pairs (6 in E1): |K| = 481229803398374426442198455156736
+LUKSAUT gcfi-S3-rc16-1     [0.328s] orbit of 36 pairs (6 in E1): |K| = 13367494538843734067838845976576
+LUKSAUT gcfi-S3-rc16-1     [0.336s] orbit of 36 pairs (6 in E1): |K| = 371319292745659279662190166016
+LUKSAUT gcfi-S3-rc16-1     [0.345s] orbit of 36 pairs (6 in E1): |K| = 10314424798490535546171949056
+LUKSAUT gcfi-S3-rc16-1     [0.353s] orbit of 36 pairs (6 in E1): |K| = 286511799958070431838109696
+LUKSAUT gcfi-S3-rc16-1     [0.361s] orbit of 36 pairs (6 in E1): |K| = 7958661109946400884391936
+LUKSAUT gcfi-S3-rc16-1     [0.368s] orbit of 36 pairs (6 in E1): |K| = 221073919720733357899776
+LUKSAUT gcfi-S3-rc16-1     [0.383s] orbit of 36 pairs (6 in E1): |K| = 6140942214464815497216
+LUKSAUT gcfi-S3-rc16-1     [0.394s] orbit of 36 pairs (6 in E1): |K| = 170581728179578208256
+LUKSAUT gcfi-S3-rc16-1     [0.403s] orbit of 36 pairs (6 in E1): |K| = 4738381338321616896
+LUKSAUT gcfi-S3-rc16-1     [0.412s] orbit of 36 pairs (6 in E1): |K| = 131621703842267136
+LUKSAUT gcfi-S3-rc16-1     [0.422s] orbit of 36 pairs (6 in E1): |K| = 3656158440062976
+LUKSAUT gcfi-S3-rc16-1     [0.431s] orbit of 36 pairs (6 in E1): |K| = 101559956668416
+LUKSAUT gcfi-S3-rc16-1     [0.439s] orbit of 36 pairs (6 in E1): |K| = 2821109907456
+LUKSAUT gcfi-S3-rc16-1     [0.44s] refine: 50 -> 52 colours, |K| = 470184984576
+LUKSAUT gcfi-S3-rc16-1     [0.444s] orbit of 4 pairs (2 in E1): |K| = 235092492288
+LUKSAUT gcfi-S3-rc16-1     [0.448s] orbit of 9 pairs (3 in E1): |K| = 78364164096
+LUKSAUT gcfi-S3-rc16-1     [0.455s] orbit of 36 pairs (6 in E1): |K| = 2176782336
+LUKSAUT gcfi-S3-rc16-1     [0.462s] orbit of 36 pairs (6 in E1): |K| = 60466176
+LUKSAUT gcfi-S3-rc16-1     [0.468s] orbit of 36 pairs (6 in E1): |K| = 1679616
+LUKSAUT gcfi-S3-rc16-1     [0.473s] orbit of 36 pairs (6 in E1): |K| = 46656
+LUKSAUT gcfi-S3-rc16-1     [0.476s] orbit of 36 pairs (6 in E1): |K| = 7776
+LUKSAUT gcfi-S3-rc16-1     [0.479s] orbit of 36 pairs (6 in E1): |K| = 1296
+LUKSAUT gcfi-S3-rc16-1     [0.48s] |K| = 1296 on U; lifting
+LUKSAUT gcfi-S3-rc16-1 GIANTS giants=0 maxGiantDeg=0 maxQuotDeg=3
+LUKSAUT gcfi-S3-rc16-1 |Aut(G)| = 1296 (|Stab_P(E)| = 1296, image in Q of order 1 of 4; 4 iso tests) calls=13193 maxBranch=6 (0.579s)
+LUKSAUT gcfi-S3-rc16-1 |Aut(G)| = 1296 (generators verified) | luks: 16 pieces, 1 types, |Q| = 4, |image| = 1, 4 iso tests, 0.579s
+LUKSAUT gcfi-S3-rc16-1-tw n=864: cut 144 edges, 16 pieces, 1 isomorphism types 0.007s
+AUTPRUNE class=18 base=6 nodes=189 dead=82 leaves=8 gens=7 skipped=2037 domDiscrete=true
+AUTPRUNE   per depth (1..6): nodes=[3, 7, 15, 29, 44, 90] dead=[0, 0, 0, 0, 0, 82]
+GENAUT class=18 base=6 explored leaves=8 generators=7
+GENAUT deterministic Schreier-Sims: 7 generators reduced to 7, |K| = 1296
+GENAUT |Aut| = 1296.00 from 7 generators
+LUKSAUT gcfi-S3-rc16-1-tw   |Aut(rep)| per type = [1296]; |P| = 63340286662973277706162286946811886609896461828096 0.015s
+AUTPRUNE class=16 base=2 nodes=16 dead=10 leaves=3 gens=2 skipped=2042 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[12, 3] dead=[10, 0]
+GENAUT class=16 base=2 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+LUKSAUT gcfi-S3-rc16-1-tw   |Q| = 4; |A| = |Q| |P| 0.036s
+LUKSAUT gcfi-S3-rc16-1-tw     [0.041s] U = 288 points, |P^U| = 63340286662973277706162286946811886609896461828096
+LUKSAUT gcfi-S3-rc16-1-tw     [0.064s] refine: 16 -> 48 colours, |K| = 22452257707354557240087211123792674816
+LUKSAUT gcfi-S3-rc16-1-tw     [0.072s] orbit of 36 pairs (6 in E1): |K| = 623673825204293256669089197883129856
+LUKSAUT gcfi-S3-rc16-1-tw     [0.079s] orbit of 36 pairs (6 in E1): |K| = 17324272922341479351919144385642496
+LUKSAUT gcfi-S3-rc16-1-tw     [0.086s] orbit of 36 pairs (6 in E1): |K| = 481229803398374426442198455156736
+LUKSAUT gcfi-S3-rc16-1-tw     [0.093s] orbit of 36 pairs (6 in E1): |K| = 13367494538843734067838845976576
+LUKSAUT gcfi-S3-rc16-1-tw     [0.1s] orbit of 36 pairs (6 in E1): |K| = 371319292745659279662190166016
+LUKSAUT gcfi-S3-rc16-1-tw     [0.106s] orbit of 36 pairs (6 in E1): |K| = 10314424798490535546171949056
+LUKSAUT gcfi-S3-rc16-1-tw     [0.113s] orbit of 36 pairs (6 in E1): |K| = 286511799958070431838109696
+LUKSAUT gcfi-S3-rc16-1-tw     [0.121s] orbit of 36 pairs (6 in E1): |K| = 7958661109946400884391936
+LUKSAUT gcfi-S3-rc16-1-tw     [0.127s] orbit of 36 pairs (6 in E1): |K| = 221073919720733357899776
+LUKSAUT gcfi-S3-rc16-1-tw     [0.135s] orbit of 36 pairs (6 in E1): |K| = 6140942214464815497216
+LUKSAUT gcfi-S3-rc16-1-tw     [0.14s] orbit of 36 pairs (6 in E1): |K| = 170581728179578208256
+LUKSAUT gcfi-S3-rc16-1-tw     [0.146s] orbit of 36 pairs (6 in E1): |K| = 4738381338321616896
+LUKSAUT gcfi-S3-rc16-1-tw     [0.152s] orbit of 36 pairs (6 in E1): |K| = 131621703842267136
+LUKSAUT gcfi-S3-rc16-1-tw     [0.158s] orbit of 36 pairs (6 in E1): |K| = 3656158440062976
+LUKSAUT gcfi-S3-rc16-1-tw     [0.164s] orbit of 36 pairs (6 in E1): |K| = 101559956668416
+LUKSAUT gcfi-S3-rc16-1-tw     [0.169s] orbit of 36 pairs (6 in E1): |K| = 2821109907456
+LUKSAUT gcfi-S3-rc16-1-tw     [0.17s] refine: 50 -> 52 colours, |K| = 470184984576
+LUKSAUT gcfi-S3-rc16-1-tw     [0.173s] orbit of 4 pairs (2 in E1): |K| = 235092492288
+LUKSAUT gcfi-S3-rc16-1-tw     [0.176s] orbit of 9 pairs (3 in E1): |K| = 78364164096
+LUKSAUT gcfi-S3-rc16-1-tw     [0.18s] orbit of 36 pairs (6 in E1): |K| = 2176782336
+LUKSAUT gcfi-S3-rc16-1-tw     [0.184s] orbit of 36 pairs (6 in E1): |K| = 60466176
+LUKSAUT gcfi-S3-rc16-1-tw     [0.188s] orbit of 36 pairs (6 in E1): |K| = 1679616
+LUKSAUT gcfi-S3-rc16-1-tw     [0.191s] orbit of 36 pairs (6 in E1): |K| = 46656
+LUKSAUT gcfi-S3-rc16-1-tw     [0.193s] orbit of 36 pairs (6 in E1): |K| = 7776
+LUKSAUT gcfi-S3-rc16-1-tw     [0.195s] orbit of 36 pairs (6 in E1): |K| = 432
+LUKSAUT gcfi-S3-rc16-1-tw     [0.196s] |K| = 432 on U; lifting
+LUKSAUT gcfi-S3-rc16-1-tw a generator of Q does not lift -> coset enumeration
+LUKSAUT gcfi-S3-rc16-1-tw     [0.247s] U = 288 points, |P^U| = 63340286662973277706162286946811886609896461828096
+LUKSAUT gcfi-S3-rc16-1-tw     [0.269s] refine: 16 -> 48 colours, |K| = 22452257707354557240087211123792674816
+LUKSAUT gcfi-S3-rc16-1-tw     [0.28s] orbit of 36 pairs (6 in E1): |K| = 623673825204293256669089197883129856
+LUKSAUT gcfi-S3-rc16-1-tw     [0.288s] orbit of 36 pairs (6 in E1): |K| = 17324272922341479351919144385642496
+LUKSAUT gcfi-S3-rc16-1-tw     [0.296s] orbit of 36 pairs (6 in E1): |K| = 481229803398374426442198455156736
+LUKSAUT gcfi-S3-rc16-1-tw     [0.305s] orbit of 36 pairs (6 in E1): |K| = 13367494538843734067838845976576
+LUKSAUT gcfi-S3-rc16-1-tw     [0.313s] orbit of 36 pairs (6 in E1): |K| = 371319292745659279662190166016
+LUKSAUT gcfi-S3-rc16-1-tw     [0.321s] orbit of 36 pairs (6 in E1): |K| = 10314424798490535546171949056
+LUKSAUT gcfi-S3-rc16-1-tw     [0.328s] orbit of 36 pairs (6 in E1): |K| = 286511799958070431838109696
+LUKSAUT gcfi-S3-rc16-1-tw     [0.336s] orbit of 36 pairs (6 in E1): |K| = 7958661109946400884391936
+LUKSAUT gcfi-S3-rc16-1-tw     [0.343s] orbit of 36 pairs (6 in E1): |K| = 221073919720733357899776
+LUKSAUT gcfi-S3-rc16-1-tw     [0.35s] orbit of 36 pairs (6 in E1): |K| = 6140942214464815497216
+LUKSAUT gcfi-S3-rc16-1-tw     [0.355s] orbit of 36 pairs (6 in E1): |K| = 170581728179578208256
+LUKSAUT gcfi-S3-rc16-1-tw     [0.361s] orbit of 36 pairs (6 in E1): |K| = 4738381338321616896
+LUKSAUT gcfi-S3-rc16-1-tw     [0.366s] orbit of 36 pairs (6 in E1): |K| = 131621703842267136
+LUKSAUT gcfi-S3-rc16-1-tw     [0.373s] orbit of 36 pairs (6 in E1): |K| = 3656158440062976
+LUKSAUT gcfi-S3-rc16-1-tw     [0.379s] orbit of 36 pairs (6 in E1): |K| = 101559956668416
+LUKSAUT gcfi-S3-rc16-1-tw     [0.384s] orbit of 36 pairs (6 in E1): |K| = 2821109907456
+LUKSAUT gcfi-S3-rc16-1-tw     [0.384s] refine: 50 -> 52 colours, |K| = 470184984576
+LUKSAUT gcfi-S3-rc16-1-tw     [0.387s] orbit of 4 pairs (2 in E1): |K| = 235092492288
+LUKSAUT gcfi-S3-rc16-1-tw     [0.389s] orbit of 9 pairs (3 in E1): |K| = 78364164096
+LUKSAUT gcfi-S3-rc16-1-tw     [0.394s] orbit of 36 pairs (6 in E1): |K| = 2176782336
+LUKSAUT gcfi-S3-rc16-1-tw     [0.398s] orbit of 36 pairs (6 in E1): |K| = 60466176
+LUKSAUT gcfi-S3-rc16-1-tw     [0.402s] orbit of 36 pairs (6 in E1): |K| = 1679616
+LUKSAUT gcfi-S3-rc16-1-tw     [0.405s] orbit of 36 pairs (6 in E1): |K| = 46656
+LUKSAUT gcfi-S3-rc16-1-tw     [0.407s] orbit of 36 pairs (6 in E1): |K| = 7776
+LUKSAUT gcfi-S3-rc16-1-tw     [0.409s] orbit of 36 pairs (6 in E1): |K| = 432
+LUKSAUT gcfi-S3-rc16-1-tw     [0.41s] |K| = 432 on U; lifting
+LUKSAUT gcfi-S3-rc16-1-tw GIANTS giants=0 maxGiantDeg=0 maxQuotDeg=3
+LUKSAUT gcfi-S3-rc16-1-tw |Aut(G)| = 432 (|Stab_P(E)| = 432, image in Q of order 1 of 4; 4 iso tests) calls=12640 maxBranch=6 (0.504s)
+LUKSAUT gcfi-S3-rc16-1-tw |Aut(G)| = 432 (generators verified) | luks: 16 pieces, 1 types, |Q| = 4, |image| = 1, 4 iso tests, 0.504s
+LUKSAUT cfi-rigid-r2-0068-03-1 FAILED: no edge class disconnects G
+LUKSAUT cfi-rigid-r2-0072-04-1 n=72: cut 4 edges, 3 pieces, 2 isomorphism types 0.002s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=2042 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+TCGROUP Luks calls=1257 maxBranch=2 giants=0 maxGiantDeg=0
+TCGROUP |Aut| = 1 |P| = 34359738368
+LUKSAUT cfi-rigid-r2-0072-04-1   |Aut(rep)| per type = [1, 1]; |P| = 1 0.049s
+LUKSAUT cfi-rigid-r2-0072-04-1   glue types: 2 distinct over 2 adjacent piece pairs
+AUTPRUNE class=2 base=1 nodes=3 dead=1 leaves=1 gens=0 skipped=2042 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[1]
+GENAUT class=2 base=1 explored leaves=1 generators=0
+GENAUT deterministic Schreier-Sims: 0 generators reduced to 0, |K| = 1
+GENAUT |Aut| = 1.00000 from 0 generators
+LUKSAUT cfi-rigid-r2-0072-04-1   |Q| = 1; |A| = |Q| |P| 0.052s
+LUKSAUT cfi-rigid-r2-0072-04-1     [0.052s] U = 6 points, |P^U| = 1
+LUKSAUT cfi-rigid-r2-0072-04-1     [0.052s] |K| = 1 on U; lifting
+LUKSAUT cfi-rigid-r2-0072-04-1 |Aut(G)| = 1 (|Stab_P(E)| = 1, every generator of Q lifts: image = Q of order 1; 1 iso tests) calls=0 maxBranch=0 (0.052s)
+LUKSAUT cfi-rigid-r2-0072-04-1 GIANTS giants=0 maxGiantDeg=0 maxQuotDeg=0
+LUKSAUT cfi-rigid-r2-0072-04-1 |Aut(G)| = 1 (generators verified) | luks: 3 pieces, 2 types, |Q| = 1 (all generators lift), 1 iso tests, 0.055s
+LUKSAUT CHH_cc(1-1)_22-1 n=22: cut 33 edges, 22 pieces, 1 isomorphism types 0.0s
+LUKSAUT CHH_cc(1-1)_22-1   |Aut(rep)| per type = [1]; |P| = 1 0.0s
+LUKSAUT CHH_cc(1-1)_22-1   glue types: 1 distinct over 33 adjacent piece pairs
+AUTPRUNE class=22 base=2 nodes=12 dead=4 leaves=4 gens=3 skipped=2059 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[7, 4] dead=[4, 0]
+GENAUT class=22 base=2 explored leaves=4 generators=3
+GENAUT deterministic Schreier-Sims: 3 generators reduced to 3, |K| = 12
+GENAUT |Aut| = 12.0000 from 3 generators
+LUKSAUT CHH_cc(1-1)_22-1   |Q| = 12; |A| = |Q| |P| 0.004s
+LUKSAUT CHH_cc(1-1)_22-1     [0.004s] U = 22 points, |P^U| = 1
+LUKSAUT CHH_cc(1-1)_22-1     [0.004s] |K| = 1 on U; lifting
+LUKSAUT CHH_cc(1-1)_22-1 |Aut(G)| = 12 (|Stab_P(E)| = 1, every generator of Q lifts: image = Q of order 12; 4 iso tests) calls=0 maxBranch=0 (0.005s)
+LUKSAUT CHH_cc(1-1)_22-1 GIANTS giants=0 maxGiantDeg=0 maxQuotDeg=0
+LUKSAUT CHH_cc(1-1)_22-1 |Aut(G)| = 12 (generators verified) | luks: 22 pieces, 1 types, |Q| = 12 (all generators lift), 4 iso tests, 0.005s
+LUKSAUT CHH_cc(1-1)_22-2 n=22: cut 33 edges, 22 pieces, 1 isomorphism types 0.001s
+LUKSAUT CHH_cc(1-1)_22-2   |Aut(rep)| per type = [1]; |P| = 1 0.001s
+LUKSAUT CHH_cc(1-1)_22-2   glue types: 1 distinct over 33 adjacent piece pairs
+AUTPRUNE class=22 base=2 nodes=9 dead=3 leaves=3 gens=2 skipped=2077 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[5, 3] dead=[3, 0]
+GENAUT class=22 base=2 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 12
+GENAUT |Aut| = 12.0000 from 2 generators
+LUKSAUT CHH_cc(1-1)_22-2   |Q| = 12; |A| = |Q| |P| 0.003s
+LUKSAUT CHH_cc(1-1)_22-2     [0.003s] U = 22 points, |P^U| = 1
+LUKSAUT CHH_cc(1-1)_22-2     [0.004s] |K| = 1 on U; lifting
+LUKSAUT CHH_cc(1-1)_22-2 |Aut(G)| = 12 (|Stab_P(E)| = 1, every generator of Q lifts: image = Q of order 12; 3 iso tests) calls=0 maxBranch=0 (0.004s)
+LUKSAUT CHH_cc(1-1)_22-2 GIANTS giants=0 maxGiantDeg=0 maxQuotDeg=0
+LUKSAUT CHH_cc(1-1)_22-2 |Aut(G)| = 12 (generators verified) | luks: 22 pieces, 1 types, |Q| = 12 (all generators lift), 3 iso tests, 0.004s
+LUKSAUT grid-2-5 n=25: cut 8 edges, 5 pieces, 2 isomorphism types 0.001s
+AUTPRUNE class=4 base=2 nodes=6 dead=0 leaves=3 gens=2 skipped=2080 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[2, 3] dead=[0, 0]
+GENAUT class=4 base=2 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 8
+GENAUT |Aut| = 8.00000 from 2 generators
+LUKSAUT grid-2-5   |Aut(rep)| per type = [1, 8]; |P| = 8 0.001s
+LUKSAUT grid-2-5   glue types: 1 distinct over 4 adjacent piece pairs
+AUTPRUNE class=4 base=3 nodes=10 dead=0 leaves=4 gens=3 skipped=2087 domDiscrete=true
+AUTPRUNE   per depth (1..3): nodes=[2, 3, 4] dead=[0, 0, 0]
+GENAUT class=4 base=3 explored leaves=4 generators=3
+GENAUT deterministic Schreier-Sims: 3 generators reduced to 3, |K| = 24
+GENAUT |Aut| = 24.0000 from 3 generators
+LUKSAUT grid-2-5   |Q| = 24; |A| = |Q| |P| 0.003s
+LUKSAUT grid-2-5     [0.003s] U = 12 points, |P^U| = 8
+LUKSAUT grid-2-5     [0.003s] refine: 5 -> 8 colours, |K| = 1
+LUKSAUT grid-2-5     [0.003s] |K| = 1 on U; lifting
+LUKSAUT grid-2-5 a generator of Q does not lift -> coset enumeration
+LUKSAUT grid-2-5     [0.003s] U = 12 points, |P^U| = 8
+LUKSAUT grid-2-5     [0.004s] refine: 5 -> 8 colours, |K| = 1
+LUKSAUT grid-2-5     [0.004s] |K| = 1 on U; lifting
+LUKSAUT grid-2-5 GIANTS giants=0 maxGiantDeg=0 maxQuotDeg=2
+LUKSAUT grid-2-5 |Aut(G)| = 8 (|Stab_P(E)| = 1, image in Q of order 8 of 24; 6 iso tests) calls=192 maxBranch=2 (0.005s)
+LUKSAUT grid-2-5 |Aut(G)| = 8 (generators verified) | luks: 5 pieces, 2 types, |Q| = 24, |image| = 8, 6 iso tests, 0.005s
+LUKSAUT grid-3-2 n=8: cut 12 edges, 8 pieces, 1 isomorphism types 0.0s
+LUKSAUT grid-3-2   |Aut(rep)| per type = [1]; |P| = 1 0.0s
+LUKSAUT grid-3-2   glue types: 1 distinct over 12 adjacent piece pairs
+AUTPRUNE class=8 base=3 nodes=10 dead=0 leaves=4 gens=3 skipped=2098 domDiscrete=true
+AUTPRUNE   per depth (1..3): nodes=[2, 3, 4] dead=[0, 0, 0]
+GENAUT class=8 base=3 explored leaves=4 generators=3
+GENAUT deterministic Schreier-Sims: 3 generators reduced to 3, |K| = 48
+GENAUT |Aut| = 48.0000 from 3 generators
+LUKSAUT grid-3-2   |Q| = 48; |A| = |Q| |P| 0.001s
+LUKSAUT grid-3-2     [0.001s] U = 8 points, |P^U| = 1
+LUKSAUT grid-3-2     [0.002s] |K| = 1 on U; lifting
+LUKSAUT grid-3-2 |Aut(G)| = 48 (|Stab_P(E)| = 1, every generator of Q lifts: image = Q of order 48; 4 iso tests) calls=0 maxBranch=0 (0.002s)
+LUKSAUT grid-3-2 GIANTS giants=0 maxGiantDeg=0 maxQuotDeg=0
+LUKSAUT grid-3-2 |Aut(G)| = 48 (generators verified) | luks: 8 pieces, 1 types, |Q| = 48 (all generators lift), 4 iso tests, 0.002s

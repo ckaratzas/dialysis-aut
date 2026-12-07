@@ -176,6 +176,12 @@ class TracesJni : CanonicalLabeler {
         return sizes[0] * Math.pow(10.0, sizes[1])
     }
 
+    /** log10 of [groupOrderFromGenerators], without overflowing a Double (|Sym(k)| for k > 170). */
+    fun groupOrderLog10FromGenerators(n: Int, generators: List<IntArray>): Double {
+        val sizes = nativeGroupOrder(n, generators.toTypedArray())
+        return Math.log10(sizes[0]) + sizes[1]
+    }
+
     private external fun nativeGroupOrder(n: Int, generators: Array<IntArray>): DoubleArray
 
     /**

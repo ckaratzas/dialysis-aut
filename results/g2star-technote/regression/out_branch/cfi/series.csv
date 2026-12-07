@@ -1,0 +1,3 @@
+family,instance,n_orig,m_orig,n,m,pi_classes,nonsingleton,class_sizes,T,excluded,unfaithful,not_group,non_subgroup,vars,eqs,aut_log2,traces_aut,agree,query,query_verdict,explicit_aut_ok,status,seconds,orbits,enumerated_auts,enumerated_all_verified,orbits_original,stop_detail,max_base,max_T,max_pair,dfs_nodes
+cfi,cfi-20,200,300,200,300,80,80,"{2=60, 4=20}",0,0,0,0,0,100,0,2048.0,,,0->1,ORBIT_MATES,true,EXACT,0.313,80,11,true,80,"",1,4,8,0
+cfi,cfi-22,220,330,220,330,88,88,"{2=66, 4=22}",0,0,0,0,0,110,0,4096.0,,,0->1,ORBIT_MATES,true,EXACT,0.142,88,12,true,88,"",1,4,8,0

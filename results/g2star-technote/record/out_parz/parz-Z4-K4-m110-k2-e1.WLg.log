@@ -1,0 +1,11 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.cl.TracesJni in an unnamed module (file:<repo>/build/g2parz/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+ASTAR parz-Z4-K4-m110-k2-e1 colour=uniform rule=paper3 d=50 roots=>50 clause1=no cellsAfterD=1484 roots=[12431,0,76,176,288,400,512,624,736,848,960,1072,1184,1296,1408,1520,1632,1744,1856,1968,2080,2192,2304,2416,2528,2640,2752,2864,2976,3088,3200,3312,3424,3536,3648,3760,3872,3984,4096,4208,4320,4432,4544,4656,4768,4880,4992,5104,5216,5328]
+STARAUT parz-Z4-K4-m110-k2-e1 n=12437: 1484 classes, largest 1984 0.036s
+STARAUT parz-Z4-K4-m110-k2-e1 CLASSONLY class 837 |C|=248 kdepth=0 deg=62 blocksize=4 log2K=125 log2prodKd=186 inducedEqKd=true split=false K=42535295865117307932921825928971026432 Kd=8 diag=false Kab=false unchecked VIOL(D_G*) REVISED
+STARAUT parz-Z4-K4-m110-k2-e1   class 837: |C| = 248, 560 traces, |S(C)| = 1338584623497931284843072830533206334723982626794145467121185842674668372958525749077233876148124903098705510400000000000000 26.842s
+STARAUT parz-Z4-K4-m110-k2-e1 CLASSONLY SUMMARY m1=50 giants=1 split=0 genuine=0 maxDeg=62 maxDegLooseNonSplit=62 origViol=1 revViol=1 (26.846s)
+STARAUT parz-Z4-K4-m110-k2-e1 FAILED: CLASSONLY SUMMARY m1=50 giants=1 split=0 genuine=0 maxDeg=62 maxDegLooseNonSplit=62 origViol=1 revViol=1 (26.846s) | Traces NaN agree=false (27.288s)

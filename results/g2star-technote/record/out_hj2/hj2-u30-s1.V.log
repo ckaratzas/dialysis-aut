@@ -1,0 +1,10 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.cl.TracesJni in an unnamed module (file:<repo>/build/g2parz/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+PIECETYPES hj2-u30-s1 all: round 1: 1 edge cuts, 1 vertex cuts typed, classes 18 -> 7425; round 2: 0 edge cuts, 435 vertex cuts typed, classes 7425 -> 7425;  (70.465s)
+PIECETYPES hj2-u30-s1 range 0-434: 435 classes, largest [1, 1, 1, 1, 1]
+ASTAR hj2-u30-s1 colour=uniform rule=paper3 d=53 roots=>53 clause1=no cellsAfterD=7937 roots=[465,2745,4865,6825,8625,10265,11745,13065,14225,15225,16065,16745,17265,17625,17825,467,511,551,591,631,671,711,751,791,831,871,911,951,991,1031,1071,1111,1151,1191,1231,1271,1311,1351,1391,1431,1471,1511,1551,1591,1631,1671,1711,1751,1791,1831,1871,1911,1951]
+STARAUT hj2-u30-s1 n=17865: 7937 classes, largest 4 0.016s
+STARAUT hj2-u30-s1 FAILED: exception: ArrayIndexOutOfBoundsException Index -1 out of bounds for length 17865 | Traces NaN agree=false (71.547s)

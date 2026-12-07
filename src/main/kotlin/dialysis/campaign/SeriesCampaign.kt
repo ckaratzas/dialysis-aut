@@ -187,10 +187,100 @@ open class SeriesCampaign : SeriesSolver() {
             val name = File(path).name
             val g = GraphIO.loadDimacs(File(path).toPath())
             val t0 = System.currentTimeMillis()
-            val (aut, detail) = try { luksStarAutOf(g, LongArray(g.n) { 0x1234567L }, deadline) { println("STARAUT $name $it") } }
+            // STAR_SEED_ROOTS=v1,v2,... (0-based, 2026-11-17, Question G2* chain-first check): individualise these roots in the
+            // seed, so the route computes the pointwise stabiliser Aut(G)_(roots) = the node A* hands over after them
+            val seed = LongArray(g.n) { 0x1234567L }
+            // STAR_COLOUR=pi (2026-11-21, Question G2* rerun with Pi): start from paper 4's Pi = initialPhase on G (not sd G),
+            // class index in canonical colour order. STAR_ASTAR_ROOTS=1: compute A*'s chain phase here, from that colouring
+            // (1-WL after each root, root = first vertex of the smallest non-singleton class, at most d = floor(L^1.5) roots,
+            // the rule of scripts/xeon/g2star/astar_roots.py); discrete within d = clause 1 of (D_G*), no Luks step.
+            val piMode = System.getenv("STAR_COLOUR") == "pi"
+            if (piMode) {
+                val tp = System.currentTimeMillis()
+                val pi = piProjected(g)
+                val keys = pi.map { it.serialize() }; val order = keys.toSortedSet().withIndex().associate { (i, k) -> k to i }
+                for (v in 0 until g.n) seed[v] = 1L + order[keys[v]]!!
+                println("STARPI $name n=${g.n} Pi classes=${order.size} (${(System.currentTimeMillis() - tp) / 1000.0}s)")
+            }
+            // STAR_PIECE_TYPES=1 (2026-11-23, route 3 against Johnson windows): gadgets as whole units. Invariant cut of the
+            // start colouring -> pieces; isomorphism type of every piece (pieceIso, colours = the start colouring, so the
+            // attachment vertices are marked); recolour every vertex by (colour, type of its piece); A* then starts from the
+            // 1-WL refinement of that. Sound: Aut(G, seed) maps pieces to isomorphic pieces, so the new colouring is invariant.
+            // STAR_SERIES_ORBITS=1 (2026-11-23, robust route 3): the series (parity) solver on the whole coloured graph; if it
+            // returns EXACT, recolour by the orbits of Aut(G, seed) (then every class is an orbit: no loose giant can remain)
+            if (System.getenv("STAR_SERIES_ORBITS") == "1") {
+                val tq = System.currentTimeMillis()
+                val ref = hashWlRounds(g, seed, hashWlStableRound(g, seed, g.n + 2))
+                val res = parityAutFull(g, Array(g.n) { Content.Num(ref[it]) as Content }, deadlineMs = deadline)
+                val gens = res.generators
+                if (res.status == "EXACT" && gens != null) {
+                    val orb = dialysis.group.Perms.orbits(g.n, gens)
+                    for (v in 0 until g.n) seed[v] = mix64(seed[v] * 1_000_003L + orb[v])
+                    val nOrb = (0 until g.n).map { orb[it] }.toHashSet().size
+                    println("SERIESORBITS $name EXACT ${gens.size} generators, $nOrb orbits (${(System.currentTimeMillis() - tq) / 1000.0}s)")
+                    System.getenv("STAR_REPORT_RANGE")?.split("-")?.let { (a, b) -> val sizes = (a.toInt()..b.toInt()).groupBy { orb[it] }.values.map { it.size }.sortedDescending()
+                        println("SERIESORBITS $name range $a-$b: ${sizes.size} orbits, largest ${sizes.take(5)}") }
+                } else println("SERIESORBITS $name ${res.status} ${res.stopDetail} (${(System.currentTimeMillis() - tq) / 1000.0}s)")
+            }
+            if (System.getenv("STAR_PIECE_TYPES") == "all") {
+                val tq = System.currentTimeMillis()
+                val (newSeed, info) = pieceTypeColouringAll(g, seed); for (v in 0 until g.n) seed[v] = newSeed[v]
+                println("PIECETYPES $name all: $info (${(System.currentTimeMillis() - tq) / 1000.0}s)")
+                // connector report (attack instances): class sizes among the given vertex range
+                System.getenv("STAR_REPORT_RANGE")?.split("-")?.let { (a, b) -> val ids = (a.toInt()..b.toInt())
+                    val sizes = ids.groupBy { seed[it] }.values.map { it.size }.sortedDescending()
+                    println("PIECETYPES $name range $a-$b: ${sizes.size} classes, largest ${sizes.take(5)}") }
+            }
+            if (System.getenv("STAR_PIECE_TYPES") == "1") {
+                val tq = System.currentTimeMillis()
+                val r = pieceTypeColouring(g, seed)
+                if (r == null) println("PIECETYPES $name no invariant cut")
+                else { val (newSeed, info) = r; for (v in 0 until g.n) seed[v] = newSeed[v]
+                    println("PIECETYPES $name $info (${(System.currentTimeMillis() - tq) / 1000.0}s)") }
+            }
+            var seedRoots: List<Int> = System.getenv("STAR_SEED_ROOTS")?.split(",")?.filter { it.isNotBlank() }?.map { it.trim().toInt() } ?: emptyList()
+            if (System.getenv("STAR_ASTAR_ROOTS") == "1") {
+                val d = Math.floor(Math.pow(Math.log(g.n.toDouble()) / Math.log(2.0), 1.5)).toInt()
+                var cells = colorRefine1WL(g, Array(g.n) { Content.Num(seed[it]) as Content }).cells
+                // STAR_ASTAR_RULE=paper3: the chain's default rule (dialysis.chain.nextRoot): smallest non-singleton class inside
+                // the largest remainder part of the decomposition from the last root (largest class when the last decomposition
+                // had no remainder), exactly as ChainEngine's loop without SC_ROOT / plane modes. Default: smallest class of G.
+                // paper3text (2026-11-21): paper 3's fallback sentence read literally -- if the piece has no non-singleton class,
+                // the SMALLEST class of G, even right after a decomposition with no remainder (ChainEngine takes the largest then)
+                val textFallback = System.getenv("STAR_ASTAR_RULE") == "paper3text"
+                val paper3Rule = System.getenv("STAR_ASTAR_RULE") == "paper3" || textFallback
+                var part = IntArray(g.n) { it }; var generalPos = false
+                val roots = ArrayList<Int>(); var cellsAtD = cells.size
+                while (cells.size < g.n && roots.size < d + 1) {
+                    val cid = IntArray(g.n); for ((i, c) in cells.withIndex()) for (v in c) cid[v] = i
+                    val r = if (paper3Rule) dialysis.chain.nextRoot(g, LongArray(g.n) { cid[it].toLong() }, part,
+                                generalPos && !(textFallback && part.none { v -> cells[cid[v]].size > 1 }))!!
+                            else cells.filter { it.size > 1 }.minWith(compareBy<IntArray>({ it.size }, { it.min() })).min()
+                    roots.add(r)
+                    if (paper3Rule) {
+                        val (sub, _) = g.induced(part); val local = part.indexOf(r)
+                        val dec = dialysis.decomposition.dialysisPerSpec(sub, if (local >= 0) local else 0)
+                        generalPos = dec.remainderComps.isEmpty()
+                        part = dec.remainderComps.maxByOrNull { it.size }?.let { cc -> IntArray(cc.size) { part[cc[it]] } } ?: part
+                    }
+                    cells = colorRefine1WL(g, Array(g.n) { Content.Num(2L * cid[it] + if (it == r) 1 else 0) as Content }).cells
+                    if (roots.size <= d) cellsAtD = cells.size
+                }
+                val disc = cells.size == g.n && roots.size <= d
+                println("ASTAR $name colour=${if (piMode) "pi" else "uniform"} rule=${if (textFallback) "paper3text" else if (paper3Rule) "paper3" else "smallest"} d=$d roots=${if (disc) roots.size.toString() else ">$d"} clause1=${if (disc) "yes" else "no"} cellsAfterD=$cellsAtD roots=[${roots.take(d).joinToString(",")}]")
+                if (disc) { println("STARAUT $name clause 1 holds (discrete after ${roots.size} <= $d roots): no Luks step"); continue }
+                seedRoots = roots.take(d)
+            }
+            seedRoots.forEachIndexed { i, v -> seed[v] = 0x7000000L + i }
+            val (aut, detail) = try { luksStarAutOf(g, seed, deadline) { println("STARAUT $name $it") } }
                 catch (e: Exception) { null to "exception: ${e.javaClass.simpleName} ${e.message}" }
             val secs = (System.currentTimeMillis() - t0) / 1000.0
             if (aut != null) for (h in aut.generators) check((0 until g.n).all { u -> g.adj[u].all { x -> java.util.Arrays.binarySearch(g.adj[h[u]], h[x]) >= 0 } }) { "star: a generator is not an automorphism" }
+            // (2026-11-26) STAR_DUMP_GENS=dir: the generators (one line of 0-based images each), the roots and the order, for an
+            // independent check (automorphism, roots fixed, order of the generated group) when Traces does not finish
+            System.getenv("STAR_DUMP_GENS")?.let { dir -> if (aut != null) java.io.File(dir, "$name.gens").printWriter().use { w ->
+                w.println("n ${g.n} order ${aut.order} roots ${seedRoots.joinToString(",")}")
+                for (h in aut.generators) w.println(h.joinToString(" ")) } }
             val tr = if (System.getenv("STAR_TRACES") == "0") Double.NaN else traces.stats(g, listOf(IntArray(g.n) { it })).autOrder
             val agree = aut != null && Math.abs(aut.order.toDouble() / tr - 1.0) < 1e-6
             println("STARAUT $name ${if (aut == null) "FAILED: $detail" else "|Aut| = ${aut.order} | $detail"} | Traces ${"%.6g".format(tr)} agree=$agree (${secs}s)")

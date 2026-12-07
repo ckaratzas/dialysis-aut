@@ -1,0 +1,14 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.cl.TracesJni in an unnamed module (file:<repo>/build/g2parz/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+ASTAR hj-u300-s1-k4 colour=uniform rule=paper3 d=94 roots=>94 clause1=no cellsAfterD=50160 roots=[0,597,1190,1779,2364,2945,3522,4095,4664,5229,5790,6347,6900,7449,7994,8535,9072,9605,10134,10659,11180,11697,12210,12719,13224,13725,14222,14715,15204,15689,16170,16647,17120,17589,18054,18515,18972,19425,19874,20319,20760,21197,21630,22059,22484,22905,23322,23735,24144,24549,24950,25347,25740,26129,26514,26895,27272,27645,28014,28379,28740,29097,29450,29799,30144,30485,30822,31155,31484,31809,32130,32447,32760,33069,33374,33675,33972,34265,34554,34839,35120,35397,35670,35939,36204,36465,36722,36975,37224,37469,37710,37947,38180,38409]
+STARAUT hj-u300-s1-k4 n=1838850: 50160 classes, largest 49728 1.313s
+STARAUT hj-u300-s1-k4   class 27450: STAR_TARGET_ORDER=auto nauty log10=182.29545864632686 candidate=2^a*u! found
+STARAUT hj-u300-s1-k4   class 27450: STAR_TARGET_ORDER log10 target=182.29545864632686 nauty=182.29545864632686 (2 generators) 61.782s
+STARAUT hj-u300-s1-k4   class 27450: randomised BSGS reached the target 62.966s
+STARAUT hj-u300-s1-k4 CLASSONLY class 27450 |C|=6216 kdepth=0 deg=112 blocksize=J2 log2K=0 log2prodKd=0 inducedEqKd=false split=false K=1 Kd=1 diag=false Kab=true cameron=true windowDeg=6216 unchecked VIOL(D_G*) REVISED
+STARAUT hj-u300-s1-k4   class 27450: |C| = 6216, 16744 traces, |S(C)| = 197450685722107402353682037275992488341277868034975337796656295094902858969771811440894224355027779366597957338237853638272334919686385621811850780464277094400000000000000000000000000 63.09s
+STARAUT hj-u300-s1-k4 CLASSONLY SUMMARY m1=94 giants=1 split=0 genuine=0 maxDeg=112 maxDegLooseNonSplit=112 origViol=1 revViol=1 (63.097s)
+STARAUT hj-u300-s1-k4 FAILED: CLASSONLY SUMMARY m1=94 giants=1 split=0 genuine=0 maxDeg=112 maxDegLooseNonSplit=112 origViol=1 revViol=1 (63.097s) | Traces NaN agree=false (396.459s)

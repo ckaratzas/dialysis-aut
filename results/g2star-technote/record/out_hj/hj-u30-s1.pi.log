@@ -1,0 +1,9 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.cl.TracesJni in an unnamed module (file:<repo>/build/g2parz/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+STARPI hj-u30-s1 n=3915 Pi classes=1740 (7.079s)
+ASTAR hj-u30-s1 colour=pi rule=paper3 d=41 roots=>41 clause1=no cellsAfterD=1895 roots=[435,891,1315,1707,2067,2395,2691,2955,3187,3387,3555,3691,3795,3867,3907,3909,445,453,461,469,477,485,493,501,509,517,525,533,541,549,557,565,573,581,589,597,605,613,621,629,637]
+STARAUT hj-u30-s1 n=3915: 1895 classes, largest 4 0.016s
+STARAUT hj-u30-s1 FAILED: exception: ArrayIndexOutOfBoundsException Index -1 out of bounds for length 3915 | Traces NaN agree=false (7.415s)

@@ -132,6 +132,57 @@ open class SeriesSolver {
             true, true, false, true, res, {}, t0, { "" }, false)
     }
 
+    /** [parityAutFull] for a small piece or component (star route, piece types), 2026-11-25 (ATTACK_R, S3 gadget pieces):
+     *  when the candidate listing hits its cap (STOP_TOO_MANY_CANDIDATES / STOP_CANDIDATE_NODES) or the candidate sets are not groups (STOP_NOT_A_GROUP) the piece is handed to
+     *  [irAutomorphisms] -- our exhaustive individualise-and-refine search; every generator is checked as an automorphism
+     *  preserving the colouring, and |Aut| is the product of the basic orbit lengths. COMPONENT_IR=0 restores the old stop. */
+    internal fun pieceAut(g: Graph, baseline: Array<Content>, deadlineMs: Long): ParityResult {
+        val res = parityAutFull(g, baseline, deadlineMs = deadlineMs)
+        if (res.status == "EXACT" && res.generators != null) return res
+        if (!dialysis.util.Flags.on("COMPONENT_IR") || (res.status != "STOP_TOO_MANY_CANDIDATES" && res.status != "STOP_CANDIDATE_NODES" && !res.status.startsWith("STOP_NOT_A_GROUP"))) return res
+        val ir = ParityResult(); val t0 = System.currentTimeMillis()
+        return try { irAutomorphisms(g, baseline, ir, null, null, if (deadlineMs == Long.MAX_VALUE) Long.MAX_VALUE else t0 + deadlineMs, say = {})
+                         .also { it.stopDetail = "piece IR after [${res.status}]"; println("PIECEIR n=${g.n} after=${res.status} |Aut|=${it.autStr} gens=${it.generators?.size} ${(System.currentTimeMillis() - t0) / 1000.0}s") } }
+               catch (e: StopReason) { println("PIECEIR n=${g.n} after=${res.status} FAILED ${e.status} ${(System.currentTimeMillis() - t0) / 1000.0}s"); res.stopDetail = "${res.stopDetail}; piece IR: ${e.detail}"; res }
+    }
+
+    /** Coloured isomorphism (g, A) -> (g, B) by exhaustive individualise-and-refine (2026-11-25, ATTACK_R: symbolic-giant
+     *  queries on non-abelian blocks): phi with B[phi(v)] = A[v], checked as an automorphism of g; null if none exists.
+     *  The base is built on the A side as in [irAutomorphisms]; on the B side every tuple whose refined colour multiset
+     *  matches at each depth is tried, so "null" is exact. StopReason on budget/deadline (deadline absolute). */
+    internal fun irIso(g: Graph, A: Array<Content>, B: Array<Content>, deadline: Long, maxBaseLen: Int = 600, searchBudget: Int = 200_000): IntArray? {
+        val sa = LongArray(g.n) { sha64(A[it].serialize()) }; val sb = LongArray(g.n) { sha64(B[it].serialize()) }
+        fun seedFor(s0: LongArray, tuple: List<Int>) = s0.copyOf().also { x -> tuple.forEachIndexed { i, v -> x[v] = mix64(x[v] xor (0x5EED0000L + i)) } }
+        val base = mutableListOf<Int>(); val prefT = mutableListOf<Int>(); val prefCol = mutableListOf<LongArray>()
+        while (true) {
+            if (System.currentTimeMillis() > deadline) throw StopReason("STOP_TIME", "irIso: time budget exceeded while building the base")
+            val sd = seedFor(sa, base); val t = hashWlStableRound(g, sd, g.n + 2); val col = hashWlRounds(g, sd, t)
+            prefT.add(t); prefCol.add(col)
+            val cells = (0 until g.n).groupBy { col[it] }.values.filter { it.size > 1 }
+            if (cells.isEmpty()) break
+            if (base.size >= maxBaseLen) throw StopReason("STOP_BASE_TOO_LONG", "irIso: base longer than $maxBaseLen")
+            base.add(cells.minWith(compareBy({ it.size }, { it.min() })).min())
+        }
+        val lenB = base.size; val sortedPref = prefCol.map { it.copyOf().also { a -> a.sort() } }
+        var nodes = 0
+        fun search(tuple: MutableList<Int>): IntArray? {
+            if (++nodes > searchBudget) throw StopReason("STOP_SEARCH_BUDGET", "irIso: more than $searchBudget refinement nodes")
+            if (System.currentTimeMillis() > deadline) throw StopReason("STOP_TIME", "irIso: time budget exceeded in the search")
+            val j = tuple.size; val col = hashWlRounds(g, seedFor(sb, tuple), prefT[j])
+            if (!col.copyOf().also { it.sort() }.contentEquals(sortedPref[j])) return null
+            if (j == lenB) {
+                val where = HashMap<Long, Int>(g.n * 2).apply { col.forEachIndexed { v, x -> put(x, v) } }
+                val phi = IntArray(g.n) { v -> where.getValue(prefCol[lenB][v]) }
+                val ok = (0 until g.n).all { u -> B[phi[u]] == A[u] && g.adj[u].all { x -> java.util.Arrays.binarySearch(g.adj[phi[u]], phi[x]) >= 0 } }
+                return if (ok) phi else null
+            }
+            val want = prefCol[j][base[j]]
+            for (u in 0 until g.n) if (col[u] == want && u !in tuple) { tuple.add(u); val r = search(tuple); tuple.removeAt(tuple.size - 1); if (r != null) return r }
+            return null
+        }
+        return search(mutableListOf())
+    }
+
     /** Invariant mode (set only inside [parityAutOf]): classes in canonical colour order, candidate sets from
      *  [candidateRestrictionsInvariant], no orbit query -- so EXACT vs STOP (and which STOP) depends only on the
      *  coloured graph up to isomorphism, never on vertex numbering. */
@@ -359,10 +410,20 @@ open class SeriesSolver {
             // Hence Aut(G, baseline) = K = <verified leaf automorphisms>; |K| by nauty's schreier.c. Plain stage-1 solves only.
             if (System.getenv("SERIES_GENAUT") == "1" && lastGenAutOk && twistImage == null && twistSupplier == null && !invariantStops) {
                 val kGens = sharedAutGens.toList()
-                // |K| by nauty's own Schreier-Sims (schreier.c via TracesJni.groupOrderFromGenerators), on the restriction to
-                // this class: faithful, because the base (inside the class) fixes all of V; far less native memory than on V
-                val onC = kGens.map { h -> IntArray(c.size) { j -> posIn[h[c[j]]] } }
-                val order = if (kGens.isEmpty()) 1.0 else traces.groupOrderFromGenerators(c.size, onC)
+                // |K| on the restriction to this class (faithful: the base, inside the class, fixes all of V).
+                // Default since 2026-12-07: deterministic, by PermGroup's Schreier-Sims after reducing the generator list by
+                // membership sifting (at most log2|K| kept). SERIES_GENAUT_DET=0 restores the releases' nauty schreier.c
+                // (TracesJni.groupOrderFromGenerators): randomised and one-sided; with many generators its random elements can be
+                // far from uniform (on cfiJ6_3, 16,755 generators, class 360, it returned 1.70e24 instead of 3.40e24 in one run,
+                // the correct value in another).
+                val genautDet = System.getenv("SERIES_GENAUT_DET") != "0"
+                val onC = kGens.map { h -> IntArray(c.size) { j -> posIn[h[c[j]]] } }.let { l -> if (genautDet) l.filter { !Perms.isId(it) } else l }
+                val order = if (genautDet) {
+                    val reduced = PermGroup.reduceGenerators(c.size, onC)
+                    val ordBig = PermGroup.of(c.size, reduced).order
+                    println("GENAUT deterministic Schreier-Sims: ${onC.size} generators reduced to ${reduced.size}, |K| = $ordBig")
+                    ordBig.toDouble()
+                } else if (kGens.isEmpty()) 1.0 else traces.groupOrderFromGenerators(c.size, onC)
                 res.autOrder = order; res.autStr = "%.6g".format(order); res.generators = kGens
                 res.stopDetail = "generator shortcut: Aut = <${kGens.size} verified automorphisms>, leaves of a class of size ${c.size} discrete on V (base ${lastBaseLen})"
                 say("[${el()}] ${res.stopDetail}; |Aut| = ${res.autStr}"); println("GENAUT |Aut| = ${res.autStr} from ${kGens.size} generators")
@@ -450,6 +511,9 @@ open class SeriesSolver {
         twistImage?.let { imgCol ->
             val imgKey = Array(g.n) { imgCol[it].serialize() }; val domKey = Array(g.n) { baseline[it].serialize() }
             val imgByKey = (0 until g.n).groupBy { imgKey[it] }
+            // 2026-11-23 (playbook S2c crash "Key ... is missing in the map"): different colour multisets -> no colour-
+            // preserving map exists; answer "not isomorphic" as the empty cross-candidate case below does
+            if (imgKey.sorted() != domKey.sorted()) { res.autOrder = 0.0; res.stopDetail = "colour multisets differ"; res.status = "EXACT"; res.seconds = (System.currentTimeMillis() - t0) / 1000.0; return res }
             val seedImgBase = LongArray(g.n) { sha64(imgKey[it]) }
             val seedImg = { tuple: List<Int> -> seedImgBase.copyOf().also { s0 -> tuple.forEachIndexed { i, v -> s0[v] = mix64(s0[v] xor (0x5EED0000L + i)) } } }
             for (v in 0 until g.n) if (classOf[v] < 0) xi[v] = imgByKey.getValue(domKey[v]).single()
@@ -1099,6 +1163,7 @@ open class SeriesSolver {
                 res.explicitAutOk = sigma[a] == b && isAut(sigma)
             }
         }
+        res.generators = gens.toList()
         res.status = "EXACT_IR"
         return res
     }

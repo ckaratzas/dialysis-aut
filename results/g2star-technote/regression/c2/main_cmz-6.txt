@@ -1,0 +1,11 @@
+== cmz-6 n=144
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=8 mu=24 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=384 maxBase=6 groupWork=339412200 (1.0s)
+   depth 1: roots=[0] refinedClasses=54 mu=4 singletons=8 ours=EXACT |Aut(H)|=4096.0 maxT=8 maxBase=2 groupWork=1972296 (0.3s)
+   orbit of r0=0: 12 of 12 candidates, 2 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 14; two-sided queries in total: 2
+   DEAD heights {} per level [r0={}]
+   REL calls=0 cpuSec=0.0
+   BITS n=144 deadMax=0 deadNodes=0 groupWorkK=1972296 maxQueryWork=2516910 b2Abandons=0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 peelFree=0 L=7.170 k=1 class=3.58 series=3.00 seriesAll=8.58 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=6.58 perL=0.918 perL2=0.128 nonOrbit=0.00 decided=0.00 orbits=[12] decidedNeg=[0] maxCandNodes=[1] classes=[12]
+   INVOCATIONS 1
+   |Aut| = 49152.0  ours 2.389s

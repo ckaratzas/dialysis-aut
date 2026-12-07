@@ -1,0 +1,3 @@
+family,instance,n_orig,m_orig,n,m,pi_classes,nonsingleton,class_sizes,T,excluded,unfaithful,not_group,non_subgroup,vars,eqs,aut_log2,traces_aut,agree,query,query_verdict,explicit_aut_ok,status,seconds,orbits,enumerated_auts,enumerated_all_verified,orbits_original,stop_detail,max_base,max_T,max_pair,dfs_nodes
+latin,latin-2,4,6,4,6,1,1,"{4=1}",0,0,0,0,0,4,0,24.0,,,0->1,ORBIT_MATES,true,EXACT,0.093,1,4,true,1,"",3,24,24,6
+latin,latin-3,9,27,9,27,1,1,"{9=1}",0,0,0,0,0,8,0,1296.0,,,0->1,ORBIT_MATES,true,EXACT,0.09,1,8,true,1,"",6,1296,1296,20

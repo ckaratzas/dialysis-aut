@@ -1,0 +1,4 @@
+inst/hj2-u300-s1: kept 60546 vertices, 142416 edges
+k=3: 15/20 test sets non-full
+k=4: 19/20 test sets non-full
+t* = 3; control (symmetric data, k=6): full = True

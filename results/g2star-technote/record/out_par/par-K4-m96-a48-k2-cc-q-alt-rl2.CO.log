@@ -1,0 +1,12 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.cl.TracesJni in an unnamed module (file:<repo>/build/g2par/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+STARPI par-K4-m96-a48-k2-cc-q-alt-rl2 n=3943 Pi classes=14 (3.439s)
+ASTAR par-K4-m96-a48-k2-cc-q-alt-rl2 colour=pi rule=paper3 d=41 roots=>41 clause1=no cellsAfterD=1146 roots=[231,1,1360,3,5,15,19,20,21,33,39,43,48,55,58,59,67,71,72,73,74,84,91,94,96,111,122,125,135,136,151,157,159,171,172,177,188,189,197,202,203]
+STARAUT par-K4-m96-a48-k2-cc-q-alt-rl2 n=3943: 1146 classes, largest 456 0.023s
+STARAUT par-K4-m96-a48-k2-cc-q-alt-rl2 CLASSONLY class 991 |C|=114 kdepth=0 deg=57 blocksize=2 log2K=1 log2prodKd=57 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true unchecked VIOL(D_G*) covered
+STARAUT par-K4-m96-a48-k2-cc-q-alt-rl2   class 991: |C| = 114, 287 traces, |S(C)| = 81053839009754433511361203810864644269960769592453204290368962560000000000000 1.468s
+STARAUT par-K4-m96-a48-k2-cc-q-alt-rl2 CLASSONLY SUMMARY m1=41 giants=1 split=0 genuine=0 maxDeg=57 maxDegLooseNonSplit=57 origViol=1 revViol=0 (1.47s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt-rl2 FAILED: CLASSONLY SUMMARY m1=41 giants=1 split=0 genuine=0 maxDeg=57 maxDegLooseNonSplit=57 origViol=1 revViol=0 (1.47s) | Traces NaN agree=false (5.195s)

@@ -1,0 +1,8 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.cl.TracesJni in an unnamed module (file:<repo>/build/g2parz/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+ASTAR pcon-K4-m200 colour=uniform rule=paper3 d=56 roots=>56 clause1=no cellsAfterD=2176 roots=[0,42,68,8397,8790,9179,9564,9945,10322,10695,11064,11429,11790,12147,12500,12849,13194,13535,13872,14205,14534,14859,15180,15497,15810,16119,16424,16725,17022,17315,17604,17889,18170,18447,18720,18989,19254,19515,19772,20025,20274,20519,20760,20997,21230,21459,21684,21905,22122,22335,22544,22749,22950,23147,23340,23529]
+STARAUT pcon-K4-m200 n=27900: 2176 classes, largest 4186 0.045s
+STARAUT pcon-K4-m200 FAILED: exception: ArrayIndexOutOfBoundsException Index -1 out of bounds for length 27900 | Traces NaN agree=false (0.79s)

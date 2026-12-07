@@ -1,0 +1,11 @@
+== sts-9 n=12
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=12 singletons=0 ours=STOP_TOO_MANY_CANDIDATES |Aut(H)|=null maxT=0 maxBase=0 groupWork=9423840 (0.2s)
+   depth 1: roots=[0] refinedClasses=3 mu=9 singletons=1 ours=EXACT |Aut(H)|=2592.0 maxT=1296 maxBase=6 groupWork=18626118 (0.3s)
+   orbit of r0=0: 12 of 12 candidates, 1 two-sided queries, 0 ruled out by fingerprint
+   generators known at the end: 10; two-sided queries in total: 1
+   DEAD heights {} per level [r0={}]
+   REL calls=0 cpuSec=0.0
+   BITS n=12 deadMax=0 deadNodes=0 groupWorkK=18626118 maxQueryWork=3410056 b2Abandons=0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 peelFree=0 L=3.585 k=1 class=3.58 series=10.34 seriesAll=10.34 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=13.92 perL=3.884 perL2=1.083 nonOrbit=0.00 decided=0.00 orbits=[12] decidedNeg=[0] maxCandNodes=[1] classes=[12]
+   INVOCATIONS 1
+   |Aut| = 31104.0  ours 1.011s

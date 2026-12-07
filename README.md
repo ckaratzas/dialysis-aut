@@ -16,6 +16,11 @@ and the third and final paper of the series (see [Third paper: the budgeted chai
 > polynomial-time condition, and measurements*, preprint, Zenodo, 2026.
 > [doi:10.5281/zenodo.23942798](https://doi.org/10.5281/zenodo.23942798)
 
+and the technical note on Question G2\* of the second paper (see [Technical note on Question G2*](#technical-note-on-question-g2-attack-instances-census-and-local-tests))
+
+> C. I. Karatzas, *Question G2\* is false: constructions, what they show, and a question that survives them*, technical
+> note, Zenodo, 2026. [doi:10.5281/zenodo.24938085](https://doi.org/10.5281/zenodo.24938085)
+
 The method computes the automorphism group of a graph exactly, with a verified generating set:
 
 1. **Refinement-derived permutation groups.** Inside each class of an invariant colouring, individualisation and
@@ -162,7 +167,7 @@ What the extension adds:
 2. **Luks' string / edge-set isomorphism** (`dialysis/group/LuksIso.kt`): intransitive and transitive steps, branching
    over a block stabiliser for large primitive quotients, window restriction, a cache of the window restriction and lazy
    lifts (generators plus exact order), and counters of the giant primitive quotients met.
-3. **(D) route** (`DecompositionCanonicalFormsTest.luksAutOf`): an Aut-invariant edge class (1-WL colour pair) whose
+3. **(D) route** (`luks/LuksRoutes.kt`, `luksAutOf`): an Aut-invariant edge class (1-WL colour pair) whose
    removal splits a component cuts the graph into pieces; pieces are typed up to isomorphism, one representative per type
    is solved, the quotient of piece permutations is solved, and Luks matches the cut edges inside the product of the
    piece groups (generator-lift shortcut, exact coset pruning, glue types; at the coset-test cap the route answers
@@ -205,27 +210,29 @@ Copy-paste examples with their expected output are in *Worked examples* below. A
 `scripts/safe_java_test.sh UNIT HEAP_MB CLASS METHOD LOG`, which starts one JVM with `-Xmx HEAP_MB` inside a systemd
 scope capped at HEAP+450 MB, watches anonymous memory and the system's free memory, and refuses to start if not enough
 memory is free (keep the heap well below what is free). For the large A5 instances use the serial collector
-(`JAVA_TOOL_OPTIONS=-XX:+UseSerialGC`).
+(`JAVA_TOOL_OPTIONS=-XX:+UseSerialGC`). Class names from before the November 2026 restructuring
+(`dialysis.experimental.DecompositionCanonicalFormsTest`, `...TracesOracle`, `...MuzychukRouteTest`, as in the papers and
+older scripts) still work: the jar maps them to the current classes (`src/main/java/Paper3Main.java`).
 
 ```
 scripts/run_gradle.sh paperJar
 # (D) route on a list of instances, with the Traces oracle on the same graphs:
 INSTANCES_FILE=list.txt LUKS_TRACES=1 SERIES_AUTPRUNE=1 SERIES_DERIVE=1 SERIES_GENAUT=1 \
-    scripts/safe_java_test.sh d1 1000 dialysis.experimental.DecompositionCanonicalFormsTest luksFullAut d1.log
+    scripts/safe_java_test.sh d1 1000 dialysis.campaign.SeriesCampaign luksFullAut d1.log
 # the same with recursion inside the pieces (needed for the SRG-block graphs):
 LUKS_RECURSE=1 INSTANCES_FILE=list.txt ... luksFullAut ...
 # star route (forced even when a class holds the majority):
 STAR_IGNORE_MAJORITY=1 INSTANCES_FILE=list.txt ... luksStarAut ...
 # one instance through the series solver with PI and the IR fallback:
 ONE_PATH=graph.dimacs ONE_DEADLINE_S=1200 scripts/safe_java_test.sh s1 1000 \
-    dialysis.experimental.DecompositionCanonicalFormsTest seriesOne s1.log
+    dialysis.campaign.SeriesCampaign seriesOne s1.log
 ```
 
-| driver (`DecompositionCanonicalFormsTest.`) | what | output lines |
+| driver (`SeriesCampaign.` unless named) | what | output lines |
 |---|---|---|
 | `luksFullAut` | (D) route on every file of `INSTANCES_FILE`; generators verified | `LUKSAUT <name> \|Aut(G)\| = ... (generators verified)`, `GIANTS ...` |
 | `luksStarAut` | star route on every file of `INSTANCES_FILE` | `STARAUT <name> \|Aut\| = ... Traces ... agree=...` |
-| `MuzychukRouteTest.muzFullAut` | affine-fibre route on every file of `INSTANCES_FILE` (`MUZ_DEADLINE_S`, `MUZ_TRACES=1` for the oracle) | `MUZ <name> \|Aut(G)\| = ... (generators verified)` |
+| `MuzychukCampaign.muzFullAut` | affine-fibre route on every file of `INSTANCES_FILE` (`MUZ_DEADLINE_S`, `MUZ_TRACES=1` for the oracle) | `MUZ <name> \|Aut(G)\| = ... (generators verified)` |
 | `luksAblation` | Luks routes with the first k greedy roots individualised (`ABL_FILE` from `scripts/paper4/export_roots.py`) | `ABL <name> k=...` |
 | `seriesOne` | series solver on one instance (`ONE_PATH`) | `ONE <path> -> <status> \|Aut\|=...` |
 
@@ -288,7 +295,7 @@ This writes `$HOME/aut-work/gcfi-S3-rc12-1` and `$HOME/aut-work/gcfi-S3-rc12-1-t
 SERIES_TCPRUNE=1 SERIES_ADMIT_V=1 SERIES_TCGROUP=1 SERIES_AUTPRUNE=1 SERIES_GENAUT=1 \
 SERIES_LUKS=1 SERIES_LUKS_PLAIN=1 LUKS_PIECE_S=600 LUKS_GLUE_MAX_TESTS=2000 \
 ONE_PATH=$HOME/aut-work/gcfi-S3-rc12-1 ONE_DEADLINE_S=150 ONE_USE_PI=1 IR_FALLBACK=0 ONE_MAX_BASE=24 ONE_MAX_CAND=2000000 \
-scripts/safe_java_test.sh ex1 1000 dialysis.experimental.DecompositionCanonicalFormsTest seriesOne $HOME/aut-work/ex1.log
+scripts/safe_java_test.sh ex1 1000 dialysis.campaign.SeriesCampaign seriesOne $HOME/aut-work/ex1.log
 ```
 
 What the settings mean:
@@ -322,7 +329,7 @@ memory falls below 500 MB. `EXIT 90` means the job needed more than its heap.
 ```
 ls $HOME/aut-work/gcfi-* > $HOME/aut-work/list.txt
 INSTANCES_FILE=$HOME/aut-work/list.txt SERIES_AUTPRUNE=1 SERIES_TCGROUP=1 SERIES_GENAUT=1 LUKS_PIECE_S=600 \
-scripts/safe_java_test.sh ex2 1000 dialysis.experimental.DecompositionCanonicalFormsTest luksFullAut $HOME/aut-work/ex2.log
+scripts/safe_java_test.sh ex2 1000 dialysis.campaign.SeriesCampaign luksFullAut $HOME/aut-work/ex2.log
 grep "|Aut(G)|\|GIANTS" $HOME/aut-work/ex2.log
 ```
 
@@ -343,7 +350,7 @@ ours.
 
 ```
 TR_FILE=$HOME/aut-work/gcfi-S3-rc12-1 TR_COLOUR=none OUT=$HOME/aut-work/traces.csv \
-scripts/safe_java_test.sh ex3 1000 dialysis.experimental.TracesOracle tracesOne $HOME/aut-work/ex3.log
+scripts/safe_java_test.sh ex3 1000 dialysis.campaign.TracesOracle tracesOne $HOME/aut-work/ex3.log
 ```
 
 Expected: `TRACES gcfi-S3-rc12-1 colour=none classes=1 colour_ms=0 |Aut|=36.0 traces_ms=...`, and a row in
@@ -359,7 +366,7 @@ python3 scripts/paper4/disjoint_union.py $HOME/aut-work/gcfi-S3-rc16-1 $HOME/aut
 python3 scripts/paper4/disjoint_union.py $HOME/aut-work/gcfi-S3-rc16-1 $HOME/aut-work/gcfi-S3-rc16-1-tw $HOME/aut-work/pair-noniso
 ls $HOME/aut-work/pair-* > $HOME/aut-work/pairs.txt
 INSTANCES_FILE=$HOME/aut-work/pairs.txt SERIES_AUTPRUNE=1 SERIES_TCGROUP=1 SERIES_GENAUT=1 LUKS_PIECE_S=600 \
-scripts/safe_java_test.sh ex4 1000 dialysis.experimental.DecompositionCanonicalFormsTest luksFullAut $HOME/aut-work/ex4.log
+scripts/safe_java_test.sh ex4 1000 dialysis.campaign.SeriesCampaign luksFullAut $HOME/aut-work/ex4.log
 ```
 
 The last argument of the first `disjoint_union.py` call (7) relabels the second copy by a random permutation, so the
@@ -485,6 +492,59 @@ Reproducing the paper:
 | generating root rule on planes (appendix, Remark "a generating root rule") | `results/laptop/chain-cost/genframe/run_genframe.sh` (`SC_GENFRAME=1`; greedy times from `bits5`) | `results/laptop/chain-cost/genframe/` |
 | harmonic split and coverage of collinear triples (appendix, "Evidence for L1") | `PER_TRIPLE=<file> python3 -I scripts/chain-cost/planes/pp_harmonic_split.py scripts/chain-cost/planes <orbits> <plane> <R> <out.csv>` (orbits as for the census), then `pp_harmonic_coverage.py` on the per-triple files | `scripts/chain-cost/planes/harmonic/` |
 
+## Technical note on Question G2*: attack instances, census and local tests
+
+The technical note *Question G2\* is false: constructions, what they show, and a question that survives them*
+([doi:10.5281/zenodo.XXXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXXX)) answers
+Question G2\* of the solver paper negatively, states Question G2^loc, and reports a per-giant census of the practical
+solver on the attack instances. This section lists what is needed to rerun it.
+
+**The solver steps added in November 2026 are off unless asked for.** They are the block-system rule, full-wreath and
+abelian kernels, GF(2) / function / component batches in the pair driver, symbolic giants for ambient classes, the
+column split and the star-ambient reductions. Without
+`DIALYSIS_PROFILE=playbook` the jar behaves as the releases do, and every earlier command in this README gives the same
+output as before. `DIALYSIS_PROFILE=playbook` switches all of these steps on. A single step can be set explicitly
+either way (for example `LUKS_COLSPLIT=0` or `LUKS_WREATH=1`); the explicit setting wins. The list is in
+`util/Flags.kt` and at the call sites. The SAT experiment of the chain (`SC_SAT`) is not part of this repository.
+
+One correction is on by default. The generator shortcut (`SERIES_GENAUT=1`) now computes |K| by our deterministic
+Schreier-Sims. Before, it used nauty's randomised `schreier.c`, which once returned 1.70e24 instead of 3.40e24 on a
+graph with 16,755 generators. `SERIES_GENAUT_DET=0` restores the old computation.
+
+One change has no switch: the Schreier-Sims data structures in `group/PermGroup.kt` (orbit labels, generator storage)
+were rewritten. Group orders, verdicts and every number reported by the earlier campaigns are unchanged. This was
+checked on two instances of each of 21 families: the paper pipeline, the chain on every instance, and the (D) and
+star routes. Only the internal Luks call counters printed in some logs, and the times, can differ.
+
+**Instances** (Table "The record"; `python3`, needs `networkx`):
+
+| row | instance | command |
+|---|---|---|
+| 2 | par-K4-m96-a48-k2-cc-q-alt | `python3 scripts/g2star/gen_parity_hub.py <dir> K4:96:48:k2:cc:q:alt` |
+| 3 | parz-Z4-K4-m400-k2-e1 | `python3 scripts/g2star/gen_parity_zhub.py <dir> K4:400:2:1` |
+| 4 | pcon-K4-m200 | `python3 scripts/g2star/gen_pair_connectors.py <dir> K4:200` |
+| 5 | hj-u300-s1-k4 | `python3 scripts/g2star/gen_hidden_johnson.py <dir> 300:1:k4` |
+| 6 | hj2-u300-s1 | `python3 scripts/g2star/gen_hidden_johnson2.py <dir> 300:1` |
+| 7 | hj3-u200-s1 | `python3 scripts/g2star/gen_hidden_johnson2.py <dir> 200:1:two` |
+
+The census instances are the same generators at smaller sizes: `K4:40` (pcon), `K4:40:2:1` (parz), `30:1:two` (hj3).
+
+**Runs.**
+
+- *Giant at A\*'s hand-over, with t\**: `scripts/g2star/run_astar.sh <instance> <m1>`, with
+  m1 = floor((log2 n)^1.5). The node, the giants (`GIANTCLASS`), the local-certificate sizes (`TSTAR`) and the order
+  are in the log. This uses the released solver; the giants are those of A\*'s Luks steps.
+- *Census*: `scripts/g2star/run_census.sh <instance>`. It runs with `DIALYSIS_PROFILE=playbook`, with one `GIANTLOG`
+  line per giant quotient and the step that handled it. Smoke test: pcon-K4-m40 must give
+  |Aut| = 154742504910672534362390528 = 2^87.
+- *Local tests on the Johnson windows* (rows 4-7):
+  `python3 scripts/g2star/tstar_johnson.py <family> <instance> <lo> <hi> [kmax] [samples]`. Here `<lo>..<hi>` is
+  the range of untouched Johnson points (the points not among A\*'s roots in the `ASTAR` line). The script's
+  docstring gives the vertex layout of each family.
+
+The logs of all runs reported in the note, and the regression of this merge, are in `results/g2star-technote/` (see its
+README).
+
 ## Where things are
 
 | paper | code |
@@ -576,4 +636,18 @@ and, for the third paper:
   url       = {https://doi.org/10.5281/zenodo.23942798},
   note      = {Preprint}
 }
-``
+```
+
+and, for the technical note:
+
+```
+@misc{karatzas2026g2note,
+  author    = {Karatzas, Christos I.},
+  title     = {Question {G2*} is false: constructions, what they show, and a question that survives them},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24938085},
+  url       = {https://doi.org/10.5281/zenodo.24938085},
+  note      = {Technical note}
+}
+```

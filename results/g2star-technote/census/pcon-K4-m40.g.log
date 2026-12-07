@@ -1,0 +1,1308 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.cl.TracesJni in an unnamed module (file:<repo>/build/g2series_c/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+ASTAR pcon-K4-m40 colour=uniform rule=paper3 d=37 roots=>37 clause1=no cellsAfterD=1475 roots=[0,42,68,1677,1750,1819,1884,1945,2002,2055,2104,2149,2190,2227,986,1026,1066,1106,1146,1186,1226,1266,1306,1346,1386,1426,1466,1506,106,186,266,346,426,506,586,666,746]
+STARAUT pcon-K4-m40 n=2380: 1475 classes, largest 16 0.024s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 2: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.112s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 10: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.131s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 12: |C| = 2, 2 traces, |S(C)| = 2 0.153s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 14: |C| = 2, 2 traces, |S(C)| = 2 0.17s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 15: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 0.18s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 18: |C| = 4, 4 traces, |S(C)| = 4 0.193s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 21: |C| = 2, 2 traces, |S(C)| = 2 0.205s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 22: |C| = 2, 2 traces, |S(C)| = 2 0.217s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 23: |C| = 2, 6 traces, |S(C)| = 2 0.239s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 28: |C| = 2, 2 traces, |S(C)| = 2 0.248s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 29: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.257s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 32: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.266s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 36: |C| = 2, 2 traces, |S(C)| = 2 0.274s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 37: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.282s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 38: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.29s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 42: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.299s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 45: |C| = 4, 8 traces, |S(C)| = 24 0.303s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 46: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 0.312s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 48: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.321s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 49: |C| = 2, 4 traces, |S(C)| = 2 0.333s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 56: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.341s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 61: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.348s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 63: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 0.356s
+Smallest 2, pick:8: [8, 9]
+Smallest 2, pick:8: [8, 9]
+STARAUT pcon-K4-m40   class 66: |C| = 16, BALL r=4 (80 vertices, (R) holds), |S_r(C)| = 256 0.401s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 68: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.408s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 69: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.416s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 74: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.425s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 76: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.431s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 77: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.437s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 78: |C| = 8, BALL r=2 (32 vertices, (R) holds), |S_r(C)| = 128 0.445s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 79: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.451s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 80: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.458s
+Smallest 2, pick:8: [8, 9]
+STARAUT pcon-K4-m40   class 84: |C| = 8, BALL r=4 (40 vertices, (R) holds), |S_r(C)| = 16 0.468s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 85: |C| = 4, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 8 0.475s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 86: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.484s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 89: |C| = 2, 2 traces, |S(C)| = 2 0.492s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 98: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.498s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 103: |C| = 2, 4 traces, |S(C)| = 2 0.519s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 107: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.526s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 110: |C| = 4, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 8 0.534s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 111: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.54s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 118: |C| = 2, 2 traces, |S(C)| = 2 0.549s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 123: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.556s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 127: |C| = 2, 2 traces, |S(C)| = 2 0.565s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 128: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.574s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 130: |C| = 4, BALL r=1 (10 vertices, (R) holds), |S_r(C)| = 8 0.585s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 131: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.591s
+Smallest 2, pick:0: [0, 1]
+STARAUT pcon-K4-m40   class 133: |C| = 8, 8 traces, |S(C)| = 384 0.597s
+Smallest 2, pick:0: [0, 1]
+STARAUT pcon-K4-m40   class 141: |C| = 4, 4 traces, |S(C)| = 8 0.602s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 145: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.61s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 149: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.616s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 150: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.621s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 157: |C| = 2, 6 traces, |S(C)| = 2 0.633s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 160: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.638s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 161: |C| = 2, 2 traces, |S(C)| = 2 0.647s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 163: |C| = 8, 16 traces, |S(C)| = 40320 0.652s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 164: |C| = 2, 6 traces, |S(C)| = 2 0.667s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 171: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.675s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 173: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.681s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 174: |C| = 2, 2 traces, |S(C)| = 2 0.696s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 178: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.702s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 180: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.707s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 184: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.712s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 185: |C| = 2, 6 traces, |S(C)| = 2 0.724s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 190: |C| = 2, 2 traces, |S(C)| = 2 0.732s
+Smallest 2, pick:0: [0, 1]
+STARAUT pcon-K4-m40   class 196: |C| = 4, 4 traces, |S(C)| = 8 0.736s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 203: |C| = 2, 6 traces, |S(C)| = 2 0.748s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 209: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.754s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 210: |C| = 2, 2 traces, |S(C)| = 2 0.762s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 211: |C| = 2, 2 traces, |S(C)| = 2 0.77s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 212: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.777s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 214: |C| = 2, 4 traces, |S(C)| = 2 0.785s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 217: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.79s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 218: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.795s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 224: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.801s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 229: |C| = 2, 2 traces, |S(C)| = 2 0.809s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 231: |C| = 2, 4 traces, |S(C)| = 2 0.816s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 232: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.822s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 233: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.829s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 243: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.834s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 247: |C| = 4, BALL r=1 (10 vertices, (R) holds), |S_r(C)| = 8 0.843s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 248: |C| = 4, 8 traces, |S(C)| = 24 0.85s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 251: |C| = 4, 8 traces, |S(C)| = 24 0.858s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 257: |C| = 4, BALL r=1 (10 vertices, (R) holds), |S_r(C)| = 8 0.867s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 258: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.873s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 260: |C| = 2, 2 traces, |S(C)| = 2 0.881s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 264: |C| = 4, 8 traces, |S(C)| = 24 0.885s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 265: |C| = 2, 6 traces, |S(C)| = 2 0.896s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 267: |C| = 2, 2 traces, |S(C)| = 2 0.904s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 271: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.909s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 276: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 0.916s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 277: |C| = 2, 2 traces, |S(C)| = 2 0.924s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 278: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.93s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 279: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.936s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 282: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.941s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 283: |C| = 4, 8 traces, |S(C)| = 24 0.945s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 284: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.953s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 285: |C| = 2, 2 traces, |S(C)| = 2 0.961s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 286: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.966s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 288: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.972s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 291: |C| = 2, 2 traces, |S(C)| = 2 0.98s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 292: |C| = 2, 2 traces, |S(C)| = 2 0.988s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 295: |C| = 2, 6 traces, |S(C)| = 2 1.004s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 298: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.009s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 299: |C| = 2, 2 traces, |S(C)| = 2 1.017s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 300: |C| = 4, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 8 1.025s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 306: |C| = 4, 8 traces, |S(C)| = 24 1.03s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 310: |C| = 4, 8 traces, |S(C)| = 24 1.036s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 311: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.045s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 312: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.053s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 314: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.059s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 315: |C| = 8, 16 traces, |S(C)| = 40320 1.065s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 316: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 1.07s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 317: |C| = 4, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 8 1.076s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 319: |C| = 2, 2 traces, |S(C)| = 2 1.084s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 321: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.092s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 324: |C| = 2, 2 traces, |S(C)| = 2 1.1s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 326: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.105s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 327: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 1.113s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 334: |C| = 2, 2 traces, |S(C)| = 2 1.12s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 337: |C| = 2, 2 traces, |S(C)| = 2 1.13s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 339: |C| = 2, 2 traces, |S(C)| = 2 1.138s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 342: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 1.144s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 345: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.149s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 346: |C| = 2, 2 traces, |S(C)| = 2 1.156s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 347: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.161s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 349: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.178s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 351: |C| = 2, 4 traces, |S(C)| = 2 1.187s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 355: |C| = 2, 6 traces, |S(C)| = 2 1.199s
+Smallest 2, pick:8: [8, 9]
+STARAUT pcon-K4-m40   class 363: |C| = 8, BALL r=4 (40 vertices, (R) holds), |S_r(C)| = 16 1.21s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 365: |C| = 2, 2 traces, |S(C)| = 2 1.221s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 371: |C| = 4, BALL r=1 (10 vertices, (R) holds), |S_r(C)| = 8 1.233s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 374: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.243s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 377: |C| = 2, 2 traces, |S(C)| = 2 1.249s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 380: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.254s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 381: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.26s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 382: |C| = 8, 16 traces, |S(C)| = 40320 1.265s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 385: |C| = 2, 2 traces, |S(C)| = 2 1.274s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 391: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.279s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 395: |C| = 2, 2 traces, |S(C)| = 2 1.288s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 397: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.296s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 402: |C| = 2, 2 traces, |S(C)| = 2 1.304s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 404: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.312s
+Smallest 2, pick:8: [8, 9]
+STARAUT pcon-K4-m40   class 406: |C| = 8, BALL r=4 (40 vertices, (R) holds), |S_r(C)| = 16 1.321s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 409: |C| = 2, 2 traces, |S(C)| = 2 1.329s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 410: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.334s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 412: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 1.34s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 413: |C| = 2, 2 traces, |S(C)| = 2 1.348s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 414: |C| = 4, 8 traces, |S(C)| = 24 1.352s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 415: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 1.36s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 416: |C| = 4, 4 traces, |S(C)| = 4 1.372s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 417: |C| = 8, BALL r=1 (24 vertices, (R) holds), |S_r(C)| = 128 1.38s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 418: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.386s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 419: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.393s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 421: |C| = 8, 16 traces, |S(C)| = 40320 1.402s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 423: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.411s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 424: |C| = 2, 2 traces, |S(C)| = 2 1.419s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 427: |C| = 2, 2 traces, |S(C)| = 2 1.426s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 429: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.432s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 432: |C| = 2, 6 traces, |S(C)| = 2 1.443s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 433: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 1.448s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 435: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.454s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 437: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.459s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 440: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.464s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 441: |C| = 2, 2 traces, |S(C)| = 2 1.472s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 442: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.48s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 444: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.488s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 445: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.493s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 447: |C| = 2, 2 traces, |S(C)| = 2 1.501s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 451: |C| = 8, 16 traces, |S(C)| = 40320 1.506s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 452: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.511s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 455: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 1.516s
+Smallest 2, pick:0: [0, 1]
+STARAUT pcon-K4-m40   class 460: |C| = 4, 4 traces, |S(C)| = 8 1.52s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 462: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.526s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 463: |C| = 2, 2 traces, |S(C)| = 2 1.534s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 468: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.54s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 469: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 1.545s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 471: |C| = 2, 6 traces, |S(C)| = 2 1.556s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 472: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.561s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 474: |C| = 4, 8 traces, |S(C)| = 24 1.565s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 475: |C| = 2, 2 traces, |S(C)| = 2 1.573s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 479: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.579s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 481: |C| = 4, 80 traces, |S(C)| = 8 1.594s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 489: |C| = 2, 2 traces, |S(C)| = 2 1.608s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 493: |C| = 2, 4 traces, |S(C)| = 2 1.615s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 495: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 1.625s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 496: |C| = 4, 4 traces, |S(C)| = 4 1.635s
+Smallest 2, pick:8: [8, 9]
+Smallest 2, pick:8: [8, 9]
+STARAUT pcon-K4-m40   class 498: |C| = 16, BALL r=4 (80 vertices, (R) holds), |S_r(C)| = 256 1.655s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 499: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.661s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 503: |C| = 4, 80 traces, |S(C)| = 8 1.673s
+Smallest 2, pick:0: [0, 1]
+STARAUT pcon-K4-m40   class 504: |C| = 4, 4 traces, |S(C)| = 8 1.678s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 507: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 1.684s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 508: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.689s
+Smallest 2, pick:0: [0, 1]
+STARAUT pcon-K4-m40   class 509: |C| = 4, 4 traces, |S(C)| = 8 1.693s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 511: |C| = 4, 8 traces, |S(C)| = 24 1.698s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 512: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 1.705s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 516: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.714s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 517: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.724s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 518: |C| = 2, 2 traces, |S(C)| = 2 1.735s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 522: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.74s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 527: |C| = 2, 2 traces, |S(C)| = 2 1.748s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 535: |C| = 2, 2 traces, |S(C)| = 2 1.756s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 536: |C| = 4, 8 traces, |S(C)| = 24 1.761s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 537: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.768s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 540: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.775s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 544: |C| = 2, 4 traces, |S(C)| = 2 1.784s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 545: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.789s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 546: |C| = 2, 2 traces, |S(C)| = 2 1.796s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 551: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.801s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 554: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.809s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 557: |C| = 2, 2 traces, |S(C)| = 2 1.823s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 559: |C| = 2, 2 traces, |S(C)| = 2 1.83s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 561: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 1.835s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 566: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.84s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 567: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.848s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 575: |C| = 2, 4 traces, |S(C)| = 2 1.86s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 576: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.864s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 584: |C| = 4, BALL r=1 (10 vertices, (R) holds), |S_r(C)| = 8 1.873s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 589: |C| = 2, 2 traces, |S(C)| = 2 1.881s
+Smallest 2, pick:0: [0, 1]
+STARAUT pcon-K4-m40   class 593: |C| = 4, 4 traces, |S(C)| = 8 1.885s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 594: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.891s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 596: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 1.897s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 598: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 1.902s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 600: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.907s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 601: |C| = 2, 2 traces, |S(C)| = 2 1.915s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 602: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.923s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 604: |C| = 2, 2 traces, |S(C)| = 2 1.932s
+Smallest 2, pick:0: [0, 1]
+STARAUT pcon-K4-m40   class 605: |C| = 4, 4 traces, |S(C)| = 8 1.936s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 607: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 1.942s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 610: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 1.947s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 611: |C| = 2, 6 traces, |S(C)| = 2 1.958s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 618: |C| = 2, 2 traces, |S(C)| = 2 1.966s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 619: |C| = 4, 8 traces, |S(C)| = 24 1.971s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 627: |C| = 2, 2 traces, |S(C)| = 2 1.982s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 628: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.987s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 634: |C| = 4, 8 traces, |S(C)| = 24 1.991s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 637: |C| = 2, 2 traces, |S(C)| = 2 1.999s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 642: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 2.005s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 648: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.01s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 650: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.019s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 651: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.027s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 655: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 2.035s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 657: |C| = 2, 2 traces, |S(C)| = 2 2.044s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 658: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 2.049s
+Smallest 2, pick:0: [0, 1]
+STARAUT pcon-K4-m40   class 659: |C| = 4, 4 traces, |S(C)| = 8 2.053s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 663: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.059s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 664: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.064s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 667: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.069s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 668: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.075s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 671: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.08s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 673: |C| = 2, 6 traces, |S(C)| = 2 2.092s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 674: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 2.098s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 675: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.103s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 682: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 2.111s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 683: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 2.119s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 689: |C| = 2, 2 traces, |S(C)| = 2 2.128s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 692: |C| = 4, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 8 2.136s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 696: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.142s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 698: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.147s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 700: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.152s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 702: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.16s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 703: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.165s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 713: |C| = 2, 6 traces, |S(C)| = 2 2.176s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 716: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.181s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 722: |C| = 2, 4 traces, |S(C)| = 2 2.188s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 727: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 2.194s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 728: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 2.201s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 736: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.206s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 738: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.211s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 741: |C| = 2, 2 traces, |S(C)| = 2 2.219s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 745: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 2.226s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 749: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.231s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 751: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.235s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 758: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.243s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 767: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 2.248s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 770: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.253s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 778: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 2.26s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 787: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 2.266s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 788: |C| = 8, BALL r=1 (24 vertices, (R) holds), |S_r(C)| = 128 2.272s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 789: |C| = 2, 2 traces, |S(C)| = 2 2.285s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 790: |C| = 2, 6 traces, |S(C)| = 2 2.299s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 792: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.305s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 793: |C| = 4, BALL r=1 (10 vertices, (R) holds), |S_r(C)| = 8 2.313s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 795: |C| = 4, 8 traces, |S(C)| = 24 2.317s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 798: |C| = 4, BALL r=1 (10 vertices, (R) holds), |S_r(C)| = 8 2.326s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 801: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.333s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 802: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 2.338s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 804: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.348s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 806: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.353s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 810: |C| = 2, 2 traces, |S(C)| = 2 2.361s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 811: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.366s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 814: |C| = 2, 2 traces, |S(C)| = 2 2.373s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 815: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.378s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 823: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 2.383s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 824: |C| = 2, 4 traces, |S(C)| = 2 2.391s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 825: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.395s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 826: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.4s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 830: |C| = 2, 4 traces, |S(C)| = 2 2.411s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 833: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.416s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 838: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.424s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 840: |C| = 2, 2 traces, |S(C)| = 2 2.431s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 842: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 2.436s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 843: |C| = 2, 4 traces, |S(C)| = 2 2.448s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 849: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 2.452s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 850: |C| = 2, 2 traces, |S(C)| = 2 2.46s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 852: |C| = 2, 2 traces, |S(C)| = 2 2.468s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 853: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 2.474s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 859: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.478s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 860: |C| = 2, 2 traces, |S(C)| = 2 2.486s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 863: |C| = 2, 2 traces, |S(C)| = 2 2.494s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 864: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 2.499s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 865: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.504s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 866: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 2.509s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 867: |C| = 2, 2 traces, |S(C)| = 2 2.517s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 869: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 2.522s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 872: |C| = 2, 2 traces, |S(C)| = 2 2.529s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 878: |C| = 2, 6 traces, |S(C)| = 2 2.545s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 879: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 2.55s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 884: |C| = 2, 2 traces, |S(C)| = 2 2.558s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 888: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 2.565s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 890: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.569s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 892: |C| = 2, 2 traces, |S(C)| = 2 2.572s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 897: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.575s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 899: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.579s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 905: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.585s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 909: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.59s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 914: |C| = 2, 4 traces, |S(C)| = 2 2.598s
+Smallest 2, pick:8: [8, 9]
+STARAUT pcon-K4-m40   class 917: |C| = 8, BALL r=4 (40 vertices, (R) holds), |S_r(C)| = 16 2.603s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 918: |C| = 2, 2 traces, |S(C)| = 2 2.608s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 920: |C| = 2, 2 traces, |S(C)| = 2 2.614s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 921: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.617s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 924: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.621s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 930: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 2.625s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 931: |C| = 2, 2 traces, |S(C)| = 2 2.63s
+Smallest 2, pick:8: [8, 9]
+STARAUT pcon-K4-m40   class 933: |C| = 8, BALL r=4 (40 vertices, (R) holds), |S_r(C)| = 16 2.635s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 935: |C| = 2, 6 traces, |S(C)| = 2 2.643s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 939: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.647s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 941: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.652s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 943: |C| = 2, 2 traces, |S(C)| = 2 2.658s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 946: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 2.663s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 949: |C| = 4, 8 traces, |S(C)| = 24 2.666s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 953: |C| = 4, BALL r=1 (10 vertices, (R) holds), |S_r(C)| = 8 2.672s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 954: |C| = 4, BALL r=1 (10 vertices, (R) holds), |S_r(C)| = 8 2.678s
+Smallest 2, pick:8: [8, 9]
+STARAUT pcon-K4-m40   class 958: |C| = 8, BALL r=4 (40 vertices, (R) holds), |S_r(C)| = 16 2.683s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 959: |C| = 8, BALL r=1 (20 vertices, (R) holds), |S_r(C)| = 128 2.689s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 961: |C| = 8, BALL r=1 (20 vertices, (R) holds), |S_r(C)| = 128 2.695s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 963: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.699s
+Smallest 2, pick:0: [0, 1]
+STARAUT pcon-K4-m40   class 966: |C| = 8, 8 traces, |S(C)| = 384 2.702s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 968: |C| = 2, 2 traces, |S(C)| = 2 2.707s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 970: |C| = 2, 2 traces, |S(C)| = 2 2.716s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 979: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.721s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 988: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.725s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 993: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 2.729s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 994: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 2.732s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 996: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 2.738s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1000: |C| = 2, 6 traces, |S(C)| = 2 2.746s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 1003: |C| = 8, BALL r=1 (24 vertices, (R) holds), |S_r(C)| = 128 2.749s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1009: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 2.755s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1010: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.758s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1014: |C| = 2, 2 traces, |S(C)| = 2 2.763s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1015: |C| = 2, 2 traces, |S(C)| = 2 2.769s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1016: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.775s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1019: |C| = 2, 2 traces, |S(C)| = 2 2.78s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1020: |C| = 2, 2 traces, |S(C)| = 2 2.786s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1026: |C| = 2, 2 traces, |S(C)| = 2 2.791s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1030: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.795s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1034: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.8s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 1036: |C| = 8, BALL r=2 (32 vertices, (R) holds), |S_r(C)| = 128 2.805s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1037: |C| = 2, 2 traces, |S(C)| = 2 2.81s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1038: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.814s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1040: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.817s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1041: |C| = 2, 2 traces, |S(C)| = 2 2.823s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1044: |C| = 2, 2 traces, |S(C)| = 2 2.828s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1045: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 2.832s
+Smallest 2, pick:0: [0, 1]
+STARAUT pcon-K4-m40   class 1047: |C| = 4, 4 traces, |S(C)| = 8 2.835s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 1048: |C| = 8, BALL r=1 (24 vertices, (R) holds), |S_r(C)| = 128 2.839s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1052: |C| = 2, 2 traces, |S(C)| = 2 2.844s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1053: |C| = 2, 2 traces, |S(C)| = 2 2.85s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1054: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.855s
+Smallest 2, pick:8: [8, 9]
+STARAUT pcon-K4-m40   class 1056: |C| = 8, BALL r=4 (40 vertices, (R) holds), |S_r(C)| = 16 2.86s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1057: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.864s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 1058: |C| = 8, BALL r=1 (24 vertices, (R) holds), |S_r(C)| = 128 2.868s
+Smallest 1, pick:8: [8]
+STARAUT pcon-K4-m40   class 1060: |C| = 8, BALL r=4 (40 vertices, (R) holds), |S_r(C)| = 8 2.872s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1062: |C| = 8, 16 traces, |S(C)| = 40320 2.875s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1066: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.879s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1070: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.886s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1072: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.89s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1073: |C| = 2, 2 traces, |S(C)| = 2 2.896s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1074: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.9s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1077: |C| = 2, 2 traces, |S(C)| = 2 2.906s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 1080: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 2.909s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1081: |C| = 2, 6 traces, |S(C)| = 2 2.918s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 1082: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 4 2.921s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1085: |C| = 2, 4 traces, |S(C)| = 2 2.927s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1086: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.933s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1088: |C| = 2, 4 traces, |S(C)| = 2 2.939s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1090: |C| = 2, 4 traces, |S(C)| = 2 2.947s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1093: |C| = 2, 6 traces, |S(C)| = 2 2.955s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1094: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.958s
+Smallest 2, pick:8: [8, 9]
+STARAUT pcon-K4-m40   class 1095: |C| = 8, BALL r=4 (40 vertices, (R) holds), |S_r(C)| = 16 2.963s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1096: |C| = 2, 2 traces, |S(C)| = 2 2.968s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1098: |C| = 4, 8 traces, |S(C)| = 24 2.971s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1100: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.974s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1102: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.978s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1104: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.981s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1105: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.984s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1107: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.988s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1109: |C| = 2, 2 traces, |S(C)| = 2 2.993s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1116: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.997s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1118: |C| = 2, 2 traces, |S(C)| = 2 3.002s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1119: |C| = 4, 8 traces, |S(C)| = 24 3.005s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1120: |C| = 2, 2 traces, |S(C)| = 2 3.011s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1121: |C| = 2, 2 traces, |S(C)| = 2 3.016s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1122: |C| = 2, 2 traces, |S(C)| = 2 3.022s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 1123: |C| = 4, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 8 3.025s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1127: |C| = 2, 2 traces, |S(C)| = 2 3.031s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1133: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.035s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 1134: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 4 3.038s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 1137: |C| = 4, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 8 3.042s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1147: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.046s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1149: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.051s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1150: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.055s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1152: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.059s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 1153: |C| = 8, BALL r=1 (24 vertices, (R) holds), |S_r(C)| = 128 3.063s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1154: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.069s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1155: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.073s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1164: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.076s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1168: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.08s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1174: |C| = 4, 8 traces, |S(C)| = 24 3.083s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1175: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.089s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1179: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.094s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1181: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.102s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1188: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.105s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1190: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.11s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 1197: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 3.114s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1198: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.119s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1200: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.124s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1204: |C| = 4, 8 traces, |S(C)| = 24 3.13s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1205: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.133s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1209: |C| = 4, 8 traces, |S(C)| = 24 3.136s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1223: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.139s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1224: |C| = 2, 2 traces, |S(C)| = 2 3.145s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1226: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.15s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 1229: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 3.154s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 1235: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 3.157s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1236: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.161s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1237: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.164s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1238: |C| = 4, 8 traces, |S(C)| = 24 3.167s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1239: |C| = 2, 2 traces, |S(C)| = 2 3.173s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1240: |C| = 4, 80 traces, |S(C)| = 8 3.182s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1245: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.185s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1246: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.189s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1252: |C| = 2, 6 traces, |S(C)| = 2 3.197s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1253: |C| = 4, 8 traces, |S(C)| = 24 3.202s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1256: |C| = 2, 2 traces, |S(C)| = 2 3.208s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1257: |C| = 2, 6 traces, |S(C)| = 2 3.216s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1258: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.219s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1262: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.223s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1266: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.229s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1268: |C| = 2, 2 traces, |S(C)| = 2 3.234s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1270: |C| = 4, 8 traces, |S(C)| = 24 3.237s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1272: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.241s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1285: |C| = 2, 2 traces, |S(C)| = 2 3.246s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1287: |C| = 2, 4 traces, |S(C)| = 2 3.254s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1288: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.258s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1290: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.261s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 1293: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 3.265s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1304: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.268s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 1314: |C| = 4, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 8 3.272s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1315: |C| = 2, 2 traces, |S(C)| = 2 3.277s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1318: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.282s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1324: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.287s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 1328: |C| = 8, BALL r=2 (32 vertices, (R) holds), |S_r(C)| = 128 3.291s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1329: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.297s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1330: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.306s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1336: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.309s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 1341: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 3.313s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1345: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.316s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1346: |C| = 2, 4 traces, |S(C)| = 2 3.324s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 1350: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 3.327s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 1354: |C| = 8, BALL r=1 (20 vertices, (R) holds), |S_r(C)| = 128 3.333s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1355: |C| = 2, 2 traces, |S(C)| = 2 3.339s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 1357: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 3.342s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1361: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.345s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1362: |C| = 2, 2 traces, |S(C)| = 2 3.351s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1366: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.354s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 1368: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 3.358s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1374: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.361s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1375: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.365s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1376: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.368s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1377: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.371s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1378: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.374s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1380: |C| = 2, 6 traces, |S(C)| = 2 3.382s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1385: |C| = 2, 2 traces, |S(C)| = 2 3.388s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1386: |C| = 2, 6 traces, |S(C)| = 2 3.395s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1388: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.4s
+Smallest 2, pick:0: [0, 1]
+STARAUT pcon-K4-m40   class 1393: |C| = 4, 4 traces, |S(C)| = 8 3.403s
+Smallest 2, pick:4: [4, 5]
+STARAUT pcon-K4-m40   class 1394: |C| = 4, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 8 3.407s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1395: |C| = 2, 2 traces, |S(C)| = 2 3.413s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1396: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.418s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1398: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.423s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1405: |C| = 2, 2 traces, |S(C)| = 2 3.429s
+Smallest 2, pick:8: [8, 9]
+Smallest 2, pick:8: [8, 9]
+STARAUT pcon-K4-m40   class 1409: |C| = 16, BALL r=4 (80 vertices, (R) holds), |S_r(C)| = 256 3.436s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1411: |C| = 2, 6 traces, |S(C)| = 2 3.444s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1418: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.447s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1420: |C| = 2, 2 traces, |S(C)| = 2 3.453s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1421: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.458s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1424: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.461s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1428: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.464s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1429: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.468s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1431: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.473s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1433: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.476s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1438: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.479s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 1443: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 3.483s
+Smallest 2, pick:0: [0, 1]
+STARAUT pcon-K4-m40   class 1445: |C| = 8, 8 traces, |S(C)| = 384 3.486s
+Smallest 1, pick:6: [6]
+STARAUT pcon-K4-m40   class 1449: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.489s
+Smallest 1, pick:0: [0]
+STARAUT pcon-K4-m40   class 1453: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.496s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1458: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.501s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1460: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.505s
+Smallest 2, pick:8: [8, 9]
+STARAUT pcon-K4-m40   class 1462: |C| = 8, BALL r=4 (40 vertices, (R) holds), |S_r(C)| = 16 3.509s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT pcon-K4-m40   class 1463: |C| = 4, BALL r=1 (12 vertices, (R) holds), |S_r(C)| = 8 3.513s
+Smallest 1, pick:4: [4]
+STARAUT pcon-K4-m40   class 1473: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.516s
+Smallest 1, pick:12: [12]
+STARAUT pcon-K4-m40   class 1474: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 3.519s
+STARAUT pcon-K4-m40   |P| = prod |S(C)| = 4660712012450727949259842249929433669901153412606879889925457542815091846283838295169444260584187166756838704583244853615773217925025407688809581921097104151174605644353272585395941724837926370172513797041178181985228942787077238633293307711284988276684429302599030217736454144000000 3.532s
+STARAUT pcon-K4-m40     [3.695s] U = 2380 points, |P^U| = 4660712012450727949259842249929433669901153412606879889925457542815091846283838295169444260584187166756838704583244853615773217925025407688809581921097104151174605644353272585395941724837926370172513797041178181985228942787077238633293307711284988276684429302599030217736454144000000
+GIANTLOG wreath-full deg=8 |W|=8 |b0|=1
+GIANTLOG wreath-full deg=8 |W|=8 |b0|=1
+GIANTLOG wreath-full deg=8 |W|=8 |b0|=1
+GIANTLOG wreath-full deg=8 |W|=8 |b0|=1
+GIANTLOG wreath-full deg=8 |W|=8 |b0|=1
+GIANTLOG wreath-full deg=8 |W|=8 |b0|=1
+STARAUT pcon-K4-m40     [4.06s] refine: 1478 -> 1487 colours, |K| = 183404622461836729549095121061984820741938332124735122724023151367670399611613007963795802068180647785205659796231793914909998208931015440814122151842482493876740607747577799113840106180481235700658935770383930085868611009076482313889011181065153167342265005738941218816
+STARAUT pcon-K4-m40     [4.258s] refine: 1487 -> 1493 colours, |K| = 2865697225966198899204611266593512824092786439448986292562861740119849993931453249434309407315322621643838434316121779920468722014547116262720658622538788966824071996055903111153751659070019307822795871412248907591697047016820036154515799704143018239722890714670956544
+STARAUT pcon-K4-m40     [4.421s] refine: 1493 -> 1499 colours, |K| = 44776519155721857800072051040523637876449788116390410821294714689372656155178957022411084489301915963184975536189402811257323781477298691605010290977168577606626124938373486111777369672969051684731185490816389181120266359637813064914309370377234659995670167416733696
+STARAUT pcon-K4-m40     [4.625s] refine: 1499 -> 1505 colours, |K| = 25912337474376075115782436944747475622945479234022228484545552482275842682395229758339747968346016182398712694554052552810951262428992298382529103574750334263093822302299471129500792634820053058293510122000225220555709698864475153306891996746084872682679495032832
+STARAUT pcon-K4-m40     [12.085s] refine: 1505 -> 1616 colours, |K| = 79848554673549443022788906769304011277310127861615391243148372445840236021581361806482149761126675152965550370851372278755327242655867219611132323929400819688935401011308038297406886802520303296435503236199748784408808907679465472
+STARAUT pcon-K4-m40     [12.472s] GF(2) batch: 409 orbits of order 2, rank 313, 0 flips: |K| = 4784961156755246753542456499338913243334881440253987717908927399414091583126341820625218042982999148456775496146928084968561472192905216 (0.333s)
+STARAUT pcon-K4-m40     [12.838s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 199373381531468614730935687472454718472286726677249488246205308308920482630264242526050751790958297852365645672788670207023394674704384 (0.278s)
+STARAUT pcon-K4-m40     [12.854s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [12.854s] component step declined (16): one component
+STARAUT pcon-K4-m40     [12.87s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [12.87s] component step declined (16): one component
+STARAUT pcon-K4-m40     [13.096s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 8307224230477858947122320311352279936345280278218728676925221179538353442927676771918781324623262410515235236366194591959308111446016 (0.226s)
+STARAUT pcon-K4-m40     [13.119s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [13.119s] component step declined (16): one component
+STARAUT pcon-K4-m40     [13.273s] function step: generator 109 not adjustable, |M| = 8, trying case (iii)
+STARAUT pcon-K4-m40     [13.463s] function orbit 16 pairs (4 -> 4, fibre action |beta(K)| = 24, |K^B| = 8): |K| = 346134342936577456130096679639678330681053344925780361538550882480764726788653198829949221859302600438134801515258107998304504643584 (0.344s)
+STARAUT pcon-K4-m40     [13.48s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [13.48s] component step declined (16): one component
+STARAUT pcon-K4-m40     [13.726s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 14422264289024060672087361651653263778377222705240848397439620103365196949527216617914550910804275018255616729802421166596021026816 (0.246s)
+STARAUT pcon-K4-m40     [13.746s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [13.746s] component step declined (16): one component
+STARAUT pcon-K4-m40     [13.917s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 600927678709335861336973402152219324099050946051702016559984170973549872896967359079772954616844792427317363741767548608167542784 (0.171s)
+STARAUT pcon-K4-m40     [13.939s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [13.939s] component step declined (16): one component
+STARAUT pcon-K4-m40     [14.205s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 25038653279555660889040558423009138504127122752154250689999340457231244704040306628323873109035199684471556822573647858673647616 (0.266s)
+STARAUT pcon-K4-m40     [14.231s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [14.232s] component step declined (16): one component
+STARAUT pcon-K4-m40     [14.521s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 1043277219981485870376689934292047437671963448006427112083305852384635196001679442846828046209799986852981534273901994111401984 (0.289s)
+STARAUT pcon-K4-m40     [14.551s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [14.551s] component step declined (16): one component
+STARAUT pcon-K4-m40     [14.81s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 43469884165895244599028747262168643236331810333601129670137743849359799833403310118617835258741666118874230594745916421308416 (0.259s)
+STARAUT pcon-K4-m40     [15.002s] function step: generator 303 not adjustable, |M| = 4, trying case (iii)
+STARAUT pcon-K4-m40     [15.177s] function orbit 16 pairs (4 -> 4, fibre action |beta(K)| = 24, |K^B| = 4): |K| = 1811245173578968524959531135923693468180492097233380402922405993723324993058471254942409802447569421619759608114413184221184 (0.365s)
+STARAUT pcon-K4-m40     [15.188s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [15.188s] component step declined (16): one component
+STARAUT pcon-K4-m40     [15.323s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 75468548899123688539980463996820561174187170718057516788433583071805208044102968955933741768648725900823317004767216009216 (0.135s)
+STARAUT pcon-K4-m40     [15.338s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [15.339s] component step declined (16): one component
+STARAUT pcon-K4-m40     [15.354s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [15.355s] component step declined (16): one component
+STARAUT pcon-K4-m40     [15.486s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 3144522870796820355832519333200856715591132113252396532851399294658550335170957039830572573693696912534304875198634000384 (0.131s)
+STARAUT pcon-K4-m40     [15.621s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 131021786283200848159688305550035696482963838052183188868808303944106263965456543326273857237237371355596036466609750016 (0.134s)
+STARAUT pcon-K4-m40     [15.79s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 5459241095133368673320346064584820686790159918840966202867012664337760998560689305261410718218223806483168186108739584 (0.167s)
+STARAUT pcon-K4-m40     [15.82s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [15.82s] component step declined (16): one component
+STARAUT pcon-K4-m40     [15.851s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [15.851s] component step declined (16): one component
+STARAUT pcon-K4-m40     [15.945s] function step: generator 166 not adjustable, |M| = 8, trying case (iii)
+STARAUT pcon-K4-m40     [16.059s] function orbit 16 pairs (4 -> 4, fibre action |beta(K)| = 24, |K^B| = 8): |K| = 227468378963890361388347752691034195282923329951706925119458861014073374940028721052558779925759325270132007754530816 (0.208s)
+STARAUT pcon-K4-m40     [16.068s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [16.068s] component step declined (16): one component
+STARAUT pcon-K4-m40     [16.125s] function step: generator 90 not adjustable, |M| = 8, trying case (iii)
+STARAUT pcon-K4-m40     [16.216s] function orbit 16 pairs (4 -> 4, fibre action |beta(K)| = 24, |K^B| = 8): |K| = 9477849123495431724514489695459758136788472081321121879977452542253057289167863377189949163573305219588833656438784 (0.147s)
+STARAUT pcon-K4-m40     [16.318s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 394910380145642988521437070644156589032853003388380078332393855927210720381994307382914548482221050816201402351616 (0.101s)
+STARAUT pcon-K4-m40     [16.331s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [16.331s] component step declined (16): one component
+STARAUT pcon-K4-m40     [16.447s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 16454599172735124521726544610173191209702208474515836597183077330300446682583096140954772853425877117341725097984 (0.115s)
+STARAUT pcon-K4-m40     [16.464s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [16.464s] component step declined (16): one component
+STARAUT pcon-K4-m40     [16.613s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 685608298863963521738606025423882967070925353104826524882628222095851945107629005873115535559411546555905212416 (0.149s)
+STARAUT pcon-K4-m40     [16.634s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [16.634s] component step declined (16): one component
+STARAUT pcon-K4-m40     [16.755s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 28567012452665146739108584392661790294621889712701105203442842587327164379484541911379813981642147773162717184 (0.121s)
+STARAUT pcon-K4-m40     [16.894s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 1190292185527714447462857683027574595609245404695879383476785107805298515811855912974158915901756157215113216 (0.139s)
+STARAUT pcon-K4-m40     [16.923s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [16.923s] component step declined (16): one component
+STARAUT pcon-K4-m40     [16.952s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [16.952s] component step declined (16): one component
+STARAUT pcon-K4-m40     [17.121s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 49595507730321435310952403459482274817051891862328307644866046158554104825493996373923288162573173217296384 (0.169s)
+STARAUT pcon-K4-m40     [17.315s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 2066479488763393137956350144145094784043828827597012818536085256606421034395583182246803673440548884054016 (0.194s)
+STARAUT pcon-K4-m40     [17.352s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [17.352s] component step declined (16): one component
+STARAUT pcon-K4-m40     [17.529s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 86103312031808047414847922672712282668492867816542200772336885691934209766482632593616819726689536835584 (0.176s)
+STARAUT pcon-K4-m40     [17.569s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [17.569s] component step declined (16): one component
+STARAUT pcon-K4-m40     [17.61s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [17.61s] component step declined (16): one component
+STARAUT pcon-K4-m40     [17.799s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 3587638001325335308951996778029678444520536159022591698847370237163925406936776358067367488612064034816 (0.188s)
+STARAUT pcon-K4-m40     [17.848s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [17.848s] component step declined (16): one component
+STARAUT pcon-K4-m40     [17.897s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [17.897s] component step declined (16): one component
+STARAUT pcon-K4-m40     [18.106s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 149484916721888971206333199084569935188355673292607987451973759881830225289032348252806978692169334784 (0.209s)
+STARAUT pcon-K4-m40     [18.156s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [18.157s] component step declined (16): one component
+STARAUT pcon-K4-m40     [18.36s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 6228538196745373800263883295190413966181486387191999477165573328409592720376347843866957445507055616 (0.203s)
+STARAUT pcon-K4-m40     [18.587s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 259522424864390575010995137299600581924228599466333311548565555350399696682347826827789893562793984 (0.226s)
+STARAUT pcon-K4-m40     [18.641s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [18.642s] component step declined (16): one component
+STARAUT pcon-K4-m40     [18.698s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [18.698s] component step declined (16): one component
+STARAUT pcon-K4-m40     [18.918s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 10813434369349607292124797387483357580176191644430554647856898139599987361764492784491245565116416 (0.219s)
+STARAUT pcon-K4-m40     [19.145s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 450559765389566970505199891145139899174007985184606443660704089149999473406853866020468565213184 (0.227s)
+STARAUT pcon-K4-m40     [19.375s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 18773323557898623771049995464380829132250332716025268485862670381249978058618911084186190217216 (0.23s)
+STARAUT pcon-K4-m40     [19.453s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [19.453s] component step declined (16): one component
+STARAUT pcon-K4-m40     [19.534s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [19.534s] component step declined (16): one component
+STARAUT pcon-K4-m40     [19.78s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 782221814912442657127083144349201213843763863167719520244277932552082419109121295174424592384 (0.246s)
+STARAUT pcon-K4-m40     [20.063s] function orbit 16 pairs (4 -> 4, |M| = 24): |K| = 32592575621351777380295131014550050576823494298654980010178247189670100796213387298934358016 (0.283s)
+STARAUT pcon-K4-m40     [20.139s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [20.139s] component step declined (16): one component
+STARAUT pcon-K4-m40     [20.401s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 4074071952668972172536891376818756322102936787331872501272280898708762599526673412366794752 (0.261s)
+STARAUT pcon-K4-m40     [20.673s] function orbit 32 pairs (8 -> 4, |M| = 4): |K| = 1018517988167243043134222844204689080525734196832968125318070224677190649881668353091698688 (0.271s)
+STARAUT pcon-K4-m40     [20.954s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 127314748520905380391777855525586135065716774604121015664758778084648831235208544136462336 (0.28s)
+STARAUT pcon-K4-m40     [21.271s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 15914343565113172548972231940698266883214596825515126958094847260581103904401068017057792 (0.317s)
+STARAUT pcon-K4-m40     [21.607s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 1989292945639146568621528992587283360401824603189390869761855907572637988050133502132224 (0.336s)
+STARAUT pcon-K4-m40     [21.961s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 248661618204893321077691124073410420050228075398673858720231988446579748506266687766528 (0.354s)
+STARAUT pcon-K4-m40     [22.374s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 31082702275611665134711390509176302506278509424834232340028998555822468563283335970816 (0.412s)
+STARAUT pcon-K4-m40     [22.789s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 3885337784451458141838923813647037813284813678104279042503624819477808570410416996352 (0.414s)
+STARAUT pcon-K4-m40     [23.214s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 485667223056432267729865476705879726660601709763034880312953102434726071301302124544 (0.424s)
+STARAUT pcon-K4-m40     [23.653s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 60708402882054033466233184588234965832575213720379360039119137804340758912662765568 (0.439s)
+STARAUT pcon-K4-m40     [24.096s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 7588550360256754183279148073529370729071901715047420004889892225542594864082845696 (0.443s)
+STARAUT pcon-K4-m40     [24.516s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 948568795032094272909893509191171341133987714380927500611236528192824358010355712 (0.42s)
+STARAUT pcon-K4-m40     [25.008s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 118571099379011784113736688648896417641748464297615937576404566024103044751294464 (0.492s)
+STARAUT pcon-K4-m40     [25.451s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 14821387422376473014217086081112052205218558037201992197050570753012880593911808 (0.442s)
+STARAUT pcon-K4-m40     [25.817s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 1852673427797059126777135760139006525652319754650249024631321344126610074238976 (0.366s)
+STARAUT pcon-K4-m40     [26.172s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 231584178474632390847141970017375815706539969331281128078915168015826259279872 (0.355s)
+STARAUT pcon-K4-m40     [26.532s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 28948022309329048855892746252171976963317496166410141009864396001978282409984 (0.36s)
+STARAUT pcon-K4-m40     [26.925s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 3618502788666131106986593281521497120414687020801267626233049500247285301248 (0.392s)
+STARAUT pcon-K4-m40     [27.296s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 452312848583266388373324160190187140051835877600158453279131187530910662656 (0.371s)
+STARAUT pcon-K4-m40     [27.686s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 56539106072908298546665520023773392506479484700019806659891398441363832832 (0.39s)
+STARAUT pcon-K4-m40     [28.096s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 7067388259113537318333190002971674063309935587502475832486424805170479104 (0.41s)
+STARAUT pcon-K4-m40     [28.48s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 883423532389192164791648750371459257913741948437809479060803100646309888 (0.384s)
+STARAUT pcon-K4-m40     [28.888s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 110427941548649020598956093796432407239217743554726184882600387580788736 (0.408s)
+STARAUT pcon-K4-m40     [29.304s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 13803492693581127574869511724554050904902217944340773110325048447598592 (0.416s)
+STARAUT pcon-K4-m40     [29.717s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 1725436586697640946858688965569256363112777243042596638790631055949824 (0.411s)
+STARAUT pcon-K4-m40     [30.098s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 215679573337205118357336120696157045389097155380324579848828881993728 (0.38s)
+STARAUT pcon-K4-m40     [30.506s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 26959946667150639794667015087019630673637144422540572481103610249216 (0.408s)
+STARAUT pcon-K4-m40     [30.928s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 3369993333393829974333376885877453834204643052817571560137951281152 (0.422s)
+STARAUT pcon-K4-m40     [31.326s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 421249166674228746791672110734681729275580381602196445017243910144 (0.397s)
+STARAUT pcon-K4-m40     [31.731s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 52656145834278593348959013841835216159447547700274555627155488768 (0.405s)
+STARAUT pcon-K4-m40     [32.155s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 6582018229284824168619876730229402019930943462534319453394436096 (0.424s)
+STARAUT pcon-K4-m40     [32.554s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 822752278660603021077484591278675252491367932816789931674304512 (0.399s)
+STARAUT pcon-K4-m40     [33.001s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 102844034832575377634685573909834406561420991602098741459288064 (0.447s)
+STARAUT pcon-K4-m40     [33.507s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 12855504354071922204335696738729300820177623950262342682411008 (0.505s)
+STARAUT pcon-K4-m40     [34.09s] function orbit 32 pairs (8 -> 4, |M| = 4): |K| = 3213876088517980551083924184682325205044405987565585670602752 (0.583s)
+STARAUT pcon-K4-m40     [34.676s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 401734511064747568885490523085290650630550748445698208825344 (0.586s)
+STARAUT pcon-K4-m40     [35.251s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 50216813883093446110686315385661331328818843555712276103168 (0.574s)
+STARAUT pcon-K4-m40     [35.842s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 6277101735386680763835789423207666416102355444464034512896 (0.591s)
+STARAUT pcon-K4-m40     [36.376s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 784637716923335095479473677900958302012794430558004314112 (0.533s)
+STARAUT pcon-K4-m40     [36.903s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 98079714615416886934934209737619787751599303819750539264 (0.527s)
+STARAUT pcon-K4-m40     [37.485s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 12259964326927110866866776217202473468949912977468817408 (0.581s)
+STARAUT pcon-K4-m40     [38.052s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 1532495540865888858358347027150309183618739122183602176 (0.567s)
+STARAUT pcon-K4-m40     [38.585s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 191561942608236107294793378393788647952342390272950272 (0.533s)
+STARAUT pcon-K4-m40     [39.109s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 23945242826029513411849172299223580994042798784118784 (0.523s)
+STARAUT pcon-K4-m40     [39.707s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 2993155353253689176481146537402947624255349848014848 (0.598s)
+STARAUT pcon-K4-m40     [40.33s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 374144419156711147060143317175368453031918731001856 (0.623s)
+STARAUT pcon-K4-m40     [40.9s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 46768052394588893382517914646921056628989841375232 (0.569s)
+STARAUT pcon-K4-m40     [41.409s] function orbit 32 pairs (8 -> 4, |M| = 8): |K| = 5846006549323611672814739330865132078623730171904 (0.509s)
+STARAUT pcon-K4-m40     [42.5s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [42.5s] component step declined (16): one component
+STARAUT pcon-K4-m40     [42.716s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [42.716s] component step declined (16): one component
+STARAUT pcon-K4-m40     [42.931s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [42.931s] component step declined (16): one component
+STARAUT pcon-K4-m40     [43.145s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [43.146s] component step declined (16): one component
+STARAUT pcon-K4-m40     [43.36s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [43.36s] component step declined (16): one component
+STARAUT pcon-K4-m40     [43.573s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [43.574s] component step declined (16): one component
+STARAUT pcon-K4-m40     [43.796s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [43.796s] component step declined (16): one component
+STARAUT pcon-K4-m40     [44.009s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [44.009s] component step declined (16): one component
+STARAUT pcon-K4-m40     [44.191s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [44.191s] component step declined (16): one component
+STARAUT pcon-K4-m40     [44.353s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [44.353s] component step declined (16): one component
+STARAUT pcon-K4-m40     [44.509s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [44.509s] component step declined (16): one component
+STARAUT pcon-K4-m40     [44.657s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [44.657s] component step declined (16): one component
+STARAUT pcon-K4-m40     [44.805s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [44.805s] component step declined (16): one component
+STARAUT pcon-K4-m40     [44.953s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [44.953s] component step declined (16): one component
+STARAUT pcon-K4-m40     [45.104s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [45.104s] component step declined (16): one component
+STARAUT pcon-K4-m40     [45.257s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [45.257s] component step declined (16): one component
+STARAUT pcon-K4-m40     [45.419s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [45.42s] component step declined (16): one component
+STARAUT pcon-K4-m40     [45.582s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [45.582s] component step declined (16): one component
+STARAUT pcon-K4-m40     [45.733s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [45.733s] component step declined (16): one component
+STARAUT pcon-K4-m40     [45.882s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [45.882s] component step declined (16): one component
+STARAUT pcon-K4-m40     [46.03s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [46.03s] component step declined (16): one component
+STARAUT pcon-K4-m40     [46.178s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [46.178s] component step declined (16): one component
+STARAUT pcon-K4-m40     [46.327s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [46.327s] component step declined (16): one component
+STARAUT pcon-K4-m40     [46.476s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [46.477s] component step declined (16): one component
+STARAUT pcon-K4-m40     [46.638s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [46.638s] component step declined (16): one component
+STARAUT pcon-K4-m40     [46.8s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [46.8s] component step declined (16): one component
+STARAUT pcon-K4-m40     [46.954s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [46.954s] component step declined (16): one component
+STARAUT pcon-K4-m40     [47.11s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [47.11s] component step declined (16): one component
+STARAUT pcon-K4-m40     [47.272s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [47.272s] component step declined (16): one component
+STARAUT pcon-K4-m40     [47.429s] function step declined (16) in both orientations (|X| = 8)
+STARAUT pcon-K4-m40     [47.429s] component step declined (16): one component
+STARAUT pcon-K4-m40     [47.566s] orbit of 16 pairs (8 in E1): |K| = 730750818665451459101842416358141509827966271488
+STARAUT pcon-K4-m40     [47.582s] orbit of 16 pairs (8 in E1): |K| = 91343852333181432387730302044767688728495783936
+STARAUT pcon-K4-m40     [47.595s] orbit of 16 pairs (8 in E1): |K| = 11417981541647679048466287755595961091061972992
+STARAUT pcon-K4-m40     [47.607s] orbit of 16 pairs (8 in E1): |K| = 1427247692705959881058285969449495136382746624
+STARAUT pcon-K4-m40     [47.618s] orbit of 16 pairs (8 in E1): |K| = 178405961588244985132285746181186892047843328
+STARAUT pcon-K4-m40     [47.629s] orbit of 16 pairs (8 in E1): |K| = 22300745198530623141535718272648361505980416
+STARAUT pcon-K4-m40     [47.643s] orbit of 16 pairs (8 in E1): |K| = 2787593149816327892691964784081045188247552
+STARAUT pcon-K4-m40     [47.656s] orbit of 16 pairs (8 in E1): |K| = 348449143727040986586495598010130648530944
+STARAUT pcon-K4-m40     [47.687s] orbit of 16 pairs (8 in E1): |K| = 43556142965880123323311949751266331066368
+STARAUT pcon-K4-m40     [47.699s] orbit of 16 pairs (8 in E1): |K| = 10889035741470030830827987437816582766592
+STARAUT pcon-K4-m40     [47.712s] orbit of 16 pairs (8 in E1): |K| = 2722258935367507707706996859454145691648
+STARAUT pcon-K4-m40     [47.726s] orbit of 16 pairs (8 in E1): |K| = 680564733841876926926749214863536422912
+STARAUT pcon-K4-m40     [47.735s] orbit of 16 pairs (8 in E1): |K| = 85070591730234615865843651857942052864
+STARAUT pcon-K4-m40     [47.744s] orbit of 16 pairs (8 in E1): |K| = 10633823966279326983230456482242756608
+STARAUT pcon-K4-m40     [47.755s] orbit of 16 pairs (8 in E1): |K| = 1329227995784915872903807060280344576
+STARAUT pcon-K4-m40     [47.764s] orbit of 16 pairs (8 in E1): |K| = 166153499473114484112975882535043072
+STARAUT pcon-K4-m40     [47.774s] orbit of 16 pairs (8 in E1): |K| = 20769187434139310514121985316880384
+STARAUT pcon-K4-m40     [47.782s] orbit of 16 pairs (8 in E1): |K| = 2596148429267413814265248164610048
+STARAUT pcon-K4-m40     [47.791s] orbit of 16 pairs (8 in E1): |K| = 649037107316853453566312041152512
+STARAUT pcon-K4-m40     [47.814s] orbit of 16 pairs (8 in E1): |K| = 162259276829213363391578010288128
+STARAUT pcon-K4-m40     [47.822s] orbit of 16 pairs (8 in E1): |K| = 40564819207303340847894502572032
+STARAUT pcon-K4-m40     [47.829s] orbit of 16 pairs (8 in E1): |K| = 10141204801825835211973625643008
+STARAUT pcon-K4-m40     [47.836s] orbit of 16 pairs (8 in E1): |K| = 2535301200456458802993406410752
+STARAUT pcon-K4-m40     [47.844s] orbit of 16 pairs (8 in E1): |K| = 633825300114114700748351602688
+STARAUT pcon-K4-m40     [47.852s] orbit of 16 pairs (8 in E1): |K| = 158456325028528675187087900672
+STARAUT pcon-K4-m40     [47.86s] orbit of 16 pairs (8 in E1): |K| = 39614081257132168796771975168
+STARAUT pcon-K4-m40     [47.866s] orbit of 16 pairs (8 in E1): |K| = 9903520314283042199192993792
+STARAUT pcon-K4-m40     [47.873s] orbit of 16 pairs (8 in E1): |K| = 2475880078570760549798248448
+STARAUT pcon-K4-m40     [47.879s] orbit of 16 pairs (8 in E1): |K| = 618970019642690137449562112
+STARAUT pcon-K4-m40     [47.886s] orbit of 16 pairs (8 in E1): |K| = 154742504910672534362390528
+STARAUT pcon-K4-m40     [47.903s] |K| = 154742504910672534362390528 on U; lifting
+STARAUT pcon-K4-m40 GIANTS giants=6 maxGiantDeg=8 maxQuotDeg=4
+STARAUT pcon-K4-m40 |Aut(G, chi)| = 154742504910672534362390528 (|P| = 4660712012450727949259842249929433669901153412606879889925457542815091846283838295169444260584187166756838704583244853615773217925025407688809581921097104151174605644353272585395941724837926370172513797041178181985228942787077238633293307711284988276684429302599030217736454144000000, 5488 cross edges) calls=9212 maxBranch=24 (47.926s)
+STARAUT pcon-K4-m40 |Aut| = 154742504910672534362390528 | star (D_d): 1475 classes, |P| = 4660712012450727949259842249929433669901153412606879889925457542815091846283838295169444260584187166756838704583244853615773217925025407688809581921097104151174605644353272585395941724837926370172513797041178181985228942787077238633293307711284988276684429302599030217736454144000000, Luks calls 9212, maxBranch 24, 47.928s | Traces NaN agree=false (48.178s)

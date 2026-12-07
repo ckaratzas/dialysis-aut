@@ -1,0 +1,1172 @@
+STARPI pcon-K4-m200 n=27900 Pi classes=11 (266.232s)
+ASTAR pcon-K4-m200 colour=pi rule=paper3 d=56 roots=>56 clause1=no cellsAfterD=2176 roots=[0,42,68,8397,8790,9179,9564,9945,10322,10695,11064,11429,11790,12147,12500,12849,13194,13535,13872,14205,14534,14859,15180,15497,15810,16119,16424,16725,17022,17315,17604,17889,18170,18447,18720,18989,19254,19515,19772,20025,20274,20519,20760,20997,21230,21459,21684,21905,22122,22335,22544,22749,22950,23147,23340,23529]
+STARAUT pcon-K4-m200 n=27900: 2176 classes, largest 4186 0.063s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=1 skipped=0 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+GENAUT class=2 base=1 explored leaves=2 generators=1
+GENAUT deterministic Schreier-Sims: 1 generators reduced to 1, |K| = 2
+GENAUT |Aut| = 2.00000 from 1 generators
+STARAUT pcon-K4-m200   class 0: |C| = 4, 118 traces, |S(C)| = 8 0.225s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=0 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=0 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=1 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 1: |C| = 4, 4 traces, |S(C)| = 4 0.299s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=1 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=1 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=2 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 2: |C| = 4, 4 traces, |S(C)| = 4 0.347s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=2 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=3 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 3: |C| = 4, 4 traces, |S(C)| = 4 0.395s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=3 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=3 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=4 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 4: |C| = 4, 4 traces, |S(C)| = 4 0.443s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=4 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=4 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=5 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 5: |C| = 4, 4 traces, |S(C)| = 4 0.491s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=5 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=5 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=6 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 6: |C| = 4, 4 traces, |S(C)| = 4 0.539s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=6 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=6 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=7 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 7: |C| = 4, 4 traces, |S(C)| = 4 0.585s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=7 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=7 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=8 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 8: |C| = 4, 4 traces, |S(C)| = 4 0.63s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=8 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=8 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=8 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=8 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=8 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=8 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=8 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=8 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=8 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=8 base=2 nodes=10 dead=0 leaves=5 gens=4 skipped=15 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[4, 5] dead=[0, 0]
+GENAUT class=8 base=2 explored leaves=5 generators=4
+GENAUT deterministic Schreier-Sims: 4 generators reduced to 4, |K| = 16
+GENAUT |Aut| = 16.0000 from 4 generators
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=15 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=15 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=15 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=15 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=15 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=15 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=15 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=15 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=15 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=8 base=2 nodes=10 dead=0 leaves=5 gens=4 skipped=22 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[4, 5] dead=[0, 0]
+GENAUT class=8 base=2 explored leaves=5 generators=4
+GENAUT deterministic Schreier-Sims: 4 generators reduced to 4, |K| = 16
+GENAUT |Aut| = 16.0000 from 4 generators
+STARAUT pcon-K4-m200   class 9: |C| = 16, BALL r=4 (80 vertices, (R) holds), |S_r(C)| = 256 0.648s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=22 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=22 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=23 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 10: |C| = 4, 4 traces, |S(C)| = 4 0.696s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=23 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=23 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=24 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 11: |C| = 4, 4 traces, |S(C)| = 4 0.741s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=24 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=24 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=25 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 12: |C| = 4, 4 traces, |S(C)| = 4 0.787s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=25 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=25 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=26 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 13: |C| = 4, 4 traces, |S(C)| = 4 0.834s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=26 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=2 nodes=8 dead=0 leaves=4 gens=3 skipped=29 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[3, 4] dead=[0, 0]
+GENAUT class=4 base=2 explored leaves=4 generators=3
+GENAUT deterministic Schreier-Sims: 3 generators reduced to 3, |K| = 8
+GENAUT |Aut| = 8.00000 from 3 generators
+STARAUT pcon-K4-m200   class 14: |C| = 8, BALL r=1 (20 vertices, (R) holds), |S_r(C)| = 128 0.884s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 15: |C| = 8, 16 traces, |S(C)| = 40320 0.891s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=29 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=29 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=30 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 16: |C| = 4, 4 traces, |S(C)| = 4 0.953s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=30 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=30 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=31 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 18: |C| = 4, 4 traces, |S(C)| = 4 1.0s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=31 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=31 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=32 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 19: |C| = 4, 4 traces, |S(C)| = 4 1.048s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=32 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=32 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=33 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 20: |C| = 4, 4 traces, |S(C)| = 4 1.094s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=33 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=33 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=34 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 21: |C| = 4, 4 traces, |S(C)| = 4 1.139s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=34 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=34 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=35 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 22: |C| = 4, 4 traces, |S(C)| = 4 1.184s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=35 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=35 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=36 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 23: |C| = 4, 4 traces, |S(C)| = 4 1.23s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=36 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=36 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=37 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 24: |C| = 4, 4 traces, |S(C)| = 4 1.275s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=37 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=37 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=38 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 25: |C| = 4, 4 traces, |S(C)| = 4 1.32s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 26: |C| = 8, 16 traces, |S(C)| = 40320 1.323s
+AUTPRUNE class=4 base=2 nodes=8 dead=0 leaves=4 gens=3 skipped=41 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[3, 4] dead=[0, 0]
+GENAUT class=4 base=2 explored leaves=4 generators=3
+GENAUT deterministic Schreier-Sims: 3 generators reduced to 3, |K| = 8
+GENAUT |Aut| = 8.00000 from 3 generators
+STARAUT pcon-K4-m200   class 27: |C| = 8, BALL r=1 (24 vertices, (R) holds), |S_r(C)| = 128 1.334s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=41 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=41 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=42 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 28: |C| = 4, 4 traces, |S(C)| = 4 1.379s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=42 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=42 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=43 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 29: |C| = 4, 4 traces, |S(C)| = 4 1.424s
+AUTPRUNE class=4 base=2 nodes=8 dead=0 leaves=4 gens=3 skipped=46 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[3, 4] dead=[0, 0]
+GENAUT class=4 base=2 explored leaves=4 generators=3
+GENAUT deterministic Schreier-Sims: 3 generators reduced to 3, |K| = 8
+GENAUT |Aut| = 8.00000 from 3 generators
+STARAUT pcon-K4-m200   class 30: |C| = 8, BALL r=1 (24 vertices, (R) holds), |S_r(C)| = 128 1.435s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=46 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=46 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=47 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 31: |C| = 4, 4 traces, |S(C)| = 4 1.479s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=47 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=47 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=48 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 32: |C| = 4, 4 traces, |S(C)| = 4 1.525s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=48 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=48 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=49 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 33: |C| = 4, 4 traces, |S(C)| = 4 1.573s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=49 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=49 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=50 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 34: |C| = 4, 4 traces, |S(C)| = 4 1.618s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=50 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=50 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=51 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 35: |C| = 4, 4 traces, |S(C)| = 4 1.662s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=1 skipped=51 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+GENAUT class=2 base=1 explored leaves=2 generators=1
+GENAUT deterministic Schreier-Sims: 1 generators reduced to 1, |K| = 2
+GENAUT |Aut| = 2.00000 from 1 generators
+STARAUT pcon-K4-m200   class 36: |C| = 8, 8 traces, |S(C)| = 384 1.665s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=51 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=51 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=52 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 37: |C| = 4, 4 traces, |S(C)| = 4 1.711s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=52 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=52 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=53 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 38: |C| = 4, 4 traces, |S(C)| = 4 1.756s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=53 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=53 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=54 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 39: |C| = 4, 4 traces, |S(C)| = 4 1.801s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=54 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=54 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=55 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 40: |C| = 4, 4 traces, |S(C)| = 4 1.845s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=1 skipped=55 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+GENAUT class=2 base=1 explored leaves=2 generators=1
+GENAUT deterministic Schreier-Sims: 1 generators reduced to 1, |K| = 2
+GENAUT |Aut| = 2.00000 from 1 generators
+STARAUT pcon-K4-m200   class 41: |C| = 8, 8 traces, |S(C)| = 384 1.848s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 42: |C| = 4, 8 traces, |S(C)| = 24 1.89s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=55 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=55 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=56 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 43: |C| = 4, 4 traces, |S(C)| = 4 1.935s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=56 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=56 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=57 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 44: |C| = 4, 4 traces, |S(C)| = 4 1.98s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=57 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=57 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=58 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 45: |C| = 4, 4 traces, |S(C)| = 4 2.025s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=58 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=58 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=58 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=58 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=58 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=58 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=58 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=58 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=58 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=8 base=2 nodes=10 dead=0 leaves=5 gens=4 skipped=65 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[4, 5] dead=[0, 0]
+GENAUT class=8 base=2 explored leaves=5 generators=4
+GENAUT deterministic Schreier-Sims: 4 generators reduced to 4, |K| = 16
+GENAUT |Aut| = 16.0000 from 4 generators
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=65 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=65 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=65 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=65 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=65 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=65 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=65 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=65 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=65 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=8 base=2 nodes=10 dead=0 leaves=5 gens=4 skipped=72 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[4, 5] dead=[0, 0]
+GENAUT class=8 base=2 explored leaves=5 generators=4
+GENAUT deterministic Schreier-Sims: 4 generators reduced to 4, |K| = 16
+GENAUT |Aut| = 16.0000 from 4 generators
+STARAUT pcon-K4-m200   class 46: |C| = 16, BALL r=4 (80 vertices, (R) holds), |S_r(C)| = 256 2.032s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=72 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=72 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=73 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 47: |C| = 4, 4 traces, |S(C)| = 4 2.077s
+AUTPRUNE class=4 base=2 nodes=8 dead=0 leaves=4 gens=3 skipped=76 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[3, 4] dead=[0, 0]
+GENAUT class=4 base=2 explored leaves=4 generators=3
+GENAUT deterministic Schreier-Sims: 3 generators reduced to 3, |K| = 8
+GENAUT |Aut| = 8.00000 from 3 generators
+STARAUT pcon-K4-m200   class 48: |C| = 8, BALL r=1 (24 vertices, (R) holds), |S_r(C)| = 128 2.08s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=1 skipped=76 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+GENAUT class=2 base=1 explored leaves=2 generators=1
+GENAUT deterministic Schreier-Sims: 1 generators reduced to 1, |K| = 2
+GENAUT |Aut| = 2.00000 from 1 generators
+STARAUT pcon-K4-m200   class 49: |C| = 8, 8 traces, |S(C)| = 384 2.083s
+AUTPRUNE class=4 base=2 nodes=8 dead=0 leaves=4 gens=3 skipped=79 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[3, 4] dead=[0, 0]
+GENAUT class=4 base=2 explored leaves=4 generators=3
+GENAUT deterministic Schreier-Sims: 3 generators reduced to 3, |K| = 8
+GENAUT |Aut| = 8.00000 from 3 generators
+STARAUT pcon-K4-m200   class 50: |C| = 8, BALL r=1 (24 vertices, (R) holds), |S_r(C)| = 128 2.086s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 51: |C| = 8, 16 traces, |S(C)| = 40320 2.09s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=79 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=79 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=80 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 52: |C| = 4, 4 traces, |S(C)| = 4 2.134s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=80 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=80 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=81 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 53: |C| = 4, 4 traces, |S(C)| = 4 2.177s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=81 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=81 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=82 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 54: |C| = 4, 4 traces, |S(C)| = 4 2.221s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=1 skipped=82 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+GENAUT class=2 base=1 explored leaves=2 generators=1
+GENAUT deterministic Schreier-Sims: 1 generators reduced to 1, |K| = 2
+GENAUT |Aut| = 2.00000 from 1 generators
+STARAUT pcon-K4-m200   class 55: |C| = 4, 118 traces, |S(C)| = 8 2.309s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=82 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=82 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=83 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 56: |C| = 4, 4 traces, |S(C)| = 4 2.353s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 57: |C| = 8, 16 traces, |S(C)| = 40320 2.357s
+AUTPRUNE class=4 base=2 nodes=8 dead=0 leaves=4 gens=3 skipped=86 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[3, 4] dead=[0, 0]
+GENAUT class=4 base=2 explored leaves=4 generators=3
+GENAUT deterministic Schreier-Sims: 3 generators reduced to 3, |K| = 8
+GENAUT |Aut| = 8.00000 from 3 generators
+STARAUT pcon-K4-m200   class 58: |C| = 8, BALL r=1 (24 vertices, (R) holds), |S_r(C)| = 128 2.361s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 59: |C| = 8, 16 traces, |S(C)| = 40320 2.364s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 60: |C| = 2, 2 traces, |S(C)| = 2 2.41s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 61: |C| = 2, 2 traces, |S(C)| = 2 2.454s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=86 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=86 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=87 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 62: |C| = 4, 4 traces, |S(C)| = 4 2.498s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 63: |C| = 2, 2 traces, |S(C)| = 2 2.541s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=87 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=87 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=88 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 64: |C| = 4, 4 traces, |S(C)| = 4 2.586s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=88 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=88 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=89 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 65: |C| = 4, 4 traces, |S(C)| = 4 2.63s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=89 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=89 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=90 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 67: |C| = 4, 4 traces, |S(C)| = 4 2.682s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=90 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=90 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=91 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 68: |C| = 4, 4 traces, |S(C)| = 4 2.729s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=91 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=91 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=92 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 69: |C| = 4, 4 traces, |S(C)| = 4 2.777s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 70: |C| = 8, 16 traces, |S(C)| = 40320 2.78s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=1 skipped=92 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+GENAUT class=2 base=1 explored leaves=2 generators=1
+GENAUT deterministic Schreier-Sims: 1 generators reduced to 1, |K| = 2
+GENAUT |Aut| = 2.00000 from 1 generators
+STARAUT pcon-K4-m200   class 71: |C| = 4, 118 traces, |S(C)| = 8 2.872s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=92 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=92 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=93 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 73: |C| = 4, 4 traces, |S(C)| = 4 2.919s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 74: |C| = 2, 2 traces, |S(C)| = 2 2.965s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=93 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=93 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=94 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 75: |C| = 4, 4 traces, |S(C)| = 4 3.012s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=94 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=94 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=95 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 76: |C| = 4, 4 traces, |S(C)| = 4 3.062s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=1 skipped=95 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+GENAUT class=2 base=1 explored leaves=2 generators=1
+GENAUT deterministic Schreier-Sims: 1 generators reduced to 1, |K| = 2
+GENAUT |Aut| = 2.00000 from 1 generators
+STARAUT pcon-K4-m200   class 77: |C| = 4, 118 traces, |S(C)| = 8 3.155s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 78: |C| = 4, 8 traces, |S(C)| = 24 3.2s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 79: |C| = 2, 2 traces, |S(C)| = 2 3.26s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 80: |C| = 2, 2 traces, |S(C)| = 2 3.302s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=95 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=95 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=96 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 82: |C| = 4, 4 traces, |S(C)| = 4 3.347s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 83: |C| = 8, 16 traces, |S(C)| = 40320 3.35s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 84: |C| = 8, 16 traces, |S(C)| = 40320 3.356s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=96 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=96 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=97 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 85: |C| = 4, 4 traces, |S(C)| = 4 3.402s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=97 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=97 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=98 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 86: |C| = 4, 4 traces, |S(C)| = 4 3.448s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=1 skipped=98 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+GENAUT class=2 base=1 explored leaves=2 generators=1
+GENAUT deterministic Schreier-Sims: 1 generators reduced to 1, |K| = 2
+GENAUT |Aut| = 2.00000 from 1 generators
+STARAUT pcon-K4-m200   class 87: |C| = 8, 8 traces, |S(C)| = 384 3.451s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=98 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=98 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=2 nodes=8 dead=0 leaves=4 gens=3 skipped=101 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[3, 4] dead=[0, 0]
+GENAUT class=4 base=2 explored leaves=4 generators=3
+GENAUT deterministic Schreier-Sims: 3 generators reduced to 3, |K| = 8
+GENAUT |Aut| = 8.00000 from 3 generators
+STARAUT pcon-K4-m200   class 88: |C| = 8, BALL r=2 (32 vertices, (R) holds), |S_r(C)| = 128 3.461s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=101 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=101 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=102 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 89: |C| = 4, 4 traces, |S(C)| = 4 3.507s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=102 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=2 nodes=8 dead=0 leaves=4 gens=3 skipped=105 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[3, 4] dead=[0, 0]
+GENAUT class=4 base=2 explored leaves=4 generators=3
+GENAUT deterministic Schreier-Sims: 3 generators reduced to 3, |K| = 8
+GENAUT |Aut| = 8.00000 from 3 generators
+STARAUT pcon-K4-m200   class 90: |C| = 8, BALL r=1 (20 vertices, (R) holds), |S_r(C)| = 128 3.553s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=105 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=105 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=106 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 91: |C| = 4, 4 traces, |S(C)| = 4 3.597s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=106 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=106 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=107 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 92: |C| = 4, 4 traces, |S(C)| = 4 3.641s
+TCGROUP |Aut| = 1 |P| = 1
+STARAUT pcon-K4-m200   class 93: |C| = 2, 2 traces, |S(C)| = 2 3.685s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=107 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=107 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=108 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 94: |C| = 4, 4 traces, |S(C)| = 4 3.729s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=108 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=108 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=109 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 95: |C| = 4, 4 traces, |S(C)| = 4 3.774s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=1 skipped=109 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+GENAUT class=2 base=1 explored leaves=2 generators=1
+GENAUT deterministic Schreier-Sims: 1 generators reduced to 1, |K| = 2
+GENAUT |Aut| = 2.00000 from 1 generators
+STARAUT pcon-K4-m200   class 96: |C| = 4, 118 traces, |S(C)| = 8 3.862s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=109 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=109 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=110 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 97: |C| = 4, 4 traces, |S(C)| = 4 3.906s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=110 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=110 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=111 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 98: |C| = 4, 4 traces, |S(C)| = 4 3.949s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=111 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=111 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=112 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 99: |C| = 4, 4 traces, |S(C)| = 4 3.992s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=1 skipped=112 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+GENAUT class=2 base=1 explored leaves=2 generators=1
+GENAUT deterministic Schreier-Sims: 1 generators reduced to 1, |K| = 2
+GENAUT |Aut| = 2.00000 from 1 generators
+STARAUT pcon-K4-m200   class 100: |C| = 8, 8 traces, |S(C)| = 384 3.995s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=112 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=112 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=113 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 101: |C| = 4, 4 traces, |S(C)| = 4 4.039s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=1 skipped=113 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+GENAUT class=2 base=1 explored leaves=2 generators=1
+GENAUT deterministic Schreier-Sims: 1 generators reduced to 1, |K| = 2
+GENAUT |Aut| = 2.00000 from 1 generators
+STARAUT pcon-K4-m200   class 102: |C| = 8, 8 traces, |S(C)| = 384 4.042s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=1 skipped=113 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+GENAUT class=2 base=1 explored leaves=2 generators=1
+GENAUT deterministic Schreier-Sims: 1 generators reduced to 1, |K| = 2
+GENAUT |Aut| = 2.00000 from 1 generators
+STARAUT pcon-K4-m200   class 103: |C| = 8, 8 traces, |S(C)| = 384 4.044s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=113 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=113 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=114 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 104: |C| = 4, 4 traces, |S(C)| = 4 4.087s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=114 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=114 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=115 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 105: |C| = 4, 4 traces, |S(C)| = 4 4.134s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=115 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=115 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=116 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 106: |C| = 4, 4 traces, |S(C)| = 4 4.181s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=116 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=116 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=117 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 107: |C| = 4, 4 traces, |S(C)| = 4 4.226s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=117 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=117 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=118 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 108: |C| = 4, 4 traces, |S(C)| = 4 4.271s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=118 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=118 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=1 nodes=4 dead=0 leaves=3 gens=2 skipped=119 domDiscrete=true
+AUTPRUNE   per depth (1..1): nodes=[3] dead=[0]
+GENAUT class=4 base=1 explored leaves=3 generators=2
+GENAUT deterministic Schreier-Sims: 2 generators reduced to 2, |K| = 4
+GENAUT |Aut| = 4.00000 from 2 generators
+STARAUT pcon-K4-m200   class 109: |C| = 4, 4 traces, |S(C)| = 4 4.315s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=119 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=119 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=119 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=119 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=119 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=119 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=119 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=119 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=119 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=8 base=2 nodes=10 dead=0 leaves=5 gens=4 skipped=126 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[4, 5] dead=[0, 0]
+GENAUT class=8 base=2 explored leaves=5 generators=4
+GENAUT deterministic Schreier-Sims: 4 generators reduced to 4, |K| = 16
+GENAUT |Aut| = 16.0000 from 4 generators
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=126 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=126 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=126 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=126 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=126 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=126 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=126 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=2 nodes=13 dead=0 leaves=4 gens=0 skipped=126 domDiscrete=false
+AUTPRUNE   per depth (1..2): nodes=[4, 8] dead=[0, 0]
+TCGROUP class=4 base=2 nodes=13 leaves=8 stored=4 |<T_C>|=8 gens=3
+AUTPRUNE class=4 base=1 nodes=5 dead=0 leaves=3 gens=0 skipped=126 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[4] dead=[0]
+TCGROUP class=4 base=1 nodes=5 leaves=4 stored=3 |<T_C>|=4 gens=2
+AUTPRUNE class=8 base=2 nodes=10 dead=0 leaves=5 gens=4 skipped=133 domDiscrete=true
+AUTPRUNE   per depth (1..2): nodes=[4, 5] dead=[0, 0]
+GENAUT class=8 base=2 explored leaves=5 generators=4
+GENAUT deterministic Schreier-Sims: 4 generators reduced to 4, |K| = 16
+GENAUT |Aut| = 16.0000 from 4 generators
+STARAUT pcon-K4-m200   class 110: |C| = 16, BALL r=4 (80 vertices, (R) holds), |S_r(C)| = 256 4.322s
+AUTPRUNE class=2 base=1 nodes=3 dead=0 leaves=2 gens=0 skipped=133 domDiscrete=false
+AUTPRUNE   per depth (1..1): nodes=[2] dead=[0]
+TCGROUP class=2 base=1 nodes=3 leaves=2 stored=2 |<T_C>|=2 gens=1
+STARAUT pcon-K4-m200 FAILED: star of class 111 (|C| = 184, 94 traces) not solved (component type of size 278 not solved (STOP_BASE_TOO_LONG(>12) class of size 92: individualising 12 base vertices does not split it into singletons); (D) route: piece type of size 93 not solved (STOP_BASE_TOO_LONG(>12) class of size 92: individualising 12 base vertices does not split it into singletons)) | Traces NaN agree=false (271.071s)

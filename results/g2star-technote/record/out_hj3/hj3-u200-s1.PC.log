@@ -1,0 +1,16 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.cl.TracesJni in an unnamed module (file:<repo>/build/g2parz/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+PIECETYPES hj3-u200-s1 all: round 1: 0 edge cuts, 0 vertex cuts typed, classes 19 -> 19;  (9.128s)
+PIECETYPES hj3-u200-s1 range 0-19899: 1 classes, largest [19900]
+ASTAR hj3-u200-s1 colour=uniform rule=paper3 d=87 roots=>87 clause1=no cellsAfterD=69010 roots=[19900,19901,19902,19903,19904,19905,19906,19907,19908,19909,19910,19911,19912,19913,19914,19915,19916,19917,19918,19919,19920,19921,19922,19923,19924,19925,19926,19927,19928,19929,19930,19931,19932,19933,19934,19935,19936,19937,19938,19939,19940,19941,19942,19943,19944,19945,19946,19947,19948,19949,19950,19951,19952,19953,19954,19955,19956,19957,19958,19959,19960,19961,19962,19963,19964,19965,19966,19967,19968,19969,19970,19971,19972,19973,19974,19975,19976,19977,19978,19979,19980,19981,19982,19983,19984,19985,19986]
+STARAUT hj3-u200-s1 n=836000: 69010 classes, largest 25312 0.567s
+STARAUT hj3-u200-s1   class 9797: STAR_TARGET_ORDER=auto nauty log10=184.34853708981026 candidate=2^a*u! found
+STARAUT hj3-u200-s1   class 9797: STAR_TARGET_ORDER log10 target=184.3485370898103 nauty=184.34853708981026 (3 generators) 41.656s
+STARAUT hj3-u200-s1   class 9797: randomised BSGS reached the target 42.95s
+STARAUT hj3-u200-s1 CLASSONLY class 9797 |C|=6328 kdepth=0 deg=113 blocksize=J2 log2K=0 log2prodKd=0 inducedEqKd=false split=false K=1 Kd=1 diag=false Kab=true cameron=true windowDeg=6328 unchecked VIOL(D_G*) REVISED
+STARAUT hj3-u200-s1   class 9797: |C| = 6328, 16272 traces, |S(C)| = 22311927486598136465966070212187151182564399087952213171022161345724023063584214692821047352118139068425569179220877461124773845924561575264739138192463311667200000000000000000000000000 43.048s
+STARAUT hj3-u200-s1 CLASSONLY SUMMARY m1=87 giants=1 split=0 genuine=0 maxDeg=113 maxDegLooseNonSplit=113 origViol=1 revViol=1 (43.057s)
+STARAUT hj3-u200-s1 FAILED: CLASSONLY SUMMARY m1=87 giants=1 split=0 genuine=0 maxDeg=113 maxDegLooseNonSplit=113 origViol=1 revViol=1 (43.057s) | Traces NaN agree=false (105.617s)

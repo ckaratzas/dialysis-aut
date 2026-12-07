@@ -1,0 +1,9 @@
+== johnson-6-3 n=20
+   group budget 4500000000 work units per depth:
+   depth 0: roots=[] refinedClasses=1 mu=20 singletons=0 ours=EXACT |Aut(H)|=1440.0 maxT=1440 maxBase=4 groupWork=2819088 (0.5s)
+   generators known at the end: 6; two-sided queries in total: 0
+   DEAD heights {} per level []
+   REL calls=0 cpuSec=0.0
+   BITS n=20 deadMax=0 deadNodes=0 groupWorkK=2819088 maxQueryWork=0 b2Abandons=0 genFrameSwaps=0 genFrameCapHits=0 genFrameMaxUsed=0 peelFree=0 L=4.322 k=0 class=0.00 series=10.49 seriesAll=10.49 invocations=1 unresolved=0 chiFail=0 refLevels=[] refClassBits=0.00 tuple=0.00 total=10.49 perL=2.428 perL2=0.562 nonOrbit=0.00 decided=0.00 orbits=[] decidedNeg=[] maxCandNodes=[] classes=[]
+   INVOCATIONS 1
+   |Aut| = 1440.00  ours 1.217s  formula 1440.00 agree=true

@@ -1,0 +1,1009 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.cl.TracesJni in an unnamed module (file:<repo>/build/g2series_c/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+ASTAR par-K4-m96-a48-k2-cc-q-alt colour=uniform rule=paper3 d=41 roots=>41 clause1=no cellsAfterD=1146 roots=[3937,2,28,66,106,146,186,226,266,306,346,386,426,466,506,546,586,626,666,706,746,786,826,866,906,946,986,1026,1066,1106,1146,1186,1226,1266,1306,1346,1386,1426,1466,1506,1546]
+STARAUT par-K4-m96-a48-k2-cc-q-alt n=3943: 1146 classes, largest 456 0.018s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.11s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 2: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.13s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 3: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.144s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 5: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 0.16s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 15: |C| = 2, 8 traces, |S(C)| = 2 0.177s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 17: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.196s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 18: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.208s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 21: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.218s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 22: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.228s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 24: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.238s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 26: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.252s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 28: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.262s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 29: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.271s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 30: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.279s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 32: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.287s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 33: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.302s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 39: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.312s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 40: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.32s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 41: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.328s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 42: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.335s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 43: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.343s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 44: |C| = 2, 8 traces, |S(C)| = 2 0.355s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 45: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.363s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 49: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.37s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 50: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.377s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 52: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.384s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 53: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.391s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 54: |C| = 2, 8 traces, |S(C)| = 2 0.403s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 55: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.409s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 56: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.415s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 60: |C| = 2, 8 traces, |S(C)| = 2 0.431s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 61: |C| = 2, 8 traces, |S(C)| = 2 0.442s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 63: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.45s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 67: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.458s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 71: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.465s
+Smallest 1, pick:2: [2]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 72: |C| = 4, 80 traces, |S(C)| = 8 0.486s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 74: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 0.494s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 76: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.5s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 77: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.507s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 90: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.513s
+Smallest 2, pick:399: [399, 400]
+Smallest 1, pick:342: [342]
+GIANTLOG symbolic Sym(57) blocks=57x2 classSize=114 n=401 queries=57
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 91: |C| = 114, 287 traces, |S(C)| = 81053839009754433511361203810864644269960769592453204290368962560000000000000 2.194s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 92: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.201s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 96: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 2.207s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 100: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.215s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 101: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.223s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 102: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.228s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 106: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.235s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 107: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.241s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 111: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.249s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 113: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.256s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 114: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.262s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 115: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.268s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 117: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 2.274s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 119: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.282s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 120: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 2.288s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 123: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.293s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 129: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.3s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 134: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 2.306s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 136: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.312s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 141: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.32s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 142: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.327s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 145: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 2.334s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 146: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.34s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 153: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.346s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 154: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.355s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 155: |C| = 2, 8 traces, |S(C)| = 2 2.367s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 157: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.374s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 158: |C| = 2, 8 traces, |S(C)| = 2 2.385s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 159: |C| = 228, BALL r=1 (684 vertices, (R) holds), |S_r(C)| = 121303366066904591774516702842808413379182253353404429588810465275465808302134279033766879718232182535458544618045440000000000000 2.569s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 163: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.576s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 168: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.583s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 172: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 2.591s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 174: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.598s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 176: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.605s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 179: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 2.612s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 180: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.619s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 181: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.627s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 184: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.633s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 185: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.638s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 189: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.644s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 196: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.65s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 198: |C| = 2, 8 traces, |S(C)| = 2 2.662s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 199: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.668s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 200: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.674s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 203: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 2.681s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 207: |C| = 2, 8 traces, |S(C)| = 2 2.692s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 208: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 2.698s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 209: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 2.704s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 213: |C| = 2, 8 traces, |S(C)| = 2 2.714s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 215: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 2.722s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 217: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 2.729s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 219: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.734s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 220: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 2.74s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 222: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.746s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 223: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.752s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 224: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.76s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 225: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.766s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 227: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.771s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 231: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.779s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 233: |C| = 2, 8 traces, |S(C)| = 2 2.79s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 234: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.795s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 235: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.803s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 239: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.809s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 240: |C| = 2, 8 traces, |S(C)| = 2 2.819s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 245: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 2.827s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 250: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 2.834s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 251: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 2.84s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 254: |C| = 2, 8 traces, |S(C)| = 2 2.851s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 255: |C| = 2, 8 traces, |S(C)| = 2 2.862s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 256: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 2.869s
+Smallest 2, pick:8: [8, 9]
+Smallest 2, pick:8: [8, 9]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 257: |C| = 456, BALL r=4 (2280 vertices, (R) holds), |S_r(C)| = 1162836496309579465786230263732161015418540502437898234598150048760743149725289251494675566426839650919192969644867584000000000000 3.22s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 258: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.226s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 259: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.232s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 262: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.239s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 264: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.245s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 265: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.253s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 266: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.258s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 267: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.266s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 268: |C| = 2, 8 traces, |S(C)| = 2 3.276s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 269: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.283s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 272: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.289s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 273: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.296s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 275: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.303s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 278: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.311s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 279: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 3.316s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 281: |C| = 2, 8 traces, |S(C)| = 2 3.328s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 282: |C| = 2, 8 traces, |S(C)| = 2 3.339s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 283: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.347s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 287: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.353s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 290: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.358s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 292: |C| = 2, 8 traces, |S(C)| = 2 3.369s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 294: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.377s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 297: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.383s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 298: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.39s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 301: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.396s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 304: |C| = 2, 8 traces, |S(C)| = 2 3.407s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 305: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.414s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 306: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.422s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 309: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.43s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 314: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.435s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 315: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.442s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 316: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.448s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 319: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 3.454s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 321: |C| = 57, 57 traces, |S(C)| = 40526919504877216755680601905432322134980384796226602145184481280000000000000 3.471s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 324: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.478s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 326: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.486s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 327: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.492s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 328: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.499s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 329: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.505s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 330: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.511s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 332: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.517s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 337: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.523s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 341: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.529s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 343: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.535s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 346: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.543s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 347: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.549s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 348: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 3.555s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 349: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.56s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 350: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.566s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 351: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.574s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 352: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.58s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 353: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.586s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 355: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.593s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 357: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.605s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 358: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.611s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 360: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.617s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 362: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.623s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 365: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.629s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 366: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.635s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 367: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.641s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 371: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.649s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 372: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.655s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 376: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.661s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 377: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.667s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 378: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.675s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 379: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.681s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 380: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 3.686s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 382: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.692s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 385: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.698s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 387: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.704s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 392: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.712s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 393: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.719s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 395: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.726s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 397: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.733s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 398: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.739s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 399: |C| = 228, 456 traces, |S(C)| = 147305625682299700053411321414330386223921627700693627592632704088569288259756782601161040452715321006432770121881375210200004756160395451976351731345591672191101215480177516409553635317058105278624636874042664748997087154755257805502238345132837633628925064403579661737000417655736004307189261765821776231743228820643766417934072447721904754693347783947792972739084907494880512489553920000000000000000000000000000000000000000000000000000000 3.856s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 404: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.862s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 406: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.868s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 409: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.873s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 410: |C| = 2, 8 traces, |S(C)| = 2 3.881s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 414: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.886s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 420: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.892s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 422: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.901s
+Smallest 2, pick:4: [4, 5]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 425: |C| = 228, BALL r=2 (912 vertices, (R) holds), |S_r(C)| = 121303366066904591774516702842808413379182253353404429588810465275465808302134279033766879718232182535458544618045440000000000000 3.946s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 426: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.951s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 427: |C| = 2, 8 traces, |S(C)| = 2 3.959s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 428: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.963s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 429: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.968s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 435: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.972s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 436: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 3.977s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 438: |C| = 228, 456 traces, |S(C)| = 147305625682299700053411321414330386223921627700693627592632704088569288259756782601161040452715321006432770121881375210200004756160395451976351731345591672191101215480177516409553635317058105278624636874042664748997087154755257805502238345132837633628925064403579661737000417655736004307189261765821776231743228820643766417934072447721904754693347783947792972739084907494880512489553920000000000000000000000000000000000000000000000000000000 4.085s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 439: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.09s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 440: |C| = 2, 8 traces, |S(C)| = 2 4.098s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 443: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.102s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 444: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.107s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 445: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.115s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 446: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.121s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 448: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.125s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 449: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.129s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 450: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.135s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 451: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.139s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 454: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.144s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 456: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.147s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 457: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.152s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 459: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.156s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 461: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.16s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 465: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.164s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 470: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.169s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 472: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.173s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 474: |C| = 2, 8 traces, |S(C)| = 2 4.181s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 475: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.185s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 476: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.19s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 477: |C| = 2, 8 traces, |S(C)| = 2 4.197s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 478: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.202s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 483: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.206s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 484: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.21s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 489: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.214s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 491: |C| = 2, 8 traces, |S(C)| = 2 4.221s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 492: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.225s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 495: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.23s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 498: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.234s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 499: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.238s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 500: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.242s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 501: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.247s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 508: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.251s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 510: |C| = 2, 8 traces, |S(C)| = 2 4.258s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 512: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.264s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 518: |C| = 2, 8 traces, |S(C)| = 2 4.271s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 521: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.276s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 524: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.281s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 526: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.286s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 528: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.29s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 529: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.294s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 531: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.298s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 534: |C| = 2, 8 traces, |S(C)| = 2 4.305s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 535: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.309s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 538: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.313s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 540: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.317s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 551: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.322s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 559: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.326s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 560: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.331s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 563: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.335s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 569: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.339s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 571: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.344s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 572: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.348s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 578: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.352s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 580: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.356s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 583: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.362s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 584: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.366s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 585: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.371s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 587: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.374s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 588: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.38s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 591: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.383s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 592: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.387s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 594: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.392s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 596: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.398s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 599: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.402s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 601: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.407s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 602: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.411s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 604: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.415s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 605: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.419s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 606: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.423s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 608: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.426s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 613: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.43s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 614: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.435s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 622: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.439s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 624: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.442s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 626: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.446s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 627: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.451s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 629: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.456s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 632: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.46s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 633: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.465s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 638: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.469s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 640: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.473s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 641: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.477s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 643: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.48s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 644: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.484s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 646: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.488s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 648: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.493s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 654: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.497s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 660: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.508s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 661: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.513s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 662: |C| = 2, 8 traces, |S(C)| = 2 4.521s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 666: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.525s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 667: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.53s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 668: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.535s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 671: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.541s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 673: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.545s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 678: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.551s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 682: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.555s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 684: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.561s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 685: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.565s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 690: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.57s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 691: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.574s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 692: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.578s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 695: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.582s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 697: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.587s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 700: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.591s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 705: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.596s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 707: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.6s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 708: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.605s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 709: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.609s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 712: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.613s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 715: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.617s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 716: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.623s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 717: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.628s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 718: |C| = 2, 8 traces, |S(C)| = 2 4.636s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 720: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.64s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 723: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.645s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 727: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.65s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 728: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.655s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 731: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.659s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 736: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.664s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 739: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.669s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 741: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.673s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 742: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.679s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 743: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.683s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 744: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.687s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 750: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.691s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 752: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.695s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 753: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.698s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 754: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.702s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 756: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.707s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 766: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.711s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 769: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.715s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 773: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.718s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 776: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.723s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 781: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.726s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 783: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.732s
+Smallest 2, pick:0: [0, 1]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 784: |C| = 228, 228 traces, |S(C)| = 52827668854413291614000593243208976533689134515051848654765164712940141920236906083963230302441269636236561830757725152345753277292300361423100191274574211200547408836774784934935438887597847347200000000000000000000000000 4.792s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 786: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.797s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 792: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.802s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 793: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.807s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 795: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.812s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 798: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.817s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 799: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.821s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 802: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.825s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 803: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.83s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 810: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.835s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 812: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.839s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 813: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.842s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 815: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.846s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 827: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.851s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 830: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.855s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 835: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.859s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 836: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.864s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 839: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.869s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 846: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.874s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 847: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.878s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 851: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.882s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 855: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.885s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 860: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.889s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 865: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.893s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 872: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.897s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 875: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.9s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 880: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.904s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 882: |C| = 2, 8 traces, |S(C)| = 2 4.912s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 888: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.917s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 891: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.921s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 892: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.927s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 896: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.932s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 902: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.936s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 907: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.94s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 908: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 4.944s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 911: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.948s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 912: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.952s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 917: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.956s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 920: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 4.961s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 922: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.965s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 926: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 4.97s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 927: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.974s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 934: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.978s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 936: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 4.982s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 937: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.986s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 943: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 4.99s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 945: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 4.994s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 946: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 4.998s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 947: |C| = 2, 8 traces, |S(C)| = 2 5.006s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 949: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.01s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 951: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 5.015s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 952: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 5.019s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 954: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 5.024s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 956: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.027s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 958: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.031s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 959: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 5.036s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 961: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 5.04s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 963: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.044s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 964: |C| = 114, 228 traces, |S(C)| = 2543559733472187557120132004189335234812341496026552301496526393412538629248600474981599398141467853800514886431180030568224218435400019580180261753940817530060800000000000000000000000000 5.071s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 966: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 5.077s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 967: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 5.081s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 969: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 5.085s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 971: |C| = 2, 8 traces, |S(C)| = 2 5.092s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 972: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 5.096s
+Smallest 4, pick:0: [0, 1, 2, 3]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 973: |C| = 228, BALL r=1 (684 vertices, (R) holds), |S_r(C)| = 121303366066904591774516702842808413379182253353404429588810465275465808302134279033766879718232182535458544618045440000000000000 5.18s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 976: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.184s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 977: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.188s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 980: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 5.193s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 982: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 5.196s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 983: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 5.201s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 985: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.205s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 987: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 5.209s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 989: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 5.213s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 991: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 5.216s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 992: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 5.221s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 997: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 5.226s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 999: |C| = 2, 8 traces, |S(C)| = 2 5.233s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1001: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 5.238s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1002: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 5.243s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1003: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.247s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1007: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 5.25s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1008: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 5.254s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1009: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 5.258s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1011: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.261s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1013: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.265s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1014: |C| = 2, 8 traces, |S(C)| = 2 5.272s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1015: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 5.277s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1017: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 5.281s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1020: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 5.285s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1021: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.288s
+Smallest 2, pick:4: [4, 5]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1022: |C| = 228, BALL r=1 (570 vertices, (R) holds), |S_r(C)| = 121303366066904591774516702842808413379182253353404429588810465275465808302134279033766879718232182535458544618045440000000000000 5.327s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1023: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 5.331s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1024: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 5.335s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1026: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.339s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1028: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.343s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1032: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.347s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1036: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.351s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1040: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.354s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1043: |C| = 2, 8 traces, |S(C)| = 2 5.362s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1046: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 5.367s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1047: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.371s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1048: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.375s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1050: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 5.38s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1054: |C| = 2, 8 traces, |S(C)| = 2 5.387s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1056: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.391s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1058: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 5.395s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1060: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 5.399s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1063: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.403s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1065: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 5.408s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1073: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 5.413s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1075: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 5.418s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1076: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 5.424s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1077: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.428s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1079: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 5.433s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1084: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 5.438s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1086: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 5.443s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1089: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.447s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1091: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 5.452s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1092: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.456s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1093: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.459s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1096: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.463s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1098: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.467s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1102: |C| = 2, 8 traces, |S(C)| = 2 5.474s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1104: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 5.479s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1106: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.485s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1109: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.489s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1111: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 5.493s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1112: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.497s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1114: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 5.501s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1119: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.504s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1122: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.508s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1125: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 5.513s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1129: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 5.518s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1130: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.522s
+Smallest 1, pick:12: [12]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1131: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 5.526s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1132: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.53s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1133: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 5.534s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1134: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 5.538s
+Smallest 1, pick:4: [4]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1142: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 5.542s
+Smallest 1, pick:6: [6]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1144: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 5.546s
+Smallest 1, pick:0: [0]
+STARAUT par-K4-m96-a48-k2-cc-q-alt   class 1145: |C| = 2, 8 traces, |S(C)| = 2 5.553s
+STARAUT par-K4-m96-a48-k2-cc-q-alt   |P| = prod |S(C)| = 14702705506974317661126974104256084377112486950433104650186055886423839922735907923366429198309902250661905458687002093169950877412850475201002503717325155447816107348548101573892751219906380465404351327698482545010175958504016749714666069684216829819370695451559460401589050309845608453603145550857025258198379353297908344946102077659461437319825111851475909131463075456463476932235897684007857212489393223926343633947774792919146244195424245516402286479133579926503642440316697247534448560763694965751756696382763923078393383523631922224109540297346742118211578528535689603072123824995600256039151619074101087812572200910428672075343569768709800338451294170710401604714193377582713900724673312240766939363464858364933835098874788276098037798188857375767491576816664435949624324980338872776945478861297562301783142433604130232402464220869316151371743032362670592938611830758882811783268425474348559479573287446949266560091337382338859448806260840608857720540033375420514701578318116208398774422398708642195887485071826441641084539529983516083510518900478362043651514128176199338675197532198383711868671381306755502137523494113074724685938839841270793965656053635342966840976762149080872635512346827780761296698912366757191929191814738747920677447935029753007099710562942651722096926816942674739657834400030157289686783123711586538819846607492881395590793962813891335045148251227419791996060339164075164564260547740105816739116295008278381941878931146794577594160490772404678327510205508536034600906520792401900596698031529758951769494571798341865317340237481973993164134307165233212131627732642476036450363684141239802649895986061863825915136531670299606439720321790969391210126338071700471462770176598933990820522387832983786580387181661812708907752224919353471562226560981569477756164212399472562104865666687787255789865304079619250105524865935396643434568205926213977832545932033881114276168128323494628922392950226878713924581292812951331339760579551254336728773689344000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 5.944s
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [6.778s] U = 3943 points, |P^U| = 14702705506974317661126974104256084377112486950433104650186055886423839922735907923366429198309902250661905458687002093169950877412850475201002503717325155447816107348548101573892751219906380465404351327698482545010175958504016749714666069684216829819370695451559460401589050309845608453603145550857025258198379353297908344946102077659461437319825111851475909131463075456463476932235897684007857212489393223926343633947774792919146244195424245516402286479133579926503642440316697247534448560763694965751756696382763923078393383523631922224109540297346742118211578528535689603072123824995600256039151619074101087812572200910428672075343569768709800338451294170710401604714193377582713900724673312240766939363464858364933835098874788276098037798188857375767491576816664435949624324980338872776945478861297562301783142433604130232402464220869316151371743032362670592938611830758882811783268425474348559479573287446949266560091337382338859448806260840608857720540033375420514701578318116208398774422398708642195887485071826441641084539529983516083510518900478362043651514128176199338675197532198383711868671381306755502137523494113074724685938839841270793965656053635342966840976762149080872635512346827780761296698912366757191929191814738747920677447935029753007099710562942651722096926816942674739657834400030157289686783123711586538819846607492881395590793962813891335045148251227419791996060339164075164564260547740105816739116295008278381941878931146794577594160490772404678327510205508536034600906520792401900596698031529758951769494571798341865317340237481973993164134307165233212131627732642476036450363684141239802649895986061863825915136531670299606439720321790969391210126338071700471462770176598933990820522387832983786580387181661812708907752224919353471562226560981569477756164212399472562104865666687787255789865304079619250105524865935396643434568205926213977832545932033881114276168128323494628922392950226878713924581292812951331339760579551254336728773689344000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+GIANTLOG wreath-full deg=228 |W|=228 |b0|=1
+GIANTLOG wreath-full deg=228 |W|=228 |b0|=1
+GIANTLOG wreath-full deg=114 |W|=228 |b0|=2
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [12.084s] refine: 1147 -> 1150 colours, |K| = 19983419746497579735771670301541697250073235108705532968329160158190525458238990675812293058310025092735221189107283570803590650569961949921890426202173180972631541418372972945834129572472702055634993532064556128200247878443942129014208807223030962008046332901480649211031506602187112863618351346811423414744687909090246942673080940073262243945006479462400204579037027785615443289638729359796083243391043624704158444177303971100078918942753444153185799896390910105948678764936440546811285636709228416613583626729341511270077326389451884372133129732199556883239939103401119658884281313706285317657684999720587574707222290148058480527299765583731649284760187824540555617419742912041820470941951312902961332609718258954992639163535019149109574138969995167770243376845085312703174387992059769155647887220709364400174055370859922302441947020215325861561573434647719544365426812181952645145117548187652700483938768074266740952747703813028088796218017132304482301658442223651824271928891366356003011395522409293440649082346817205483742284951777511177579330375699712539156467938901058239743608999662391438981784070342332864261802154450257053054852615837109262544797101761794960748188788684675162502599300449824027119083219577429558820449136589785823451495138536501616484198760039708971721781626596967175814482749117260829190041835630268509801325567043096016242067560701339104942458297836501779342352375217017609084751872315239907877441347091017361010515959030286819143392902083711427295888371880226604360914271183303658398476714959711089336221239580685308361932691333319217499387583352058406226337788603820989790406670515435452185742598427699656344665232778677521163718858866808941556410324452497812177228556453774906345223336968252828625901111168269921428885445243073443532489620601509547111216386487773383292144844800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+GIANTLOG wreath-full deg=57 |W|=228 |b0|=4
+GIANTLOG wreath-full deg=57 |W|=228 |b0|=4
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [14.75s] refine: 1150 -> 1152 colours, |K| = 88418248608806891364705711773792666580124018503398380896851390918448704081576293593864867598134160429865963442279093520524446266188283623586584410198788230259447229523698959742906152579517808200875055690525391900681620625977348854045606048588211869635633364113924471437641186344239818035096976405614960626791889211835167496486891492361220100236362991574065715724587628551185735828357885949786769625231360968552334728641294382019628125971451622148689322701734532985848921910570512230672012146696438014943086780933814889796260550159478223347391631255184675530904016678366825062082579643967953044748385729292775361792588358302315414537368061188667257086052188291554974275576650097679159988996000558465628217556735908863352957827648595000702948557858573761741096770856376873362162617170239257978882908274216071772250384158601813517484980248355256199581185632752958473758115052189094342428799187737145405933461614906446385777808976729043532610062710855809446501950307866043424804260481302606576457385492523249514524275606408352123824662143295297146491966304436360437079684467100984949560432268109356531287268996061009585194384951511612376049261794564375801485569388056949727464081945943349460322074504483829740084201562157694584475673674851173373491722505036180120463746745693654339564198455238465980833017231363146898220340551428257503025559681279163934919553105701702572411361847359132195832713049980950070199191906355291923779885843075688308266155981702898050336908343171117763112462084298017611898564598205695114073678213534689554925849588415195142722561921534591498590968462771978037930509682521505802561954111946041635132152422852446895240851686193502516980300056339759724181105794505255883270896738700040197568224439599543128322165072283722614197354389235550387962906790592512000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+GIANTLOG wreath-full deg=57 |W|=228 |b0|=4
+GIANTLOG wreath-full deg=57 |W|=228 |b0|=4
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [16.461s] refine: 1152 -> 1154 colours, |K| = 391213655431472204083541543050077792758001989375377517248657804250708325938297739956142720848866082831600034220940359997564639511805170796712037552086259382920309845643260919041793657838887599268544996626837815380327369065625390666984039887323642208854051584478902896664543550502287044235553112890104959541374484286916780423555374068874934090599883364422427557520308563985026405802962960392544715410293795135297675652346278286940066589028419155268684016649789024778409657286320029732539110567623465656318963125190380720171331881574150700837250590133204112851620077455413830415848637504881268512279395470596744330909753327861146218956143799659378719447374192155364022172734969637435605864714819861996514244561426812464767482883365946688161241558678884474794436180709046985873389319132524848112594969460096609072166621993269128611142708246270696035844242237813936040718929141841236544875259357236506405384677833239280590249407159656656317596078404908090630942145169068075674759764982740623414540087908993645269967911586730225059352472619575482723103824284601501960053936931725981547046796201786938514840019575411740860057873743949697252932841505566338951976617111177190213469559612984663493014099827209507594129895185498280236876799491898391628432348266137544155527666421162585896651002636705560662589110756326115980845572262247156741987854154443288586781811476506169173897456027050468652040025144282652370723118357566381720082104109992143963673719276908531931158298956820801764288206304941273522736905922276356017523165209829610131382216850656014977332619846962245750163440526819935540398656952158327428477098810009112185714122406880068426240981518681180946630818276042329768803270683724281383585527529317244107020618678927902378459592652836076257280000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+GIANTLOG wreath-full deg=57 |W|=57 |b0|=1
+GIANTLOG wreath-full deg=57 |W|=57 |b0|=1
+GIANTLOG wreath-full deg=114 |W|=114 |b0|=1
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [18.25s] refine: 1154 -> 1156 colours, |K| = 17098123064853078756860065570856351116252879786814098618803446402268787528904644825778852960842441342337622271185708856259290472292916718144110358919337406392673197736591314967079183601499535331279174324977612742969666976839592998067145447419979335870148221798632708257491766921798013508428181998905597522435440710742207547783524443836411948646529853255468565128166115069317113657912404940434427212762936849554384156764440588848084687760483899654169235690197823536187315626949937141308054242076203611886151264981999013097073570935043464445141943677753517263865896714484253921018507493651193073311651627698217619419592217730173258123205214651812701375976695068459771611792261265250349480755324073971019775622229693342891446391942758331594120533336015595559479646782795157353625848720575242949538346829799614720514594398777151319526333030167292164738669319090550178271298557873221098723790556676675438596593298036614277434004991192920011813595776231255540554097380615444446257592159608744164484562037974875862800041656850899507656387629229134183081824690270825108065541965132731040101493459592757009970023782808807893642773959527972805938704817943011987613886637754232405759289153801407174224416673425686357066415681292094396638924956606290287651458327839624206876962452507253330822529722159758256522011551123812832759352837352367976382465261583392785441358721681508467216143474225933762542089878485071374010010347954389852413834813958878343176475617950950907793119231368054566660096228583451559001996810165974388442737322955596920123189050181430861693046440822958731849892125903911070637128223720989408979706170150116195096618095499351215177403254217765602510937296169608294235819608230983495757856768000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+GIANTLOG wreath-full deg=57 |W|=57 |b0|=1
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [19.274s] refine: 1156 -> 1157 colours, |K| = 1137324742514526356346513846152974971214497632048354082031760532472310772640166055792555553217697191774318388587408133032135055620113060208370714642513599830489227787014957476074080498345868276654918675570616536135043207838787919972837603930197386531299738741453957731999390176831487728770253977221627074421830776787143538601398177853956947000849305237190315501011476960866344627030994899748901345744703112960127494604574755494314223918647152561009853307409794945820679466895792915885539565122331105908175843465238664489535591116146330887410413825932361295872430238023869526818490471866838993614245168575787532977390142253059469038692779179431686637830723888259623875663594477551701026194974420136412633689539663641985346982207747801554967060197297911104327064212705610072612189878986058694957725377471112217010925501347907266766378698891356868011946339928302536205480829052528259552611125569316960668322819047802765705295808640733689175267817792694656787717297177985222674897713665336334569455019799147647874378607651953456463384053114263084447033838802056078718950909227292470684089126343782650323959115166332132745831341691835284210498295810404789310425563880586807860209454987813277934994194729754287764935312310375254904393112696277223548273004804043752764781222323067866892471075563469829819236584587476965635734598715613629333130384648884496773964120483064049309876374179978362375503028390226415092639000335454415200052515126972809074467300722355965678681530851632183082551171185264573469995440023513207761625629245194921162678780971981100333846222018723901148695967206697277997766848215212177356271017227976694730802627994545217620603555082557418801691372418987301714209957478400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [52.819s] GF(2) batch: 626 orbits of order 2, rank 469, 0 flips: |K| = 746133468191721462728081764197611098610165908513636750524364491013249290245167225669823427525872253366795838341269101530155032971955140067518407225912771413412170339450894641609095882813366290201324297439854491529749733693813044325588549321632304529514799374544109202880317602707144764422595367060452973394360989459758083544456316312463673110651136003342994588932818611614254775881917380636242270156642359967805471038320652291353452584766044539039533364562118879815829162425899816978721271350965847054946420779915569748425187876169528363693727530634217232962451019312583641752915306307855617300961082268221129663909151442526012936832579335851554047117008641717889260591537261627021016966451984550520083935409125335633296210624389194203211766820383809726335710899613650505526106546121984588067857665346388375426697996094005701909311781694113470112556847397884013132797386439944742513678637412069318751195577288488231638943784819907310602940899985168666823640936289000943732985335353550805717153870336405286418208494791230024235781239128690694635947818813513131645679253790907250430710103153701141118442778623498370789475435141695836161698747420700770078125493018334542675315728329185654152590469064736831022174273409812600852896658330134665750725483838115699870708690095785962629948362485953302096230351239091859998923255684356746499480750686873208453686558683649347960812604654319163723193917225215303341534509519666793175505942866079485377207282707210713477045533680252426332299947943417022513446793197319272176487189451294702817593013777203200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (30.456s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [137.276s] function orbit 1568 pairs (56 -> 28, |M| = 304888344611713860501504000000): |K| = 2447235131739617480216736763616034765619243778771673702402492237705945365521636255136700062858729560868893419035228990418617335004568867998647397856896724509155006443191365110633297483593870920630503418087229237364800453034429284757282201142912902358022198537507409550749308646785471603424421686031426687012369735620017390949207664479995952549161664631372666598351808978802686788629879719793393610944562553438588639517827627612056624279489273635552908043282978312578016531861670702172465134585077840956061611306669544400077146963732235371731732434035239252657716221015678340415487554583775662715496620233159127689239784175212775339098392980392059440702256478056542108869928320993435000065251078637540398986692879359475435012703921200439786348645919724354827320237151786186219541420194078390078471231474463801031982437692305637711091662191119966479097285609545557333364687747365597548495322407005074804373019166366668875145194212281319233823577435673542804957844966368831864784925814803815595028072703937460200030852082549038178776214226994042488411398063248261744977911278514538586752392445871053410075537878157729286905236110700161295476880944853152550371313103430503354783090276699883883605521261313316480673766201388015216430319616588702170679302164143686084534768353952547394883941491758975428619317753003012316905608231296802030873902350570748837366072560756873856409210489765999609555498159142511562173819715037088489680294700034915452139278659871102948725705919377636391159869225806109765617957257135251407031500800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (77.532s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [202.566s] function orbit 1682 pairs (58 -> 29, |M| = 8841761993739701954543616000000): |K| = 276781385143860629210734025649407727646245450751257028373398252239779996528057736295277621244571240189446085831141592825370713566298538372556861772259140208703324962624915464153254983776465606645478231024030515021540612745716776609117708764386038561834514180338736567491068130729998152722622163110650243575862567602006775669923877428011320370069122043557673943075593552972053744531015809337034756210960790730579646396126998123146339784127982380261881885564251693206654265427251222750626261413441525552498511737106882032229367323704388092475477505947598877777899209918480465173229518403443882761206087799850768882360120423468282172457084140409755953881659680887788252131577433546504491268071725673961513540633427639550709634794585021102773632541566842729233703477389059597619407472332332652539041492669358081461616426574457219520818428693194014507612948323871553255903769772841108720941029117539350924814606365148888900515748879177518230622189961600872115235706105085071270645296100955146025313266610731428536458362036692300193351308539376895698742719756615390050294851958319055652899881692372161255263071998906718064190959584353215309921829408885503604105618443246737714203653571444187732460335143718833394863235464510582539697613351943199062676937445192394344055037981557979590894815041726190186139970615426701379083732186517166398690967314597130362228429826196492473333037218625528165560072141624696589521052349341358150888548246954522803686864018149096242238047505829300625366045264213494988800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (65.288s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [282.895s] function orbit 3136 pairs (56 -> 56, |M| = 710998587804863451854045647463724949736497978881168458687447040000000000000): |K| = 389285421787398040039242343436864441305794510669169256180524375134301071252250181938169239634154069022943986875954646932342435615260954215410148753170576842276149000243054478261889199032814357989138694213068546074739932938509323386656959334286098187377035226694747026831864707653595565329766875236603582567048513756549895505184944017280437964232568781379773097450404122476218802495146574892600751291206943501942673535621214203424585644139063912435125566318294665853236033020032606345201912251505506760005287044477985780744162383275864728758460691605301164077835015045689963765639534508069202423975796846524495872913415431987100461862152591738253587304538551014627458686394609229400883558733086199824160701300210105849382459725242623049298918762129245154140835136509808363098847936119641790913065045993197868876797708693741983123729715496791906127436931588395505412888802814840414738397165666323838782635749624807194577162747782036345223037199938064603618123222171987572597873443395838001404605673535876499140531917316813971325769945659253894952807456221601029290503562007789277939649842301623576076273245613099758697712834461873799718108780510477868578956411467414423763117180831119160043964027290953621912319180134592450029276793177937239838587918983529733418225449623946431269343906838229786344160670705731177549273417406270958477580386957143678083249039950908844440841754188783951685976439008570971654686393417394404918458811678720000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (80.328s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [336.014s] function step: generator 0 not adjustable, |M| = 17683523987479403909087232000000, trying case (iii)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [431.352s] function orbit 3364 pairs (58 -> 58, fibre action |beta(K)| = 2350561331282878571829474910515074683828862318181142924420699914240000000000000, |K^B| = 17683523987479403909087232000000): |K| = 165613811733614978583514272899082082950509174092020032666566894937156271349219572746622447459414843840924421645457097632591858388581274769001760986725935531718267052753277578743281013896873911083274365337544624814687431548865210596650803400353712805940387083438345801347987678023033533331754946318188653294064151313110299754204725216434653348823425293820281690119190070982381609448403528127513696001838903221097557762767573665480456494705537652940079278845463498575262071749125492920251625748946490526836127394142137928971539958311564746340743895175377445478327804140075161768274041116895485834426937955748236488147316307373994698259516317382331599352015320396272152503291995946976487952863115009231451758488994585277127146071079651561175297970723588707788078972385672501286629228725532574291343834376463032835613997909619877376218465655255011759614327029259586872342509792867506641653979358627009784244359457779660307699689586053929476352701784227060683392023527907611599061551268505268580180306517848787230424431454269914550341580878533039002871150213208909963878213795628381403822672005242816172647106085129158944712687236649255743925097319848386411201049547285892869751640856475715997838680927742804921945489244491055573244798050888247421588957584723926545882133072092867005936385920655149866915459858748409479262656958078917199678550476289569671562423411071254528000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (148.454s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [480.504s] function step: generator 33 not adjustable, |M| = 609776689223427721003008000000, trying case (iii)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [577.609s] function orbit 6272 pairs (112 -> 56, fibre action |beta(K)| = 81842841814930553085241614925824000000, |K^B| = 609776689223427721003008000000): |K| = 2023558909502603865645242207382877318829413063041509427900590399948970190129503716796425710931358158290603408286054945139063154718394600977404465412432305451035577792424417149709333172258599561680450362814028834447724701639338173819584965732229511101110834500443207596435541075443816087353966412579195139505993302604682728158318655429093142465081174133616945182551148113729525837818056502083818232282397857899840584356152047093948555120031062714207179634339514573434032451681294812980442295570883571832536786704478355331529374085484392418648332682671284162369131120435241203418531594008072744895574030681201794026647227393965724848900844957330228486526920828899009298391419758276052865703237475389924354417467913257378785416613708437406908831802086844783120078538990213209827555730808590215646150478147449199512522527864479231467796374788344292258323278147713520927533139996495604755081430060539918545019442601643805107096004711461576768774840987848721135400515164436974267187707349871821230348712895683100043228610972464785979115730878068083528678068792456715151684207215827292086386444268362375021265214863609259046243463829110328668828194011192489612439506129380756579889960888443494498587883311727691456577228488112200879861149672801489768023762853524840888840587637157661076095602079066050170215786159869918326841841115765116239872000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (146.254s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [628.856s] function step: generator 0 not adjustable, |M| = 609776689223427721003008000000, trying case (iii)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [730.162s] function orbit 6272 pairs (112 -> 56, fibre action |beta(K)| = 81842841814930553085241614925824000000, |K^B| = 609776689223427721003008000000): |K| = 24724934577399375169402474022307974280172554475463930093121891939819897266188916084176290121783921178383351827292392847475286168136243605630490647660856862504971302494778393575613003990085814645784546541066927990110870694354482963540060758362058740822745421140995234848375120524555053014488513678528177436786899240914421696393446851695544756800084158060452008316218001988081477994391143122509929106594727244681936024642526937829229930957291526785411822986111624892246454615605976416725179698159425031942928781173050326380912863756560756340394897445476031491611603451353343004921362170182664532069100874631355657231067585816598289566930506521775771820717615548954658063863903900856466833331802266102220484977089770296189525524473683441345129388898571248226814264220754856245038871205141495459122420223982355716928393355751898719914084468647495302479203860089013924670749928492057813998391494027432664073598404970649749512474694776909276585792797434538670202960009017697533202227440791509331788372290364989644056348586984231340646674880762775562926327914125981341761425943686996276871591118301629199959409662102030136164707870218575042121071855056702408590447120581128532983105704622500750130164504554012601367010878140479793690783088270144740562781345220270889626132238760726795707507698133387253517385728000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (152.55s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [781.292s] function step: generator 0 not adjustable, |M| = 17683523987479403909087232000000, trying case (iii)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [906.242s] function orbit 6728 pairs (116 -> 58, fibre action |beta(K)| = 4746884825265972078944013665697792000000, |K^B| = 17683523987479403909087232000000): |K| = 5208665364240013051918081786670031645220122357557059231390536156981764136906528695799892024069929050236823500882437844815944641756858057617248869949892284273909031506977543359717970352441540412597356239662593781686922392659420790749137363743439389602120202498733121079903984664909900008614047941272964914762350249982392696583668807568291535824332455054712393867650744708803533591628860977297646480196652275613307588843585608974542761345832621491241753672216951008948621665405251651879899443463346225015903918576377555698216775892703466558637085003710215454272558715599182180941160700293363046147174447443641766443725697744355657240462987623012830564106627205384149304737526522582245616327671882443909898331255936554224968683865893532625845037410844822221822814020466290486692667872673793450507183743479046534033481228546541081909511746165958524630861243182712222522983165046359687145943388283983662895469891533099608850831347846615788462380312687021644225690902623859478072620209342850042952249206320385023491051068023891640401582473149445364134678238851717083886634953194413649670821349204640153773580019040510964899397677417909690449709564061438384214284864471978908802823268039617116602704067374570674748906044679215838717556632097820997390311335525233707553531101184000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (176.078s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [976.061s] function step: generator 0 not adjustable, |M| = 17683523987479403909087232000000, trying case (iii)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [1122.918s] function orbit 6728 pairs (116 -> 58, fibre action |beta(K)| = 4746884825265972078944013665697792000000, |K^B| = 17683523987479403909087232000000): |K| = 1097280754847083741570693433456461324379074900701547911531012635081871361111384485859821841282716375126663610447285167157412949752064980480739496418135099972587769980068216267679488165555035081019009156485006717385495480703190578156952491579274402959471143497033250871095154340796302705341693166355096136164737290442846760297165494875199742190559387433477345930178791311196881304795412373898795128763479797261239633480942412110344862024832412656170351474878831563141858362664503928254140746898936682994039925963404749808420774790184257193644948709049629008189718516696269059429670574862161177183143845699159233079268525020456581965820062342934975904469205658305918300034295871747091081302089094418854690973166949344135919207844299225376755503162921976132627921945158801198647308075682810841321383172640161950676305337576403705952021292291648327306180706932554482131219930678301035283212020536895863935316925335593052683630537412975861967792336728592917857088793768452851318902329984257940876575005201320215751847512228048431635420201157563628022370164873729845485293277181205167023508121845887949987648045802009765766443634451419706776126611993780171401803023878093959852833565498666058556812684899533829747733824788331225861300842135552000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (216.673s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [1299.89s] function orbit 12544 pairs (blocks 4: 112 -> 28, |M| = 304888344611713860501504000000): |K| = 3598959337866817339583982026439989197304708140210906050590368681426376300491412941859287062684071494612232132028487306238983299902078006609615276534711006931192411548662034047841915273081176551638381681227868027829400467885974247123273078501864615216981140362125053764603510338119042896888407933974194961869822145136221961390703896445858996345688875793644768709293236901217422077873429416788320996097216532431808020658629905292847701499289138964027143426702747828904947834192388372559522689600142406195312245832371226131420053783633425561323716859449156265032251820650177463619233642606171906354549980231101587749597431117941502112018558296941047184888827472677397757253303924418717217635602355657243299061169390407274709838007518001997826045266006582070276047799518645419542612191410247387969884853811208397456697143456612619205539717978370593453271680257275321988585728440231156621595029792105541870162976679567460669562787417316369984803004023883255153844090015249783326623334745646139479208093826358023712126889031998905186542664264744787565992278987976443703816769500655544235213272632384178669433036072281018784089785091549507405597131830829584363188406518433443023709178895085604870834571691464207932325888000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (176.965s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [1376.082s] function step: generator 0 not adjustable, |M| = 5897398270410618998826597542091012422899297419264000000, trying case (iii)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [1566.076s] function orbit 12544 pairs (112 -> 112, fibre action |beta(K)| = 197450685722107402353682037275992488341277868034975337796656295094902858969771811440894224355027779366597957338237853638272334919686385621811850780464277094400000000000000000000000000, |K^B| = 5897398270410618998826597542091012422899297419264000000): |K| = 18227130104435301237408264568828773559233901585038058172516774598037785073995430632064431682917960048976777785314807048814187823234278777918323692996165624543996009894831666406264052965986493106206810282584632882370066564528424516915206440829545772520913651414578032119841914718397718752100637175294487786797403594114853879674262303381831792285810010555509564061338384522670683901390481289342501884942949995040526576722112047982703523079441160819807667072235120384397894942958991854237596423223682991944709541087290097796085539964310188001418068232500301278949651972172562065806159140091794415535424297759423355790400281876758667816233935426692040410955512381056784790234386973259443749642195922135987678793339812728230149145822761254499253824348177946168523010150061895724941179500738496885425104175852314556411908336736330116777771410544313272648185791414761786816026662327897150535035445593383936074398153282760956991721647069280012004867796688874609598950319084637291829796053659546623641714541376361662654090917967653170768633773207503910009898029547520000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (266.171s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [1781.072s] function orbit 12544 pairs (blocks 4: 112 -> 28, |M| = 304888344611713860501504000000): |K| = 59782967852208975165991276247811885382254192113684474099578171354210835309384087390086144493453254171930499049177547579436580143335144658602187796398968719828322350112937264094375452207966963979574598660465123173792229806904745599513477762702481768655633962918135542132162662467159516681914419503475212514586942995189529769532623905807924521365366016564253005989558988982390535524989120493433810647662231211144409545860797702222364962192500939337169073335521130910650850883240900517833018687769853614677861843174988368808852606138048987594414602394156173230111535663277008894447812011923675549125194458036283761723392090235479085305710107381517764373563413054823580042450941666128665374004857726620543750162289151619621945570572256756944804827376806919297562175492886246608318059507935548946594720534951689276262745055523106471610295260351242405188742898265347817949931617967993560549583496301301211993119501290884935884600553139133892898583129191608359045899952614441554863914077848076313610909705048415643224253391746460612957306880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (214.992s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [1940.812s] function orbit 12544 pairs (112 -> 112, |M| = 197450685722107402353682037275992488341277868034975337796656295094902858969771811440894224355027779366597957338237853638272334919686385621811850780464277094400000000000000000000000000): |K| = 302774171857512190581541148801433405265317357686580136636901859075056988673447478451278413130892130397882883538475381036913571323229572834481973544184226313325140097569029556953425516114159129495178358030693383067378576052625595419342102646353893124982386252371785710579036154664711938520669345295543231523934827186715180026769743101986990429018299624290153326218880363692227991728046286992651903164468999218409999613245307815226948301355684057558175523013062094304054547072498417547876723309554377998402348931388272279575994472623676435224278246741021902821844089315262850364649674803240202049869405388093957002472304587364639163347205849454492150885437822665563139695782515607653160263354184018111789811926272120772017306381256361758579903016097217902688706286550755867610038541847862588211808503665907772780036692031238489855851356576785105504869135519584189064114922009395200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (159.736s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [2156.47s] function orbit 13456 pairs (blocks 4: 116 -> 29, |M| = 8841761993739701954543616000000): |K| = 34243646466834056789490805589340819874540587838029280214745620872407257084596519320246701535568790792169496660430026199046205582132951733127682208315376733867629543183682276252167722618308013988585489309789345015731910898483975467434581495459420360571776977678909283913942769174801260117309739171733683921550638425191616866790993411787189338569740028495250668572593861846423457988356373800178863249155088405211402182426400142449398099965127165468625121059260817560398750796557753481884543334838049397652093032186325103008678634091785630745757120718599142456400761947198102499255957630113991573997953228440412709931203821200871030448092907092586520141069877475620699163001938833137672269222244592582024343823783709479559943535085783602714855735970124079655268594769803488644766354172425709952481848795725927581500021930730915065302429039595687748252467200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000 (215.652s)
+STARAUT par-K4-m96-a48-k2-cc-q-alt     [2313.224s] function orbit 13456 pairs (116 -> 116, |M| = 33931086844518982011982560935885732032396635556994207701963662088123265314176330336254535971207181169698868584991941607780111073928236261199604691797570505851011072000000000000000000000000000): |K| = 1009211600670126006484806683724591606635882568625933536408208063773966649644984453769254368230167380799694467953775315763895121754649906981493333080775115462275662187648551918658916436163599224513839239017782031309723675253168611020658614561302353338488692748324353719389701840342880811175411921609641367018481612632890928260104054135444312191739790906806290686313816373144040640147518993141319211686335500110616468681170799633957481564018290241362996621250097145988059046255111322385565086387443533693793111289426544541148010758967513304343506953071786673486717902696727940495814769501388452091001217629068578083900271299831863987863757581064970582434597413178954376479907848703073425817600000000000000000000000000000000000000000000000000000000000000000000000000000000000 (156.748s)

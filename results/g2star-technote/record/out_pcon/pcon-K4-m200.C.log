@@ -1,0 +1,14 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.cl.TracesJni in an unnamed module (file:<repo>/build/g2parz/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+ASTAR pcon-K4-m200 colour=uniform rule=paper3 d=56 roots=>56 clause1=no cellsAfterD=2176 roots=[0,42,68,8397,8790,9179,9564,9945,10322,10695,11064,11429,11790,12147,12500,12849,13194,13535,13872,14205,14534,14859,15180,15497,15810,16119,16424,16725,17022,17315,17604,17889,18170,18447,18720,18989,19254,19515,19772,20025,20274,20519,20760,20997,21230,21459,21684,21905,22122,22335,22544,22749,22950,23147,23340,23529]
+STARAUT pcon-K4-m200 n=27900: 2176 classes, largest 4186 0.037s
+STARAUT pcon-K4-m200   class 711: STAR_TARGET_ORDER=auto nauty log10=142.09476500967745 candidate=2^a*u! found
+STARAUT pcon-K4-m200   class 711: STAR_TARGET_ORDER log10 target=142.09476500967745 nauty=142.09476500967745 (2 generators) 15.945s
+STARAUT pcon-K4-m200   class 711: randomised BSGS reached the target 16.49s
+STARAUT pcon-K4-m200 CLASSONLY class 711 |C|=4186 kdepth=0 deg=92 blocksize=J2 log2K=0 log2prodKd=0 inducedEqKd=false split=false K=1 Kd=1 diag=false Kab=true cameron=true windowDeg=4186 unchecked VIOL(D_G*) REVISED
+STARAUT pcon-K4-m200   class 711: |C| = 4186, 92 traces, |S(C)| = 12438414054641307255475324325873553077577991715875414356840239582938137710983519518443046123837041347353107486982656753664000000000000000000000 16.557s
+STARAUT pcon-K4-m200 CLASSONLY SUMMARY m1=56 giants=1 split=0 genuine=0 maxDeg=92 maxDegLooseNonSplit=92 origViol=1 revViol=1 (16.561s)
+STARAUT pcon-K4-m200 FAILED: CLASSONLY SUMMARY m1=56 giants=1 split=0 genuine=0 maxDeg=92 maxDegLooseNonSplit=92 origViol=1 revViol=1 (16.561s) | Traces NaN agree=false (17.307s)

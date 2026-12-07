@@ -1,0 +1,1786 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.cl.TracesJni in an unnamed module (file:<repo>/build/g2series_c/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+ASTAR parz-Z4-K4-m40-k2-e1 colour=uniform rule=paper3 d=42 roots=>42 clause1=no cellsAfterD=1233 roots=[4521,0,76,176,288,400,512,624,736,848,960,1072,1184,1296,1408,1520,1632,1744,1856,1968,2080,2192,2304,2416,2528,2640,2752,2864,2976,3088,3200,3312,3424,3536,3648,3760,3872,3984,4096,4208,4320,4432]
+STARAUT parz-Z4-K4-m40-k2-e1 n=4527: 1233 classes, largest 12 0.025s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 0.11s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 3: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 0.149s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 4: |C| = 3, 12 traces, |S(C)| = 6 0.161s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 5: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 0.19s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 6: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 0.208s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 7: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 0.224s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 8: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 0.238s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 9: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 0.253s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 11: |C| = 3, 12 traces, |S(C)| = 6 0.259s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 12: |C| = 3, 6 traces, |S(C)| = 6 0.264s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 14: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 0.291s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 15: |C| = 3, 6 traces, |S(C)| = 6 0.298s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 20: |C| = 4, 14 traces, |S(C)| = 8 0.311s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 21: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 0.321s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 22: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 0.331s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 23: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 0.338s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 24: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 0.345s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 26: |C| = 3, 12 traces, |S(C)| = 6 0.35s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 27: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 0.36s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 28: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 0.382s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 30: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 0.393s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 31: |C| = 3, 6 traces, |S(C)| = 6 0.398s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 33: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 0.406s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 35: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 0.418s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 36: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 0.43s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 37: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 0.44s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 38: |C| = 4, 12 traces, |S(C)| = 24 0.445s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 39: |C| = 3, 6 traces, |S(C)| = 6 0.451s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 40: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 0.46s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 41: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 0.47s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 42: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 0.476s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 43: |C| = 4, 12 traces, |S(C)| = 24 0.482s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 45: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 0.488s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 46: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 0.502s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 47: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 0.51s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 50: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 0.52s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 54: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 0.529s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 55: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 0.536s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 56: |C| = 3, 6 traces, |S(C)| = 6 0.541s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 57: |C| = 4, 12 traces, |S(C)| = 24 0.547s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 58: |C| = 3, 12 traces, |S(C)| = 6 0.551s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 60: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 0.559s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 61: |C| = 4, BALL r=1 (24 vertices, (R) holds), |S_r(C)| = 24 0.566s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 62: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 0.573s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 64: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 0.584s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 65: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 0.592s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 66: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 0.602s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 67: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 0.613s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 68: |C| = 3, 12 traces, |S(C)| = 6 0.618s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 69: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 0.628s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 70: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 0.64s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 71: |C| = 3, 6 traces, |S(C)| = 6 0.645s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 72: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 0.654s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 74: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 0.664s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 75: |C| = 4, 14 traces, |S(C)| = 8 0.675s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 76: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 0.684s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 78: |C| = 3, 12 traces, |S(C)| = 6 0.689s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 79: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 0.696s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 81: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 0.704s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 82: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 0.711s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 84: |C| = 3, 12 traces, |S(C)| = 6 0.718s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 85: |C| = 4, 12 traces, |S(C)| = 24 0.728s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 86: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 0.736s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 88: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 0.746s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 91: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 0.755s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 93: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 0.764s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 94: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 0.772s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 96: |C| = 3, 6 traces, |S(C)| = 6 0.777s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 97: |C| = 3, 12 traces, |S(C)| = 6 0.782s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 98: |C| = 3, 6 traces, |S(C)| = 6 0.787s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 100: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 0.793s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 101: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 0.802s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 102: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 0.812s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 103: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 0.821s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 104: |C| = 3, 6 traces, |S(C)| = 6 0.826s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 105: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 0.834s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 106: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 0.847s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 108: |C| = 4, 12 traces, |S(C)| = 24 0.853s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 109: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 0.864s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 110: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 0.877s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 112: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 0.888s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 113: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 0.899s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 114: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 0.906s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 115: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 0.916s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 116: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 0.928s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 117: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 0.937s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 118: |C| = 3, 6 traces, |S(C)| = 6 0.942s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 119: |C| = 3, 6 traces, |S(C)| = 6 0.947s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 120: |C| = 3, 6 traces, |S(C)| = 6 0.952s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 121: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 0.959s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 122: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 0.967s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 123: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 0.975s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 124: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 0.984s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 125: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 0.997s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 127: |C| = 3, 6 traces, |S(C)| = 6 1.003s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 128: |C| = 3, 6 traces, |S(C)| = 6 1.008s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 129: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 1.014s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 130: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 1.027s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 131: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 1.04s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 133: |C| = 3, 6 traces, |S(C)| = 6 1.044s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 136: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 1.056s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 144: |C| = 3, 12 traces, |S(C)| = 6 1.062s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 145: |C| = 3, 12 traces, |S(C)| = 6 1.068s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 146: |C| = 3, 12 traces, |S(C)| = 6 1.073s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 148: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 1.08s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 150: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 1.086s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 151: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 1.094s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 152: |C| = 3, 6 traces, |S(C)| = 6 1.099s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 153: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 1.108s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 154: |C| = 3, 12 traces, |S(C)| = 6 1.113s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 158: |C| = 4, 12 traces, |S(C)| = 24 1.12s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 159: |C| = 4, 14 traces, |S(C)| = 8 1.13s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 160: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 1.143s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 161: |C| = 4, 14 traces, |S(C)| = 8 1.154s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 162: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 1.16s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 163: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 1.17s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 164: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 1.18s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 165: |C| = 4, 12 traces, |S(C)| = 24 1.186s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 166: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 1.202s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 167: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 1.209s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 168: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 1.22s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 169: |C| = 3, 6 traces, |S(C)| = 6 1.228s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 171: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 1.241s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 172: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 1.252s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 173: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 1.261s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 175: |C| = 3, 6 traces, |S(C)| = 6 1.267s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 178: |C| = 3, 12 traces, |S(C)| = 6 1.272s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 180: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 1.29s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 183: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 1.301s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 184: |C| = 3, 6 traces, |S(C)| = 6 1.307s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 186: |C| = 3, 6 traces, |S(C)| = 6 1.312s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 189: |C| = 3, 12 traces, |S(C)| = 6 1.317s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 190: |C| = 4, 14 traces, |S(C)| = 8 1.328s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 192: |C| = 4, 12 traces, |S(C)| = 24 1.333s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 195: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 4 1.341s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 196: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 1.35s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 197: |C| = 3, 6 traces, |S(C)| = 6 1.356s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 198: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 1.363s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 199: |C| = 3, 12 traces, |S(C)| = 6 1.369s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 200: |C| = 4, 14 traces, |S(C)| = 8 1.38s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 202: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 1.389s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 204: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 1.401s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 205: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 1.412s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 206: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 1.423s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 207: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 1.437s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 209: |C| = 3, 12 traces, |S(C)| = 6 1.442s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 212: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 1.452s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 213: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 1.462s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 214: |C| = 3, 12 traces, |S(C)| = 6 1.468s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 215: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 1.481s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 218: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 1.488s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 220: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 1.497s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 221: |C| = 4, 12 traces, |S(C)| = 24 1.506s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 223: |C| = 4, 12 traces, |S(C)| = 24 1.512s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 225: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 1.522s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 226: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 1.532s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 227: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 1.54s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 230: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 1.552s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 231: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 1.56s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 232: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 1.572s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 234: |C| = 3, 6 traces, |S(C)| = 6 1.577s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 235: |C| = 3, 6 traces, |S(C)| = 6 1.583s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 236: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 1.593s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 237: |C| = 3, 12 traces, |S(C)| = 6 1.599s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 238: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 1.607s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 239: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 1.619s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 241: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 1.636s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 243: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 1.647s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 245: |C| = 4, 14 traces, |S(C)| = 8 1.661s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 246: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 1.672s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 247: |C| = 3, 12 traces, |S(C)| = 6 1.678s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 249: |C| = 3, 6 traces, |S(C)| = 6 1.685s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 250: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 1.696s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 251: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 1.71s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 252: |C| = 3, 12 traces, |S(C)| = 6 1.716s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 253: |C| = 3, 6 traces, |S(C)| = 6 1.722s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 254: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 1.733s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 255: |C| = 3, 6 traces, |S(C)| = 6 1.738s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 256: |C| = 3, 12 traces, |S(C)| = 6 1.744s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 257: |C| = 3, 6 traces, |S(C)| = 6 1.75s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 258: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 1.759s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 259: |C| = 3, 6 traces, |S(C)| = 6 1.764s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 260: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 1.777s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 261: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 1.784s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 262: |C| = 3, 12 traces, |S(C)| = 6 1.789s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 263: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 1.795s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 264: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 1.802s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 266: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 1.812s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 267: |C| = 4, 12 traces, |S(C)| = 24 1.817s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 269: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 1.829s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 270: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 1.836s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 271: |C| = 3, 6 traces, |S(C)| = 6 1.841s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 272: |C| = 3, 6 traces, |S(C)| = 6 1.846s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 274: |C| = 3, 12 traces, |S(C)| = 6 1.851s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 276: |C| = 3, 12 traces, |S(C)| = 6 1.855s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 278: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 1.863s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 281: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 1.871s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 282: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 1.878s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 289: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 1.886s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 290: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 1.894s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 293: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 1.901s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 294: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 1.907s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 295: |C| = 3, 6 traces, |S(C)| = 6 1.911s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 297: |C| = 4, 12 traces, |S(C)| = 24 1.918s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 299: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 1.926s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 300: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 1.934s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 302: |C| = 3, 12 traces, |S(C)| = 6 1.938s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 303: |C| = 3, 6 traces, |S(C)| = 6 1.943s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 304: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 1.95s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 305: |C| = 4, 12 traces, |S(C)| = 24 1.955s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 306: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 1.961s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 307: |C| = 3, 12 traces, |S(C)| = 6 1.965s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 308: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 1.973s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 309: |C| = 3, 6 traces, |S(C)| = 6 1.978s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 310: |C| = 3, 12 traces, |S(C)| = 6 1.983s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 311: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 1.994s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 312: |C| = 3, 12 traces, |S(C)| = 6 1.999s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 313: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 2.007s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 314: |C| = 3, 12 traces, |S(C)| = 6 2.011s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 317: |C| = 3, 6 traces, |S(C)| = 6 2.016s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 318: |C| = 3, 6 traces, |S(C)| = 6 2.021s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 319: |C| = 3, 6 traces, |S(C)| = 6 2.026s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 320: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 2.034s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 322: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 2.042s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 323: |C| = 4, 12 traces, |S(C)| = 24 2.048s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 324: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 4 2.054s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 326: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 2.062s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 327: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 2.07s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 328: |C| = 3, 12 traces, |S(C)| = 6 2.075s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 329: |C| = 3, 12 traces, |S(C)| = 6 2.079s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 331: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 2.088s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 334: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 2.096s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 335: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.102s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 336: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 2.11s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 337: |C| = 4, 14 traces, |S(C)| = 8 2.121s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 338: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 2.131s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 340: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 2.142s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 341: |C| = 4, 14 traces, |S(C)| = 8 2.153s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 342: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 2.16s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 343: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 2.168s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 344: |C| = 4, 12 traces, |S(C)| = 24 2.173s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 345: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.179s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 347: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 2.187s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 348: |C| = 3, 6 traces, |S(C)| = 6 2.191s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 350: |C| = 3, 6 traces, |S(C)| = 6 2.196s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 351: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 2.201s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 352: |C| = 4, 12 traces, |S(C)| = 24 2.208s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 354: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.213s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 355: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 2.22s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 356: |C| = 3, 12 traces, |S(C)| = 6 2.225s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 358: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 2.233s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 359: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.238s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 361: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 2.247s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 362: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.253s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 366: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 2.258s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 367: |C| = 3, 6 traces, |S(C)| = 6 2.263s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 368: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 2.272s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 369: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 2.282s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 371: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 2.294s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 372: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 2.307s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 373: |C| = 4, 14 traces, |S(C)| = 8 2.319s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 374: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 2.327s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 376: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 2.332s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 377: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 2.342s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 379: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 2.351s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 380: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 2.36s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 381: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 2.369s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 382: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 2.376s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 385: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.382s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 386: |C| = 4, 14 traces, |S(C)| = 8 2.392s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 387: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 2.399s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 388: |C| = 3, 6 traces, |S(C)| = 6 2.404s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 390: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 2.411s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 391: |C| = 3, 12 traces, |S(C)| = 6 2.416s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 392: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 2.423s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 395: |C| = 4, 12 traces, |S(C)| = 24 2.43s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 397: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 2.438s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 399: |C| = 3, 12 traces, |S(C)| = 6 2.443s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 400: |C| = 3, 6 traces, |S(C)| = 6 2.448s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 401: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 2.456s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 402: |C| = 3, 12 traces, |S(C)| = 6 2.46s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 403: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 2.469s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 404: |C| = 4, 12 traces, |S(C)| = 24 2.474s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 405: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.479s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 406: |C| = 3, 12 traces, |S(C)| = 6 2.484s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 409: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 2.491s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 410: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.496s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 411: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 2.506s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 412: |C| = 3, 6 traces, |S(C)| = 6 2.511s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 413: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.516s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 414: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 2.524s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 415: |C| = 3, 6 traces, |S(C)| = 6 2.529s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 416: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 2.537s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 417: |C| = 4, 12 traces, |S(C)| = 24 2.543s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 418: |C| = 4, BALL r=2 (48 vertices, (R) holds), |S_r(C)| = 4 2.549s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 419: |C| = 4, 12 traces, |S(C)| = 24 2.556s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 420: |C| = 4, 12 traces, |S(C)| = 24 2.563s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 421: |C| = 3, 12 traces, |S(C)| = 6 2.567s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 423: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 2.573s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 425: |C| = 4, 12 traces, |S(C)| = 24 2.58s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 426: |C| = 4, 14 traces, |S(C)| = 8 2.59s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 427: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 2.597s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 428: |C| = 4, 14 traces, |S(C)| = 8 2.607s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 429: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 2.615s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 430: |C| = 3, 12 traces, |S(C)| = 6 2.619s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 431: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 2.627s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 432: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 2.638s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 433: |C| = 3, 6 traces, |S(C)| = 6 2.642s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 434: |C| = 3, 6 traces, |S(C)| = 6 2.647s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 436: |C| = 3, 12 traces, |S(C)| = 6 2.651s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 437: |C| = 3, 6 traces, |S(C)| = 6 2.656s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 438: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.662s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 439: |C| = 3, 6 traces, |S(C)| = 6 2.667s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 441: |C| = 3, 6 traces, |S(C)| = 6 2.672s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 442: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.678s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 444: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.684s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 445: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 2.69s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 447: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 2.701s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 448: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 2.709s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 449: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 2.718s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 452: |C| = 3, 6 traces, |S(C)| = 6 2.723s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 453: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 2.728s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 454: |C| = 4, 12 traces, |S(C)| = 24 2.735s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 455: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.741s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 457: |C| = 3, 6 traces, |S(C)| = 6 2.746s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 458: |C| = 3, 12 traces, |S(C)| = 6 2.75s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 459: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 2.759s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 460: |C| = 3, 6 traces, |S(C)| = 6 2.763s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 462: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.769s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 463: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.776s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 465: |C| = 3, 12 traces, |S(C)| = 6 2.78s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 467: |C| = 4, 12 traces, |S(C)| = 24 2.787s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 469: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 2.796s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 473: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.803s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 474: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 2.808s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 475: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 2.818s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 476: |C| = 4, 12 traces, |S(C)| = 24 2.825s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 477: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.831s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 478: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.838s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 479: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 2.845s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 480: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 2.85s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 482: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.857s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 484: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 2.866s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 485: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 2.875s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 486: |C| = 4, 14 traces, |S(C)| = 8 2.885s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 487: |C| = 4, 14 traces, |S(C)| = 8 2.895s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 488: |C| = 3, 6 traces, |S(C)| = 6 2.902s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 489: |C| = 3, 6 traces, |S(C)| = 6 2.906s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 490: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 2.915s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 491: |C| = 4, 14 traces, |S(C)| = 8 2.925s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 494: |C| = 3, 6 traces, |S(C)| = 6 2.93s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 495: |C| = 3, 12 traces, |S(C)| = 6 2.934s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 497: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.94s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 498: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.947s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 499: |C| = 3, 12 traces, |S(C)| = 6 2.951s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 500: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.957s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 501: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 2.963s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 502: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 2.973s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 503: |C| = 4, 12 traces, |S(C)| = 24 2.98s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 504: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 2.988s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 505: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 2.994s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 506: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.0s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 507: |C| = 3, 6 traces, |S(C)| = 6 3.004s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 509: |C| = 4, 14 traces, |S(C)| = 8 3.014s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 510: |C| = 3, 12 traces, |S(C)| = 6 3.019s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 511: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.027s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 512: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.033s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 513: |C| = 3, 6 traces, |S(C)| = 6 3.038s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 514: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.044s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 515: |C| = 4, 12 traces, |S(C)| = 24 3.049s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 516: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 3.056s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 517: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 3.064s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 518: |C| = 3, 6 traces, |S(C)| = 6 3.069s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 520: |C| = 3, 6 traces, |S(C)| = 6 3.073s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 522: |C| = 3, 6 traces, |S(C)| = 6 3.078s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 523: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 3.087s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 526: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 3.093s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 527: |C| = 3, 12 traces, |S(C)| = 6 3.097s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 528: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.103s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 529: |C| = 3, 12 traces, |S(C)| = 6 3.11s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 531: |C| = 4, 12 traces, |S(C)| = 24 3.115s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 532: |C| = 3, 12 traces, |S(C)| = 6 3.12s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 533: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.128s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 534: |C| = 4, 14 traces, |S(C)| = 8 3.139s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 535: |C| = 3, 12 traces, |S(C)| = 6 3.144s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 536: |C| = 3, 12 traces, |S(C)| = 6 3.148s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 537: |C| = 3, 6 traces, |S(C)| = 6 3.153s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 538: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.159s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 539: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 3.167s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 540: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.175s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 541: |C| = 3, 6 traces, |S(C)| = 6 3.18s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 543: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 3.19s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 544: |C| = 4, 12 traces, |S(C)| = 24 3.195s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 545: |C| = 3, 6 traces, |S(C)| = 6 3.2s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 546: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.206s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 547: |C| = 3, 6 traces, |S(C)| = 6 3.211s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 548: |C| = 3, 6 traces, |S(C)| = 6 3.215s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 549: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 3.224s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 550: |C| = 3, 6 traces, |S(C)| = 6 3.228s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 551: |C| = 3, 12 traces, |S(C)| = 6 3.233s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 552: |C| = 3, 12 traces, |S(C)| = 6 3.237s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 554: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 3.248s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 555: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 3.256s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 556: |C| = 3, 12 traces, |S(C)| = 6 3.261s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 557: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 3.271s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 560: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 3.279s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 561: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 3.284s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 562: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.293s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 565: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.301s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 566: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.312s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 567: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.32s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 568: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.329s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 569: |C| = 4, 12 traces, |S(C)| = 24 3.335s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 571: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 3.344s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 572: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 3.35s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 573: |C| = 4, 12 traces, |S(C)| = 24 3.355s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 574: |C| = 3, 12 traces, |S(C)| = 6 3.359s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 575: |C| = 4, 14 traces, |S(C)| = 8 3.369s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 576: |C| = 3, 12 traces, |S(C)| = 6 3.374s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 577: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 3.381s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 579: |C| = 4, 12 traces, |S(C)| = 24 3.387s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 580: |C| = 3, 12 traces, |S(C)| = 6 3.392s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 582: |C| = 3, 6 traces, |S(C)| = 6 3.396s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 585: |C| = 3, 12 traces, |S(C)| = 6 3.401s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 586: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.407s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 587: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.415s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 588: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 3.425s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 589: |C| = 3, 6 traces, |S(C)| = 6 3.43s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 590: |C| = 4, 12 traces, |S(C)| = 24 3.437s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 591: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.443s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 594: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.449s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 595: |C| = 3, 6 traces, |S(C)| = 6 3.454s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 598: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.46s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 599: |C| = 3, 6 traces, |S(C)| = 6 3.465s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 600: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 3.472s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 601: |C| = 3, 12 traces, |S(C)| = 6 3.476s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 602: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 3.484s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 603: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 3.493s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 604: |C| = 3, 12 traces, |S(C)| = 6 3.498s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 605: |C| = 3, 12 traces, |S(C)| = 6 3.502s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 606: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.509s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 610: |C| = 4, 12 traces, |S(C)| = 24 3.517s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 611: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 3.522s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 612: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.531s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 613: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 4 3.537s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 615: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 3.543s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 617: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 3.548s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 618: |C| = 4, 12 traces, |S(C)| = 24 3.553s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 619: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 3.562s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 620: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.568s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 621: |C| = 4, 12 traces, |S(C)| = 24 3.573s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 622: |C| = 3, 12 traces, |S(C)| = 6 3.578s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 624: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.586s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 625: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 3.594s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 626: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 3.603s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 628: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.609s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 629: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 3.618s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 631: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 3.626s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 632: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.635s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 633: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 3.644s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 634: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 3.654s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 635: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 3.665s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 636: |C| = 4, 14 traces, |S(C)| = 8 3.675s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 637: |C| = 3, 12 traces, |S(C)| = 6 3.68s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 639: |C| = 3, 6 traces, |S(C)| = 6 3.684s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 640: |C| = 4, 12 traces, |S(C)| = 24 3.689s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 641: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 3.703s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 642: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 3.71s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 643: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 3.72s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 644: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.726s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 646: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.732s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 648: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 3.739s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 649: |C| = 3, 12 traces, |S(C)| = 6 3.743s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 650: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 3.75s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 652: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 3.756s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 653: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.762s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 655: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.768s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 657: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 3.773s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 658: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.779s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 659: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 3.787s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 660: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 3.795s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 661: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.802s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 663: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.81s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 665: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 3.819s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 667: |C| = 4, 12 traces, |S(C)| = 24 3.826s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 669: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 3.833s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 670: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.84s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 671: |C| = 3, 12 traces, |S(C)| = 6 3.844s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 672: |C| = 3, 12 traces, |S(C)| = 6 3.848s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 673: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.856s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 674: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 4 3.863s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 675: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 3.871s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 676: |C| = 4, 14 traces, |S(C)| = 8 3.881s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 678: |C| = 4, 12 traces, |S(C)| = 24 3.886s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 679: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.892s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 680: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 3.9s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 681: |C| = 4, 12 traces, |S(C)| = 24 3.905s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 682: |C| = 3, 12 traces, |S(C)| = 6 3.909s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 683: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.918s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 684: |C| = 3, 12 traces, |S(C)| = 6 3.922s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 687: |C| = 4, 12 traces, |S(C)| = 24 3.927s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 688: |C| = 3, 12 traces, |S(C)| = 6 3.931s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 691: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.939s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 692: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 3.947s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 694: |C| = 4, 14 traces, |S(C)| = 8 3.956s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 696: |C| = 4, 12 traces, |S(C)| = 24 3.963s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 697: |C| = 3, 12 traces, |S(C)| = 6 3.967s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 699: |C| = 4, 12 traces, |S(C)| = 24 3.972s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 701: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 3.981s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 702: |C| = 4, 12 traces, |S(C)| = 24 3.987s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 705: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 3.996s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 706: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.003s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 707: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.01s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 708: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 4.016s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 709: |C| = 3, 6 traces, |S(C)| = 6 4.021s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 710: |C| = 3, 12 traces, |S(C)| = 6 4.025s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 712: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 4.034s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 713: |C| = 3, 12 traces, |S(C)| = 6 4.038s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 716: |C| = 4, 12 traces, |S(C)| = 24 4.045s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 717: |C| = 3, 12 traces, |S(C)| = 6 4.049s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 718: |C| = 3, 6 traces, |S(C)| = 6 4.053s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 719: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.06s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 720: |C| = 4, 12 traces, |S(C)| = 24 4.066s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 721: |C| = 4, 14 traces, |S(C)| = 8 4.078s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 722: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 4.083s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 723: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 4 4.088s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 726: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.095s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 727: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.101s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 728: |C| = 3, 12 traces, |S(C)| = 6 4.105s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 730: |C| = 3, 6 traces, |S(C)| = 6 4.109s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 732: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 4.117s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 733: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 4.125s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 735: |C| = 3, 6 traces, |S(C)| = 6 4.129s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 737: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.136s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 738: |C| = 3, 6 traces, |S(C)| = 6 4.141s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 739: |C| = 3, 6 traces, |S(C)| = 6 4.145s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 740: |C| = 4, 14 traces, |S(C)| = 8 4.155s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 741: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 4.164s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 743: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 4.172s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 745: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 4.179s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 746: |C| = 3, 6 traces, |S(C)| = 6 4.184s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 747: |C| = 3, 12 traces, |S(C)| = 6 4.188s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 748: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 4.197s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 749: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 4.204s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 751: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.209s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 753: |C| = 3, 12 traces, |S(C)| = 6 4.213s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 754: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.218s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 755: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 4 4.224s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 757: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 4.235s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 758: |C| = 3, 12 traces, |S(C)| = 6 4.239s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 759: |C| = 3, 12 traces, |S(C)| = 6 4.244s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 763: |C| = 3, 12 traces, |S(C)| = 6 4.248s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 766: |C| = 3, 12 traces, |S(C)| = 6 4.252s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 767: |C| = 4, 14 traces, |S(C)| = 8 4.261s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 768: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 4.269s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 769: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 4.276s
+Smallest 1, pick:2: [2]
+STARAUT parz-Z4-K4-m40-k2-e1   class 770: |C| = 4, 80 traces, |S(C)| = 8 4.292s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 771: |C| = 3, 12 traces, |S(C)| = 6 4.296s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 772: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 4.305s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 773: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.313s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 774: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.321s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 777: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.328s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 778: |C| = 3, 12 traces, |S(C)| = 6 4.333s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 779: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 4.338s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 780: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 4.346s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 781: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 4.355s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 782: |C| = 3, 12 traces, |S(C)| = 6 4.36s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 783: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 4.367s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 786: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.374s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 790: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.379s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 792: |C| = 4, 12 traces, |S(C)| = 24 4.384s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 794: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.39s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 795: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.397s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 797: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.404s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 801: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.411s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 802: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 4.419s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 803: |C| = 4, 12 traces, |S(C)| = 24 4.425s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 804: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 4.435s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 805: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 4.444s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 807: |C| = 3, 12 traces, |S(C)| = 6 4.45s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 809: |C| = 3, 6 traces, |S(C)| = 6 4.454s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 810: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.459s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 812: |C| = 3, 12 traces, |S(C)| = 6 4.464s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 813: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 4.471s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 814: |C| = 3, 12 traces, |S(C)| = 6 4.475s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 817: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 4.484s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 818: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 4.492s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 819: |C| = 3, 6 traces, |S(C)| = 6 4.497s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 820: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 4.505s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 822: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.512s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 823: |C| = 4, 14 traces, |S(C)| = 8 4.521s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 825: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 4.53s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 826: |C| = 4, 12 traces, |S(C)| = 24 4.535s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 827: |C| = 3, 12 traces, |S(C)| = 6 4.539s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 828: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 4.547s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 830: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 4.552s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 831: |C| = 4, 12 traces, |S(C)| = 24 4.558s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 833: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 4.567s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 834: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 4.574s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 835: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.579s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 836: |C| = 3, 12 traces, |S(C)| = 6 4.584s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 837: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 4.591s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 838: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 4.598s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 840: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 4.605s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 841: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.612s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 844: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 4.619s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 845: |C| = 3, 12 traces, |S(C)| = 6 4.623s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 846: |C| = 4, 14 traces, |S(C)| = 8 4.633s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 847: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 4.642s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 848: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 4.648s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 849: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 4.653s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 850: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 4.658s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 853: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 4.666s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 854: |C| = 3, 12 traces, |S(C)| = 6 4.671s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 855: |C| = 3, 6 traces, |S(C)| = 6 4.675s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 856: |C| = 4, 12 traces, |S(C)| = 24 4.68s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 857: |C| = 3, 12 traces, |S(C)| = 6 4.684s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 858: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 4.693s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 859: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.7s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 861: |C| = 3, 6 traces, |S(C)| = 6 4.704s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 862: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 4.713s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 863: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.719s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 864: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.724s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 866: |C| = 4, 14 traces, |S(C)| = 8 4.737s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 867: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 4.746s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 869: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 4.754s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 870: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.76s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 871: |C| = 4, 12 traces, |S(C)| = 24 4.767s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 872: |C| = 3, 6 traces, |S(C)| = 6 4.772s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 873: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.778s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 874: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.787s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 875: |C| = 3, 12 traces, |S(C)| = 6 4.792s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 876: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.797s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 877: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 4.805s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 878: |C| = 4, 12 traces, |S(C)| = 24 4.812s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 879: |C| = 3, 6 traces, |S(C)| = 6 4.816s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 881: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.823s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 882: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 4.83s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 884: |C| = 3, 12 traces, |S(C)| = 6 4.835s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 885: |C| = 3, 6 traces, |S(C)| = 6 4.839s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 886: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 4.847s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 888: |C| = 3, 6 traces, |S(C)| = 6 4.851s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 890: |C| = 4, 14 traces, |S(C)| = 8 4.861s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 891: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 4.87s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 892: |C| = 3, 6 traces, |S(C)| = 6 4.875s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 893: |C| = 4, 14 traces, |S(C)| = 8 4.884s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 894: |C| = 3, 12 traces, |S(C)| = 6 4.888s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 895: |C| = 4, 12 traces, |S(C)| = 24 4.893s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 896: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.898s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 899: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 4.903s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 900: |C| = 4, 12 traces, |S(C)| = 24 4.91s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 902: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.915s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 903: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 4.922s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 904: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 4.927s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 905: |C| = 4, 12 traces, |S(C)| = 24 4.933s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 907: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 4.942s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 910: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.948s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 912: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 4.953s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 913: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 4.963s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 915: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 4.972s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 917: |C| = 4, 12 traces, |S(C)| = 24 4.978s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 918: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 4.985s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 920: |C| = 3, 12 traces, |S(C)| = 6 4.99s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 921: |C| = 4, 12 traces, |S(C)| = 24 4.996s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 922: |C| = 3, 6 traces, |S(C)| = 6 5.0s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 923: |C| = 4, 12 traces, |S(C)| = 24 5.005s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 924: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 5.012s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 926: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.017s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 928: |C| = 4, 14 traces, |S(C)| = 8 5.027s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 929: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 5.034s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 931: |C| = 3, 6 traces, |S(C)| = 6 5.039s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 934: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 5.045s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 937: |C| = 4, 12 traces, |S(C)| = 24 5.051s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 938: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 5.06s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 939: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.066s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 941: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 5.073s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 943: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 5.082s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 944: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 5.088s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 945: |C| = 3, 12 traces, |S(C)| = 6 5.092s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 946: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 5.1s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 948: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 5.107s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 950: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.114s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 951: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 5.122s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 952: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 5.13s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 955: |C| = 4, 12 traces, |S(C)| = 24 5.135s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 958: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 5.142s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 959: |C| = 3, 12 traces, |S(C)| = 6 5.147s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 960: |C| = 3, 12 traces, |S(C)| = 6 5.151s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 962: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 5.161s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 963: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.168s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 964: |C| = 4, 14 traces, |S(C)| = 8 5.177s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 965: |C| = 3, 6 traces, |S(C)| = 6 5.182s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 966: |C| = 3, 6 traces, |S(C)| = 6 5.187s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 967: |C| = 3, 6 traces, |S(C)| = 6 5.191s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 968: |C| = 4, 12 traces, |S(C)| = 24 5.197s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 969: |C| = 3, 12 traces, |S(C)| = 6 5.202s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 970: |C| = 4, 12 traces, |S(C)| = 24 5.208s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 971: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 5.215s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 972: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 5.224s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 973: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 5.231s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 974: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 5.239s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 975: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 5.246s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 977: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.251s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 980: |C| = 3, 6 traces, |S(C)| = 6 5.256s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 982: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.263s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 983: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 5.268s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 984: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.273s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 985: |C| = 3, 6 traces, |S(C)| = 6 5.278s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 987: |C| = 3, 6 traces, |S(C)| = 6 5.282s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 990: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 5.289s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 991: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.296s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 992: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 5.305s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 995: |C| = 3, 12 traces, |S(C)| = 6 5.309s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 996: |C| = 3, 12 traces, |S(C)| = 6 5.313s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 997: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 5.319s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 998: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.325s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 999: |C| = 4, 12 traces, |S(C)| = 24 5.329s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1000: |C| = 3, 12 traces, |S(C)| = 6 5.334s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1002: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 5.341s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1003: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.348s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1004: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 5.355s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1006: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.365s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1007: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 5.369s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1008: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.375s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1009: |C| = 3, 6 traces, |S(C)| = 6 5.379s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1011: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.384s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1012: |C| = 4, 12 traces, |S(C)| = 24 5.389s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1013: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 5.398s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1014: |C| = 4, 12 traces, |S(C)| = 24 5.405s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1016: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.41s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1017: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.415s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1018: |C| = 3, 6 traces, |S(C)| = 6 5.42s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1019: |C| = 4, 12 traces, |S(C)| = 24 5.425s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1021: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 5.432s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1022: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 5.439s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1023: |C| = 3, 12 traces, |S(C)| = 6 5.444s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1025: |C| = 3, 12 traces, |S(C)| = 6 5.448s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1027: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.455s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1028: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.462s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1029: |C| = 3, 6 traces, |S(C)| = 6 5.466s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1030: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 5.473s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1031: |C| = 3, 6 traces, |S(C)| = 6 5.478s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1032: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 5.485s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1035: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 5.492s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1037: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.499s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1043: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 5.505s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1045: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 5.512s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1046: |C| = 3, 6 traces, |S(C)| = 6 5.516s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1047: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.522s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1049: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 5.528s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1050: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.533s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1051: |C| = 3, 6 traces, |S(C)| = 6 5.538s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1053: |C| = 4, 14 traces, |S(C)| = 8 5.548s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1054: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 8 5.557s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1056: |C| = 4, 12 traces, |S(C)| = 24 5.562s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1057: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 5.568s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1059: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.573s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1060: |C| = 4, 12 traces, |S(C)| = 24 5.578s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1061: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 5.589s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1063: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 5.596s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1064: |C| = 3, 12 traces, |S(C)| = 6 5.6s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1066: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.606s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1067: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.613s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1068: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.618s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1069: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 5.625s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1070: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.632s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1072: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 5.64s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1073: |C| = 3, 6 traces, |S(C)| = 6 5.644s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1075: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 8 5.653s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1076: |C| = 4, 12 traces, |S(C)| = 24 5.658s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1079: |C| = 3, 6 traces, |S(C)| = 6 5.663s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1080: |C| = 3, 12 traces, |S(C)| = 6 5.667s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1081: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.672s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1082: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.677s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1083: |C| = 3, 6 traces, |S(C)| = 6 5.682s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1084: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 5.689s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1085: |C| = 4, 14 traces, |S(C)| = 8 5.698s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1086: |C| = 4, 12 traces, |S(C)| = 24 5.705s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1089: |C| = 3, 6 traces, |S(C)| = 6 5.709s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1090: |C| = 3, 6 traces, |S(C)| = 6 5.714s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1091: |C| = 3, 12 traces, |S(C)| = 6 5.718s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1092: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 5.723s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1094: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 5.73s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1095: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.736s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1097: |C| = 4, 12 traces, |S(C)| = 24 5.74s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1098: |C| = 4, 22 traces, |S(C)| = 8 5.75s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1099: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 5.758s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1100: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.765s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1101: |C| = 3, 12 traces, |S(C)| = 6 5.769s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1108: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 5.776s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1109: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.782s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1110: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 5.789s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1111: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.797s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1113: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 5.804s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1114: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 5.811s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1115: |C| = 3, 6 traces, |S(C)| = 6 5.816s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1116: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 5.823s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1119: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 5.831s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1120: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 5.839s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1122: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 5.846s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1124: |C| = 4, 12 traces, |S(C)| = 24 5.852s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1125: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.859s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1126: |C| = 4, 12 traces, |S(C)| = 24 5.864s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1127: |C| = 3, 6 traces, |S(C)| = 6 5.868s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1128: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 5.876s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1130: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 5.884s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1132: |C| = 4, 12 traces, |S(C)| = 24 5.889s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1133: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.896s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1137: |C| = 3, 12 traces, |S(C)| = 6 5.9s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1138: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 5.905s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1139: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.91s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1140: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.915s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1141: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 5.924s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1142: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 5.93s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1144: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 5.937s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1145: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.942s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1146: |C| = 3, 12 traces, |S(C)| = 6 5.947s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1147: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 5.952s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1148: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 5.958s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1149: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 5.965s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1151: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 5.971s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1153: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 4 5.978s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1154: |C| = 3, 6 traces, |S(C)| = 6 5.982s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1157: |C| = 4, 14 traces, |S(C)| = 8 5.994s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1158: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 6.0s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1160: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 6.005s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1161: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 6.011s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1163: |C| = 3, 12 traces, |S(C)| = 6 6.016s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1166: |C| = 3, 6 traces, |S(C)| = 6 6.02s
+Smallest 3, pick:12: [12, 13, 14]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1168: |C| = 12, BALL r=2 (38 vertices, (R) holds), |S_r(C)| = 8 6.026s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1169: |C| = 4, 14 traces, |S(C)| = 8 6.036s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1170: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 6.043s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1171: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 6.05s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1172: |C| = 4, 12 traces, |S(C)| = 24 6.055s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1173: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 6.061s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1174: |C| = 3, 12 traces, |S(C)| = 6 6.066s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1175: |C| = 4, BALL r=4 (100 vertices, (R) holds), |S_r(C)| = 4 6.073s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1177: |C| = 3, 6 traces, |S(C)| = 6 6.077s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1180: |C| = 4, 14 traces, |S(C)| = 8 6.087s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1182: |C| = 3, 12 traces, |S(C)| = 6 6.091s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1183: |C| = 3, 6 traces, |S(C)| = 6 6.095s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1184: |C| = 12, BALL r=4 (108 vertices, (R) holds), |S_r(C)| = 8 6.104s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1185: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 6.108s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1188: |C| = 3, 12 traces, |S(C)| = 6 6.113s
+Smallest 3, pick:16: [16, 17, 18]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1189: |C| = 12, BALL r=1 (23 vertices, (R) holds), |S_r(C)| = 8 6.12s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1191: |C| = 3, 12 traces, |S(C)| = 6 6.124s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1193: |C| = 3, 12 traces, |S(C)| = 6 6.128s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1194: |C| = 3, 6 traces, |S(C)| = 6 6.132s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1196: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 6.137s
+Smallest 1, pick:3: [3]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1197: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 6.142s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1198: |C| = 4, BALL r=1 (13 vertices, (R) holds), |S_r(C)| = 24 6.15s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1200: |C| = 4, 12 traces, |S(C)| = 24 6.156s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1201: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 6.161s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1202: |C| = 3, 12 traces, |S(C)| = 6 6.165s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1203: |C| = 3, 12 traces, |S(C)| = 6 6.169s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1204: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 6.174s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1207: |C| = 4, 14 traces, |S(C)| = 8 6.184s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1211: |C| = 4, 14 traces, |S(C)| = 8 6.194s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1212: |C| = 4, BALL r=4 (104 vertices, (R) holds), |S_r(C)| = 4 6.201s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1213: |C| = 3, 6 traces, |S(C)| = 6 6.206s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1214: |C| = 3, 6 traces, |S(C)| = 6 6.21s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1215: |C| = 3, 6 traces, |S(C)| = 6 6.214s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1217: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 6.222s
+Smallest 3, pick:6: [6, 7, 8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1218: |C| = 6, BALL r=2 (33 vertices, (R) holds), |S_r(C)| = 2 6.227s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1219: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 6.232s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1220: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 6.239s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1221: |C| = 3, 12 traces, |S(C)| = 6 6.243s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1222: |C| = 4, 12 traces, |S(C)| = 24 6.25s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1223: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 6.255s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1224: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 6.262s
+Smallest 1, pick:8: [8]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1225: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 6.269s
+Smallest 1, pick:9: [9]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1226: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 6.274s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1227: |C| = 4, BALL r=3 (64 vertices, (R) holds), |S_r(C)| = 8 6.281s
+Smallest 1, pick:12: [12]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1228: |C| = 3, BALL r=2 (30 vertices, (R) holds), |S_r(C)| = 6 6.286s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1229: |C| = 3, 6 traces, |S(C)| = 6 6.29s
+Smallest 1, pick:4: [4]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1231: |C| = 4, BALL r=2 (34 vertices, (R) holds), |S_r(C)| = 24 6.297s
+Smallest 1, pick:0: [0]
+STARAUT parz-Z4-K4-m40-k2-e1   class 1232: |C| = 3, 6 traces, |S(C)| = 6 6.302s
+STARAUT parz-Z4-K4-m40-k2-e1   |P| = prod |S(C)| = 658331601375331696507394663141304976069421650393089690307932395508209895126908606247410314252668852839218144399062750749586852060943708917133002858712487214400877937765106726859611449844726186238673265959209700014151734707025086661801554286939956691054170572819928246989700408801345896433984685386667980809589500653546573412742846242939210768311073620135040750912969692350783022193939328748297865025126898902660588100688762032419227017952474164182139487894457924219077929850036350815058944152659160025679923455660174412118451278326460245681497597808252966022250896739029265827259096603335711492151749833051039216129988995655235403035194842028830704085700314557306359864514609737428579655351380292064415440988404943997216497800163793002046960239270370628961356841035833249321975808 6.325s
+STARAUT parz-Z4-K4-m40-k2-e1     [7.332s] U = 4527 points, |P^U| = 658331601375331696507394663141304976069421650393089690307932395508209895126908606247410314252668852839218144399062750749586852060943708917133002858712487214400877937765106726859611449844726186238673265959209700014151734707025086661801554286939956691054170572819928246989700408801345896433984685386667980809589500653546573412742846242939210768311073620135040750912969692350783022193939328748297865025126898902660588100688762032419227017952474164182139487894457924219077929850036350815058944152659160025679923455660174412118451278326460245681497597808252966022250896739029265827259096603335711492151749833051039216129988995655235403035194842028830704085700314557306359864514609737428579655351380292064415440988404943997216497800163793002046960239270370628961356841035833249321975808
+STARAUT parz-Z4-K4-m40-k2-e1     [75.805s] refine: 1448 -> 1702 colours, |K| = 141733066989502489822577815068084146650352522528309736728077902408236106013042396491837188938122748505175132501809639218714160904016801901948843623273167302654248574218845377539440975976048516488818415871837250990172994691614198462153876447767427395424795009385569403588743641050020618604115304483191899338895238847480370089793787381463132500869653323502255760340048805889008300167162748138714072170264823198991975351456099438147945987439134956827792987104919636143790924615027770897535992689123336559099982795767135966665499633539038445031048108696960452199836691853745676703910159410982315844076907510959819922355840315682468542403094931917471193089584012460032
+STARAUT parz-Z4-K4-m40-k2-e1     [184.771s] refine: 1702 -> 1839 colours, |K| = 2030880967156897036742313608272160460167451361218114233155813520334760829017541551654553229296789192085329441813608486188181404015304426700234874620257311142500586808913812752658577388264821361496227362909334710253471353002291676083556647110247232559010511645708011613681480780944386170899248974723756276391575596144015315686391609278730984037308055539578433926911460210287427820182030173753183507609274669769840346346557569818639208285253123102995935957811721578671820905668691731758298433180703465437182638674688543832324064254179146494223168022646550212076931489587245436531172837687470602231742464
+java.lang.OutOfMemoryError: Java heap space
+	at dialysis.group.GenList.filterShared(PermGroup.kt:234)
+	at dialysis.group.PermGroup$Companion.windowSplitComponents(PermGroup.kt:642)
+	at dialysis.group.WindowChain.<init>(LuksIso.kt:1460)
+	at dialysis.group.WindowChain$Companion.of(LuksIso.kt:1444)
+	at dialysis.group.LuksIso.isoRestricted(LuksIso.kt:358)
+	at dialysis.group.LuksIso.iso(LuksIso.kt:71)
+	at dialysis.group.LuksIso.iso(LuksIso.kt:89)
+	at dialysis.group.LuksIso$Companion.edgeSetIso$refine(LuksIso.kt:916)
+	at dialysis.group.LuksIso$Companion.edgeSetIso(LuksIso.kt:921)
+	at dialysis.group.LuksIso$Companion.edgeSetIso$default(LuksIso.kt:879)
+	at dialysis.luks.LuksRoutesKt.luksStarAutOf(LuksRoutes.kt:698)
+	at dialysis.luks.LuksRoutesKt.luksStarAutOf$default(LuksRoutes.kt:404)
+	at dialysis.campaign.SeriesCampaign.luksStarAut(SeriesCampaign.kt:275)
+	at java.base/java.lang.invoke.DirectMethodHandle$Holder.invokeSpecial(DirectMethodHandle$Holder)
+	at java.base/java.lang.invoke.LambdaForm$MH/0x000000009a048800.invoke(LambdaForm$MH)
+	at java.base/java.lang.invoke.Invokers$Holder.invokeExact_MT(Invokers$Holder)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl(DirectMethodHandleAccessor.java:154)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at Paper3Main.main(Paper3Main.java:39)

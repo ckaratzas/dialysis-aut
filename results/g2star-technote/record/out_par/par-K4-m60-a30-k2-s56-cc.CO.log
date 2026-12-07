@@ -1,0 +1,467 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.cl.TracesJni in an unnamed module (file:<repo>/build/g2par/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+STARPI par-K4-m60-a30-k2-s56-cc n=2407 Pi classes=23 (2.165s)
+ASTAR par-K4-m60-a30-k2-s56-cc colour=pi rule=paper3 d=37 roots=>37 clause1=no cellsAfterD=1004 roots=[2401,2,28,186,226,266,306,346,386,426,466,506,546,586,626,666,706,746,786,826,866,906,946,986,1026,1066,1106,1146,1186,1226,1266,1306,1346,1386,1426,1466,1506]
+STARAUT par-K4-m60-a30-k2-s56-cc n=2407: 1004 classes, largest 176 0.01s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 0: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 0.036s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 1: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.042s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 2: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.046s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 4: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 0.051s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 6: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.054s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 9: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.058s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 10: |C| = 2, 8 traces, |S(C)| = 2 0.065s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 12: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.071s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 13: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.074s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 14: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.077s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 16: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.08s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 17: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.082s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 20: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.084s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 25: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.087s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 27: |C| = 2, BALL r=2 (15 vertices, (R) holds), |S_r(C)| = 2 0.091s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 31: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.094s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 41: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.097s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 42: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.099s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 43: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.101s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 45: |C| = 2, 8 traces, |S(C)| = 2 0.103s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 52: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.105s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 53: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 0.106s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 54: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.107s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 57: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.108s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 60: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.109s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 61: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.11s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 64: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.111s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 65: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.113s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 66: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.114s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 67: |C| = 2, 8 traces, |S(C)| = 2 0.117s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 77: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.118s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 79: |C| = 2, 8 traces, |S(C)| = 2 0.121s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 82: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.122s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 84: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.123s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 85: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.124s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 88: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.124s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 90: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.125s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 92: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.126s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 94: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.127s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 96: |C| = 12, BALL r=1 (36 vertices, (R) holds), |S_r(C)| = 3072 0.135s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 100: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.136s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 101: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.136s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 102: |C| = 2, 8 traces, |S(C)| = 2 0.138s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 103: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 0.14s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 108: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.141s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 111: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.142s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 119: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.143s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 120: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.143s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 124: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.145s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 127: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.145s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 128: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.146s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 129: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.147s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 132: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.148s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 133: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.149s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 135: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.149s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 137: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.15s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 139: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.151s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 141: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 0.152s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 143: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.153s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 145: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 0.153s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 149: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 0.154s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 151: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.156s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 152: |C| = 12, BALL r=1 (36 vertices, (R) holds), |S_r(C)| = 3072 0.159s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 154: |C| = 2, 8 traces, |S(C)| = 2 0.16s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 155: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.161s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 157: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.162s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 161: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.162s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 164: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.163s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 168: |C| = 24, BALL r=4 (120 vertices, (R) holds), |S_r(C)| = 24576 0.171s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 169: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.172s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 172 |C|=12 kdepth=0 deg=12 blocksize=1 log2K=0 log2prodKd=0 inducedEqKd=true split=true n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 172: |C| = 12, 24 traces, |S(C)| = 479001600 0.178s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 174: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 0.179s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 175: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 0.18s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 178: |C| = 2, BALL r=2 (15 vertices, (R) holds), |S_r(C)| = 2 0.181s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 179: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 0.182s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 181: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 0.183s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 184 |C|=88 kdepth=0 deg=22 blocksize=4 log2K=66 log2prodKd=66 inducedEqKd=true split=true K=73786976294838206464 Kd=8 diag=false Kab=false n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 184: |C| = 88, BALL r=1 (264 vertices, (R) holds), |S_r(C)| = 82936615055907229863756233031832043520000 1.77s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 190: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.771s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 196: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.771s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 200: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.772s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 201: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.772s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 202: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.773s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 203: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.774s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 204: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.774s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 206: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.775s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 208: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.776s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 211: |C| = 2, 8 traces, |S(C)| = 2 1.777s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 212: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.778s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 216: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.779s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 218: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.78s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 221: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.781s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 223: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.782s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 224: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.782s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 226: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 1.783s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 227: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 1.784s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 230: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.785s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 232: |C| = 2, BALL r=3 (26 vertices, (R) holds), |S_r(C)| = 2 1.786s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 237: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.787s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 238: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.787s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 240: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.788s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 243: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.789s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 244: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.789s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 246: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.79s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 247: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.791s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 251: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.792s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 253: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 1.792s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 258: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.793s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 261: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 1.794s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 262: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.794s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 263: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.795s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 265: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.796s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 267: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 1.797s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 271: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.798s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 272: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.798s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 274: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 1.799s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 278: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 1.8s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 284: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 1.801s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 285: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 1.802s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 286: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.802s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 289: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.803s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 297: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.804s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 299: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.804s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 301: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 1.805s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 302: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.805s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 303: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 1.806s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 305: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 1.806s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 306 |C|=88 kdepth=0 deg=22 blocksize=4 log2K=66 log2prodKd=66 inducedEqKd=true split=true K=73786976294838206464 Kd=8 diag=false Kab=false n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 306: |C| = 88, BALL r=1 (220 vertices, (R) holds), |S_r(C)| = 82936615055907229863756233031832043520000 3.012s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 307: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.013s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 311: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.014s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 312: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.015s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 314: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 3.016s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 316: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.017s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 318: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.018s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 320: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 3.02s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 321: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 3.021s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 323: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 3.023s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 325: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.024s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 326: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 3.025s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 329: |C| = 2, 8 traces, |S(C)| = 2 3.028s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 330: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 3.029s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 331 |C|=176 kdepth=0 deg=22 blocksize=8 log2K=88 log2prodKd=88 inducedEqKd=true split=true K=309485009821345068724781056 Kd=16 diag=false Kab=false n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 331: |C| = 176, BALL r=4 (880 vertices, (R) holds), |S_r(C)| = 347861376275451917846472223230345267464110080000 9.969s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 335: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 9.971s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 336 |C|=88 kdepth=0 deg=44 blocksize=2 log2K=44 log2prodKd=44 inducedEqKd=true split=true K=17592186044416 Kd=2 diag=false Kab=true n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 336: |C| = 88, 88 traces, |S(C)| = 46764808100261091644698061863195655483083859821779272859648000000000 10.99s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 337: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 10.994s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 338: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 10.995s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 342: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 10.996s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 345: |C| = 2, BALL r=1 (9 vertices, (R) holds), |S_r(C)| = 2 10.998s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 349: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 10.999s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 350: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 10.999s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 351: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 10.999s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 352: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 11.0s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 354: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 11.001s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 355: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 11.001s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 356: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 11.002s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 357: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 11.002s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 358: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 11.002s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 360: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 11.003s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 364: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 11.003s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 365: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 11.005s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 367: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 11.005s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 368: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 11.006s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 370: |C| = 2, 8 traces, |S(C)| = 2 11.008s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 371: |C| = 2, 8 traces, |S(C)| = 2 11.01s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 372: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 11.01s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 374: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 11.011s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 375: |C| = 2, 8 traces, |S(C)| = 2 11.012s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 377: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 11.013s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 378: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 11.013s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 379 |C|=88 kdepth=0 deg=88 blocksize=1 log2K=0 log2prodKd=0 inducedEqKd=true split=true n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 379: |C| = 88, 176 traces, |S(C)| = 185482642257398439114796845645546284380220968949399346684421580986889562184028199319100141244804501828416633516851200000000000000000000 16.172s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 382: |C| = 2, 8 traces, |S(C)| = 2 16.175s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 383: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 16.175s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 385: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 16.177s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 390: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 16.177s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 391: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 16.178s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 395: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 16.178s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 407: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 16.179s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 410: |C| = 2, 8 traces, |S(C)| = 2 16.181s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 411: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 16.183s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 415: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 16.183s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 416: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 16.184s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 417: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 16.184s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 425: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 16.185s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 426: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 16.185s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 427: |C| = 2, BALL r=4 (37 vertices, (R) holds), |S_r(C)| = 2 16.186s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 428: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 16.187s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 429: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 16.187s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 432 |C|=88 kdepth=0 deg=22 blocksize=4 log2K=66 log2prodKd=66 inducedEqKd=true split=true K=73786976294838206464 Kd=8 diag=false Kab=false n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 432: |C| = 88, BALL r=2 (352 vertices, (R) holds), |S_r(C)| = 82936615055907229863756233031832043520000 17.628s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 434: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 17.629s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 440: |C| = 2, 8 traces, |S(C)| = 2 17.63s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 442: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 17.631s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 443: |C| = 12, BALL r=2 (48 vertices, (R) holds), |S_r(C)| = 3072 17.632s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 445: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 17.633s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 449: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 17.634s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 451: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 17.634s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 455: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 17.635s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 457: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 17.636s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 459: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 17.636s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 461: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 17.637s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 464: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 17.637s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 466: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 17.638s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 467: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 17.639s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 472: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 17.64s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 474: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 17.64s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 477: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 17.641s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 480: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 17.641s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 482: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 17.641s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 484: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 17.642s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 488: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 17.643s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 489: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 17.644s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 490: |C| = 2, 8 traces, |S(C)| = 2 17.646s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 491: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 17.646s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 493: |C| = 2, 8 traces, |S(C)| = 2 17.648s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 495: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 17.649s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 496: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 17.649s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 498: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 17.65s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 500: |C| = 2, 8 traces, |S(C)| = 2 17.651s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 501: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 17.652s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 503: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 17.652s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 504 |C|=88 kdepth=0 deg=88 blocksize=1 log2K=0 log2prodKd=0 inducedEqKd=true split=true n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 504: |C| = 88, 176 traces, |S(C)| = 185482642257398439114796845645546284380220968949399346684421580986889562184028199319100141244804501828416633516851200000000000000000000 23.326s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 505: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 23.327s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 506: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 23.328s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 507: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 23.329s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 508: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 23.329s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 510: |C| = 2, 8 traces, |S(C)| = 2 23.33s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 512: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 23.331s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 513: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 23.332s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 514: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 23.333s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 516: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 23.333s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 520: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 23.333s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 526: |C| = 2, BALL r=3 (26 vertices, (R) holds), |S_r(C)| = 2 23.334s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 528: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 23.334s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 529: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 23.335s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 534 |C|=44 kdepth=0 deg=44 blocksize=1 log2K=0 log2prodKd=0 inducedEqKd=true split=true n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 534: |C| = 44, 88 traces, |S(C)| = 2658271574788448768043625811014615890319638528000000000 23.555s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 539: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 23.556s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 541: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 23.557s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 543: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 23.558s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 544: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 23.558s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 547: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 23.559s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 549: |C| = 2, BALL r=4 (37 vertices, (R) holds), |S_r(C)| = 2 23.559s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 552: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 23.559s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 554: |C| = 2, 8 traces, |S(C)| = 2 23.561s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 555: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 23.562s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 559: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 23.562s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 562: |C| = 2, 8 traces, |S(C)| = 2 23.564s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 565: |C| = 2, 8 traces, |S(C)| = 2 23.566s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 568: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 23.566s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 569: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 23.568s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 571: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 23.568s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 572: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 23.569s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 574: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 23.57s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 578: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 23.57s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 585: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 23.571s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 586: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 23.571s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 589: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 23.572s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 593: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 23.572s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 594: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 23.573s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 596: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 23.574s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 601: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 23.574s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 602: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 23.576s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 603: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 23.576s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 605: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 23.576s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 608: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 23.577s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 610: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 23.577s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 613: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 23.578s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 617: |C| = 2, 8 traces, |S(C)| = 2 23.579s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 619: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 23.58s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 621: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 23.58s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 623: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 23.581s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 629: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 23.581s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 631: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 23.582s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 633: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 23.583s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 635: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 23.583s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 636 |C|=88 kdepth=0 deg=22 blocksize=4 log2K=66 log2prodKd=66 inducedEqKd=true split=true K=73786976294838206464 Kd=8 diag=false Kab=false n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 636: |C| = 88, BALL r=1 (264 vertices, (R) holds), |S_r(C)| = 82936615055907229863756233031832043520000 25.136s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 637: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.137s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 639: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 25.138s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 640: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.139s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 643: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.139s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 647: |C| = 2, 8 traces, |S(C)| = 2 25.141s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 649: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.141s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 654: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.142s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 658: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.142s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 662: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.142s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 664: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.143s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 665: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.144s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 666: |C| = 2, BALL r=3 (25 vertices, (R) holds), |S_r(C)| = 2 25.144s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 671: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.145s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 672: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.146s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 675: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.147s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 681: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.147s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 684: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.148s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 685: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.149s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 686: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 25.149s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 689: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.15s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 692: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.151s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 694: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.151s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 696: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.152s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 697: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.153s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 704: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 25.153s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 705: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 25.154s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 706: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.154s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 710: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.155s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 712: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.155s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 714: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.155s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 715: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 25.156s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 718: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 25.156s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 719: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.157s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 720: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.158s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 721: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.159s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 727: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 25.159s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 728: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 25.16s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 729: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.16s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 730: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.161s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 731: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.161s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 732: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.162s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 734: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.163s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 735: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.164s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 737: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.164s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 738: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.164s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 739: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.165s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 740: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.166s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 741: |C| = 12, BALL r=2 (49 vertices, (R) holds), |S_r(C)| = 3072 25.168s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 743: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.169s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 744 |C|=6 kdepth=0 deg=6 blocksize=1 log2K=0 log2prodKd=0 inducedEqKd=true split=true n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 744: |C| = 6, 12 traces, |S(C)| = 720 25.17s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 746: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 25.17s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 748: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.171s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 751: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.171s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 752: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.171s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 753: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.172s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 754: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.173s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 756: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.173s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 757: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.174s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 758: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.174s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 765: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.175s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 766: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.175s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 768: |C| = 2, 8 traces, |S(C)| = 2 25.177s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 770: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.177s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 772: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.177s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 773: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.178s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 775: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.178s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 780: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.178s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 785: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.179s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 786: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.179s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 790: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.18s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 793: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 25.18s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 801: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.18s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 803: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.181s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 806: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.181s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 809: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.182s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 810: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 25.182s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 811: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.183s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 812 |C|=12 kdepth=0 deg=12 blocksize=1 log2K=0 log2prodKd=0 inducedEqKd=true split=true n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 812: |C| = 12, 24 traces, |S(C)| = 479001600 25.185s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 814: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.185s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 817: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 25.185s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 823: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.186s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 826: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.186s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 831: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.187s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 834: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.187s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 835: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.188s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 839: |C| = 2, 8 traces, |S(C)| = 2 25.19s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 841: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 25.191s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 842: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.191s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 844: |C| = 2, 8 traces, |S(C)| = 2 25.193s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 846: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 25.193s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 851: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.193s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 852: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.194s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 853: |C| = 2, BALL r=2 (17 vertices, (R) holds), |S_r(C)| = 2 25.195s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 858: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.195s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 859: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.196s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 861: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.196s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 862: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.197s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 866: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.197s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 869: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.198s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 870: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.198s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 871: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.2s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 872: |C| = 4, 70 traces, |S(C)| = 8 25.202s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 875: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.203s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 876: |C| = 2, 8 traces, |S(C)| = 2 25.205s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 879: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.205s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 880: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.206s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 882: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.207s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 887: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.208s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 888 |C|=6 kdepth=0 deg=6 blocksize=1 log2K=0 log2prodKd=0 inducedEqKd=true split=true n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 888: |C| = 6, 12 traces, |S(C)| = 720 25.209s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 891: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 25.21s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 892: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 25.211s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 895: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.211s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 896: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.212s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 898: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.213s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 899: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.213s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 901: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.214s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 903: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 25.214s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 906: |C| = 2, 8 traces, |S(C)| = 2 25.216s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 909: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 25.216s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 912: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 25.218s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 913: |C| = 2, 8 traces, |S(C)| = 2 25.221s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 914: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.222s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 915: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.224s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 916: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.225s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 918: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.227s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 920 |C|=44 kdepth=1 deg=22 blocksize=1 log2K=0 log2prodKd=0 inducedEqKd=true split=true ?
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 920 |C|=44 kdepth=1 deg=22 blocksize=1 log2K=0 log2prodKd=0 inducedEqKd=true split=true ?
+STARAUT par-K4-m60-a30-k2-s56-cc   class 920: |C| = 44, 90 traces, |S(C)| = 2526755272089183449772480847989964800000000 25.282s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 921: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.284s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 922: |C| = 2, 8 traces, |S(C)| = 2 25.285s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 923: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.286s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 927: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.287s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 929: |C| = 2, 8 traces, |S(C)| = 2 25.288s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 930: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.289s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 931: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.29s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 933: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.29s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 934: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.291s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 936: |C| = 2, 8 traces, |S(C)| = 2 25.292s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY class 937 |C|=12 kdepth=0 deg=6 blocksize=2 log2K=6 log2prodKd=6 inducedEqKd=true split=true K=64 Kd=2 diag=false Kab=true n/a
+STARAUT par-K4-m60-a30-k2-s56-cc   class 937: |C| = 12, 12 traces, |S(C)| = 46080 25.294s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 938: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.296s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 939: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.296s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 940: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.297s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 941: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.298s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 942: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 25.299s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 944: |C| = 2, BALL r=4 (38 vertices, (R) holds), |S_r(C)| = 2 25.299s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 950: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.3s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 954: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.3s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 955: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.301s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 957: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 25.301s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 961: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.301s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 964: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.302s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 966: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 25.302s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 969: |C| = 2, 8 traces, |S(C)| = 2 25.304s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 974: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.304s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 978: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.304s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 980: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.305s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 982: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.306s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 984: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.307s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 985: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.307s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 986: |C| = 2, BALL r=4 (36 vertices, (R) holds), |S_r(C)| = 2 25.308s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 987: |C| = 2, 8 traces, |S(C)| = 2 25.309s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 988: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.31s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 992: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.31s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 993: |C| = 2, BALL r=2 (16 vertices, (R) holds), |S_r(C)| = 2 25.311s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 994: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.312s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 996: |C| = 2, BALL r=1 (8 vertices, (R) holds), |S_r(C)| = 2 25.313s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 997: |C| = 2, BALL r=1 (7 vertices, (R) holds), |S_r(C)| = 2 25.313s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 999: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.314s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 1001: |C| = 2, BALL r=2 (14 vertices, (R) holds), |S_r(C)| = 2 25.314s
+STARAUT par-K4-m60-a30-k2-s56-cc   class 1003: |C| = 2, BALL r=3 (24 vertices, (R) holds), |S_r(C)| = 2 25.314s
+STARAUT par-K4-m60-a30-k2-s56-cc CLASSONLY SUMMARY m1=37 giants=16 split=16 genuine=0 maxDeg=88 maxDegLooseNonSplit=0 origViol=0 revViol=0 (25.315s)
+STARAUT par-K4-m60-a30-k2-s56-cc FAILED: CLASSONLY SUMMARY m1=37 giants=16 split=16 genuine=0 maxDeg=88 maxDegLooseNonSplit=0 origViol=0 revViol=0 (25.315s) | Traces NaN agree=false (27.634s)

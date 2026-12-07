@@ -1,0 +1,9 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by dialysis.cl.TracesJni in an unnamed module (file:<repo>/build/g2parz/dialysis-paper3.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+PIECETYPES hj3-u300-s1 all: round 1: 0 edge cuts, 0 vertex cuts typed, classes 19 -> 19;  (23.856s)
+PIECETYPES hj3-u300-s1 range 0-44849: 1 classes, largest [44850]
+ASTAR hj3-u300-s1 colour=uniform rule=paper3 d=95 roots=>95 clause1=no cellsAfterD=82194 roots=[44850,44851,44852,44853,44854,44855,44856,44857,44858,44859,44860,44861,44862,44863,44864,44865,44866,44867,44868,44869,44870,44871,44872,44873,44874,44875,44876,44877,44878,44879,44880,44881,44882,44883,44884,44885,44886,44887,44888,44889,44890,44891,44892,44893,44894,44895,44896,44897,44898,44899,44900,44901,44902,44903,44904,44905,44906,44907,44908,44909,44910,44911,44912,44913,44914,44915,44916,44917,44918,44919,44920,44921,44922,44923,44924,44925,44926,44927,44928,44929,44930,44931,44932,44933,44934,44935,44936,44937,44938,44939,44940,44941,44942,44943,44944]
+STARAUT hj3-u300-s1 n=1884000: 82194 classes, largest 83640 1.077s

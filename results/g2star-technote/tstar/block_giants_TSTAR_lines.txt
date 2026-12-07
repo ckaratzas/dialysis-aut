@@ -1,0 +1,452 @@
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=3 log2prodKd=24 inducedEqKd=true split=false K=8 Kd=8 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=3 log2prodKd=24 inducedEqKd=true split=false K=8 Kd=8 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=9 t*=>8 deg=9 blocksize=9 log2K=18 log2prodKd=166 inducedEqKd=true split=false K=362880 Kd=362880 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=9 t*=>8 deg=9 blocksize=9 log2K=18 log2prodKd=166 inducedEqKd=true split=false K=362880 Kd=362880 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=9 t*=>8 deg=9 blocksize=9 log2K=18 log2prodKd=166 inducedEqKd=true split=false K=362880 Kd=362880 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=9 t*=>8 deg=9 blocksize=9 log2K=18 log2prodKd=166 inducedEqKd=true split=false K=362880 Kd=362880 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR CONTROL-genuine deg=18 t*=>8 deg=18 blocksize=2 log2K=18 log2prodKd=18 inducedEqKd=true split=true K=262144 Kd=2 diag=false Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=9 t*=5 deg=9 blocksize=9 log2K=10 log2prodKd=93 inducedEqKd=true split=false K=1296 Kd=1296 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=9 t*=5 deg=9 blocksize=9 log2K=10 log2prodKd=93 inducedEqKd=true split=false K=1296 Kd=1296 diag=true Kab=false
+TSTAR deg=17 t*=5 deg=17 blocksize=2 log2K=1 log2prodKd=17 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=9 t*=5 deg=9 blocksize=3 log2K=2 log2prodKd=23 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=9 t*=5 deg=9 blocksize=3 log2K=2 log2prodKd=23 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=9 t*=5 deg=9 blocksize=3 log2K=2 log2prodKd=23 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=3 log2K=2 log2prodKd=20 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=9 t*=5 deg=9 blocksize=3 log2K=2 log2prodKd=23 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=15 t*=5 deg=15 blocksize=2 log2K=1 log2prodKd=15 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=15 t*=5 deg=15 blocksize=2 log2K=1 log2prodKd=15 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=15 t*=5 deg=15 blocksize=2 log2K=1 log2prodKd=15 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=15 t*=5 deg=15 blocksize=2 log2K=1 log2prodKd=15 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=15 t*=5 deg=15 blocksize=2 log2K=1 log2prodKd=15 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=15 t*=5 deg=15 blocksize=2 log2K=1 log2prodKd=15 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=15 t*=5 deg=15 blocksize=2 log2K=1 log2prodKd=15 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=15 t*=5 deg=15 blocksize=2 log2K=1 log2prodKd=15 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=15 t*=5 deg=15 blocksize=2 log2K=1 log2prodKd=15 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=15 t*=5 deg=15 blocksize=2 log2K=1 log2prodKd=15 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=10 log2K=11 log2prodKd=119 inducedEqKd=true split=false K=3840 Kd=3840 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=9 t*=>8 deg=9 blocksize=18 log2K=27 log2prodKd=247 inducedEqKd=true split=false K=185794560 Kd=185794560 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=9 t*=>8 deg=9 blocksize=18 log2K=27 log2prodKd=247 inducedEqKd=true split=false K=185794560 Kd=185794560 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=13 t*=5 deg=13 blocksize=3 log2K=2 log2prodKd=33 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=13 t*=5 deg=13 blocksize=3 log2K=2 log2prodKd=33 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=13 t*=5 deg=13 blocksize=3 log2K=2 log2prodKd=33 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=13 t*=5 deg=13 blocksize=3 log2K=2 log2prodKd=33 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=13 t*=5 deg=13 blocksize=3 log2K=2 log2prodKd=33 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=13 t*=5 deg=13 blocksize=3 log2K=2 log2prodKd=33 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=13 t*=5 deg=13 blocksize=3 log2K=2 log2prodKd=33 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=13 t*=5 deg=13 blocksize=3 log2K=2 log2prodKd=33 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=13 t*=5 deg=13 blocksize=3 log2K=2 log2prodKd=33 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=13 t*=5 deg=13 blocksize=3 log2K=2 log2prodKd=33 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=13 t*=5 deg=13 blocksize=3 log2K=2 log2prodKd=33 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=14 t*=5 deg=14 blocksize=3 log2K=2 log2prodKd=36 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=13 t*=5 deg=13 blocksize=3 log2K=2 log2prodKd=33 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=4 log2prodKd=32 inducedEqKd=true split=false K=16 Kd=16 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=130 inducedEqKd=true split=false K=10321920 Kd=80640 diag=false Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=130 inducedEqKd=true split=false K=10321920 Kd=80640 diag=false Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=130 inducedEqKd=true split=false K=10321920 Kd=80640 diag=false Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=130 inducedEqKd=true split=false K=10321920 Kd=80640 diag=false Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=4 log2K=2 log2prodKd=16 inducedEqKd=true split=false K=4 Kd=4 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=4 log2K=2 log2prodKd=16 inducedEqKd=true split=false K=4 Kd=4 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=4 log2K=2 log2prodKd=16 inducedEqKd=true split=false K=4 Kd=4 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=4 log2K=2 log2prodKd=16 inducedEqKd=true split=false K=4 Kd=4 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=4 log2K=2 log2prodKd=16 inducedEqKd=true split=false K=4 Kd=4 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=4 log2K=2 log2prodKd=16 inducedEqKd=true split=false K=4 Kd=4 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=4 log2K=2 log2prodKd=16 inducedEqKd=true split=false K=4 Kd=4 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=4 log2K=2 log2prodKd=16 inducedEqKd=true split=false K=4 Kd=4 diag=true Kab=true
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=32 log2K=24 log2prodKd=138 inducedEqKd=true split=false K=20643840 Kd=161280 diag=false Kab=false
+TSTAR deg=30 t*=5 deg=30 blocksize=2 log2K=1 log2prodKd=30 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=16 t*=5 deg=16 blocksize=2 log2K=1 log2prodKd=16 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=15 t*=5 deg=15 blocksize=2 log2K=1 log2prodKd=15 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=14 t*=5 deg=14 blocksize=2 log2K=1 log2prodKd=14 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=12 t*=5 deg=12 blocksize=2 log2K=1 log2prodKd=12 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=9 t*=>8 deg=9 blocksize=18 log2K=27 log2prodKd=247 inducedEqKd=true split=false K=185794560 Kd=185794560 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=9 t*=>8 deg=9 blocksize=18 log2K=27 log2prodKd=247 inducedEqKd=true split=false K=185794560 Kd=185794560 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=9 t*=>8 deg=9 blocksize=18 log2K=27 log2prodKd=247 inducedEqKd=true split=false K=185794560 Kd=185794560 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=9 t*=>8 deg=9 blocksize=18 log2K=27 log2prodKd=247 inducedEqKd=true split=false K=185794560 Kd=185794560 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=8 log2K=15 log2prodKd=122 inducedEqKd=true split=false K=40320 Kd=40320 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=16 log2K=16 log2prodKd=132 inducedEqKd=true split=false K=98304 Kd=98304 diag=true Kab=false
+TSTAR deg=14 t*=5 deg=14 blocksize=2 log2K=1 log2prodKd=14 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=12 t*=5 deg=12 blocksize=12 log2K=11 log2prodKd=139 inducedEqKd=true split=false K=3072 Kd=3072 diag=true Kab=false
+TSTAR deg=14 t*=5 deg=14 blocksize=2 log2K=1 log2prodKd=14 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=7 log2prodKd=56 inducedEqKd=true split=false K=128 Kd=128 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=30 t*=5 deg=30 blocksize=2 log2K=1 log2prodKd=30 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=186 inducedEqKd=true split=false K=10321920 Kd=10321920 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=130 inducedEqKd=true split=false K=10321920 Kd=80640 diag=false Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR CONTROL-genuine deg=8 t*=>8 deg=8 blocksize=16 log2K=23 log2prodKd=130 inducedEqKd=true split=false K=10321920 Kd=80640 diag=false Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=10 log2K=11 log2prodKd=119 inducedEqKd=true split=false K=3840 Kd=3840 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=10 log2K=11 log2prodKd=119 inducedEqKd=true split=false K=3840 Kd=3840 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=8 log2K=8 log2prodKd=68 inducedEqKd=true split=false K=384 Kd=384 diag=true Kab=false
+TSTAR CONTROL-genuine deg=18 t*=>8 deg=18 blocksize=2 log2K=18 log2prodKd=18 inducedEqKd=true split=true K=262144 Kd=2 diag=false Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=9 t*=5 deg=9 blocksize=9 log2K=10 log2prodKd=93 inducedEqKd=true split=false K=1296 Kd=1296 diag=true Kab=false
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=8 t*=5 deg=8 blocksize=2 log2K=1 log2prodKd=8 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=9 t*=5 deg=9 blocksize=9 log2K=10 log2prodKd=93 inducedEqKd=true split=false K=1296 Kd=1296 diag=true Kab=false
+TSTAR deg=17 t*=5 deg=17 blocksize=2 log2K=1 log2prodKd=17 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=11 t*=5 deg=11 blocksize=3 log2K=2 log2prodKd=28 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=11 t*=5 deg=11 blocksize=3 log2K=2 log2prodKd=28 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=11 t*=5 deg=11 blocksize=3 log2K=2 log2prodKd=28 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=11 t*=5 deg=11 blocksize=3 log2K=2 log2prodKd=28 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=11 t*=5 deg=11 blocksize=3 log2K=2 log2prodKd=28 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=11 t*=5 deg=11 blocksize=3 log2K=2 log2prodKd=28 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=10 t*=5 deg=10 blocksize=2 log2K=1 log2prodKd=10 inducedEqKd=true split=false K=2 Kd=2 diag=true Kab=true
+TSTAR deg=11 t*=5 deg=11 blocksize=3 log2K=2 log2prodKd=28 inducedEqKd=true split=false K=6 Kd=6 diag=true Kab=false
