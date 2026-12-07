@@ -495,7 +495,7 @@ Reproducing the paper:
 ## Technical note on Question G2*: attack instances, census and local tests
 
 The technical note *Question G2\* is false: constructions, what they show, and a question that survives them*
-([doi:10.5281/zenodo.XXXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXXX)) answers
+([doi:10.5281/zenodo.24938085](https://doi.org/10.5281/zenodo.24938085)) answers
 Question G2\* of the solver paper negatively, states Question G2^loc, and reports a per-giant census of the practical
 solver on the attack instances. This section lists what is needed to rerun it.
 
